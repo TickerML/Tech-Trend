@@ -2,12 +2,14 @@ name: Update Market Data
 
 on:
   schedule:
-    # 1) Right after US Market Close (Mon–Fri ~4:20 PM ET)
-    - cron: '20 20 * * 1-5'   # EDT (04:20 HKT Tue–Sat)
-    - cron: '20 21 * * 1-5'   # EST (05:20 HKT Tue–Sat)
-    # 2) Pre-Open Non-Trading Hours (Mon–Fri 20:00 HKT / 12:00 UTC)
-    - cron: '0 12 * * 1-5'
-  workflow_dispatch:          # Allows manual "Run workflow" button in Actions tab
+    # Every 15 minutes starting at 00:00 UTC (08:00 HKT)
+    - cron: '*/15 * * * *'
+    # Tip: Use '*/15 * * * 1-5' instead if you want to skip weekends
+  workflow_dispatch:
+
+concurrency:
+  group: market-data-update
+  cancel-in-progress: true
 
 permissions:
   contents: write
