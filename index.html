@@ -2,13 +2,20 @@
 <html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>MoneyMoneyMoney · US Tech &amp; Breadth Monitor</title>
 
-  <!-- Fonts: Inter (EN), Noto Sans TC (Traditional Chinese), JetBrains Mono (Financial Data) -->
+  <!-- Mobile Home-Screen App & Status Bar Meta Tags -->
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MoneyMoneyMoney" />
+  <meta name="mobile-web-app-capable" content="yes" />
+
+  <!-- Typography: Inter (EN), Noto Sans TC (Traditional Chinese), JetBrains Mono (Tabular Financial Data) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -18,614 +25,766 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            sans: ['Inter', '"Noto Sans TC"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
           },
         },
       },
     };
   </script>
-</head>
-<body class="bg-[#090d16] text-slate-100 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 min-h-screen flex flex-col">
 
-  <!-- Subtle Ambient Background Glow -->
+  <!-- Minimal Utility Styles for Safe-Area Insets, Touch Hit Areas & Smooth Animations -->
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    body {
+      background-color: #0b1120;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Safe-area aware outer container for notched phones & home bars */
+    .safe-shell {
+      padding-top: max(0.65rem, env(safe-area-inset-top));
+      padding-bottom: max(1rem, env(safe-area-inset-bottom));
+      padding-left: max(0.65rem, env(safe-area-inset-left));
+      padding-right: max(0.65rem, env(safe-area-inset-right));
+    }
+
+    .safe-sheet-bottom {
+      padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Invisible thumb-friendly hit-area expansion for circular "i" icons on mobile/touch */
+    .info-trigger {
+      position: relative;
+    }
+    @media (max-width: 767px), (pointer: coarse) {
+      .info-trigger::after {
+        content: "";
+        position: absolute;
+        inset: -11px;
+        border-radius: 9999px;
+      }
+    }
+
+    /* Smooth SVG Fear & Greed needle rotation */
+    #fgNeedleGroup {
+      transform-origin: 100px 100px;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Mobile Bottom Sheet slide animation */
+    #mobileSheetPanel {
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #mobileSheetBackdrop {
+      transition: opacity 0.2s ease;
+    }
+
+    /* Subtle spin for manual refresh icon */
+    @keyframes spinOnce {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .spin-refresh {
+      animation: spinOnce 0.65s ease-in-out;
+    }
+  </style>
+</head>
+<body class="bg-[#0b1120] text-slate-100 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 min-h-screen">
+
+  <!-- Subtle Ambient Terminal Background Glow -->
   <div class="fixed inset-0 pointer-events-none overflow-hidden -z-10">
-    <div class="absolute -top-40 -left-24 w-[28rem] h-[28rem] bg-sky-500/5 rounded-full blur-3xl"></div>
-    <div class="absolute -bottom-40 -right-24 w-[28rem] h-[28rem] bg-indigo-500/5 rounded-full blur-3xl"></div>
+    <div class="absolute -top-40 -left-24 w-96 h-96 bg-sky-500/5 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-40 -right-24 w-96 h-96 bg-indigo-500/5 rounded-full blur-3xl"></div>
   </div>
 
-  <!-- Main Container: Calibrated for 1920x1080 Full HD with clean scrolling on smaller viewports -->
-  <div class="w-full max-w-[1860px] mx-auto flex-1 flex flex-col p-3 sm:p-4 gap-3 min-w-0">
+  <!-- UNIFIED RESPONSIVE SHELL: Mobile -> 1280x1024 (lg/xl) -> 1920x1080 (2xl) -->
+  <div class="safe-shell w-full mx-auto lg:max-w-[1260px] 2xl:max-w-[1840px] lg:p-3 2xl:p-4 flex flex-col gap-2.5 2xl:gap-4">
 
-    <!-- 1. TOP HEADER BAR -->
-    <header class="bg-[#111827]/95 backdrop-blur-md border border-slate-800/90 rounded-2xl px-4 py-2.5 shadow-lg shadow-black/30 flex flex-wrap items-center justify-between gap-3 min-w-0">
+    <!-- ===================================================================== -->
+    <!-- 1. COMPACT RESPONSIVE HEADER (2-Column Grid on Mobile, 2-Row on Desktop) -->
+    <!-- ===================================================================== -->
+    <header class="bg-[#111827]/95 backdrop-blur-md border border-slate-800/90 rounded-2xl px-3 py-2.5 lg:px-3.5 lg:py-2 2xl:px-5 2xl:py-3 shadow-lg shadow-black/30 flex flex-col gap-2">
 
-      <!-- Left: Brand + Dual US ET & HKT Timestamps + Feed/Session/Countdown -->
-      <div class="flex flex-wrap items-center gap-3 min-w-0">
-        <!-- Brand -->
-        <div class="flex items-center gap-2.5 min-w-0">
-          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 via-sky-500/20 to-indigo-500/20 border border-sky-500/35 flex items-center justify-center shrink-0">
-            <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <!-- TOP HEADER ROW: Brand + Volatility Pill + Traffic-Light Signal + Language Toggle -->
+      <div class="grid grid-cols-2 lg:flex lg:flex-wrap lg:items-center lg:justify-between gap-2 2xl:gap-3">
+
+        <!-- Brand Title (Left on Mobile & Desktop) -->
+        <div class="col-span-1 flex items-center gap-2 min-w-0">
+          <div class="w-8 h-8 2xl:w-9 2xl:h-9 rounded-xl bg-gradient-to-br from-emerald-500/20 via-sky-500/20 to-indigo-500/20 border border-sky-500/35 flex items-center justify-center shrink-0">
+            <svg class="w-4 h-4 2xl:w-5 2xl:h-5 text-sky-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z" />
             </svg>
           </div>
           <div class="min-w-0">
-            <h1 class="text-sm sm:text-base font-bold tracking-tight text-slate-50 truncate">MoneyMoneyMoney</h1>
-            <p id="appSubtitle" class="text-[11px] text-slate-400 truncate">US Tech &amp; Nasdaq-100 Breadth Monitor</p>
+            <h1 class="text-sm sm:text-base 2xl:text-lg font-extrabold tracking-tight text-slate-50 truncate leading-tight">MoneyMoneyMoney</h1>
+            <p id="appSubtitle" class="text-[10px] sm:text-[11px] 2xl:text-xs text-slate-400 truncate">US Tech &amp; Breadth Monitor</p>
           </div>
         </div>
 
-        <!-- Feed Status + Session Badge + Dual US ET & HKT Timestamps -->
-        <div class="flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0b101d] border border-slate-800/90 text-[11px] font-mono min-w-0">
-          <span class="inline-flex items-center gap-1.5 shrink-0">
-            <span id="feedDot" class="w-2 h-2 rounded-full bg-amber-400 shrink-0"></span>
-            <span id="feedStatusText" class="text-amber-300 font-semibold">Built-in Snapshot</span>
-          </span>
-          <span class="text-slate-700">|</span>
-          <span id="sessionBadge" class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30 shrink-0">
-            Post-Close
-          </span>
-          <span class="text-slate-700 hidden sm:inline">|</span>
-          <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] text-slate-300 min-w-0">
-            <span id="tsEtDisplay" class="whitespace-nowrap">US ET: Nov 27, 2026 · 01:00 PM ET</span>
-            <span class="text-slate-600 hidden sm:inline">|</span>
-            <span id="tsHktDisplay" class="whitespace-nowrap text-sky-200/90">HKT: Nov 28, 2026 · 02:00 HKT</span>
+        <!-- Language Switcher (Top-Right on Mobile, Far-Right on Desktop) -->
+        <div class="col-span-1 flex items-center justify-end lg:order-4 shrink-0">
+          <div class="inline-flex items-center p-0.5 rounded-xl bg-[#0b1120] border border-slate-800" role="group" aria-label="Language Switcher">
+            <button
+              id="langBtnEn"
+              type="button"
+              class="min-h-[34px] sm:min-h-[28px] 2xl:min-h-[32px] px-2.5 2xl:px-3 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40"
+            >
+              EN
+            </button>
+            <button
+              id="langBtnZh"
+              type="button"
+              class="min-h-[34px] sm:min-h-[28px] 2xl:min-h-[32px] px-2.5 2xl:px-3 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent"
+            >
+              繁中
+            </button>
           </div>
         </div>
 
-        <!-- 15-Minute Auto-Refresh Countdown + Manual Refresh Button -->
-        <div class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#0b101d] border border-slate-800/90 text-[11px] font-mono text-slate-300 shrink-0">
-          <span id="countdownLabel" class="text-slate-400">Next refresh:</span>
-          <span id="countdownTimer" class="font-bold text-sky-300 w-[38px] text-right">15:00</span>
-          <button
-            id="manualRefreshBtn"
-            type="button"
-            class="ml-0.5 p-1 rounded-lg bg-slate-800/90 hover:bg-sky-500/20 text-slate-300 hover:text-sky-300 border border-slate-700/80 hover:border-sky-500/40 transition-colors cursor-pointer"
-            title="Refresh data now"
-            aria-label="Refresh data now"
-          >
-            <svg id="refreshIcon" class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
-            </svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Right: VXN/VIX Volatility Pill + Traffic-Light Risk Posture + Language Switcher -->
-      <div class="flex flex-wrap items-center gap-2.5 shrink-0">
-
-        <!-- 1) VXN / VIX Volatility Pill -->
-        <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1.5 rounded-xl bg-[#0b101d] border border-slate-800/90 text-xs font-mono">
-          <div class="inline-flex items-center gap-1.5">
-            <span class="text-slate-400 text-[11px] font-semibold">VXN</span>
-            <span id="vxnVal" class="font-bold text-slate-100">33.34</span>
-            <span id="vxnChg" class="text-[11px] font-semibold text-emerald-400">(-13.5%)</span>
-            <span id="vxnRegimeChip" class="px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40">HIGH VOL</span>
-          </div>
-          <span class="text-slate-700">|</span>
-          <div class="inline-flex items-center gap-1 text-[11px]">
-            <span class="text-slate-400">VIX</span>
-            <span id="vixVal" class="font-semibold text-slate-200">23.81</span>
-            <span id="vixChg" class="text-emerald-400">(-15.8%)</span>
+        <!-- VXN / VIX Volatility Pill -->
+        <div class="col-span-1 lg:order-2 flex items-center justify-between gap-1.5 px-2.5 py-1.5 2xl:px-3 2xl:py-1.5 rounded-xl bg-[#0b1120] border border-slate-800/90 min-w-0">
+          <div class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 min-w-0 text-[11px] 2xl:text-xs font-mono tabular-nums">
+            <span class="text-slate-400 font-semibold">VXN</span>
+            <span id="vxnVal" class="font-bold text-slate-50">33.34</span>
+            <span id="vxnChg" class="text-[10px] 2xl:text-[11px] font-semibold text-emerald-400">(-13.5%)</span>
+            <span id="volRegimeChip" class="px-1.5 py-0.5 rounded text-[9px] 2xl:text-[10px] font-bold uppercase bg-rose-500/20 text-rose-300 border border-rose-500/40">
+              HIGH VOL
+            </span>
+            <span class="hidden sm:inline text-slate-700">|</span>
+            <span class="hidden sm:inline text-slate-400">VIX <strong id="vixVal" class="text-slate-200">23.81</strong> <span id="vixChg" class="text-emerald-400 text-[10px]">(-15.8%)</span></span>
           </div>
           <button
             type="button"
             data-info="volatility"
-            class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+            class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
             aria-label="VXN and VIX Volatility Info"
           >i</button>
         </div>
 
-        <!-- 2) Traffic-Light Action Signal (Risk Posture) -->
-        <div id="trafficPill" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-rose-950/40 border border-rose-500/40 text-xs font-mono">
-          <div class="inline-flex items-center gap-1 px-1.5 py-1 rounded-lg bg-[#090d16] border border-slate-800">
-            <span id="ledRed" class="w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.95)]"></span>
-            <span id="ledAmber" class="w-2.5 h-2.5 rounded-full bg-amber-500/20"></span>
-            <span id="ledGreen" class="w-2.5 h-2.5 rounded-full bg-emerald-500/20"></span>
+        <!-- Traffic-Light Action Signal (Risk Posture) -->
+        <div id="posturePill" class="col-span-1 lg:order-3 flex items-center justify-between gap-1.5 px-2.5 py-1.5 2xl:px-3 2xl:py-1.5 rounded-xl bg-rose-950/35 border border-rose-500/40 min-w-0 transition-colors">
+          <div class="flex items-center gap-2 min-w-0">
+            <!-- 3 Mini Glowing LED Dots -->
+            <div class="inline-flex items-center gap-1 px-1.5 py-1 rounded-full bg-[#0b1120]/90 border border-slate-800 shrink-0" aria-hidden="true">
+              <span id="ledRed" class="w-2 h-2 rounded-full bg-rose-500 shadow-[0_0_8px_#f43f5e]"></span>
+              <span id="ledAmber" class="w-2 h-2 rounded-full bg-slate-700"></span>
+              <span id="ledGreen" class="w-2 h-2 rounded-full bg-slate-700"></span>
+            </div>
+            <div class="min-w-0">
+              <div id="postureLbl" class="text-[9px] uppercase tracking-wider text-slate-400 leading-none hidden sm:block">Risk Posture</div>
+              <div id="postureText" class="text-[10px] sm:text-[11px] 2xl:text-xs font-mono font-bold text-rose-200 truncate leading-tight">
+                DEFENSIVE · NO 3X
+              </div>
+            </div>
           </div>
-          <span id="trafficText" class="font-bold text-rose-200 tracking-wide">DEFENSIVE · NO 3X</span>
           <button
             type="button"
             data-info="riskPosture"
-            class="info-trigger w-4 h-4 rounded-full border border-slate-500/80 bg-slate-900/90 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-            aria-label="Risk Posture Traffic Light Info"
+            class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-500/80 bg-slate-900/90 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+            aria-label="Risk Posture Traffic-Light Info"
           >i</button>
         </div>
+      </div>
 
-        <!-- 3) Bilingual Language Toggle [EN | 繁體中文] -->
-        <div class="inline-flex items-center p-0.5 rounded-xl bg-[#0b101d] border border-slate-800 shrink-0" role="group" aria-label="Language Switcher">
+      <!-- SECOND HEADER ROW: Feed Status, Session Badge, Dual ET & HKT Timestamps, 15-Min Auto-Refresh -->
+      <div class="pt-1.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 text-[10px] sm:text-[11px] 2xl:text-xs font-mono tabular-nums">
+        <!-- Left: Feed Source + Session Type -->
+        <div class="flex flex-wrap items-center gap-1.5 min-w-0">
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-lg bg-[#0b1120] border border-slate-800">
+            <span id="feedDot" class="w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0"></span>
+            <span id="feedStatusText" class="text-amber-300 font-semibold">Built-in Snapshot</span>
+          </span>
+          <span id="sessionBadge" class="px-2 py-0.5 rounded-lg font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30">
+            Post-Close
+          </span>
+          <!-- Mobile-only compact VIX reading -->
+          <span class="sm:hidden text-slate-400">
+            VIX <strong id="vixValMobile" class="text-slate-200">23.81</strong>
+          </span>
+        </div>
+
+        <!-- Center/Right: Dual US ET & HKT Timestamps + 15-Min Countdown + Manual Refresh -->
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-slate-300 min-w-0">
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+            <span><span class="text-slate-500">US ET:</span> <strong id="tsEtText" class="text-slate-200 font-semibold">Nov 27, 2026 · 01:00 PM ET</strong></span>
+            <span class="text-slate-700 hidden sm:inline">|</span>
+            <span><span class="text-slate-500">HKT:</span> <strong id="tsHktText" class="text-slate-200 font-semibold">Nov 28, 2026 · 02:00 HKT</strong></span>
+          </div>
+
           <button
-            id="langBtnEn"
+            id="manualRefreshBtn"
             type="button"
-            class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40"
+            class="min-h-[34px] sm:min-h-[26px] 2xl:min-h-[28px] inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-lg bg-[#0b1120] hover:bg-slate-800 active:scale-[0.98] border border-slate-700/90 text-sky-300 transition-all cursor-pointer shrink-0"
+            title="Refresh live data now"
           >
-            EN
-          </button>
-          <button
-            id="langBtnZh"
-            type="button"
-            class="px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent"
-          >
-            繁體中文
+            <svg id="refreshIcon" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" />
+            </svg>
+            <span id="countdownText" class="text-[10px] sm:text-[11px] font-bold">15:00</span>
           </button>
         </div>
       </div>
     </header>
 
-    <!-- 2. VIVID GREEN / RED TREND PREDICTION BANNER -->
+    <!-- ===================================================================== -->
+    <!-- 2. VIVID GREEN / RED TREND PREDICTION BANNER (IMMEDIATELY VISIBLE)    -->
+    <!-- ===================================================================== -->
     <section
       id="trendBanner"
-      class="rounded-2xl border-2 bg-gradient-to-r from-[#7f1d1d] to-[#991b1b] border-[#f87171] px-4 py-3 shadow-lg shadow-black/35 transition-all duration-300 min-w-0"
+      class="rounded-2xl border-2 bg-gradient-to-r from-[#7f1d1d] to-[#991b1b] border-[#f87171] px-3.5 py-3 lg:px-4 lg:py-2.5 2xl:px-5 2xl:py-3.5 shadow-xl shadow-black/35 transition-all duration-300"
     >
-      <div class="flex flex-col lg:flex-row lg:items-center gap-2.5 lg:gap-4 min-w-0">
-        <!-- Signal Icon + Verdict Badge + Optional Caution Chip + Info -->
-        <div class="flex flex-wrap items-center gap-2 shrink-0">
-          <div id="trendIconWrap" class="w-9 h-9 rounded-xl bg-black/25 border border-white/25 flex items-center justify-center text-white shrink-0">
-            <svg id="trendIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <div class="flex flex-col lg:flex-row lg:items-center gap-2 lg:gap-4">
+        <!-- Left Signal Group -->
+        <div class="shrink-0 flex flex-wrap items-center gap-2">
+          <div id="trendIconWrap" class="w-8 h-8 2xl:w-9 2xl:h-9 rounded-xl bg-black/25 border border-white/25 flex items-center justify-center text-white shrink-0">
+            <svg id="trendIcon" class="w-4 h-4 2xl:w-5 2xl:h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6L9 12.75l4.286-4.286a11.948 11.948 0 014.306 6.43l.776 2.898m0 0l3.182-5.511m-3.182 5.51l-5.511-3.181" />
             </svg>
           </div>
           <span
             id="trendBadge"
-            class="inline-flex items-center px-3 py-1 rounded-lg bg-black/30 border border-white/30 text-white font-mono text-xs sm:text-sm font-bold tracking-wide"
+            class="inline-flex items-center px-3 py-1 rounded-lg bg-black/30 border border-white/25 text-white font-mono text-xs sm:text-[13px] 2xl:text-sm font-extrabold tracking-wide"
           >
             DOWNTREND / RELIEF BOUNCE
           </span>
           <span
             id="trendCautionChip"
-            class="hidden px-2 py-0.5 rounded-md bg-amber-400/25 border border-amber-300/70 text-amber-100 font-mono text-[11px] font-bold"
+            class="hidden px-2 py-0.5 rounded-md bg-amber-400/25 border border-amber-300 text-amber-100 font-mono text-[10px] font-extrabold uppercase tracking-wider"
           >
             CAUTION
           </span>
           <button
             type="button"
             data-info="trendModel"
-            class="info-trigger w-5 h-5 rounded-full border border-white/50 bg-black/30 hover:bg-white/20 focus:outline-none focus:ring-2 focus:ring-white/60 text-white text-[11px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+            class="info-trigger w-5 h-5 rounded-full border border-white/50 bg-black/25 hover:bg-white/20 text-white text-[11px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
             aria-label="Trend Prediction Model Info"
           >i</button>
         </div>
 
-        <div class="hidden lg:block w-px h-9 bg-white/25 shrink-0"></div>
+        <div class="hidden lg:block w-px h-9 bg-white/20 shrink-0"></div>
 
-        <!-- Rationale + TQQQ 3x Leverage Note -->
+        <!-- Right Rationale & TQQQ 3x Leverage Note -->
         <div class="flex-1 min-w-0 space-y-1">
-          <p id="trendRationale" class="text-xs sm:text-[13px] leading-snug text-white font-medium"></p>
-          <p id="trendTqqqNote" class="text-[11px] sm:text-xs leading-snug text-white/90 font-mono"></p>
+          <p id="trendRationale" class="text-xs sm:text-[13px] 2xl:text-sm leading-snug text-white font-medium"></p>
+          <p id="trendTqqqNote" class="text-[11px] 2xl:text-xs leading-snug text-white/90 bg-black/20 border border-white/15 rounded-lg px-2.5 py-1 inline-block"></p>
         </div>
       </div>
     </section>
 
-    <!-- 3. MAIN 3-COLUMN BALANCED GRID -->
-    <main class="flex-1 grid grid-cols-1 lg:grid-cols-3 gap-3.5 min-w-0">
+    <!-- ===================================================================== -->
+    <!-- 3. MAIN 3-COLUMN RESPONSIVE GRID (1-Col Mobile, 3-Col lg/xl & 2xl)    -->
+    <!-- ===================================================================== -->
+    <main class="grid grid-cols-1 lg:grid-cols-3 gap-2.5 2xl:gap-4 items-stretch">
 
-      <!-- COLUMN 1: INDEX & MOMENTUM (QQQ | TQQQ 3x) -->
-      <article class="bg-[#111827]/95 backdrop-blur-md border border-slate-800/90 rounded-2xl p-4 flex flex-col justify-between gap-3 min-w-0 shadow-lg shadow-black/30">
-        <!-- Card Header + QQQ | TQQQ 3x Switcher -->
-        <div class="flex flex-wrap items-center justify-between border-b border-slate-800/80 pb-2.5 gap-2 min-w-0">
+      <!-- =================================================================== -->
+      <!-- COLUMN 1: PRICE, 50/100/200 EMAs & RSI-14 (QQQ | TQQQ 3x)           -->
+      <!-- =================================================================== -->
+      <article class="min-w-0 bg-[#111827]/95 border border-slate-800/90 rounded-2xl p-3 lg:p-3 2xl:p-4 flex flex-col justify-between gap-2.5 2xl:gap-3.5 shadow-lg shadow-black/30">
+        <!-- Column Header + QQQ | TQQQ 3x Switcher -->
+        <div class="flex items-center justify-between border-b border-slate-800/80 pb-2 gap-2 min-w-0">
           <div class="min-w-0">
-            <h2 id="col1Title" class="text-xs font-semibold uppercase tracking-wider text-slate-200 truncate">Index &amp; Momentum</h2>
-            <p id="col1Sub" class="text-[11px] text-slate-400 truncate">Invesco QQQ Trust (1x Nasdaq-100)</p>
+            <h2 id="col1Title" class="text-xs 2xl:text-sm font-bold uppercase tracking-wider text-slate-200 truncate">Price, EMAs &amp; Momentum</h2>
+            <p id="col1Sub" class="text-[11px] 2xl:text-xs text-slate-400 truncate">Invesco QQQ Trust (1x Nasdaq-100)</p>
           </div>
           <div class="flex items-center gap-1.5 shrink-0">
-            <div class="inline-flex items-center p-0.5 rounded-lg bg-[#0b101d] border border-slate-800" role="group" aria-label="Ticker Switcher">
+            <div class="inline-flex items-center p-0.5 rounded-xl bg-[#0b1120] border border-slate-800" role="group" aria-label="Ticker Switcher">
               <button
                 id="tickerBtnQqq"
                 type="button"
-                class="px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40"
+                class="min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40"
               >
                 QQQ
               </button>
               <button
                 id="tickerBtnTqqq"
                 type="button"
-                class="px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent"
+                class="min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent"
               >
                 TQQQ 3x
               </button>
             </div>
-            <span id="emaCountPill" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30 shrink-0">
-              0/3 EMAs
-            </span>
           </div>
         </div>
 
-        <!-- Primary Spot KPI + Always-Visible Companion Strip -->
-        <div class="bg-[#0b101d] border border-slate-800/90 rounded-xl p-3.5 space-y-2.5 min-w-0">
+        <!-- Primary Price Card + Always-Visible Companion Strip -->
+        <div class="bg-[#0b1120] border border-slate-800/90 rounded-xl p-3 2xl:p-3.5 space-y-2.5 min-w-0">
           <div class="flex items-start justify-between gap-2 min-w-0">
             <div class="min-w-0">
               <div class="flex items-center gap-1.5">
-                <span id="spotLabel" class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold truncate">QQQ Price &amp; 1D</span>
+                <span id="spotLabel" class="text-[10px] 2xl:text-[11px] uppercase tracking-wider text-slate-400 font-semibold truncate">QQQ Spot &amp; 1D Change</span>
                 <button
                   type="button"
                   data-info="priceTqqq"
-                  class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-                  aria-label="QQQ and TQQQ 3x Leverage Info"
+                  class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                  aria-label="QQQ and TQQQ 3x Info"
                 >i</button>
               </div>
-              <div class="flex flex-wrap items-baseline gap-2 mt-1">
-                <span id="spotPriceDisplay" class="text-3xl font-mono font-bold tracking-tight text-slate-50">$650.99</span>
-                <span id="spot1dPill" class="px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">+2.65%</span>
+              <div class="flex flex-wrap items-baseline gap-2 mt-1 tabular-nums">
+                <span id="spotPriceDisplay" class="text-2xl sm:text-3xl 2xl:text-4xl font-mono font-bold tracking-tight text-slate-50">$650.99</span>
+                <span id="spot1dPill" class="px-2 py-0.5 rounded-md text-xs 2xl:text-sm font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">+2.65%</span>
               </div>
             </div>
-            <div class="text-right shrink-0">
-              <div id="spot1mLabel" class="text-[10px] uppercase tracking-wider text-slate-400 font-medium">1M Return</div>
-              <div id="spot1mDisplay" class="text-base font-mono font-bold text-rose-400 mt-0.5">-5.72%</div>
+            <div class="text-right shrink-0 tabular-nums">
+              <div id="spot1mLabel" class="text-[10px] 2xl:text-[11px] uppercase tracking-wider text-slate-500 font-semibold">1M Return</div>
+              <div id="spot1mDisplay" class="text-sm sm:text-base 2xl:text-lg font-mono font-bold text-rose-400 mt-1">-5.72%</div>
+              <span id="emaCountPill" class="inline-block mt-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30">
+                0/3 EMAs
+              </span>
             </div>
           </div>
 
           <!-- Always-Visible Companion Strip -->
-          <div class="pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div class="pt-2 border-t border-slate-800/80 flex items-center justify-between gap-2 text-[11px] 2xl:text-xs tabular-nums min-w-0">
             <div class="flex items-center gap-2 min-w-0">
               <button
                 id="companionSwitchBtn"
                 type="button"
-                class="px-2 py-0.5 rounded-md bg-violet-500/15 hover:bg-violet-500/25 border border-violet-500/35 text-violet-300 font-mono text-[11px] font-bold transition-colors cursor-pointer shrink-0"
+                class="min-h-[30px] sm:min-h-[24px] px-2 py-0.5 rounded-md bg-violet-500/15 hover:bg-violet-500/25 border border-violet-500/35 text-violet-300 font-mono text-[10px] 2xl:text-[11px] font-bold transition-colors cursor-pointer shrink-0"
               >
                 TQQQ 3x
               </button>
-              <span id="companionPrice" class="font-mono font-bold text-slate-100">$48.90</span>
-              <span id="companion1d" class="font-mono font-semibold text-emerald-400">+7.99%</span>
+              <span id="companionPrice" class="font-mono font-bold text-slate-100">$48.85</span>
+              <span id="companion1d" class="font-mono font-semibold text-emerald-400">+7.88%</span>
             </div>
-            <div class="flex items-center gap-1 font-mono text-[11px] shrink-0">
-              <span id="companion1mLbl" class="text-slate-400">1M:</span>
-              <span id="companion1mVal" class="font-bold text-rose-400">-17.80%</span>
+            <div class="flex items-center gap-1 font-mono text-[10px] 2xl:text-[11px] shrink-0">
+              <span id="companion1mLbl" class="text-slate-500">1M:</span>
+              <span id="companion1mVal" class="font-bold text-rose-400">-21.22%</span>
             </div>
           </div>
         </div>
 
         <!-- 50 / 100 / 200 EMA Alignment Cards -->
         <div class="flex-1 flex flex-col justify-center gap-2 min-w-0">
-          <div class="flex items-center justify-between text-[11px] text-slate-400 font-medium px-0.5">
+          <div class="flex items-center justify-between text-[11px] 2xl:text-xs text-slate-400 font-semibold px-0.5">
             <div class="flex items-center gap-1.5 min-w-0">
               <span id="emaSectionLabel" class="truncate">50 / 100 / 200 EMA Alignment</span>
               <button
                 type="button"
                 data-info="emaAlignment"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
                 aria-label="EMA Alignment Info"
               >i</button>
             </div>
-            <span id="emaDistHeader" class="font-mono text-[10px] text-slate-500 shrink-0">% vs. Price</span>
+            <span id="emaDistHeader" class="font-mono text-[10px] 2xl:text-[11px] text-slate-500 shrink-0">% vs. Price</span>
           </div>
 
-          <div id="emaCardsContainer" class="flex flex-col gap-2 min-w-0">
+          <div id="emaCardsContainer" class="flex flex-col gap-1.5 2xl:gap-2">
             <!-- Dynamically populated -->
           </div>
         </div>
 
-        <!-- Segmented RSI-14 Gauge with Marker -->
-        <div class="bg-[#0b101d] border border-slate-800/90 rounded-xl p-3 min-w-0">
-          <div class="flex items-center justify-between text-xs mb-2 gap-2">
+        <!-- Segmented RSI-14 Momentum Gauge -->
+        <div class="bg-[#0b1120] border border-slate-800/90 rounded-xl p-3 2xl:p-3.5 min-w-0">
+          <div class="flex items-center justify-between text-[11px] 2xl:text-xs mb-2.5 gap-2">
             <div class="flex items-center gap-1.5 min-w-0">
               <span id="rsiLabel" class="text-slate-200 font-semibold truncate">RSI-14 Momentum</span>
               <button
                 type="button"
                 data-info="rsi14"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-                aria-label="RSI-14 Momentum Info"
+                class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                aria-label="RSI-14 Info"
               >i</button>
             </div>
-            <div class="flex items-center gap-2 font-mono shrink-0">
-              <span id="rsiValText" class="text-sm font-bold text-slate-100">48.93</span>
-              <span id="rsiZonePill" class="px-1.5 py-0.5 rounded text-[10px] bg-sky-500/15 text-sky-300 border border-sky-500/35">Neutral</span>
+            <div class="flex items-center gap-2 font-mono tabular-nums shrink-0">
+              <span id="rsiValText" class="text-xs 2xl:text-sm font-bold text-slate-100">48.93</span>
+              <span id="rsiZonePill" class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/35">Neutral</span>
             </div>
           </div>
 
-          <div class="relative h-3 rounded-full bg-slate-800 flex overflow-visible">
-            <div class="w-[30%] h-full rounded-l-full bg-rose-500/25 border-r border-rose-400/60"></div>
-            <div class="w-[40%] h-full bg-slate-700/35 relative">
-              <div class="absolute left-1/2 top-0 bottom-0 w-px bg-slate-400/50"></div>
+          <!-- Track: Oversold (<30) | Neutral (30-70) | Overbought (>70) -->
+          <div class="relative h-2.5 2xl:h-3 rounded-full bg-slate-800 flex overflow-visible">
+            <div class="w-[30%] h-full rounded-l-full bg-rose-500/30 border-r border-rose-400/70"></div>
+            <div class="w-[40%] h-full bg-slate-700/40 relative">
+              <div class="absolute left-1/2 top-0 bottom-0 w-px bg-slate-400/60"></div>
             </div>
-            <div class="w-[30%] h-full rounded-r-full bg-emerald-500/25 border-l border-emerald-400/60"></div>
+            <div class="w-[30%] h-full rounded-r-full bg-emerald-500/30 border-l border-emerald-400/70"></div>
+            <!-- Marker -->
             <div
               id="rsiMarker"
-              class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-sky-400 border-2 border-slate-950 shadow-md shadow-sky-500/50 transition-all duration-300 z-10"
+              class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-sky-400 border-2 border-[#0b1120] shadow-md shadow-sky-500/60 transition-all duration-300 z-10"
               style="left: 48.93%"
             ></div>
           </div>
 
           <div class="flex justify-between text-[10px] font-mono text-slate-500 mt-1.5">
-            <span id="rsiOversoldLbl" class="text-rose-400/90">0–30 Oversold</span>
+            <span id="rsiOversoldLbl" class="text-rose-400/90">&lt;30 Oversold</span>
             <span id="rsiNeutralLbl">30–70 Neutral</span>
-            <span id="rsiOverboughtLbl" class="text-emerald-400/90">70–100 Overbought</span>
+            <span id="rsiOverboughtLbl" class="text-emerald-400/90">&gt;70 Overbought</span>
           </div>
         </div>
       </article>
 
-      <!-- COLUMN 2: BREADTH HEALTH + NASDAQ-100 BREADTH + FEAR & GREED GAUGE -->
-      <article class="bg-[#111827]/95 backdrop-blur-md border border-slate-800/90 rounded-2xl p-4 flex flex-col justify-between gap-3 min-w-0 shadow-lg shadow-black/30">
-        <!-- Card Header -->
-        <div class="flex items-center justify-between border-b border-slate-800/80 pb-2.5 gap-2 min-w-0">
+      <!-- =================================================================== -->
+      <!-- COLUMN 2: NASDAQ-100 BREADTH HEALTH & FEAR & GREED INDEX            -->
+      <!-- =================================================================== -->
+      <article class="min-w-0 bg-[#111827]/95 border border-slate-800/90 rounded-2xl p-3 lg:p-3 2xl:p-4 flex flex-col justify-between gap-2.5 2xl:gap-3.5 shadow-lg shadow-black/30">
+        <!-- Column Header -->
+        <div class="flex items-center justify-between border-b border-slate-800/80 pb-2 gap-2 min-w-0">
           <div class="min-w-0">
-            <div class="flex items-center gap-1.5">
-              <h2 id="col2Title" class="text-xs font-semibold uppercase tracking-wider text-slate-200 truncate">Nasdaq-100 Market Breadth</h2>
-              <button
-                type="button"
-                data-info="marketBreadth"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-                aria-label="Market Breadth Info"
-              >i</button>
-            </div>
-            <p id="col2Sub" class="text-[11px] text-slate-400 truncate">% of NDX Constituents Above Key EMAs</p>
+            <h2 id="col2Title" class="text-xs 2xl:text-sm font-bold uppercase tracking-wider text-slate-200 truncate">Nasdaq-100 Breadth &amp; Sentiment</h2>
+            <p id="col2Sub" class="text-[11px] 2xl:text-xs text-slate-400 truncate">% of Constituents Above Key EMAs &amp; Fear/Greed</p>
           </div>
-          <span id="breadthPassPill" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30 shrink-0">
-            0/3 &gt; 50%
+          <span id="samplePill" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-slate-800 text-slate-300 border border-slate-700 shrink-0 tabular-nums">
+            N=100
           </span>
         </div>
 
         <!-- Prominent Breadth Health Status Bar -->
-        <div id="breadthHealthBar" class="rounded-xl bg-amber-950/30 border border-amber-500/40 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 min-w-0">
-          <div class="flex items-center gap-2 min-w-0">
-            <span id="breadthHealthLbl" class="text-[11px] font-semibold uppercase tracking-wider text-slate-300 shrink-0">Breadth Health</span>
-            <span id="breadthHealthVerdict" class="px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-amber-500/20 text-amber-200 border border-amber-400/40">
+        <div id="breadthHealthBar" class="rounded-xl bg-rose-950/30 border border-rose-500/40 px-3 py-2.5 2xl:px-3.5 2xl:py-3 flex items-center justify-between gap-2 min-w-0 transition-colors">
+          <div class="min-w-0">
+            <div class="flex items-center gap-1.5">
+              <span id="breadthHealthLabel" class="text-[10px] 2xl:text-[11px] uppercase tracking-wider text-slate-300 font-semibold truncate">Breadth Health</span>
+              <button
+                type="button"
+                data-info="breadthHealth"
+                class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-500/80 bg-slate-900/90 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                aria-label="Breadth Health Explanation"
+              >i</button>
+            </div>
+            <div id="breadthVerdictText" class="text-xs sm:text-sm 2xl:text-base font-mono font-extrabold text-rose-300 tracking-wide mt-0.5 truncate">
               UNHEALTHY / WEAK
-            </span>
-            <button
-              type="button"
-              data-info="breadthHealth"
-              class="info-trigger w-4 h-4 rounded-full border border-slate-500 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-              aria-label="Breadth Health Info"
-            >i</button>
+            </div>
           </div>
-          <div id="breadthHealthStats" class="font-mono text-xs font-bold text-amber-200 shrink-0">
-            47.2% Avg · 0/3 &gt; 50%
+          <div class="text-right shrink-0 font-mono tabular-nums">
+            <div id="breadthAvgText" class="text-sm 2xl:text-base font-bold text-slate-100">44.0% Avg</div>
+            <div id="breadthCountText" class="text-[10px] 2xl:text-[11px] text-rose-300 font-semibold">0/3 &gt; 50%</div>
           </div>
         </div>
 
-        <!-- 3 Color-Coded Nasdaq-100 EMA Breadth Bars -->
-        <div id="breadthBarsContainer" class="flex-1 flex flex-col justify-center gap-2.5 min-w-0">
+        <!-- 3 Color-Coded Horizontal Breadth Bars (50 / 100 / 200 EMA) -->
+        <div id="breadthBarsContainer" class="flex-1 flex flex-col justify-center gap-2 2xl:gap-2.5 min-w-0">
           <!-- Dynamically populated -->
         </div>
 
         <!-- Compact Semicircular Fear & Greed Index SVG Gauge -->
-        <div class="bg-[#0b101d] border border-slate-800/90 rounded-xl p-3 flex flex-col items-center gap-1 min-w-0">
-          <div class="w-full flex items-center justify-between gap-2">
+        <div class="bg-[#0b1120] border border-slate-800/90 rounded-xl p-3 2xl:p-3.5 min-w-0">
+          <div class="flex items-center justify-between gap-2 mb-1">
             <div class="flex items-center gap-1.5 min-w-0">
-              <span id="fgTitle" class="text-xs font-semibold text-slate-200 truncate">Fear &amp; Greed Index</span>
+              <span id="fgTitle" class="text-[11px] 2xl:text-xs font-bold uppercase tracking-wider text-slate-200 truncate">Fear &amp; Greed Index</span>
               <button
                 type="button"
                 data-info="fearGreed"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
                 aria-label="Fear and Greed Index Info"
               >i</button>
             </div>
-            <div class="flex items-center gap-1.5 font-mono shrink-0">
-              <span id="fgScoreText" class="text-base font-bold text-orange-400">25</span>
-              <span id="fgRatingPill" class="px-2 py-0.5 rounded-md text-[10px] font-bold bg-orange-500/20 text-orange-300 border border-orange-500/35">Fear</span>
+            <span id="fgRatingPill" class="px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-orange-500/20 text-orange-300 border border-orange-500/40 shrink-0">
+              Fear
+            </span>
+          </div>
+
+          <div class="flex items-center justify-between gap-3">
+            <!-- Semicircular 5-Zone Gauge SVG -->
+            <div class="w-40 sm:w-44 2xl:w-52 shrink-0 mx-auto">
+              <svg viewBox="0 0 200 112" class="w-full h-auto overflow-visible" role="img" aria-label="Fear and Greed Gauge">
+                <!-- Background Track -->
+                <path d="M 24 100 A 76 76 0 0 1 176 100" fill="none" stroke="#1e293b" stroke-width="14" stroke-linecap="butt" />
+                <!-- 5 Color-Coded Arc Zones -->
+                <!-- 1. Extreme Fear (0-25): 180deg -> 135deg -->
+                <path d="M 24 100 A 76 76 0 0 1 46.3 46.3" fill="none" stroke="#ef4444" stroke-width="13" />
+                <!-- 2. Fear (25-45): 135deg -> 99deg -->
+                <path d="M 46.3 46.3 A 76 76 0 0 1 88.1 24.9" fill="none" stroke="#f97316" stroke-width="13" />
+                <!-- 3. Neutral (45-55): 99deg -> 81deg -->
+                <path d="M 88.1 24.9 A 76 76 0 0 1 111.9 24.9" fill="none" stroke="#eab308" stroke-width="13" />
+                <!-- 4. Greed (55-75): 81deg -> 45deg -->
+                <path d="M 111.9 24.9 A 76 76 0 0 1 153.7 46.3" fill="none" stroke="#84cc16" stroke-width="13" />
+                <!-- 5. Extreme Greed (75-100): 45deg -> 0deg -->
+                <path d="M 153.7 46.3 A 76 76 0 0 1 176 100" fill="none" stroke="#10b981" stroke-width="13" />
+
+                <!-- Zone Divider Ticks -->
+                <line x1="46.3" y1="46.3" x2="51.2" y2="51.2" stroke="#0b1120" stroke-width="2" />
+                <line x1="88.1" y1="24.9" x2="89.2" y2="31.8" stroke="#0b1120" stroke-width="2" />
+                <line x1="111.9" y1="24.9" x2="110.8" y2="31.8" stroke="#0b1120" stroke-width="2" />
+                <line x1="153.7" y1="46.3" x2="148.8" y2="51.2" stroke="#0b1120" stroke-width="2" />
+
+                <!-- Scale Labels -->
+                <text x="16" y="109" fill="#64748b" font-size="9" font-family="JetBrains Mono, monospace">0</text>
+                <text x="94" y="14" fill="#64748b" font-size="9" font-family="JetBrains Mono, monospace">50</text>
+                <text x="174" y="109" fill="#64748b" font-size="9" font-family="JetBrains Mono, monospace">100</text>
+
+                <!-- Animated Needle -->
+                <g id="fgNeedleGroup" style="transform: rotate(-45deg);">
+                  <polygon points="97,100 103,100 100.8,31 99.2,31" fill="#f8fafc" />
+                  <circle cx="100" cy="100" r="6" fill="#f8fafc" stroke="#0b1120" stroke-width="2.5" />
+                </g>
+              </svg>
             </div>
-          </div>
 
-          <!-- Semicircular 5-Zone SVG Meter -->
-          <div class="w-full max-w-[260px] pt-1">
-            <svg viewBox="0 0 220 122" class="w-full h-auto overflow-visible" aria-label="Fear and Greed Semicircular Meter">
-              <!-- 5 Color Zones along r=84 arc centered at (110,104) -->
-              <!-- Zone 1: Extreme Fear (0-25, 180° to 135°) -->
-              <path d="M 26 104 A 84 84 0 0 1 50.6 44.6" fill="none" stroke="#ef4444" stroke-width="14" stroke-linecap="butt" />
-              <!-- Zone 2: Fear (25-45, 135° to 99°) -->
-              <path d="M 50.6 44.6 A 84 84 0 0 1 96.9 21.0" fill="none" stroke="#f97316" stroke-width="14" stroke-linecap="butt" />
-              <!-- Zone 3: Neutral (45-55, 99° to 81°) -->
-              <path d="M 96.9 21.0 A 84 84 0 0 1 123.1 21.0" fill="none" stroke="#eab308" stroke-width="14" stroke-linecap="butt" />
-              <!-- Zone 4: Greed (55-75, 81° to 45°) -->
-              <path d="M 123.1 21.0 A 84 84 0 0 1 169.4 44.6" fill="none" stroke="#84cc16" stroke-width="14" stroke-linecap="butt" />
-              <!-- Zone 5: Extreme Greed (75-100, 45° to 0°) -->
-              <path d="M 169.4 44.6 A 84 84 0 0 1 194 104" fill="none" stroke="#10b981" stroke-width="14" stroke-linecap="butt" />
-
-              <!-- Scale Labels -->
-              <text x="16" y="118" fill="#94a3b8" font-size="9" font-family="JetBrains Mono, monospace">0</text>
-              <text x="103" y="11" fill="#94a3b8" font-size="9" font-family="JetBrains Mono, monospace">50</text>
-              <text x="192" y="118" fill="#94a3b8" font-size="9" font-family="JetBrains Mono, monospace">100</text>
-
-              <!-- Smoothly Rotated Needle (0 = -90deg, 50 = 0deg, 100 = +90deg) -->
-              <g id="fgNeedleGroup" style="transform-origin: 110px 104px; transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); transform: rotate(-45deg);">
-                <line x1="110" y1="104" x2="110" y2="30" stroke="#f8fafc" stroke-width="3" stroke-linecap="round" />
-                <circle cx="110" cy="104" r="6" fill="#f8fafc" stroke="#0b101d" stroke-width="2" />
-              </g>
-            </svg>
-          </div>
-          <div class="w-full flex justify-between text-[10px] font-mono text-slate-500 -mt-1 px-1">
-            <span id="fgExtFearLbl" class="text-rose-400">Extreme Fear</span>
-            <span id="fgNeutralLbl" class="text-yellow-400">Neutral</span>
-            <span id="fgExtGreedLbl" class="text-emerald-400">Extreme Greed</span>
+            <!-- Score Readout & Mini Legend -->
+            <div class="flex-1 min-w-0 flex flex-col justify-center gap-1">
+              <div class="flex items-baseline gap-1.5 tabular-nums">
+                <span id="fgScoreNum" class="text-3xl 2xl:text-4xl font-mono font-extrabold text-orange-400 leading-none">25</span>
+                <span class="text-xs font-mono text-slate-500">/ 100</span>
+              </div>
+              <p id="fgSummaryText" class="text-[10px] 2xl:text-[11px] leading-snug text-slate-400">
+                Sentiment sits in Fear territory—elevated caution, watch for breadth confirmation.
+              </p>
+            </div>
           </div>
         </div>
       </article>
 
-      <!-- COLUMN 3: LEADERSHIP CONTRAST (QQQ vs QQQE vs IWM) -->
-      <article class="bg-[#111827]/95 backdrop-blur-md border border-slate-800/90 rounded-2xl p-4 flex flex-col justify-between gap-3 min-w-0 shadow-lg shadow-black/30">
-        <!-- Card Header -->
-        <div class="flex items-center justify-between border-b border-slate-800/80 pb-2.5 gap-2 min-w-0">
+      <!-- =================================================================== -->
+      <!-- COLUMN 3: LEADERSHIP CONTRAST & REGIME DIAGNOSTIC                   -->
+      <!-- =================================================================== -->
+      <article class="min-w-0 bg-[#111827]/95 border border-slate-800/90 rounded-2xl p-3 lg:p-3 2xl:p-4 flex flex-col justify-between gap-2.5 2xl:gap-3.5 shadow-lg shadow-black/30">
+        <!-- Column Header -->
+        <div class="flex items-center justify-between border-b border-slate-800/80 pb-2 gap-2 min-w-0">
           <div class="min-w-0">
-            <h2 id="col3Title" class="text-xs font-semibold uppercase tracking-wider text-slate-200 truncate">Leadership Contrast</h2>
-            <p id="col3Sub" class="text-[11px] text-slate-400 truncate">Mega-Cap Tech vs. Equal-Weight &amp; Small-Caps</p>
+            <h2 id="col3Title" class="text-xs 2xl:text-sm font-bold uppercase tracking-wider text-slate-200 truncate">Leadership Contrast</h2>
+            <p id="col3Sub" class="text-[11px] 2xl:text-xs text-slate-400 truncate">Mega-Cap Tech vs. Equal-Weight &amp; Small-Caps</p>
           </div>
-          <span id="leadershipPeriodPill" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-sky-500/15 text-sky-300 border border-sky-500/30 shrink-0">
+          <span id="leadershipTag" class="px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-sky-500/15 text-sky-300 border border-sky-500/30 shrink-0">
             1D &amp; 1M
           </span>
         </div>
 
-        <!-- Spread Indicators (QQQ vs QQQE & QQQ vs IWM) -->
-        <div class="grid grid-cols-2 gap-2.5 min-w-0">
-          <div class="rounded-xl bg-[#0b101d] border border-slate-800/90 px-3 py-2.5 min-w-0">
+        <!-- Spread Summary Strip (QQQ vs QQQE & QQQ vs IWM) -->
+        <div class="grid grid-cols-2 gap-2 min-w-0">
+          <div class="rounded-xl bg-[#0b1120] border border-slate-800/90 px-3 py-2 min-w-0">
             <div class="flex items-center justify-between gap-1">
-              <span id="spreadQqqQqqeLbl" class="text-[10px] text-slate-400 truncate">QQQ vs QQQE (1M)</span>
+              <span id="spreadQqqeLbl" class="text-[10px] 2xl:text-[11px] text-slate-400 truncate">QQQ vs QQQE (1M)</span>
               <button
                 type="button"
                 data-info="qqqVsQqqe"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
                 aria-label="QQQ vs QQQE Spread Info"
               >i</button>
             </div>
-            <div id="spreadQqqQqqeVal" class="text-base font-mono font-bold text-sky-300 mt-0.5">-2.32%</div>
+            <div id="spreadQqqeVal" class="text-sm 2xl:text-base font-mono font-bold text-sky-300 mt-0.5 tabular-nums">-1.87%</div>
           </div>
 
-          <div class="rounded-xl bg-[#0b101d] border border-slate-800/90 px-3 py-2.5 min-w-0">
+          <div class="rounded-xl bg-[#0b1120] border border-slate-800/90 px-3 py-2 min-w-0">
             <div class="flex items-center justify-between gap-1">
-              <span id="spreadQqqIwmLbl" class="text-[10px] text-slate-400 truncate">QQQ vs IWM (1M)</span>
+              <span id="spreadIwmLbl" class="text-[10px] 2xl:text-[11px] text-slate-400 truncate">QQQ vs IWM (1M)</span>
               <button
                 type="button"
                 data-info="iwmSmallCap"
-                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-                aria-label="QQQ vs IWM Spread Info"
+                class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                aria-label="QQQ vs IWM Small-Cap Spread Info"
               >i</button>
             </div>
-            <div id="spreadQqqIwmVal" class="text-base font-mono font-bold text-sky-300 mt-0.5">-3.74%</div>
+            <div id="spreadIwmVal" class="text-sm 2xl:text-base font-mono font-bold text-sky-300 mt-0.5 tabular-nums">-3.74%</div>
           </div>
         </div>
 
-        <!-- Comparison Cards (QQQ, QQQE, IWM: Price, 1D%, 1M% + Diverging Bar) -->
-        <div id="leadershipBarsContainer" class="flex-1 flex flex-col justify-center gap-2.5 min-w-0">
+        <!-- Comparison Cards: QQQ (Mega-Cap), QQQE (Equal-Weight), IWM (Small-Cap) -->
+        <div id="leadershipCardsContainer" class="flex-1 flex flex-col justify-center gap-2 2xl:gap-2.5 min-w-0">
           <!-- Dynamically populated -->
         </div>
 
         <!-- Leadership Regime Diagnostic Card -->
-        <div id="regimeCard" class="rounded-xl bg-sky-950/25 border border-sky-500/35 p-3.5 transition-colors duration-300 min-w-0">
-          <div class="flex items-center justify-between gap-2 mb-1.5">
+        <div id="regimeCard" class="rounded-xl bg-sky-950/25 border border-sky-500/35 p-3 2xl:p-3.5 min-w-0 transition-colors">
+          <div class="flex items-center justify-between gap-2 mb-1">
             <div class="flex items-center gap-1.5 min-w-0">
               <svg id="regimeIcon" class="w-4 h-4 text-sky-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
               </svg>
-              <h3 id="regimeTitle" class="text-xs font-bold uppercase tracking-wide text-sky-300 truncate">
+              <h3 id="regimeTitle" class="text-[11px] 2xl:text-xs font-bold uppercase tracking-wide text-sky-300 truncate">
                 Mega-Cap De-Risking / Rotation
               </h3>
             </div>
             <button
               type="button"
               data-info="leadershipRegime"
-              class="info-trigger w-4 h-4 rounded-full border border-slate-500/80 bg-slate-900/90 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+              class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-500/80 bg-slate-900/90 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
               aria-label="Leadership Regime Diagnostic Info"
             >i</button>
           </div>
-          <p id="regimeDesc" class="text-xs leading-relaxed text-slate-300"></p>
+          <p id="regimeDesc" class="text-[11px] 2xl:text-xs leading-relaxed text-slate-300"></p>
         </div>
       </article>
-
     </main>
   </div>
 
-  <!-- FLOATING HOVER / TOUCH "i" EXPLANATION POPOVER (120ms GRACE + VIEWPORT CLAMPING) -->
+  <!-- ======================================================================= -->
+  <!-- DESKTOP HOVER TOOLTIP POPOVER (VIEWPORT-CLAMPED, >= 768px)              -->
+  <!-- ======================================================================= -->
   <div
-    id="hoverTooltip"
+    id="desktopTooltip"
     role="tooltip"
     aria-hidden="true"
-    class="fixed z-[70] w-[min(365px,calc(100vw-24px))] bg-[#0f172a]/98 backdrop-blur-xl border border-slate-700/90 rounded-2xl shadow-2xl shadow-black/80 p-3.5 transition-opacity duration-150 opacity-0 pointer-events-none invisible"
+    class="fixed z-[70] w-[360px] max-w-[calc(100vw-24px)] bg-[#0f172a]/98 backdrop-blur-xl border border-slate-700/90 rounded-2xl shadow-2xl shadow-black/80 p-3.5 transition-opacity duration-150 opacity-0 pointer-events-none invisible"
   >
-    <div class="flex items-center justify-between gap-2 pb-2 mb-2.5 border-b border-slate-800">
-      <div class="flex items-center gap-2 min-w-0">
-        <span class="w-5 h-5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-300 font-mono text-[11px] font-bold inline-flex items-center justify-center shrink-0">i</span>
-        <h4 id="ttTitle" class="text-xs font-bold text-slate-50 truncate">Indicator</h4>
-      </div>
-      <button
-        id="ttCloseBtn"
-        type="button"
-        class="sm:hidden p-1 rounded-md text-slate-400 hover:text-slate-100 hover:bg-slate-800 cursor-pointer shrink-0"
-        aria-label="Close tooltip"
-      >
-        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
+    <div class="flex items-center gap-2 pb-2 mb-2.5 border-b border-slate-800">
+      <span class="w-5 h-5 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-300 font-mono text-[11px] font-bold inline-flex items-center justify-center shrink-0">i</span>
+      <h4 id="dtTitle" class="text-xs font-bold text-slate-50 truncate">Indicator</h4>
     </div>
-
     <div class="space-y-2 text-[11px] leading-relaxed">
-      <div class="rounded-xl bg-[#090d16]/90 border border-slate-800/90 p-2.5">
-        <div id="ttLblMeasure" class="text-[10px] font-semibold uppercase tracking-wider text-sky-400 mb-0.5">What It Measures</div>
-        <p id="ttBodyMeasure" class="text-slate-200"></p>
+      <div class="rounded-xl bg-[#0b1120]/90 border border-slate-800/90 p-2.5">
+        <div id="dtLblMeasure" class="text-[10px] font-semibold uppercase tracking-wider text-sky-400 mb-0.5">What It Measures</div>
+        <p id="dtBodyMeasure" class="text-slate-200"></p>
       </div>
-      <div class="rounded-xl bg-[#090d16]/90 border border-slate-800/90 p-2.5">
-        <div id="ttLblSignals" class="text-[10px] font-semibold uppercase tracking-wider text-amber-400 mb-0.5">How to Read Signals</div>
-        <p id="ttBodySignals" class="text-slate-200"></p>
+      <div class="rounded-xl bg-[#0b1120]/90 border border-slate-800/90 p-2.5">
+        <div id="dtLblSignals" class="text-[10px] font-semibold uppercase tracking-wider text-amber-400 mb-0.5">Signals &amp; Thresholds</div>
+        <p id="dtBodySignals" class="text-slate-200"></p>
       </div>
-      <div class="rounded-xl bg-[#090d16]/90 border border-slate-800/90 p-2.5">
-        <div id="ttLblWhy" class="text-[10px] font-semibold uppercase tracking-wider text-emerald-400 mb-0.5">Why It Matters</div>
-        <p id="ttBodyWhy" class="text-slate-200"></p>
+      <div class="rounded-xl bg-[#0b1120]/90 border border-slate-800/90 p-2.5">
+        <div id="dtLblWhy" class="text-[10px] font-semibold uppercase tracking-wider text-emerald-400 mb-0.5">Why It Matters</div>
+        <p id="dtBodyWhy" class="text-slate-200"></p>
       </div>
     </div>
   </div>
 
-  <!-- DASHBOARD APPLICATION SCRIPT -->
+  <!-- ======================================================================= -->
+  <!-- MOBILE SLIDE-UP BOTTOM SHEET (TOUCH / < 768px)                          -->
+  <!-- ======================================================================= -->
+  <div
+    id="mobileSheet"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    class="fixed inset-0 z-[80] hidden"
+  >
+    <!-- Dimmed Backdrop Scrim -->
+    <div id="mobileSheetBackdrop" class="absolute inset-0 bg-slate-950/75 backdrop-blur-xs opacity-0"></div>
+
+    <!-- Bottom Sheet Panel -->
+    <div
+      id="mobileSheetPanel"
+      class="safe-sheet-bottom absolute inset-x-0 bottom-0 max-h-[82vh] bg-[#111827] border-t border-slate-700/90 rounded-t-3xl shadow-2xl shadow-black/90 px-4 pt-2.5 flex flex-col translate-y-full"
+    >
+      <!-- Top Drag Handle Pill -->
+      <div class="w-10 h-1 rounded-full bg-slate-600/80 mx-auto mb-2.5 shrink-0"></div>
+
+      <!-- Header -->
+      <div class="flex items-center justify-between gap-3 pb-2.5 mb-3 border-b border-slate-800 shrink-0">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="w-6 h-6 rounded-full bg-sky-500/20 border border-sky-400/40 text-sky-300 font-mono text-xs font-bold inline-flex items-center justify-center shrink-0">i</span>
+          <h4 id="msTitle" class="text-sm font-bold text-slate-50 truncate">Indicator</h4>
+        </div>
+        <button
+          id="msCloseBtn"
+          type="button"
+          class="w-9 h-9 rounded-xl bg-slate-800/90 hover:bg-slate-700 text-slate-200 inline-flex items-center justify-center cursor-pointer shrink-0"
+          aria-label="Close explanation"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Scrollable Body -->
+      <div class="overflow-y-auto space-y-2.5 text-xs leading-relaxed pb-1">
+        <div class="rounded-xl bg-[#0b1120] border border-slate-800 p-3">
+          <div id="msLblMeasure" class="text-[10px] font-semibold uppercase tracking-wider text-sky-400 mb-1">What It Measures</div>
+          <p id="msBodyMeasure" class="text-slate-200"></p>
+        </div>
+        <div class="rounded-xl bg-[#0b1120] border border-slate-800 p-3">
+          <div id="msLblSignals" class="text-[10px] font-semibold uppercase tracking-wider text-amber-400 mb-1">Signals &amp; Thresholds</div>
+          <p id="msBodySignals" class="text-slate-200"></p>
+        </div>
+        <div class="rounded-xl bg-[#0b1120] border border-slate-800 p-3">
+          <div id="msLblWhy" class="text-[10px] font-semibold uppercase tracking-wider text-emerald-400 mb-1">Why It Matters</div>
+          <p id="msBodyWhy" class="text-slate-200"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- DASHBOARD APPLICATION SCRIPT                                            -->
+  <!-- ======================================================================= -->
   <script>
     (function () {
       'use strict';
 
-      const STORAGE_LANG_KEY = 'mmm_dashboard_lang_v4';
-      const STORAGE_TICKER_KEY = 'mmm_dashboard_ticker_v4';
-      const REFRESH_INTERVAL_SEC = 15 * 60; // 15 minutes = 900 seconds
+      const STORAGE_LANG_KEY = 'mmm_unified_lang_v1';
+      const STORAGE_TICKER_KEY = 'mmm_unified_ticker_v1';
+      const AUTO_REFRESH_SECONDS = 900; // 15 minutes
 
-      // Built-in Fallback Snapshot (Nov 27, 2026 US Close)
-      const BUILTIN_SNAPSHOT = {
+      // Built-in Fallback Snapshot: Nov 27, 2026 Post-Close (Early Close)
+      const FALLBACK_DATA = {
         session_type: 'post_close',
         updated_et: 'Nov 27, 2026 · 01:00 PM ET',
         updated_hkt: 'Nov 28, 2026 · 02:00 HKT',
         qqq: {
           price: 650.99,
-          change1d: 2.65,
-          change1m: -5.72,
-          ema50: 668.40,
-          ema100: 662.10,
+          change_pct: 2.65,
+          return_1m: -5.72,
+          ema50: 676.40,
+          ema100: 668.20,
           ema200: 655.80,
           rsi14: 48.93,
         },
         tqqq: {
-          price: 48.90,
-          change1d: 7.99,
-          change1m: -17.80,
-          ema50: 54.20,
-          ema100: 52.80,
-          ema200: 50.90,
-          rsi14: 47.40,
+          price: 48.85,
+          change_pct: 7.88,
+          return_1m: -21.22,
+          ema50: 57.40,
+          ema100: 55.90,
+          ema200: 53.10,
+          rsi14: 45.60,
         },
         qqqe: {
           price: 112.50,
-          change1d: 2.42,
-          change1m: -3.40,
+          change_pct: 2.42,
+          return_1m: -3.85,
         },
         iwm: {
           price: 273.79,
-          change1d: 1.83,
-          change1m: -1.98,
+          change_pct: 1.83,
+          return_1m: -1.98,
         },
-        vxn: { value: 33.34, changePct: -13.5 },
-        vix: { value: 23.81, changePct: -15.8 },
+        vxn: {
+          value: 33.34,
+          change_pct: -13.50,
+        },
+        vix: {
+          value: 23.81,
+          change_pct: -15.84,
+        },
         breadth: {
-          above50: 46.0,
-          above100: 47.0,
-          above200: 48.5,
+          ema50: 41.6,
+          ema100: 44.0,
+          ema200: 46.5,
+          sample_size: 100,
         },
-        fearGreed: {
+        fear_greed: {
           score: 25,
           rating: 'fear',
         },
       };
 
-      // Complete Bilingual Dictionary (EN & Traditional Chinese)
+      // Complete Bilingual Dictionary (English & Traditional Chinese)
       const I18N = {
         en: {
           pageTitle: 'MoneyMoneyMoney · US Tech & Breadth Monitor',
-          appSubtitle: 'US Tech & Nasdaq-100 Breadth Monitor',
+          appSubtitle: 'US Tech & Breadth Monitor',
+          // Never show ".json" in visible text
           feedLive: 'Live Feed · data',
           feedSnapshot: 'Built-in Snapshot',
           sessionPostClose: 'Post-Close',
           sessionPreOpen: 'Pre-Open · Non-Trading',
-          countdownLabel: 'Next refresh:',
-          // Volatility & Traffic Light
-          volCalm: 'CALM',
-          volElevated: 'ELEVATED',
+          // Volatility & Posture
           volHigh: 'HIGH VOL',
-          trafficDefensive: 'DEFENSIVE · NO 3X',
-          trafficCaution: 'CAUTION · REDUCE',
-          trafficRiskOn: 'RISK-ON · GO',
-          // Trend Verdicts
+          volElevated: 'ELEVATED',
+          volCalm: 'CALM',
+          postureLbl: 'Risk Posture',
+          postureDefensive: 'DEFENSIVE · NO 3X',
+          postureCaution: 'CAUTION · REDUCE',
+          postureRiskOn: 'RISK-ON · GO',
+          // Trend Banner
           trendBullish: 'UPTREND / BULLISH',
           trendNarrow: 'FRAGILE NARROW UPTREND',
           trendRelief: 'DOWNTREND / RELIEF BOUNCE',
           trendBearish: 'DOWNTREND / CORRECTION BIAS',
           cautionChip: 'CAUTION',
           // Column 1
-          col1Title: 'Index & Momentum',
+          col1Title: 'Price, EMAs & Momentum',
           col1SubQqq: 'Invesco QQQ Trust (1x Nasdaq-100)',
           col1SubTqqq: 'ProShares UltraPro QQQ (3x Daily)',
-          spotLabelQqq: 'QQQ Price & 1D',
-          spotLabelTqqq: 'TQQQ (3x) Price & 1D',
+          spotLabelQqq: 'QQQ Spot & 1D Change',
+          spotLabelTqqq: 'TQQQ (3x) Spot & 1D Change',
           spot1mLabel: '1M Return',
           emaSectionLabel: '50 / 100 / 200 EMA Alignment',
           emaDistHeader: '% vs. Price',
@@ -636,179 +795,176 @@
           ema100Lbl: '100-Day EMA',
           ema200Lbl: '200-Day EMA',
           rsiLabel: 'RSI-14 Momentum',
-          rsiOversoldLbl: '0–30 Oversold',
+          rsiOversoldLbl: '<30 Oversold',
           rsiNeutralLbl: '30–70 Neutral',
-          rsiOverboughtLbl: '70–100 Overbought',
+          rsiOverboughtLbl: '>70 Overbought',
           rsiZoneOversold: 'Oversold',
           rsiZoneNeutral: 'Neutral',
           rsiZoneOverbought: 'Overbought',
           // Column 2
-          col2Title: 'Nasdaq-100 Market Breadth',
-          col2Sub: '% of NDX Constituents Above Key EMAs',
-          breadthPass: (n) => `${n}/3 > 50%`,
-          breadthHealthLbl: 'Breadth Health',
+          col2Title: 'Nasdaq-100 Breadth & Sentiment',
+          col2Sub: '% of Constituents Above Key EMAs & Fear/Greed',
+          breadthHealthLabel: 'Breadth Health',
           bhHealthy: 'HEALTHY',
           bhMixed: 'MIXED',
           bhWeak: 'UNHEALTHY / WEAK',
           bhWashout: 'EXTREME WASH-OUT',
-          bhStats: (avg, pass) => `${avg.toFixed(1)}% Avg · ${pass}/3 > 50%`,
+          bhAvg: (v) => `${v.toFixed(1)}% Avg`,
+          bhCount: (n) => `${n}/3 > 50%`,
           b50Title: '% Above 50 EMA',
-          b50Sub: 'Short-to-Medium Term Participation',
           b100Title: '% Above 100 EMA',
-          b100Sub: 'Intermediate Trend Health',
           b200Title: '% Above 200 EMA',
-          b200Sub: 'Long-Term Structural Breadth',
-          bStatusWeak: 'Weak',
-          bStatusTrans: 'Caution',
-          bStatusHealthy: 'Healthy',
+          bWeak: 'Weak',
+          bTrans: 'Mixed',
+          bHealthy: 'Healthy',
           fgTitle: 'Fear & Greed Index',
-          fgExtFear: 'Extreme Fear',
+          fgExtremeFear: 'Extreme Fear',
           fgFear: 'Fear',
           fgNeutral: 'Neutral',
           fgGreed: 'Greed',
-          fgExtGreed: 'Extreme Greed',
+          fgExtremeGreed: 'Extreme Greed',
+          fgDescExtremeFear: 'Extreme pessimism—contrarian bounce potential, wait for EMA/breadth turn.',
+          fgDescFear: 'Sentiment sits in Fear territory—elevated caution, watch for breadth confirmation.',
+          fgDescNeutral: 'Balanced market sentiment without extreme positioning stress.',
+          fgDescGreed: 'Risk appetite is constructive—monitor breadth to confirm healthy expansion.',
+          fgDescExtremeGreed: 'Euphoric sentiment—watch for stretched momentum and pullback risk.',
           // Column 3
           col3Title: 'Leadership Contrast',
           col3Sub: 'Mega-Cap Tech vs. Equal-Weight & Small-Caps',
-          leadershipPeriod: '1D & 1M',
-          spreadQqqQqqeLbl: 'QQQ vs QQQE (1M)',
-          spreadQqqIwmLbl: 'QQQ vs IWM (1M)',
-          qqqBarTitle: 'QQQ · Mega-Cap NDX',
+          leadershipTag: '1D & 1M',
+          spreadQqqeLbl: 'QQQ vs QQQE (1M)',
+          spreadIwmLbl: 'QQQ vs IWM (1M)',
+          qqqBarTitle: 'QQQ · Mega-Cap Tech',
           qqqeBarTitle: 'QQQE · Equal-Weight NDX',
           iwmBarTitle: 'IWM · Russell 2000 Small-Caps',
-          lbl1dShort: '1D:',
-          lbl1mShort: '1M:',
+          lbl1d: '1D:',
+          lbl1m: '1M:',
           regimeNarrowTitle: 'Narrow Mega-Cap Leadership',
-          regimeNarrowDesc: (q1m, qe1m, i1m, sQe, sI) =>
-            `Mega-cap tech (QQQ ${fmtPct(q1m)}) leads equal-weight (QQQE ${fmtPct(qe1m)}, spread ${fmtPct(sQe)}) and small-caps (IWM ${fmtPct(i1m)}, spread ${fmtPct(sI)}). Narrow leadership raises concentration risk.`,
+          regimeNarrowDesc: (q, qe, iwm, sq, si) =>
+            `Mega-cap tech (QQQ ${fmtPct(q)}) heavily leads equal-weight (QQQE ${fmtPct(qe)}, ${fmtPct(sq)}) and small-caps (IWM ${fmtPct(iwm)}, ${fmtPct(si)}). Narrow concentration raises pullback risk until participation broadens.`,
           regimeBroadTitle: 'Broad Small-Cap Participation',
-          regimeBroadDesc: (q1m, qe1m, i1m) =>
-            `Small-caps (IWM ${fmtPct(i1m)}) and equal-weight tech (QQQE ${fmtPct(qe1m)}) match or outpace mega-cap QQQ (${fmtPct(q1m)}), confirming broad, durable risk appetite.`,
+          regimeBroadDesc: (q, qe, iwm) =>
+            `Small-caps (IWM ${fmtPct(iwm)}) and equal-weight tech (QQQE ${fmtPct(qe)}) are confirming or outpacing QQQ (${fmtPct(q)}), signaling healthy risk appetite across the broader market.`,
           regimeRotationTitle: 'Mega-Cap De-Risking / Rotation',
-          regimeRotationDesc: (q1m, qe1m, i1m, sQe, sI) =>
-            `Mega-cap tech (QQQ ${fmtPct(q1m)}) lags equal-weight (QQQE ${fmtPct(qe1m)}, spread ${fmtPct(sQe)}) and small-caps (IWM ${fmtPct(i1m)}, spread ${fmtPct(sI)}), signaling rotation out of crowded mega-caps rather than broad panic.`,
-          // Tooltip Section Labels
-          ttLblMeasure: 'What It Measures',
-          ttLblSignals: 'How to Read Signals',
-          ttLblWhy: 'Why It Matters',
-          // Hover "i" Explanations
+          regimeRotationDesc: (q, qe, iwm, sq, si) =>
+            `Mega-cap tech (QQQ ${fmtPct(q)}) lags equal-weight (QQQE ${fmtPct(qe)}, ${fmtPct(sq)}) and small-caps (IWM ${fmtPct(iwm)}, ${fmtPct(si)}), pointing to mega-cap de-risking and rotation rather than broad small-cap panic.`,
+          // Tooltip / Sheet Labels
+          lblMeasure: 'What It Measures',
+          lblSignals: 'Signals & Thresholds',
+          lblWhy: 'Why It Matters',
+          // Explanations Dictionary
           info: {
             volatility: {
               title: 'VXN (Nasdaq-100) & VIX Volatility',
-              measure: 'Tracks 30-day implied volatility for the Nasdaq-100 (^VXN) and S&P 500 (^VIX).',
-              signals: 'VXN < 22 = CALM (emerald); 22–30 = ELEVATED (amber); > 30 = HIGH VOL (rose).',
-              why: 'High VXN amplifies TQQQ 3x daily volatility decay (beta slippage) and signals elevated whipsaw risk.',
+              measure: 'VXN tracks 30-day implied volatility of Nasdaq-100 options; VIX tracks S&P 500 implied volatility.',
+              signals: 'VXN < 22 = Calm (green); 22–30 = Elevated (amber); > 30 = High Volatility Stress (red). Sharp daily drops indicate short-term fear easing.',
+              why: 'High implied volatility causes severe daily compounding drag (volatility decay) in 3x leveraged ETFs like TQQQ even if QQQ moves sideways.',
             },
             riskPosture: {
               title: 'Traffic-Light Risk Posture',
-              measure: 'Distills QQQ EMA alignment, Nasdaq-100 breadth, and VXN volatility into a single posture.',
-              signals: 'GREEN (RISK-ON · GO) = uptrend + healthy breadth; AMBER (CAUTION · REDUCE) = narrow uptrend or transitional; RED (DEFENSIVE · NO 3X) = downtrend or weak breadth.',
-              why: 'Provides a 1-second risk check before sizing QQQ or 3x leveraged TQQQ positions.',
+              measure: 'Distills QQQ EMA alignment, Nasdaq-100 Breadth Health, and VXN volatility into a single one-glance action posture.',
+              signals: 'GREEN (Risk-On · Go): QQQ above 50/200 EMAs + Healthy breadth. AMBER (Caution · Reduce): Narrow uptrend or high volatility. RED (Defensive · No 3x): QQQ below key EMAs + weak breadth.',
+              why: 'Prevents over-sizing 3x TQQQ during unfavorable below-EMA regimes while signaling when conditions support trend-following.',
             },
             trendModel: {
-              title: 'Trend Prediction Model',
-              measure: 'Combines QQQ vs. 50/100/200 EMAs, RSI-14, Nasdaq-100 breadth (>50% line), and leadership spreads.',
-              signals: 'Green banner = confirmed broad uptrend; Emerald/Amber = fragile narrow uptrend; Crimson-Red = downtrend / relief bounce or correction bias.',
-              why: 'Prevents chasing counter-trend bounces inside a bearish moving-average stack.',
+              title: 'Trend Prediction Banner',
+              measure: 'Synthesizes QQQ price vs. 50/100/200 EMAs, RSI-14, Nasdaq-100 EMA breadth, and leadership spreads.',
+              signals: 'Vivid GREEN = Broad Bullish Uptrend; Teal + CAUTION = Fragile Narrow Uptrend; Vivid RED = Downtrend / Relief Bounce or Correction Bias.',
+              why: 'Separates durable, broadly confirmed bull trends from counter-trend relief rallies or narrow mega-cap squeezes.',
             },
             priceTqqq: {
-              title: 'QQQ Price & TQQQ 3x Leverage',
-              measure: 'Tracks QQQ (1x Nasdaq-100) alongside TQQQ (3x daily leveraged Nasdaq-100 ETF).',
-              signals: 'TQQQ compounds rapidly in smooth uptrends above EMAs but suffers severe volatility decay in choppy downtrends.',
-              why: 'Always anchor TQQQ risk decisions to QQQ’s underlying EMA structure and market breadth.',
+              title: 'QQQ (1x) & TQQQ (3x Leveraged)',
+              measure: 'Tracks price, 1-day %, and 1-month % returns for QQQ and its 3x daily leveraged counterpart TQQQ.',
+              signals: 'TQQQ targets 3x daily QQQ performance—compounding rapidly in low-vol uptrends but eroding quickly in choppy or downtrending tapes.',
+              why: 'Always anchor TQQQ risk decisions to QQQ’s underlying EMA alignment, breadth, and VXN rather than TQQQ’s daily bounce alone.',
             },
             emaAlignment: {
               title: '50 / 100 / 200 EMA Alignment',
-              measure: 'Exponential Moving Averages track short (50d), intermediate (100d), and long-term (200d) trend structure.',
-              signals: 'Price ABOVE EMA = dynamic support (green); BELOW = overhead resistance (red). 3/3 = bullish stack; 0/3 = bearish stack.',
-              why: 'Reclaiming the 50 EMA is typically the first sign of stabilization; the 200 EMA separates bull and bear regimes.',
+              measure: 'Exponential Moving Averages weight recent closes more heavily across short (50d), intermediate (100d), and long-term (200d) horizons.',
+              signals: 'Price ABOVE EMA (green) = dynamic support; BELOW EMA (red) = overhead resistance. 3/3 EMAs = bullish stack; 0/3 = bearish stack.',
+              why: 'Institutional trend systems key off these three benchmark averages; reclaiming the 50 EMA is usually the first sign of recovery.',
             },
             rsi14: {
               title: 'RSI-14 Momentum Gauge',
-              measure: '14-day Relative Strength Index measuring recent gain vs. loss velocity on a 0–100 scale.',
-              signals: '0–30 Oversold (bounce zone); 30–70 Neutral (50 midline); 70–100 Overbought.',
-              why: 'Distinguishes oversold relief bounces from sustained bullish momentum.',
-            },
-            marketBreadth: {
-              title: 'Nasdaq-100 Market Breadth',
-              measure: 'Percentage of all 100 Nasdaq-100 stocks trading above their 50-, 100-, and 200-day EMAs.',
-              signals: '50% dashed line is the bull/bear divider. >55% emerald = healthy; 40–55% amber = transitional; <40% rose = weak.',
-              why: 'Exposes whether the average tech stock is actually participating behind mega-cap index moves.',
+              measure: '14-day Relative Strength Index measuring the speed and magnitude of recent gains versus losses on a 0–100 scale.',
+              signals: '< 30 = Oversold (bounce zone); 30–70 = Neutral (50 midline divides bullish/bearish momentum); > 70 = Overbought.',
+              why: 'Shows whether a rally has sustainable momentum (holding above 50) or is merely a mean-reversion bounce from oversold levels.',
             },
             breadthHealth: {
-              title: 'Composite Breadth Health',
-              measure: 'Averages % of NDX stocks above 50, 100, and 200 EMAs and counts how many clear 50%.',
-              signals: 'HEALTHY (≥55% avg & 3/3 >50%), MIXED (1–2/3 >50%), UNHEALTHY / WEAK (0/3 >50%), EXTREME WASH-OUT (<25% avg).',
-              why: 'Gives an instant health check on internal market participation.',
+              title: 'Nasdaq-100 Breadth Health',
+              measure: 'Composite health rating averaging the % of Nasdaq-100 stocks above their 50-, 100-, and 200-day EMAs.',
+              signals: 'HEALTHY: avg ≥ 55% & at least 2/3 > 50%; MIXED: 45–54% or split; UNHEALTHY / WEAK: < 50% across tiers; EXTREME WASH-OUT: avg < 25%.',
+              why: 'Exposes internal market strength underneath headline mega-cap moves so you know if the average tech stock is actually participating.',
             },
             breadth50: {
-              title: '% Above 50-Day EMA',
-              measure: 'Share of Nasdaq-100 constituents trading above their 50-day EMA.',
-              signals: 'Crossing above 50% signals broadening swing participation; below 40% signals short-term weakness.',
-              why: 'Often turns down before QQQ peaks and turns up early during bottoms.',
+              title: '% of NDX Stocks Above 50 EMA',
+              measure: 'Percentage of Nasdaq-100 constituents trading above their individual 50-day EMAs.',
+              signals: '< 40% (rose) = Weak; 40–55% (amber) = Mixed; > 55% (emerald) = Healthy. Dashed 50% line marks the bull/bear threshold.',
+              why: 'Early-warning breadth gauge that frequently rolls over before index tops and turns higher before durable bottoms.',
             },
             breadth100: {
-              title: '% Above 100-Day EMA',
-              measure: 'Share of Nasdaq-100 constituents above their 100-day EMA.',
-              signals: 'Above 55% confirms intermediate trend health; below 45% signals multi-month drag.',
-              why: 'Smooths out short-term noise between 50-day and 200-day horizons.',
+              title: '% of NDX Stocks Above 100 EMA',
+              measure: 'Percentage of Nasdaq-100 constituents trading above their 100-day EMAs.',
+              signals: 'Smooths out short-term noise—above 55% confirms intermediate uptrend health; below 45% signals multi-month tech weakness.',
+              why: 'Verifies whether pullbacks are shallow rotations or spreading broadly across the index.',
             },
             breadth200: {
-              title: '% Above 200-Day EMA',
-              measure: 'Share of Nasdaq-100 constituents above their long-term 200-day EMA.',
-              signals: 'Above 55% reflects a strong secular bull market; below 50% signals structural deterioration.',
-              why: 'Durable bull markets rarely sustain when more than half of constituents are below their 200-day EMA.',
+              title: '% of NDX Stocks Above 200 EMA',
+              measure: 'Percentage of Nasdaq-100 constituents trading above their long-term 200-day EMAs.',
+              signals: 'Above 55% signals a strong secular bull market; below 50% means over half of NDX stocks are in long-term downtrends.',
+              why: 'Sustained Nasdaq-100 bull runs rarely hold without a majority of constituents above their 200-day trendline.',
             },
             fearGreed: {
-              title: 'CNN Fear & Greed Index',
-              measure: 'Composite sentiment gauge (0–100) combining momentum, breadth, put/call ratios, junk bond demand, and volatility.',
-              signals: '0–25 Extreme Fear · 25–45 Fear · 45–55 Neutral · 55–75 Greed · 75–100 Extreme Greed.',
-              why: 'Contrarian context: Extreme Fear often coincides with oversold bounce zones, while Extreme Greed warns of crowded positioning.',
+              title: 'Fear & Greed Index (0–100)',
+              measure: 'Composite market sentiment gauge combining momentum, breadth, volatility, put/call ratios, and safe-haven demand.',
+              signals: '0–24 Extreme Fear (red) · 25–44 Fear (orange) · 45–55 Neutral (yellow) · 56–74 Greed (lime) · 75–100 Extreme Greed (green).',
+              why: 'Helps spot emotional extremes—Extreme Fear can precede sharp bounces, while Extreme Greed warns of crowded positioning.',
             },
             qqqVsQqqe: {
               title: 'QQQ vs. QQQE (Mega-Cap Concentration)',
-              measure: '1-month spread between cap-weighted QQQ and equal-weight QQQE (~1% per stock).',
-              signals: 'Positive = mega-caps leading; Negative = average tech stock outperforming mega-caps.',
-              why: 'Isolates mega-cap distortion from true Nasdaq-100 tech participation.',
+              measure: 'Compares 1-month return of cap-weighted QQQ against equal-weight QQQE (~1% per stock).',
+              signals: 'Positive spread = mega-cap giants leading; negative spread = average Nasdaq-100 stock outperforming mega-caps.',
+              why: 'Reveals whether index moves are driven by a handful of mega-cap names or broad tech participation.',
             },
             iwmSmallCap: {
-              title: 'QQQ vs. IWM (Small-Cap Confirmation)',
-              measure: '1-month spread between mega-cap tech (QQQ) and Russell 2000 small-caps (IWM).',
-              signals: 'IWM outperforming in uptrends confirms broad liquidity; IWM lagging sharply warns of narrow leadership.',
-              why: 'Broad small-cap participation makes tech uptrends far more resilient.',
+              title: 'QQQ vs. IWM (Small-Cap Participation)',
+              measure: 'Compares mega-cap tech (QQQ) against the Russell 2000 Small-Cap ETF (IWM).',
+              signals: 'IWM confirming or leading QQQ signals healthy liquidity; IWM lagging sharply warns of narrow, fragile breadth.',
+              why: 'Broad bull markets are much more durable when domestically sensitive small-caps participate alongside mega-cap tech.',
             },
             leadershipRegime: {
               title: 'Leadership Regime Diagnostic',
-              measure: 'Classifies market character using QQQ, QQQE, and IWM 1-month spreads plus NDX breadth.',
-              signals: 'Identifies Narrow Mega-Cap Leadership, Broad Small-Cap Participation, or Mega-Cap De-Risking / Rotation.',
-              why: 'Helps calibrate position sizing and hedging discipline.',
+              measure: 'Classifies market character using 1-month relative returns across QQQ, QQQE, and IWM.',
+              signals: 'Identifies Broad Small-Cap Participation, Narrow Mega-Cap Leadership, or Mega-Cap De-Risking / Rotation.',
+              why: 'Guides risk management—broad participation favors trend-following, while narrow leadership or de-risking favors tighter stops.',
             },
           },
         },
 
         'zh-TW': {
-          pageTitle: 'MoneyMoneyMoney · 美國科技股與市場寬度監控',
-          appSubtitle: '美國科技股與納斯達克100 市場寬度監控',
+          pageTitle: 'MoneyMoneyMoney · 美股科技與市場寬度監控',
+          appSubtitle: '美股科技與市場寬度監控',
+          // Never show ".json" in visible text
           feedLive: '即時數據 · data',
           feedSnapshot: '內建快照',
-          sessionPostClose: '盤後收盤',
+          sessionPostClose: '盤後收市',
           sessionPreOpen: '盤前非交易時段',
-          countdownLabel: '下次更新:',
-          // Volatility & Traffic Light
-          volCalm: '平穩',
-          volElevated: '偏高',
+          // Volatility & Posture
           volHigh: '高波動',
-          trafficDefensive: '防禦觀望',
-          trafficCaution: '警戒減碼',
-          trafficRiskOn: '順勢做多',
-          // Trend Verdicts
+          volElevated: '偏高',
+          volCalm: '平穩',
+          postureLbl: '風險姿態',
+          postureDefensive: '防禦觀望',
+          postureCaution: '警戒減碼',
+          postureRiskOn: '順勢做多',
+          // Trend Banner
           trendBullish: '上升趨勢／全面偏多',
           trendNarrow: '脆弱窄幅上升趨勢',
           trendRelief: '下跌趨勢／跌深反彈',
           trendBearish: '下跌趨勢／修正偏空',
           cautionChip: '警戒',
           // Column 1
-          col1Title: '指數與動能狀態',
+          col1Title: '價格、均線與動能',
           col1SubQqq: 'Invesco QQQ Trust（1倍納斯達克100）',
           col1SubTqqq: 'ProShares UltraPro QQQ（3倍單日槓桿）',
           spotLabelQqq: 'QQQ 現價與單日漲跌',
@@ -823,165 +979,161 @@
           ema100Lbl: '100 日 EMA',
           ema200Lbl: '200 日 EMA',
           rsiLabel: 'RSI-14 動能指標',
-          rsiOversoldLbl: '0–30 超賣區',
+          rsiOversoldLbl: '<30 超賣區',
           rsiNeutralLbl: '30–70 中性區',
-          rsiOverboughtLbl: '70–100 超買區',
+          rsiOverboughtLbl: '>70 超買區',
           rsiZoneOversold: '超賣',
           rsiZoneNeutral: '中性',
           rsiZoneOverbought: '超買',
           // Column 2
-          col2Title: '納斯達克100 市場寬度',
-          col2Sub: '納指成分股站上關鍵指數移動平均線比例',
-          breadthPass: (n) => `${n}/3 > 50%`,
-          breadthHealthLbl: '市場寬度健康度',
+          col2Title: '納斯達克100 市場寬度與情緒',
+          col2Sub: '成分股高於關鍵 EMA 比例與恐懼貪婪指數',
+          breadthHealthLabel: '市場寬度健康度',
           bhHealthy: '健康',
           bhMixed: '中性分歧',
           bhWeak: '偏弱不健康',
           bhWashout: '極度超賣',
-          bhStats: (avg, pass) => `平均 ${avg.toFixed(1)}% · ${pass}/3 > 50%`,
+          bhAvg: (v) => `平均 ${v.toFixed(1)}%`,
+          bhCount: (n) => `${n}/3 > 50%`,
           b50Title: '高於 50 日 EMA 比例',
-          b50Sub: '中短期成分股參與度',
           b100Title: '高於 100 日 EMA 比例',
-          b100Sub: '中期趨勢健康度',
           b200Title: '高於 200 日 EMA 比例',
-          b200Sub: '長期結構性寬度',
-          bStatusWeak: '疲弱',
-          bStatusTrans: '警戒',
-          bStatusHealthy: '健康',
+          bWeak: '疲弱',
+          bTrans: '中性',
+          bHealthy: '健康',
           fgTitle: '恐懼與貪婪指數',
-          fgExtFear: '極度恐懼',
+          fgExtremeFear: '極度恐懼',
           fgFear: '恐懼',
           fgNeutral: '中性',
           fgGreed: '貪婪',
-          fgExtGreed: '極度貪婪',
+          fgExtremeGreed: '極度貪婪',
+          fgDescExtremeFear: '市場極度悲觀，具備超跌反彈條件，靜待均線與寬度翻揚。',
+          fgDescFear: '情緒處於恐懼區間，市場偏審慎，觀察市場寬度能否回穩。',
+          fgDescNeutral: '市場情緒均衡，尚未出現極端擁擠或恐慌。',
+          fgDescGreed: '風險偏好正面，搭配寬度指標確認健康擴張。',
+          fgDescExtremeGreed: '情緒過度樂觀，留意短線過熱與回檔風險。',
           // Column 3
           col3Title: '領漲結構對比',
           col3Sub: '超大型科技股 vs. 等權重與廣泛小型股',
-          leadershipPeriod: '單日 & 近1月',
-          spreadQqqQqqeLbl: 'QQQ vs QQQE (1M)',
-          spreadQqqIwmLbl: 'QQQ vs IWM (1M)',
+          leadershipTag: '單日 & 近1月',
+          spreadQqqeLbl: 'QQQ vs QQQE (1M)',
+          spreadIwmLbl: 'QQQ vs IWM (1M)',
           qqqBarTitle: 'QQQ · 超大型科技股',
           qqqeBarTitle: 'QQQE · 等權重納斯達克100',
           iwmBarTitle: 'IWM · 羅素2000 小型股',
-          lbl1dShort: '單日:',
-          lbl1mShort: '近1月:',
+          lbl1d: '單日:',
+          lbl1m: '近1月:',
           regimeNarrowTitle: '窄幅超大型科技股主導',
-          regimeNarrowDesc: (q1m, qe1m, i1m, sQe, sI) =>
-            `超大型科技股 (QQQ ${fmtPct(q1m)}) 明顯領先等權重 (QQQE ${fmtPct(qe1m)}，價差 ${fmtPct(sQe)}) 與小型股 (IWM ${fmtPct(i1m)}，價差 ${fmtPct(sI)})，資金過度集中，須提防拉回風險。`,
+          regimeNarrowDesc: (q, qe, iwm, sq, si) =>
+            `超大型科技股 (QQQ ${fmtPct(q)}) 明顯領先等權重 (QQQE ${fmtPct(qe)}，價差 ${fmtPct(sq)}) 與小型股 (IWM ${fmtPct(iwm)}，價差 ${fmtPct(si)})。資金高度集中，在廣度擴散前須留意拉回風險。`,
           regimeBroadTitle: '廣泛小型股同步參與',
-          regimeBroadDesc: (q1m, qe1m, i1m) =>
-            `小型股 (IWM ${fmtPct(i1m)}) 與等權重科技股 (QQQE ${fmtPct(qe1m)}) 表現同步或跑贏 QQQ (${fmtPct(q1m)})，確認健康且廣泛的風險偏好。`,
+          regimeBroadDesc: (q, qe, iwm) =>
+            `小型股 (IWM ${fmtPct(iwm)}) 與等權重科技股 (QQQE ${fmtPct(qe)}) 同步轉強甚至跑贏 QQQ (${fmtPct(q)})，確認全面且健康的風險偏好。`,
           regimeRotationTitle: '超大型科技股去風險／資金輪動',
-          regimeRotationDesc: (q1m, qe1m, i1m, sQe, sI) =>
-            `超大型科技股 (QQQ ${fmtPct(q1m)}) 落後於等權重 (QQQE ${fmtPct(qe1m)}，價差 ${fmtPct(sQe)}) 與小型股 (IWM ${fmtPct(i1m)}，價差 ${fmtPct(sI)})，顯示資金正從擁擠權值科技股輪動流出。`,
-          // Tooltip Section Labels
-          ttLblMeasure: '指標定義',
-          ttLblSignals: '訊號判讀方式',
-          ttLblWhy: '對趨勢判斷的重要性',
-          // Hover "i" Explanations (Traditional Chinese)
+          regimeRotationDesc: (q, qe, iwm, sq, si) =>
+            `超大型科技股 (QQQ ${fmtPct(q)}) 落後於等權重 (QQQE ${fmtPct(qe)}，價差 ${fmtPct(sq)}) 與小型股 (IWM ${fmtPct(iwm)}，價差 ${fmtPct(si)})，顯示資金正從權值科技股輪動流出，而非小型股恐慌。`,
+          // Tooltip / Sheet Labels
+          lblMeasure: '指標定義',
+          lblSignals: '判讀標準與門檻',
+          lblWhy: '對操作與趨勢的意義',
+          // Explanations Dictionary (Traditional Chinese)
           info: {
             volatility: {
-              title: 'VXN（納指100）與 VIX 波動率',
-              measure: '追蹤納斯達克100 (^VXN) 與標普500 (^VIX) 的 30 日隱含波動率。',
-              signals: 'VXN < 22 平穩（綠）；22–30 偏高（琥珀）；> 30 高波動（紅）。',
-              why: '高波動環境會大幅加劇 TQQQ 3 倍單日槓桿的波動率損耗（Beta 耗損）與震盪風險。',
+              title: 'VXN（納指）與 VIX 波動率指標',
+              measure: 'VXN 衡量納斯達克100 選擇權 30 天隱含波動率；VIX 衡量標普500 隱含波動率。',
+              signals: 'VXN < 22 平穩（綠）；22–30 偏高（琥珀）；> 30 高波動壓力（紅）。單日大幅回落代表恐慌暫時降溫。',
+              why: '高波動環境會對 3 倍槓桿 ETF (TQQQ) 造成顯著的單日複利耗損，即使 QQQ 橫盤也可能持續掉價。',
             },
             riskPosture: {
               title: '紅綠燈風險姿態訊號',
-              measure: '整合 QQQ 均線排列、納斯達克100 市場寬度與 VXN 波動率，濃縮為單一操作姿態。',
-              signals: '綠燈（順勢做多）= 多頭＋健康寬度；黃燈（警戒減碼）= 窄幅上漲或過渡期；紅燈（防禦觀望）= 空頭或寬度疲弱。',
-              why: '一秒掌握市場大環境，避免在不利結構中過度配置 3 倍槓桿 TQQQ。',
+              measure: '整合 QQQ 均線結構、納斯達克100 市場寬度健康度與 VXN 波動率，濃縮為一眼即懂的操作姿態。',
+              signals: '綠燈（順勢做多）：站穩 50/200 均線且寬度健康；黃燈（警戒減碼）：窄幅上漲或波動偏高；紅燈（防禦觀望）：跌破關鍵均線且寬度疲弱，避免 3 倍槓桿。',
+              why: '協助快速控管倉位與 TQQQ 曝險，避免在空頭震盪格局過度承擔槓桿風險。',
             },
             trendModel: {
-              title: '趨勢預測模型',
-              measure: '綜合 QQQ 與 50/100/200 日 EMA 位置、RSI-14、納指市場寬度（50% 門檻）與領漲價差。',
-              signals: '鮮綠橫幅 = 全面多頭上升趨勢；綠配琥珀警戒 = 脆弱窄幅上升趨勢；深紅橫幅 = 下跌修正或跌深反彈。',
-              why: '避免在均線空頭排列中誤追短線反彈，協助正確控制 QQQ 與 TQQQ 倉位。',
+              title: '趨勢預測總覽橫幅',
+              measure: '綜合評估 QQQ 與 50/100/200 日 EMA、RSI-14、納指市場寬度與領漲結構。',
+              signals: '鮮綠色＝全面偏多上升趨勢；青綠＋警戒＝脆弱窄幅上升趨勢；鮮紅色＝下跌趨勢／跌深反彈或修正偏空。',
+              why: '區分具廣泛買盤確認的健康多頭，與空頭排列中的短線跌深反彈。',
             },
             priceTqqq: {
-              title: 'QQQ 價格與 TQQQ 3倍槓桿',
-              measure: '同步追蹤 1 倍納斯達克100 (QQQ) 與 3 倍單日槓桿 ETF (TQQQ)。',
-              signals: 'TQQQ 在順暢多頭具複利優勢，但在均線下方震盪時會承受顯著波動損耗。',
-              why: '操作 TQQQ 務必以 QQQ 原型均線與市場寬度作為風控核心。',
+              title: 'QQQ（1倍）與 TQQQ（3倍槓桿）',
+              measure: '追蹤原型納斯達克100 ETF (QQQ) 與 3 倍單日槓桿 ETF (TQQQ) 的價格、單日與近1個月報酬。',
+              signals: 'TQQQ 追求單日 3 倍報酬，低波動多頭具複利優勢，但震盪或空頭格局下會面臨嚴重波動耗損。',
+              why: '操作 TQQQ 務必以 QQQ 均線排列、市場寬度與 VXN 為風控依據，而非僅看單日急彈。',
             },
             emaAlignment: {
               title: '50 / 100 / 200 日 EMA 均線排列',
-              measure: '指數移動平均線反映短期 (50日)、中期 (100日) 與長期 (200日) 趨勢結構。',
-              signals: '高於均線（綠）為動態支撐；低於均線（紅）為上檔壓力。3/3 多頭排列，0/3 空頭排列。',
-              why: '重返 50 日均線是短線止穩首訊，200 日均線則是長期牛熊分水嶺。',
+              measure: '指數移動平均線 (EMA) 給予近期收盤價更高權重，追蹤短期 (50日)、中期 (100日) 與長期 (200日) 趨勢。',
+              signals: '高於均線（綠）為動態支撐；低於均線（紅）為上檔壓力。站穩 3/3 條為多頭排列，0/3 為空頭排列。',
+              why: '機構趨勢模型高度關注此三條均線，重新站回 50 日 EMA 通常是修正止穩的首要訊號。',
             },
             rsi14: {
               title: 'RSI-14 動能指標',
-              measure: '14 日相對強弱指標衡量近期漲跌動能強度（0–100）。',
-              signals: '0–30 超賣區；30–70 中性區（50 中軸）；70–100 超買區。',
-              why: '區分超賣技術反彈與具延續性的多頭動能。',
-            },
-            marketBreadth: {
-              title: '納斯達克100 市場寬度',
-              measure: '統計納斯達克100 成分股中站上 50、100、200 日 EMA 的比例。',
-              signals: '50% 虛線為多空分水嶺。>55% 健康（綠）；40–55% 警戒（琥珀）；<40% 疲弱（紅）。',
-              why: '揭示少數權值巨頭背後，整體科技股的真實參與度。',
+              measure: '14 日相對強弱指標以 0–100 區間衡量近期漲幅與跌幅的動能強度。',
+              signals: '< 30 超賣區（易見技術反彈）；30–70 中性區（50 中軸區分多空動能）；> 70 超買區。',
+              why: '協助辨別反彈是否具備延續動能（能否站穩 50 以上），抑或僅為超賣回補。',
             },
             breadthHealth: {
-              title: '市場寬度健康總評',
-              measure: '綜合 50/100/200 日寬度平均值與站上 50% 的項數。',
-              signals: '健康（平均≥55% 且 3/3>50%）、中性分歧（1–2/3>50%）、偏弱不健康（0/3>50%）、極度超賣（平均<25%）。',
-              why: '快速判讀市場內部參與結構是否足以支撐趨勢。',
+              title: '納斯達克100 市場寬度健康度',
+              measure: '綜合平均成分股站上 50、100 與 200 日 EMA 的比例，給予整體寬度健康評級。',
+              signals: '健康：平均 ≥ 55% 且至少 2/3 > 50%；中性分歧：45–54%；偏弱不健康：全面低於 50%；極度超賣：平均 < 25%。',
+              why: '揭露指數表象之下的個股參與度，避免被少數權值巨頭撐盤誤導。',
             },
             breadth50: {
               title: '高於 50 日 EMA 比例',
-              measure: '納指成分股站上 50 日 EMA 的百分比。',
-              signals: '重返 50% 以上代表波段買盤擴散；低於 40% 代表中短期疲弱。',
-              why: '具領先預警功能，常在指數轉折前率先反映。',
+              measure: '納斯達克100 成分股中，股價高於各自 50 日均線的百分比。',
+              signals: '< 40% 疲弱（紅）；40–55% 中性（琥珀）；> 55% 健康（綠）。虛線 50% 為多空分水嶺。',
+              why: '具備領先預警功能，往往在指數見頂前轉弱，並於築底階段率先回升。',
             },
             breadth100: {
               title: '高於 100 日 EMA 比例',
-              measure: '納指成分股站上 100 日 EMA 的百分比。',
-              signals: '高於 55% 確認中期健康；低於 45% 反映多數科技股處於中期修正。',
-              why: '過濾短線雜訊，銜接波段與長期趨勢。',
+              measure: '納斯達克100 成分股高於 100 日 EMA 的比例，過濾短線雜訊。',
+              signals: '高於 55% 確認中期偏多健康；低於 45% 代表多數科技股陷入數月期修正。',
+              why: '檢視拉回是良性換手，還是已擴散至整體科技板塊。',
             },
             breadth200: {
               title: '高於 200 日 EMA 比例',
-              measure: '納指成分股站上長期 200 日 EMA（年線）的百分比。',
-              signals: '高於 55% 為穩健牛市；低於 50% 代表過半科技股處於長期空頭。',
-              why: '持久的多頭行情需仰賴多數成分股穩居 200 日均線之上。',
+              measure: '納斯達克100 成分股高於長期 200 日 EMA（年線）的比例。',
+              signals: '高於 55% 為強健長期牛市；低於 50% 表示過半成分股處於長期空頭趨勢。',
+              why: '長波段納斯達克100 牛市極少在多數成分股低於 200 日均線時持續。',
             },
             fearGreed: {
-              title: 'CNN 恐懼與貪婪指數',
-              measure: '整合市場動能、寬度、選擇權比例、垃圾債需求與波動率的綜合情緒指標（0–100）。',
-              signals: '0–25 極度恐懼 · 25–45 恐懼 · 45–55 中性 · 55–75 貪婪 · 75–100 極度貪婪。',
-              why: '提供逆向情緒參考：極度恐懼常接近短線反彈區，極度貪婪則須提防擁擠回吐。',
+              title: '恐懼與貪婪指數 (0–100)',
+              measure: '整合市場動能、寬度、波動率、選擇權買賣權比與避險需求的綜合情緒指標。',
+              signals: '0–24 極度恐懼（紅）· 25–44 恐懼（橘）· 45–55 中性（黃）· 56–74 貪婪（萊姆綠）· 75–100 極度貪婪（綠）。',
+              why: '協助判讀極端情緒：極度恐懼區易出現跌深反彈，極度貪婪則須提防擁擠回檔。',
             },
             qqqVsQqqe: {
               title: 'QQQ vs. QQQE（超大型股集中度）',
-              measure: '市值加權 QQQ 與等權重 QQQE 近 1 個月績效價差。',
-              signals: '正值代表權值巨頭領漲；負值代表平均科技股較抗跌。',
-              why: '剝離超大型股權重扭曲，檢視科技板塊真實表現。',
+              measure: '比較市值加權 QQQ 與等權重 QQQE（每檔約佔 1%）的近 1 個月報酬價差。',
+              signals: '正價差代表權值科技巨頭領漲；負價差代表平均科技股表現比權值巨頭抗跌。',
+              why: '排除權值集中扭曲，確認行情是由少數巨頭驅動或全面性走勢。',
             },
             iwmSmallCap: {
-              title: 'QQQ vs. IWM（小型股確認）',
-              measure: '超大型科技股 (QQQ) 與羅素2000 小型股 (IWM) 近 1 個月價差。',
-              signals: '多頭中 IWM 同步走強代表流動性健康；若 IWM 大幅落後則警示窄幅脆弱。',
-              why: '小型股同步參與能大幅提升科技多頭的續航力。',
+              title: 'QQQ vs. IWM（小型股參與度）',
+              measure: '比較超大型科技股 (QQQ) 與羅素2000 小型股 ETF (IWM) 的近 1 個月相對表現。',
+              signals: 'IWM 同步走強代表市場流動性與風險偏好健康；IWM 大幅落後則警示窄幅脆弱格局。',
+              why: '具小型股確認的多頭行情通常比單靠大型科技股抱團更具續航力。',
             },
             leadershipRegime: {
-              title: '領漲結構體制診斷',
-              measure: '依據 QQQ、QQQE、IWM 近 1 月價差與納指寬度自動分類。',
-              signals: '區分「窄幅超大型股主導」、「廣泛小型股參與」與「超大型股去風險／輪動」。',
-              why: '協助調整部位規模與停損紀律。',
+              title: '領漲結構診斷',
+              measure: '透過 QQQ、QQQE 與 IWM 的近 1 個月相對價差，自動判別當前資金領漲體制。',
+              signals: '區分為「廣泛小型股同步參與」、「窄幅超大型科技股主導」與「超大型科技股去風險／資金輪動」。',
+              why: '輔助調整風控與部位：廣泛參與利於順勢持有，窄幅主導或去風險階段宜嚴守停損。',
             },
           },
         },
       };
 
-      // State
+      // Application State
       let lang = 'en';
-      let activeTicker = 'QQQ';
+      let activeTicker = 'QQQ'; // 'QQQ' | 'TQQQ'
       let feedSource = 'snapshot'; // 'live' | 'snapshot'
-      let state = JSON.parse(JSON.stringify(BUILTIN_SNAPSHOT));
-      let secondsLeft = REFRESH_INTERVAL_SEC;
+      let state = JSON.parse(JSON.stringify(FALLBACK_DATA));
+      let secondsRemaining = AUTO_REFRESH_SECONDS;
 
-      // Helpers
+      // Utility helpers
       const clamp = (v, min, max) => Math.min(Math.max(v, min), max);
       const fmtPct = (v, dec = 2) => `${v >= 0 ? '+' : ''}${v.toFixed(dec)}%`;
       const numOr = (v, fb) => {
@@ -989,6 +1141,7 @@
         return Number.isFinite(n) ? n : fb;
       };
 
+      // Load saved language & ticker preferences
       function loadPreferences() {
         try {
           const savedLang = localStorage.getItem(STORAGE_LANG_KEY);
@@ -1000,217 +1153,257 @@
         }
       }
 
-      // Normalize ./data.json payload (compatible with update_data.py schema)
-      function normalizeDataJson(raw) {
-        if (!raw || typeof raw !== 'object' || !raw.qqq) return null;
-        const fb = BUILTIN_SNAPSHOT;
+      // Normalize both nested data.json (from update_data.py) and legacy flat fields
+      function normalizePayload(raw) {
+        if (!raw || typeof raw !== 'object') return null;
+
+        const qqqObj = raw.qqq || {};
+        const tqqqObj = raw.tqqq || {};
+        const qqqeObj = raw.qqqe || raw.leadership?.qqqe || {};
+        const iwmObj = raw.iwm || raw.leadership?.iwm || {};
+        const breadthObj = raw.breadth || {};
+        const fgObj = raw.fear_greed || {};
+        const vxnObj = raw.vxn || {};
+        const vixObj = raw.vix || {};
+
+        const qqqPrice = numOr(qqqObj.price ?? raw.qqqPrice, NaN);
+        if (!Number.isFinite(qqqPrice)) return null;
+
+        const rawSession = String(raw.session_type || 'post_close').toLowerCase();
+        const isPre = rawSession.includes('pre');
+
         return {
-          session_type: raw.session_type === 'pre_open' || raw.session_type === 'pre-open' ? 'pre_open' : 'post_close',
-          updated_et: raw.updated_et || fb.updated_et,
-          updated_hkt: raw.updated_hkt || fb.updated_hkt,
+          session_type: isPre ? 'pre_open' : 'post_close',
+          updated_et: raw.updated_et || (raw.asOfDate ? `${raw.asOfDate} · Close ET` : FALLBACK_DATA.updated_et),
+          updated_hkt: raw.updated_hkt || FALLBACK_DATA.updated_hkt,
           qqq: {
-            price: numOr(raw.qqq.price, fb.qqq.price),
-            change1d: numOr(raw.qqq.change_pct ?? raw.qqq.change1d, fb.qqq.change1d),
-            change1m: numOr(raw.qqq.return_1m ?? raw.qqq.change1m, fb.qqq.change1m),
-            ema50: numOr(raw.qqq.ema50, fb.qqq.ema50),
-            ema100: numOr(raw.qqq.ema100, fb.qqq.ema100),
-            ema200: numOr(raw.qqq.ema200, fb.qqq.ema200),
-            rsi14: numOr(raw.qqq.rsi14, fb.qqq.rsi14),
+            price: qqqPrice,
+            change_pct: numOr(qqqObj.change_pct ?? qqqObj.change1d ?? raw.qqqChangePct, FALLBACK_DATA.qqq.change_pct),
+            return_1m: numOr(qqqObj.return_1m ?? qqqObj.change1m ?? raw.ret1mQQQ, FALLBACK_DATA.qqq.return_1m),
+            ema50: numOr(qqqObj.ema50 ?? raw.ema50, FALLBACK_DATA.qqq.ema50),
+            ema100: numOr(qqqObj.ema100 ?? raw.ema100, FALLBACK_DATA.qqq.ema100),
+            ema200: numOr(qqqObj.ema200 ?? raw.ema200, FALLBACK_DATA.qqq.ema200),
+            rsi14: numOr(qqqObj.rsi14 ?? raw.rsi14, FALLBACK_DATA.qqq.rsi14),
           },
           tqqq: {
-            price: numOr(raw.tqqq?.price, fb.tqqq.price),
-            change1d: numOr(raw.tqqq?.change_pct ?? raw.tqqq?.change1d, fb.tqqq.change1d),
-            change1m: numOr(raw.tqqq?.return_1m ?? raw.tqqq?.change1m, fb.tqqq.change1m),
-            ema50: numOr(raw.tqqq?.ema50, fb.tqqq.ema50),
-            ema100: numOr(raw.tqqq?.ema100, fb.tqqq.ema100),
-            ema200: numOr(raw.tqqq?.ema200, fb.tqqq.ema200),
-            rsi14: numOr(raw.tqqq?.rsi14, fb.tqqq.rsi14),
+            price: numOr(tqqqObj.price ?? raw.tqqqPrice, FALLBACK_DATA.tqqq.price),
+            change_pct: numOr(tqqqObj.change_pct ?? tqqqObj.change1d ?? raw.tqqqChangePct, FALLBACK_DATA.tqqq.change_pct),
+            return_1m: numOr(tqqqObj.return_1m ?? tqqqObj.change1m ?? raw.ret1mTQQQ, FALLBACK_DATA.tqqq.return_1m),
+            ema50: numOr(tqqqObj.ema50 ?? raw.tqqqEma50, FALLBACK_DATA.tqqq.ema50),
+            ema100: numOr(tqqqObj.ema100 ?? raw.tqqqEma100, FALLBACK_DATA.tqqq.ema100),
+            ema200: numOr(tqqqObj.ema200 ?? raw.tqqqEma200, FALLBACK_DATA.tqqq.ema200),
+            rsi14: numOr(tqqqObj.rsi14 ?? raw.tqqqRsi14, FALLBACK_DATA.tqqq.rsi14),
           },
           qqqe: {
-            price: numOr(raw.qqqe?.price ?? raw.leadership?.qqqe?.price, fb.qqqe.price),
-            change1d: numOr(raw.qqqe?.change_pct ?? raw.leadership?.qqqe?.change1d, fb.qqqe.change1d),
-            change1m: numOr(raw.qqqe?.return_1m ?? raw.leadership?.qqqe?.change1m, fb.qqqe.change1m),
+            price: numOr(qqqeObj.price ?? raw.qqqePrice, FALLBACK_DATA.qqqe.price),
+            change_pct: numOr(qqqeObj.change_pct ?? qqqeObj.change1d ?? raw.qqqeChangePct, FALLBACK_DATA.qqqe.change_pct),
+            return_1m: numOr(qqqeObj.return_1m ?? qqqeObj.change1m ?? raw.ret1mQQQE, FALLBACK_DATA.qqqe.return_1m),
           },
           iwm: {
-            price: numOr(raw.iwm?.price ?? raw.leadership?.iwm?.price, fb.iwm.price),
-            change1d: numOr(raw.iwm?.change_pct ?? raw.leadership?.iwm?.change1d, fb.iwm.change1d),
-            change1m: numOr(raw.iwm?.return_1m ?? raw.leadership?.iwm?.change1m, fb.iwm.change1m),
+            price: numOr(iwmObj.price ?? raw.iwmPrice, FALLBACK_DATA.iwm.price),
+            change_pct: numOr(iwmObj.change_pct ?? iwmObj.change1d ?? raw.iwmChangePct, FALLBACK_DATA.iwm.change_pct),
+            return_1m: numOr(iwmObj.return_1m ?? iwmObj.change1m ?? raw.ret1mIWM, FALLBACK_DATA.iwm.return_1m),
           },
           vxn: {
-            value: numOr(raw.vxn?.value, fb.vxn.value),
-            changePct: numOr(raw.vxn?.change_pct ?? raw.vxn?.changePct, fb.vxn.changePct),
+            value: numOr(vxnObj.value ?? raw.vxnValue, FALLBACK_DATA.vxn.value),
+            change_pct: numOr(vxnObj.change_pct ?? raw.vxnChangePct, FALLBACK_DATA.vxn.change_pct),
           },
           vix: {
-            value: numOr(raw.vix?.value, fb.vix.value),
-            changePct: numOr(raw.vix?.change_pct ?? raw.vix?.changePct, fb.vix.changePct),
+            value: numOr(vixObj.value ?? raw.vixValue, FALLBACK_DATA.vix.value),
+            change_pct: numOr(vixObj.change_pct ?? raw.vixChangePct, FALLBACK_DATA.vix.change_pct),
           },
           breadth: {
-            above50: numOr(raw.breadth?.ema50 ?? raw.breadth?.above50, fb.breadth.above50),
-            above100: numOr(raw.breadth?.ema100 ?? raw.breadth?.above100, fb.breadth.above100),
-            above200: numOr(raw.breadth?.ema200 ?? raw.breadth?.above200, fb.breadth.above200),
+            ema50: clamp(numOr(breadthObj.ema50 ?? breadthObj.above50 ?? raw.breadth50, FALLBACK_DATA.breadth.ema50), 0, 100),
+            ema100: clamp(numOr(breadthObj.ema100 ?? breadthObj.above100 ?? raw.breadth100, FALLBACK_DATA.breadth.ema100), 0, 100),
+            ema200: clamp(numOr(breadthObj.ema200 ?? breadthObj.above200 ?? raw.breadth200, FALLBACK_DATA.breadth.ema200), 0, 100),
+            sample_size: numOr(breadthObj.sample_size, FALLBACK_DATA.breadth.sample_size),
           },
-          fearGreed: {
-            score: clamp(numOr(raw.fear_greed?.score ?? raw.fearGreed?.score, fb.fearGreed.score), 0, 100),
-            rating: String(raw.fear_greed?.rating ?? raw.fearGreed?.rating ?? fb.fearGreed.rating).toLowerCase(),
+          fear_greed: {
+            score: clamp(Math.round(numOr(fgObj.score ?? raw.fearGreedScore, FALLBACK_DATA.fear_greed.score)), 0, 100),
+            rating: String(fgObj.rating || '').toLowerCase(),
           },
         };
       }
 
-      // Fetch live ./data.json
-      async function fetchLiveData(showSpin = false) {
+      // Fetch live ./data.json?t=<timestamp>
+      async function fetchLiveData(triggerSpin = false) {
         const icon = document.getElementById('refreshIcon');
-        if (showSpin && icon) icon.setAttribute('class', 'w-3.5 h-3.5 animate-spin');
+        if (triggerSpin && icon) {
+          icon.classList.remove('spin-refresh');
+          void icon.getBoundingClientRect();
+          icon.classList.add('spin-refresh');
+        }
+
         try {
-          const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
-          if (!res.ok) throw new Error('HTTP ' + res.status);
-          const raw = await res.json();
-          const normalized = normalizeDataJson(raw);
-          if (normalized) {
-            state = normalized;
+          const resp = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          const raw = await resp.json();
+          const parsed = normalizePayload(raw);
+          if (parsed) {
+            state = parsed;
             feedSource = 'live';
-          }
-        } catch (err) {
-          if (feedSource !== 'live') {
-            state = JSON.parse(JSON.stringify(BUILTIN_SNAPSHOT));
+          } else {
+            state = JSON.parse(JSON.stringify(FALLBACK_DATA));
             feedSource = 'snapshot';
           }
+        } catch (err) {
+          // Graceful fallback to Nov 27, 2026 Post-Close snapshot
+          state = JSON.parse(JSON.stringify(FALLBACK_DATA));
+          feedSource = 'snapshot';
         } finally {
-          secondsLeft = REFRESH_INTERVAL_SEC;
+          secondsRemaining = AUTO_REFRESH_SECONDS;
           updateCountdownDisplay();
           render();
-          if (icon) {
-            setTimeout(() => icon.setAttribute('class', 'w-3.5 h-3.5'), 350);
-          }
         }
       }
 
       function updateCountdownDisplay() {
-        const mins = Math.floor(secondsLeft / 60);
-        const secs = secondsLeft % 60;
-        document.getElementById('countdownTimer').textContent =
-          `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        const mins = Math.floor(secondsRemaining / 60);
+        const secs = secondsRemaining % 60;
+        const el = document.getElementById('countdownText');
+        if (el) {
+          el.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        }
       }
 
-      // Evaluate Trend, Breadth Health, Traffic Light & Leadership Regime
+      // Evaluate Trend, Breadth Health, Risk Posture & Leadership Regime
       function evaluateModel(d) {
         const dict = I18N[lang];
         const q = d.qqq;
         const t = d.tqqq;
         const b = d.breadth;
+        const qe = d.qqqe;
+        const iwm = d.iwm;
+        const vxn = d.vxn.value;
+
         const qAbove50 = q.price >= q.ema50;
         const qAbove200 = q.price >= q.ema200;
-        const bPassCount = [b.above50, b.above100, b.above200].filter((x) => x > 50).length;
-        const avgBreadth = (b.above50 + b.above100 + b.above200) / 3;
-        const spreadQqqQqqe = q.change1m - d.qqqe.change1m;
-        const spreadQqqIwm = q.change1m - d.iwm.change1m;
 
-        // 1. Trend State
-        let trendMode = 'downtrend'; // 'uptrend' | 'narrow' | 'downtrend'
+        // Breadth Health Evaluation
+        const bAvg = (b.ema50 + b.ema100 + b.ema200) / 3;
+        const bOver50 = [b.ema50, b.ema100, b.ema200].filter((x) => x > 50).length;
+
+        let bhState = 'weak'; // 'healthy' | 'mixed' | 'weak' | 'washout'
+        let bhLabel = dict.bhWeak;
+        if (bAvg < 25) {
+          bhState = 'washout';
+          bhLabel = dict.bhWashout;
+        } else if (bAvg >= 55 && bOver50 >= 2) {
+          bhState = 'healthy';
+          bhLabel = dict.bhHealthy;
+        } else if (bOver50 >= 1 || bAvg >= 48) {
+          bhState = 'mixed';
+          bhLabel = dict.bhMixed;
+        } else {
+          bhState = 'weak';
+          bhLabel = dict.bhWeak;
+        }
+
+        // Leadership Spreads (QQQ minus benchmark)
+        const spreadQqqe = q.return_1m - qe.return_1m;
+        const spreadIwm = q.return_1m - iwm.return_1m;
+
+        // Trend Prediction Banner (Vivid Green / Teal-Caution / Vivid Red)
+        let trendMode = 'red'; // 'green' | 'narrow' | 'red'
         let trendBadge = dict.trendBearish;
         let trendRationale = '';
         let trendTqqqNote = '';
 
-        if (qAbove50 && qAbove200 && b.above50 >= 50 && b.above200 >= 50 && spreadQqqIwm <= 5) {
-          trendMode = 'uptrend';
+        if (qAbove50 && qAbove200 && b.ema50 >= 50 && b.ema200 >= 50 && spreadIwm <= 5) {
+          trendMode = 'green';
           trendBadge = dict.trendBullish;
           trendRationale =
             lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) trades firmly above its 50- and 200-day EMAs (RSI ${q.rsi14.toFixed(1)}) while Nasdaq-100 breadth (${b.above50.toFixed(1)}% >50d, ${b.above200.toFixed(1)}% >200d) clears the 50% healthy threshold.`
-              : `QQQ（$${q.price.toFixed(2)}）穩健站上 50 日與 200 日 EMA（RSI ${q.rsi14.toFixed(1)}），納斯達克100 市場寬度（50日 ${b.above50.toFixed(1)}%、200日 ${b.above200.toFixed(1)}%）全面站穩 50% 健康門檻。`;
+              ? `QQQ ($${q.price.toFixed(2)}) holds firmly above its 50- & 200-day EMAs (RSI ${q.rsi14.toFixed(1)}) with healthy Nasdaq-100 breadth (${b.ema50.toFixed(1)}% >50d, ${b.ema200.toFixed(1)}% >200d) confirming a broad uptrend.`
+              : `QQQ（$${q.price.toFixed(2)}）穩健站上 50 日與 200 日 EMA（RSI ${q.rsi14.toFixed(1)}），納斯達克100 市場寬度健康（50日 ${b.ema50.toFixed(1)}%、200日 ${b.ema200.toFixed(1)}%），確認全面多頭趨勢。`;
           trendTqqqNote =
             lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change1d)}): Clean trend alignment and broad participation support 3x leveraged exposure.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change1d)}）：均線多頭排列搭配廣泛市場參與，有利 3 倍槓桿順勢操作。`;
+              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}): Constructive trend & breadth alignment supports disciplined 3x leveraged trend-following.`
+              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}）：多頭均線與健康寬度共振，有利順勢操作 3 倍槓桿。`;
         } else if (qAbove50 && qAbove200) {
           trendMode = 'narrow';
           trendBadge = dict.trendNarrow;
           trendRationale =
             lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) holds above key EMAs, but Nasdaq-100 breadth remains sub-50% (${b.above50.toFixed(1)}% >50d) or mega-cap concentration is stretched (QQQ vs IWM ${fmtPct(spreadQqqIwm)}).`
-              : `QQQ（$${q.price.toFixed(2)}）雖守住關鍵均線，但納斯達克100 寬度仍低於 50%（50日 ${b.above50.toFixed(1)}%）或資金過度集中於權值股。`;
+              ? `QQQ ($${q.price.toFixed(2)}) trades above key EMAs, but internal breadth remains sub-50% (${b.ema50.toFixed(1)}% >50d) or mega-cap concentration is stretched (QQQ vs IWM ${fmtPct(spreadIwm)}).`
+              : `QQQ（$${q.price.toFixed(2)}）雖站上關鍵均線，但內部寬度仍低於 50%（50日 ${b.ema50.toFixed(1)}%）或資金過度集中於權值股（QQQ vs IWM ${fmtPct(spreadIwm)}）。`;
           trendTqqqNote =
             lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change1d)}): Narrow leadership raises air-pocket risk—keep sizing disciplined and tighten stops.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change1d)}）：窄幅領漲易出現急殺回吐，宜嚴控倉位並收緊停損。`;
-        } else if (q.change1d >= 1.5) {
-          trendMode = 'downtrend';
+              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}): Narrow leadership elevates whipsaw risk—keep 3x sizing reduced and trail stops.`
+              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}）：窄幅領漲易引發急殺回吐，宜縮減倉位並嚴守停損。`;
+        } else if (q.change_pct >= 1.5) {
+          trendMode = 'red';
           trendBadge = dict.trendRelief;
           trendRationale =
             lang === 'en'
-              ? `QQQ rallied ${fmtPct(q.change1d)} to $${q.price.toFixed(2)} (RSI ${q.rsi14.toFixed(2)}), but remains below its 50/100/200 EMAs with all NDX breadth tiers (${b.above50.toFixed(1)}% / ${b.above100.toFixed(1)}% / ${b.above200.toFixed(1)}%) under 50%. Treat as a counter-trend bounce until QQQ reclaims its 50 EMA.`
-              : `QQQ 單日急彈 ${fmtPct(q.change1d)} 至 $${q.price.toFixed(2)}（RSI ${q.rsi14.toFixed(2)}），但仍位於 50/100/200 日 EMA 下方，且三項寬度（${b.above50.toFixed(1)}%／${b.above100.toFixed(1)}%／${b.above200.toFixed(1)}%）皆低於 50%。重返 50 日均線前宜視為跌深反彈。`;
+              ? `QQQ jumped ${fmtPct(q.change_pct)} to $${q.price.toFixed(2)} (RSI ${q.rsi14.toFixed(2)}), yet remains below its 50/100/200 EMAs while all breadth tiers (${b.ema50.toFixed(1)}% / ${b.ema100.toFixed(1)}% / ${b.ema200.toFixed(1)}%) stay below 50%. Treat as a counter-trend bounce until QQQ reclaims its 50 EMA.`
+              : `QQQ 單日急彈 ${fmtPct(q.change_pct)} 至 $${q.price.toFixed(2)}（RSI ${q.rsi14.toFixed(2)}），但仍位於 50/100/200 日 EMA 下方，且三項市場寬度（${b.ema50.toFixed(1)}%／${b.ema100.toFixed(1)}%／${b.ema200.toFixed(1)}%）全數低於 50%。站回 50 日均線前宜視為跌深反彈。`;
           trendTqqqNote =
             lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change1d)}, 1M ${fmtPct(t.change1m)}): High VXN (${d.vxn.value.toFixed(2)}) & below-EMA structure create severe whipsaw and volatility-decay risk.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change1d)}，近1月 ${fmtPct(t.change1m)}）：高 VXN（${d.vxn.value.toFixed(2)}）與均線空頭格局下，3 倍急彈具高波動損耗與追高風險。`;
+              ? `TQQQ 3x Risk ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}, 1M ${fmtPct(t.return_1m)}): High VXN (${vxn.toFixed(2)}) + below-EMA structure creates heavy volatility decay—avoid chasing 3x relief spikes.`
+              : `TQQQ 3倍風險提示（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}，近1月 ${fmtPct(t.return_1m)}）：VXN 高波動（${vxn.toFixed(2)}）疊加空頭均線易造成劇烈耗損，切忌追高 3 倍反彈。`;
         } else {
-          trendMode = 'downtrend';
+          trendMode = 'red';
           trendBadge = dict.trendBearish;
           trendRationale =
             lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) trades below key EMAs (RSI ${q.rsi14.toFixed(1)}) while Nasdaq-100 breadth (${b.above50.toFixed(1)}% >50d, ${b.above200.toFixed(1)}% >200d) remains weak under 50%.`
-              : `QQQ（$${q.price.toFixed(2)}）處於關鍵均線下方（RSI ${q.rsi14.toFixed(1)}），且納斯達克100 寬度持續低於 50%，修正偏空格局未改。`;
+              ? `QQQ ($${q.price.toFixed(2)}) trades below its 50/100/200 EMAs (RSI ${q.rsi14.toFixed(2)}) with weak Nasdaq-100 breadth (${b.ema50.toFixed(1)}% >50d, ${b.ema200.toFixed(1)}% >200d). Downtrend bias remains intact.`
+              : `QQQ（$${q.price.toFixed(2)}）持續位於 50/100/200 日 EMA 下方（RSI ${q.rsi14.toFixed(2)}），納斯達克100 寬度疲弱（50日 ${b.ema50.toFixed(1)}%、200日 ${b.ema200.toFixed(1)}%），修正偏空格局延續。`;
           trendTqqqNote =
             lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1M ${fmtPct(t.change1m)}): Unfavorable regime for 3x long leverage due to compounded drawdown and beta slippage.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，近1月 ${fmtPct(t.change1m)}）：QQQ 失守關鍵均線期間，3 倍做多面臨複利回撤與顯著耗損風險。`;
+              ? `TQQQ 3x Risk ($${t.price.toFixed(2)}, 1M ${fmtPct(t.return_1m)}): Unfavorable regime for 3x long leverage due to compounded drawdowns and volatility drag.`
+              : `TQQQ 3倍風險提示（$${t.price.toFixed(2)}，近1月 ${fmtPct(t.return_1m)}）：均線空頭格局下 3 倍做多面臨複利回撤與波動耗損風險。`;
         }
 
-        // 2. Traffic-Light Posture
-        let traffic = 'red'; // 'green' | 'amber' | 'red'
-        if (trendMode === 'uptrend' && d.vxn.value < 25) {
-          traffic = 'green';
-        } else if (trendMode === 'narrow' || (trendMode === 'uptrend' && d.vxn.value >= 25)) {
-          traffic = 'amber';
+        // Traffic-Light Risk Posture
+        let posture = 'red'; // 'green' | 'amber' | 'red'
+        let postureText = dict.postureDefensive;
+        if (trendMode === 'green' && vxn < 25) {
+          posture = 'green';
+          postureText = dict.postureRiskOn;
+        } else if (trendMode === 'green' || trendMode === 'narrow' || (qAbove200 && bOver50 >= 1)) {
+          posture = 'amber';
+          postureText = dict.postureCaution;
         } else {
-          traffic = 'red';
+          posture = 'red';
+          postureText = dict.postureDefensive;
         }
 
-        // 3. Breadth Health Tier
-        let bhTier = 'weak'; // 'healthy' | 'mixed' | 'weak' | 'washout'
-        if (avgBreadth >= 55 && bPassCount === 3) {
-          bhTier = 'healthy';
-        } else if (avgBreadth < 25) {
-          bhTier = 'washout';
-        } else if (bPassCount >= 1) {
-          bhTier = 'mixed';
-        } else {
-          bhTier = 'weak';
-        }
-
-        // 4. Leadership Regime
+        // Leadership Regime Diagnostic
         let regimeTone = 'sky';
         let regimeTitle = dict.regimeRotationTitle;
-        let regimeDesc = dict.regimeRotationDesc(q.change1m, d.qqqe.change1m, d.iwm.change1m, spreadQqqQqqe, spreadQqqIwm);
+        let regimeDesc = dict.regimeRotationDesc(q.return_1m, qe.return_1m, iwm.return_1m, spreadQqqe, spreadIwm);
 
-        if (spreadQqqIwm > 2.5 && (spreadQqqQqqe > 1.5 || b.above50 < 50)) {
+        if (spreadIwm > 2.5 && (spreadQqqe > 1.5 || b.ema50 < 50)) {
           regimeTone = 'amber';
           regimeTitle = dict.regimeNarrowTitle;
-          regimeDesc = dict.regimeNarrowDesc(q.change1m, d.qqqe.change1m, d.iwm.change1m, spreadQqqQqqe, spreadQqqIwm);
-        } else if (d.iwm.change1m >= 0 && d.qqqe.change1m >= 0 && b.above50 >= 50) {
+          regimeDesc = dict.regimeNarrowDesc(q.return_1m, qe.return_1m, iwm.return_1m, spreadQqqe, spreadIwm);
+        } else if (iwm.return_1m >= 0 && qe.return_1m >= 0 && b.ema50 >= 50) {
           regimeTone = 'emerald';
           regimeTitle = dict.regimeBroadTitle;
-          regimeDesc = dict.regimeBroadDesc(q.change1m, d.qqqe.change1m, d.iwm.change1m);
+          regimeDesc = dict.regimeBroadDesc(q.return_1m, qe.return_1m, iwm.return_1m);
         }
 
         return {
-          bPassCount,
-          avgBreadth,
-          spreadQqqQqqe,
-          spreadQqqIwm,
+          bAvg,
+          bOver50,
+          bhState,
+          bhLabel,
+          spreadQqqe,
+          spreadIwm,
           trendMode,
           trendBadge,
           trendRationale,
           trendTqqqNote,
-          traffic,
-          bhTier,
+          posture,
+          postureText,
           regimeTone,
           regimeTitle,
           regimeDesc,
         };
       }
 
-      // Render Entire UI
+      // Render Complete Dashboard
       function render() {
         const dict = I18N[lang];
         const ev = evaluateModel(state);
@@ -1218,127 +1411,134 @@
         document.documentElement.lang = lang;
         document.title = dict.pageTitle;
 
-        // Language Toggle Styles
-        const langActive = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40';
-        const langIdle = 'px-2.5 py-1 rounded-lg text-[11px] font-semibold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
-        document.getElementById('langBtnEn').className = lang === 'en' ? langActive : langIdle;
-        document.getElementById('langBtnZh').className = lang === 'zh-TW' ? langActive : langIdle;
+        // Language Toggle
+        const btnEn = document.getElementById('langBtnEn');
+        const btnZh = document.getElementById('langBtnZh');
+        const langOn = 'min-h-[34px] sm:min-h-[28px] 2xl:min-h-[32px] px-2.5 2xl:px-3 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40';
+        const langOff = 'min-h-[34px] sm:min-h-[28px] 2xl:min-h-[32px] px-2.5 2xl:px-3 rounded-lg text-[11px] 2xl:text-xs font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
+        btnEn.className = lang === 'en' ? langOn : langOff;
+        btnZh.className = lang === 'zh-TW' ? langOn : langOff;
 
-        // Header Left: Subtitle, Feed Status, Session, Dual Timestamps, Countdown
+        // Header Brand & Feed Status (No ".json" text anywhere)
         document.getElementById('appSubtitle').textContent = dict.appSubtitle;
-        document.getElementById('countdownLabel').textContent = dict.countdownLabel;
 
         const feedDot = document.getElementById('feedDot');
         const feedText = document.getElementById('feedStatusText');
         if (feedSource === 'live') {
-          feedDot.className = 'w-2 h-2 rounded-full bg-emerald-400 shrink-0';
+          feedDot.className = 'w-1.5 h-1.5 rounded-full bg-emerald-400 shrink-0';
           feedText.className = 'text-emerald-300 font-semibold';
           feedText.textContent = dict.feedLive;
         } else {
-          feedDot.className = 'w-2 h-2 rounded-full bg-amber-400 shrink-0';
+          feedDot.className = 'w-1.5 h-1.5 rounded-full bg-amber-400 shrink-0';
           feedText.className = 'text-amber-300 font-semibold';
           feedText.textContent = dict.feedSnapshot;
         }
 
-        const isPreOpen = state.session_type === 'pre_open';
+        const isPre = state.session_type === 'pre_open';
         const sessionBadge = document.getElementById('sessionBadge');
-        sessionBadge.textContent = isPreOpen ? dict.sessionPreOpen : dict.sessionPostClose;
-        sessionBadge.className = isPreOpen
-          ? 'px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-400/35 shrink-0'
-          : 'px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30 shrink-0';
+        sessionBadge.textContent = isPre ? dict.sessionPreOpen : dict.sessionPostClose;
+        sessionBadge.className = isPre
+          ? 'px-2 py-0.5 rounded-lg font-bold bg-indigo-500/20 text-indigo-300 border border-indigo-400/35'
+          : 'px-2 py-0.5 rounded-lg font-bold bg-sky-500/15 text-sky-300 border border-sky-500/30';
 
-        document.getElementById('tsEtDisplay').textContent = `US ET: ${state.updated_et}`;
-        document.getElementById('tsHktDisplay').textContent = `HKT: ${state.updated_hkt}`;
+        // Dual ET & HKT Timestamps
+        document.getElementById('tsEtText').textContent = state.updated_et;
+        document.getElementById('tsHktText').textContent = state.updated_hkt;
 
-        // Header Right: VXN / VIX Volatility Pill
-        document.getElementById('vxnVal').textContent = state.vxn.value.toFixed(2);
+        // VXN / VIX Volatility Pill
+        const vxn = state.vxn;
+        const vix = state.vix;
+        document.getElementById('vxnVal').textContent = vxn.value.toFixed(2);
         const vxnChgEl = document.getElementById('vxnChg');
-        vxnChgEl.textContent = `(${fmtPct(state.vxn.changePct, 1)})`;
-        vxnChgEl.className = `text-[11px] font-semibold ${state.vxn.changePct <= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        vxnChgEl.textContent = `(${fmtPct(vxn.change_pct, 1)})`;
+        vxnChgEl.className = `text-[10px] 2xl:text-[11px] font-semibold ${vxn.change_pct <= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
-        const vxnChip = document.getElementById('vxnRegimeChip');
-        if (state.vxn.value < 22) {
-          vxnChip.textContent = dict.volCalm;
-          vxnChip.className = 'px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
-        } else if (state.vxn.value <= 30) {
-          vxnChip.textContent = dict.volElevated;
-          vxnChip.className = 'px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-amber-500/20 text-amber-300 border border-amber-500/40';
+        const volChip = document.getElementById('volRegimeChip');
+        if (vxn.value > 30) {
+          volChip.textContent = dict.volHigh;
+          volChip.className = 'px-1.5 py-0.5 rounded text-[9px] 2xl:text-[10px] font-bold uppercase bg-rose-500/20 text-rose-300 border border-rose-500/40';
+        } else if (vxn.value >= 22) {
+          volChip.textContent = dict.volElevated;
+          volChip.className = 'px-1.5 py-0.5 rounded text-[9px] 2xl:text-[10px] font-bold uppercase bg-amber-500/20 text-amber-300 border border-amber-500/40';
         } else {
-          vxnChip.textContent = dict.volHigh;
-          vxnChip.className = 'px-1.5 py-0.5 rounded-md text-[10px] font-bold bg-rose-500/20 text-rose-300 border border-rose-500/40';
+          volChip.textContent = dict.volCalm;
+          volChip.className = 'px-1.5 py-0.5 rounded text-[9px] 2xl:text-[10px] font-bold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-500/40';
         }
 
-        document.getElementById('vixVal').textContent = state.vix.value.toFixed(2);
+        document.getElementById('vixVal').textContent = vix.value.toFixed(2);
+        document.getElementById('vixValMobile').textContent = vix.value.toFixed(2);
         const vixChgEl = document.getElementById('vixChg');
-        vixChgEl.textContent = `(${fmtPct(state.vix.changePct, 1)})`;
-        vixChgEl.className = state.vix.changePct <= 0 ? 'text-emerald-400' : 'text-rose-400';
+        vixChgEl.textContent = `(${fmtPct(vix.change_pct, 1)})`;
+        vixChgEl.className = `text-[10px] ${vix.change_pct <= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
-        // Header Right: Traffic-Light Action Signal
-        const trafficPill = document.getElementById('trafficPill');
-        const trafficText = document.getElementById('trafficText');
+        // Traffic-Light Risk Posture Pill
+        document.getElementById('postureLbl').textContent = dict.postureLbl;
+        const posturePill = document.getElementById('posturePill');
+        const postureTextEl = document.getElementById('postureText');
         const ledRed = document.getElementById('ledRed');
         const ledAmber = document.getElementById('ledAmber');
         const ledGreen = document.getElementById('ledGreen');
 
-        if (ev.traffic === 'green') {
-          trafficPill.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-emerald-950/45 border border-emerald-500/45 text-xs font-mono';
-          trafficText.className = 'font-bold text-emerald-200 tracking-wide';
-          trafficText.textContent = dict.trafficRiskOn;
-          ledRed.className = 'w-2.5 h-2.5 rounded-full bg-rose-500/20';
-          ledAmber.className = 'w-2.5 h-2.5 rounded-full bg-amber-500/20';
-          ledGreen.className = 'w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.95)]';
-        } else if (ev.traffic === 'amber') {
-          trafficPill.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-amber-950/45 border border-amber-500/45 text-xs font-mono';
-          trafficText.className = 'font-bold text-amber-200 tracking-wide';
-          trafficText.textContent = dict.trafficCaution;
-          ledRed.className = 'w-2.5 h-2.5 rounded-full bg-rose-500/20';
-          ledAmber.className = 'w-2.5 h-2.5 rounded-full bg-amber-400 shadow-[0_0_8px_rgba(251,191,36,0.95)]';
-          ledGreen.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500/20';
-        } else {
-          trafficPill.className = 'inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-rose-950/45 border border-rose-500/45 text-xs font-mono';
-          trafficText.className = 'font-bold text-rose-200 tracking-wide';
-          trafficText.textContent = dict.trafficDefensive;
-          ledRed.className = 'w-2.5 h-2.5 rounded-full bg-rose-500 shadow-[0_0_8px_rgba(244,63,94,0.95)]';
-          ledAmber.className = 'w-2.5 h-2.5 rounded-full bg-amber-500/20';
-          ledGreen.className = 'w-2.5 h-2.5 rounded-full bg-emerald-500/20';
-        }
+        postureTextEl.textContent = ev.postureText;
+        ledRed.className = 'w-2 h-2 rounded-full bg-slate-700';
+        ledAmber.className = 'w-2 h-2 rounded-full bg-slate-700';
+        ledGreen.className = 'w-2 h-2 rounded-full bg-slate-700';
 
-        // Vivid Green / Red Trend Banner
-        const trendBanner = document.getElementById('trendBanner');
-        const trendIcon = document.getElementById('trendIcon');
-        const trendCaution = document.getElementById('trendCautionChip');
-        trendCaution.textContent = dict.cautionChip;
-
-        if (ev.trendMode === 'uptrend') {
-          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#065f46] to-[#047857] border-[#34d399] px-4 py-3 shadow-lg shadow-black/35 transition-all duration-300 min-w-0';
-          trendCaution.classList.add('hidden');
-          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />';
-        } else if (ev.trendMode === 'narrow') {
-          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#065f46] to-[#0f766e] border-amber-400 px-4 py-3 shadow-lg shadow-black/35 transition-all duration-300 min-w-0';
-          trendCaution.classList.remove('hidden');
-          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />';
+        if (ev.posture === 'green') {
+          posturePill.className = 'col-span-1 lg:order-3 flex items-center justify-between gap-1.5 px-2.5 py-1.5 2xl:px-3 2xl:py-1.5 rounded-xl bg-emerald-950/40 border border-emerald-500/45 min-w-0 transition-colors';
+          postureTextEl.className = 'text-[10px] sm:text-[11px] 2xl:text-xs font-mono font-bold text-emerald-200 truncate leading-tight';
+          ledGreen.className = 'w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]';
+        } else if (ev.posture === 'amber') {
+          posturePill.className = 'col-span-1 lg:order-3 flex items-center justify-between gap-1.5 px-2.5 py-1.5 2xl:px-3 2xl:py-1.5 rounded-xl bg-amber-950/40 border border-amber-500/45 min-w-0 transition-colors';
+          postureTextEl.className = 'text-[10px] sm:text-[11px] 2xl:text-xs font-mono font-bold text-amber-200 truncate leading-tight';
+          ledAmber.className = 'w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_8px_#fbbf24]';
         } else {
-          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#7f1d1d] to-[#991b1b] border-[#f87171] px-4 py-3 shadow-lg shadow-black/35 transition-all duration-300 min-w-0';
-          trendCaution.classList.add('hidden');
-          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6L9 12.75l4.286-4.286a11.948 11.948 0 014.306 6.43l.776 2.898m0 0l3.182-5.511m-3.182 5.51l-5.511-3.181" />';
+          posturePill.className = 'col-span-1 lg:order-3 flex items-center justify-between gap-1.5 px-2.5 py-1.5 2xl:px-3 2xl:py-1.5 rounded-xl bg-rose-950/40 border border-rose-500/45 min-w-0 transition-colors';
+          postureTextEl.className = 'text-[10px] sm:text-[11px] 2xl:text-xs font-mono font-bold text-rose-200 truncate leading-tight';
+          ledRed.className = 'w-2 h-2 rounded-full bg-rose-500 shadow-[0_0_8px_#f43f5e]';
         }
-        document.getElementById('trendBadge').textContent = ev.trendBadge;
-        document.getElementById('trendRationale').textContent = ev.trendRationale;
-        document.getElementById('trendTqqqNote').textContent = ev.trendTqqqNote;
 
         // =====================================================================
-        // COLUMN 1: INDEX & MOMENTUM (QQQ | TQQQ 3x)
+        // 2. VIVID GREEN / RED TREND PREDICTION BANNER
+        // =====================================================================
+        const trendBanner = document.getElementById('trendBanner');
+        const trendIcon = document.getElementById('trendIcon');
+        const trendBadge = document.getElementById('trendBadge');
+        const cautionChip = document.getElementById('trendCautionChip');
+
+        trendBadge.textContent = ev.trendBadge;
+        document.getElementById('trendRationale').textContent = ev.trendRationale;
+        document.getElementById('trendTqqqNote').textContent = ev.trendTqqqNote;
+        cautionChip.textContent = dict.cautionChip;
+
+        if (ev.trendMode === 'green') {
+          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#065f46] to-[#047857] border-[#34d399] px-3.5 py-3 lg:px-4 lg:py-2.5 2xl:px-5 2xl:py-3.5 shadow-xl shadow-black/35 transition-all duration-300';
+          cautionChip.classList.add('hidden');
+          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />';
+        } else if (ev.trendMode === 'narrow') {
+          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#065f46] to-[#0f766e] border-amber-400 px-3.5 py-3 lg:px-4 lg:py-2.5 2xl:px-5 2xl:py-3.5 shadow-xl shadow-black/35 transition-all duration-300';
+          cautionChip.classList.remove('hidden');
+          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" />';
+        } else {
+          trendBanner.className = 'rounded-2xl border-2 bg-gradient-to-r from-[#7f1d1d] to-[#991b1b] border-[#f87171] px-3.5 py-3 lg:px-4 lg:py-2.5 2xl:px-5 2xl:py-3.5 shadow-xl shadow-black/35 transition-all duration-300';
+          cautionChip.classList.add('hidden');
+          trendIcon.innerHTML = '<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6L9 12.75l4.286-4.286a11.948 11.948 0 014.306 6.43l.776 2.898m0 0l3.182-5.511m-3.182 5.51l-5.511-3.181" />';
+        }
+
+        // =====================================================================
+        // 3. COLUMN 1: PRICE, EMAs & RSI-14 (QQQ | TQQQ 3x)
         // =====================================================================
         const isTqqq = activeTicker === 'TQQQ';
         const cur = isTqqq ? state.tqqq : state.qqq;
         const comp = isTqqq ? state.qqq : state.tqqq;
 
         document.getElementById('tickerBtnQqq').className = !isTqqq
-          ? 'px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40'
-          : 'px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
+          ? 'min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40'
+          : 'min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
+
         document.getElementById('tickerBtnTqqq').className = isTqqq
-          ? 'px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer bg-violet-500/20 text-violet-300 border border-violet-500/40'
-          : 'px-2.5 py-0.5 rounded-md text-[11px] font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
+          ? 'min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer bg-violet-500/20 text-violet-300 border border-violet-500/40'
+          : 'min-h-[34px] sm:min-h-[26px] 2xl:min-h-[30px] px-2.5 rounded-lg text-[11px] 2xl:text-xs font-mono font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent';
 
         document.getElementById('col1Title').textContent = dict.col1Title;
         document.getElementById('col1Sub').textContent = isTqqq ? dict.col1SubTqqq : dict.col1SubQqq;
@@ -1349,43 +1549,42 @@
 
         document.getElementById('spotPriceDisplay').textContent = `$${cur.price.toFixed(2)}`;
         const spot1dPill = document.getElementById('spot1dPill');
-        spot1dPill.textContent = fmtPct(cur.change1d, 2);
-        spot1dPill.className = cur.change1d >= 0
-          ? 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
-          : 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-rose-500/15 text-rose-300 border border-rose-500/30';
+        spot1dPill.textContent = fmtPct(cur.change_pct, 2);
+        spot1dPill.className = cur.change_pct >= 0
+          ? 'px-2 py-0.5 rounded-md text-xs 2xl:text-sm font-mono font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
+          : 'px-2 py-0.5 rounded-md text-xs 2xl:text-sm font-mono font-bold bg-rose-500/15 text-rose-300 border border-rose-500/30';
 
         const spot1mEl = document.getElementById('spot1mDisplay');
-        spot1mEl.textContent = fmtPct(cur.change1m, 2);
-        spot1mEl.className = `text-base font-mono font-bold mt-0.5 ${cur.change1m >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        spot1mEl.textContent = fmtPct(cur.return_1m, 2);
+        spot1mEl.className = `text-sm sm:text-base 2xl:text-lg font-mono font-bold mt-1 ${cur.return_1m >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
         // Companion Strip
         const compBtn = document.getElementById('companionSwitchBtn');
         compBtn.textContent = isTqqq ? 'QQQ 1x' : 'TQQQ 3x';
         compBtn.className = isTqqq
-          ? 'px-2 py-0.5 rounded-md bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/35 text-sky-300 font-mono text-[11px] font-bold transition-colors cursor-pointer shrink-0'
-          : 'px-2 py-0.5 rounded-md bg-violet-500/15 hover:bg-violet-500/25 border border-violet-500/35 text-violet-300 font-mono text-[11px] font-bold transition-colors cursor-pointer shrink-0';
+          ? 'min-h-[30px] sm:min-h-[24px] px-2 py-0.5 rounded-md bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/35 text-sky-300 font-mono text-[10px] 2xl:text-[11px] font-bold transition-colors cursor-pointer shrink-0'
+          : 'min-h-[30px] sm:min-h-[24px] px-2 py-0.5 rounded-md bg-violet-500/15 hover:bg-violet-500/25 border border-violet-500/35 text-violet-300 font-mono text-[10px] 2xl:text-[11px] font-bold transition-colors cursor-pointer shrink-0';
 
         document.getElementById('companionPrice').textContent = `$${comp.price.toFixed(2)}`;
-        const comp1dEl = document.getElementById('companion1d');
-        comp1dEl.textContent = fmtPct(comp.change1d, 2);
-        comp1dEl.className = `font-mono font-semibold ${comp.change1d >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
-        document.getElementById('companion1mLbl').textContent = dict.lbl1mShort;
-        const comp1mEl = document.getElementById('companion1mVal');
-        comp1mEl.textContent = fmtPct(comp.change1m, 2);
-        comp1mEl.className = `font-bold ${comp.change1m >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        const comp1d = document.getElementById('companion1d');
+        comp1d.textContent = fmtPct(comp.change_pct, 2);
+        comp1d.className = `font-mono font-semibold ${comp.change_pct >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        document.getElementById('companion1mLbl').textContent = dict.lbl1m;
+        const comp1m = document.getElementById('companion1mVal');
+        comp1m.textContent = fmtPct(comp.return_1m, 2);
+        comp1m.className = `font-bold ${comp.return_1m >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
-        // EMA Held Count Pill
-        const heldCount = [cur.price >= cur.ema50, cur.price >= cur.ema100, cur.price >= cur.ema200].filter(Boolean).length;
+        // EMAs Held Count
+        const held = [cur.price >= cur.ema50, cur.price >= cur.ema100, cur.price >= cur.ema200].filter(Boolean).length;
         const emaPill = document.getElementById('emaCountPill');
-        emaPill.textContent = dict.emasHeld(heldCount);
-        emaPill.className =
-          heldCount === 3
-            ? 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shrink-0'
-            : heldCount === 0
-              ? 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30 shrink-0'
-              : 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0';
+        emaPill.textContent = dict.emasHeld(held);
+        emaPill.className = held === 3
+          ? 'inline-block mt-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30'
+          : held === 0
+            ? 'inline-block mt-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30'
+            : 'inline-block mt-1 px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30';
 
-        // 50 / 100 / 200 EMA Cards
+        // 50/100/200 EMA Alignment Rows
         const emaRows = [
           { label: dict.ema50Lbl, val: cur.ema50 },
           { label: dict.ema100Lbl, val: cur.ema100 },
@@ -1403,20 +1602,20 @@
             const barW = clamp(Math.abs(diffPct) * (isTqqq ? 4 : 10), 8, 100);
 
             return `
-              <div class="rounded-xl bg-[#0b101d] border border-slate-800/90 px-3.5 py-2.5 min-w-0">
-                <div class="flex items-center justify-between gap-2">
+              <div class="rounded-xl bg-[#0b1120] border border-slate-800/90 px-3 py-2 2xl:py-2.5 min-w-0">
+                <div class="flex items-center justify-between gap-2 tabular-nums">
                   <div class="flex items-center gap-2 min-w-0">
-                    <span class="text-xs font-semibold text-slate-200 truncate">${row.label}</span>
+                    <span class="text-xs 2xl:text-sm font-semibold text-slate-200 truncate">${row.label}</span>
                     <span class="font-mono text-xs text-slate-400">$${row.val.toFixed(2)}</span>
                   </div>
                   <div class="flex items-center gap-2 shrink-0">
-                    <span class="font-mono text-xs font-semibold ${diffCls}">${fmtPct(diffPct, 2)}</span>
+                    <span class="font-mono text-xs 2xl:text-sm font-semibold ${diffCls}">${fmtPct(diffPct, 2)}</span>
                     <span class="px-1.5 py-0.5 rounded text-[10px] font-mono font-bold border ${badgeCls}">
                       ${isAbove ? dict.above : dict.below}
                     </span>
                   </div>
                 </div>
-                <div class="mt-2 h-1.5 w-full rounded-full bg-slate-800/90 overflow-hidden">
+                <div class="mt-1.5 h-1.5 w-full rounded-full bg-slate-800/90 overflow-hidden">
                   <div class="h-full rounded-full ${barCls} transition-all duration-300" style="width: ${barW}%"></div>
                 </div>
               </div>
@@ -1436,78 +1635,65 @@
         rsiMarker.style.left = `${clamp(cur.rsi14, 2, 98)}%`;
 
         if (cur.rsi14 < 30) {
-          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-rose-400 border-2 border-slate-950 shadow-md shadow-rose-500/50 transition-all duration-300 z-10';
-          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] bg-rose-500/15 text-rose-300 border border-rose-500/35';
+          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-rose-400 border-2 border-[#0b1120] shadow-md shadow-rose-500/60 transition-all duration-300 z-10';
+          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-rose-500/15 text-rose-300 border border-rose-500/35';
           rsiZonePill.textContent = dict.rsiZoneOversold;
         } else if (cur.rsi14 > 70) {
-          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-emerald-400 border-2 border-slate-950 shadow-md shadow-emerald-500/50 transition-all duration-300 z-10';
-          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] bg-emerald-500/15 text-emerald-300 border border-emerald-500/35';
+          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-emerald-400 border-2 border-[#0b1120] shadow-md shadow-emerald-500/60 transition-all duration-300 z-10';
+          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/35';
           rsiZonePill.textContent = dict.rsiZoneOverbought;
         } else {
-          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-sky-400 border-2 border-slate-950 shadow-md shadow-sky-500/50 transition-all duration-300 z-10';
-          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] bg-sky-500/15 text-sky-300 border border-sky-500/35';
+          rsiMarker.className = 'absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-sky-400 border-2 border-[#0b1120] shadow-md shadow-sky-500/60 transition-all duration-300 z-10';
+          rsiZonePill.className = 'px-1.5 py-0.5 rounded text-[10px] font-bold bg-sky-500/15 text-sky-300 border border-sky-500/35';
           rsiZonePill.textContent = dict.rsiZoneNeutral;
         }
 
         // =====================================================================
-        // COLUMN 2: BREADTH HEALTH + 3 EMA BREADTH BARS + FEAR & GREED GAUGE
+        // 4. COLUMN 2: BREADTH HEALTH, 3 EMA BARS & FEAR & GREED GAUGE
         // =====================================================================
         document.getElementById('col2Title').textContent = dict.col2Title;
         document.getElementById('col2Sub').textContent = dict.col2Sub;
-        document.getElementById('breadthHealthLbl').textContent = dict.breadthHealthLbl;
-        document.getElementById('breadthHealthStats').textContent = dict.bhStats(ev.avgBreadth, ev.bPassCount);
+        document.getElementById('samplePill').textContent = `N=${state.breadth.sample_size}`;
+        document.getElementById('breadthHealthLabel').textContent = dict.breadthHealthLabel;
 
-        const bPassPill = document.getElementById('breadthPassPill');
-        bPassPill.textContent = dict.breadthPass(ev.bPassCount);
-        bPassPill.className =
-          ev.bPassCount === 3
-            ? 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 shrink-0'
-            : ev.bPassCount === 0
-              ? 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30 shrink-0'
-              : 'px-2 py-0.5 rounded-md text-[10px] font-mono font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30 shrink-0';
-
-        // Breadth Health Status Bar Styling
         const bhBar = document.getElementById('breadthHealthBar');
-        const bhVerdict = document.getElementById('breadthHealthVerdict');
-        const bhStats = document.getElementById('breadthHealthStats');
+        const bhVerdict = document.getElementById('breadthVerdictText');
+        const bhAvgEl = document.getElementById('breadthAvgText');
+        const bhCountEl = document.getElementById('breadthCountText');
 
-        if (ev.bhTier === 'healthy') {
-          bhBar.className = 'rounded-xl bg-emerald-950/35 border border-emerald-500/40 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 min-w-0';
-          bhVerdict.className = 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-emerald-500/20 text-emerald-200 border border-emerald-400/40';
-          bhVerdict.textContent = dict.bhHealthy;
-          bhStats.className = 'font-mono text-xs font-bold text-emerald-200 shrink-0';
-        } else if (ev.bhTier === 'mixed') {
-          bhBar.className = 'rounded-xl bg-amber-950/35 border border-amber-500/40 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 min-w-0';
-          bhVerdict.className = 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-amber-500/20 text-amber-200 border border-amber-400/40';
-          bhVerdict.textContent = dict.bhMixed;
-          bhStats.className = 'font-mono text-xs font-bold text-amber-200 shrink-0';
-        } else if (ev.bhTier === 'washout') {
-          bhBar.className = 'rounded-xl bg-rose-950/45 border border-rose-500/50 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 min-w-0';
-          bhVerdict.className = 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-rose-500/25 text-rose-200 border border-rose-400/50';
-          bhVerdict.textContent = dict.bhWashout;
-          bhStats.className = 'font-mono text-xs font-bold text-rose-200 shrink-0';
+        bhVerdict.textContent = ev.bhLabel;
+        bhAvgEl.textContent = dict.bhAvg(ev.bAvg);
+        bhCountEl.textContent = dict.bhCount(ev.bOver50);
+
+        if (ev.bhState === 'healthy') {
+          bhBar.className = 'rounded-xl bg-emerald-950/35 border border-emerald-500/45 px-3 py-2.5 2xl:px-3.5 2xl:py-3 flex items-center justify-between gap-2 min-w-0 transition-colors';
+          bhVerdict.className = 'text-xs sm:text-sm 2xl:text-base font-mono font-extrabold text-emerald-300 tracking-wide mt-0.5 truncate';
+          bhCountEl.className = 'text-[10px] 2xl:text-[11px] text-emerald-300 font-semibold';
+        } else if (ev.bhState === 'mixed') {
+          bhBar.className = 'rounded-xl bg-amber-950/35 border border-amber-500/45 px-3 py-2.5 2xl:px-3.5 2xl:py-3 flex items-center justify-between gap-2 min-w-0 transition-colors';
+          bhVerdict.className = 'text-xs sm:text-sm 2xl:text-base font-mono font-extrabold text-amber-300 tracking-wide mt-0.5 truncate';
+          bhCountEl.className = 'text-[10px] 2xl:text-[11px] text-amber-300 font-semibold';
         } else {
-          bhBar.className = 'rounded-xl bg-rose-950/35 border border-rose-500/40 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 min-w-0';
-          bhVerdict.className = 'px-2 py-0.5 rounded-md text-xs font-mono font-bold bg-rose-500/20 text-rose-200 border border-rose-400/40';
-          bhVerdict.textContent = dict.bhWeak;
-          bhStats.className = 'font-mono text-xs font-bold text-rose-200 shrink-0';
+          bhBar.className = 'rounded-xl bg-rose-950/35 border border-rose-500/45 px-3 py-2.5 2xl:px-3.5 2xl:py-3 flex items-center justify-between gap-2 min-w-0 transition-colors';
+          bhVerdict.className = 'text-xs sm:text-sm 2xl:text-base font-mono font-extrabold text-rose-300 tracking-wide mt-0.5 truncate';
+          bhCountEl.className = 'text-[10px] 2xl:text-[11px] text-rose-300 font-semibold';
         }
 
-        // 3 Breadth Bars
-        const breadthRows = [
-          { key: 'breadth50', title: dict.b50Title, sub: dict.b50Sub, val: state.breadth.above50 },
-          { key: 'breadth100', title: dict.b100Title, sub: dict.b100Sub, val: state.breadth.above100 },
-          { key: 'breadth200', title: dict.b200Title, sub: dict.b200Sub, val: state.breadth.above200 },
+        // 3 Breadth Bars (<40% rose, 40-55% amber, >55% emerald) + 50% vertical dashed threshold
+        const breadthItems = [
+          { key: 'breadth50', title: dict.b50Title, val: state.breadth.ema50 },
+          { key: 'breadth100', title: dict.b100Title, val: state.breadth.ema100 },
+          { key: 'breadth200', title: dict.b200Title, val: state.breadth.ema200 },
         ];
 
-        document.getElementById('breadthBarsContainer').innerHTML = breadthRows
+        document.getElementById('breadthBarsContainer').innerHTML = breadthItems
           .map((item) => {
             const pct = clamp(item.val, 0, 100);
-            const isHealthy = pct >= 55;
+            const isHealthy = pct > 55;
             const isWeak = pct < 40;
             const barCls = isHealthy ? 'bg-emerald-500' : isWeak ? 'bg-rose-500' : 'bg-amber-500';
             const valCls = isHealthy ? 'text-emerald-400' : isWeak ? 'text-rose-400' : 'text-amber-300';
-            const statusText = isHealthy ? dict.bStatusHealthy : isWeak ? dict.bStatusWeak : dict.bStatusTrans;
+            const statusText = isHealthy ? dict.bHealthy : isWeak ? dict.bWeak : dict.bTrans;
             const statusCls = isHealthy
               ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30'
               : isWeak
@@ -1515,34 +1701,26 @@
                 : 'bg-amber-500/15 text-amber-300 border-amber-500/30';
 
             return `
-              <div class="rounded-xl bg-[#0b101d] border border-slate-800/90 p-3 flex flex-col gap-2 min-w-0">
-                <div class="flex items-start justify-between gap-2">
-                  <div class="min-w-0">
-                    <div class="flex items-center gap-1.5">
-                      <span class="text-xs font-semibold text-slate-100 truncate">${item.title}</span>
-                      <button
-                        type="button"
-                        data-info="${item.key}"
-                        class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 focus:outline-none focus:ring-2 focus:ring-sky-400/60 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
-                        aria-label="${item.title} Info"
-                      >i</button>
-                    </div>
-                    <p class="text-[11px] text-slate-500 truncate mt-0.5">${item.sub}</p>
+              <div class="rounded-xl bg-[#0b1120] border border-slate-800/90 px-3 py-2.5 2xl:py-3 flex flex-col gap-2 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5 min-w-0">
+                    <span class="text-xs 2xl:text-sm font-semibold text-slate-100 truncate">${item.title}</span>
+                    <button
+                      type="button"
+                      data-info="${item.key}"
+                      class="info-trigger w-4 h-4 2xl:w-5 2xl:h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                      aria-label="${item.title} Info"
+                    >i</button>
                   </div>
-                  <div class="flex items-center gap-1.5 shrink-0">
+                  <div class="flex items-center gap-1.5 shrink-0 tabular-nums">
                     <span class="px-1.5 py-0.5 rounded text-[10px] font-mono border ${statusCls}">${statusText}</span>
-                    <span class="font-mono text-sm font-bold ${valCls} w-12 text-right">${pct.toFixed(1)}%</span>
+                    <span class="font-mono text-sm 2xl:text-base font-bold ${valCls} w-12 text-right">${pct.toFixed(1)}%</span>
                   </div>
                 </div>
 
-                <div class="relative h-2.5 rounded-full bg-slate-800/95 overflow-hidden">
+                <div class="relative h-2.5 2xl:h-3 rounded-full bg-slate-800/95 overflow-hidden">
                   <div class="absolute left-1/2 top-0 bottom-0 border-l-2 border-dashed border-slate-200/85 z-10 pointer-events-none"></div>
                   <div class="h-full rounded-full ${barCls} transition-all duration-300" style="width: ${pct}%"></div>
-                </div>
-                <div class="flex justify-between text-[10px] font-mono text-slate-500 -mt-1">
-                  <span>0%</span>
-                  <span class="text-slate-300 font-semibold">50%</span>
-                  <span>100%</span>
                 </div>
               </div>
             `;
@@ -1550,65 +1728,70 @@
           .join('');
 
         // Semicircular Fear & Greed Index Gauge
-        const fgScore = clamp(state.fearGreed.score, 0, 100);
-        const angleDeg = -90 + (fgScore / 100) * 180;
+        const fgScore = clamp(state.fear_greed.score, 0, 100);
         document.getElementById('fgTitle').textContent = dict.fgTitle;
-        document.getElementById('fgExtFearLbl').textContent = dict.fgExtFear;
-        document.getElementById('fgNeutralLbl').textContent = dict.fgNeutral;
-        document.getElementById('fgExtGreedLbl').textContent = dict.fgExtGreed;
+        document.getElementById('fgScoreNum').textContent = String(fgScore);
 
-        const fgScoreEl = document.getElementById('fgScoreText');
+        // Rotate needle from -90deg (0) to +90deg (100)
+        const needleDeg = -90 + (fgScore / 100) * 180;
+        document.getElementById('fgNeedleGroup').style.transform = `rotate(${needleDeg.toFixed(1)}deg)`;
+
         const fgPill = document.getElementById('fgRatingPill');
-        fgScoreEl.textContent = Math.round(fgScore);
-        document.getElementById('fgNeedleGroup').style.transform = `rotate(${angleDeg.toFixed(1)}deg)`;
+        const fgNum = document.getElementById('fgScoreNum');
+        const fgSum = document.getElementById('fgSummaryText');
 
-        if (fgScore <= 24) {
-          fgScoreEl.className = 'text-base font-bold text-rose-400';
-          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-rose-500/20 text-rose-300 border border-rose-500/35';
-          fgPill.textContent = dict.fgExtFear;
-        } else if (fgScore <= 44) {
-          fgScoreEl.className = 'text-base font-bold text-orange-400';
-          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-orange-500/20 text-orange-300 border border-orange-500/35';
+        if (fgScore < 25) {
+          fgPill.textContent = dict.fgExtremeFear;
+          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-rose-500/20 text-rose-300 border border-rose-500/40 shrink-0';
+          fgNum.className = 'text-3xl 2xl:text-4xl font-mono font-extrabold text-rose-400 leading-none';
+          fgSum.textContent = dict.fgDescExtremeFear;
+        } else if (fgScore < 45) {
           fgPill.textContent = dict.fgFear;
+          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-orange-500/20 text-orange-300 border border-orange-500/40 shrink-0';
+          fgNum.className = 'text-3xl 2xl:text-4xl font-mono font-extrabold text-orange-400 leading-none';
+          fgSum.textContent = dict.fgDescFear;
         } else if (fgScore <= 55) {
-          fgScoreEl.className = 'text-base font-bold text-yellow-300';
-          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-yellow-500/20 text-yellow-200 border border-yellow-500/35';
           fgPill.textContent = dict.fgNeutral;
-        } else if (fgScore <= 75) {
-          fgScoreEl.className = 'text-base font-bold text-lime-400';
-          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-lime-500/20 text-lime-300 border border-lime-500/35';
+          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-yellow-500/20 text-yellow-300 border border-yellow-500/40 shrink-0';
+          fgNum.className = 'text-3xl 2xl:text-4xl font-mono font-extrabold text-yellow-300 leading-none';
+          fgSum.textContent = dict.fgDescNeutral;
+        } else if (fgScore < 75) {
           fgPill.textContent = dict.fgGreed;
+          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-lime-500/20 text-lime-300 border border-lime-500/40 shrink-0';
+          fgNum.className = 'text-3xl 2xl:text-4xl font-mono font-extrabold text-lime-400 leading-none';
+          fgSum.textContent = dict.fgDescGreed;
         } else {
-          fgScoreEl.className = 'text-base font-bold text-emerald-400';
-          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/35';
-          fgPill.textContent = dict.fgExtGreed;
+          fgPill.textContent = dict.fgExtremeGreed;
+          fgPill.className = 'px-2 py-0.5 rounded-md text-[10px] 2xl:text-[11px] font-mono font-bold uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 shrink-0';
+          fgNum.className = 'text-3xl 2xl:text-4xl font-mono font-extrabold text-emerald-400 leading-none';
+          fgSum.textContent = dict.fgDescExtremeGreed;
         }
 
         // =====================================================================
-        // COLUMN 3: LEADERSHIP CONTRAST (QQQ vs QQQE vs IWM)
+        // 5. COLUMN 3: LEADERSHIP CONTRAST & REGIME DIAGNOSTIC
         // =====================================================================
         document.getElementById('col3Title').textContent = dict.col3Title;
         document.getElementById('col3Sub').textContent = dict.col3Sub;
-        document.getElementById('leadershipPeriodPill').textContent = dict.leadershipPeriod;
-        document.getElementById('spreadQqqQqqeLbl').textContent = dict.spreadQqqQqqeLbl;
-        document.getElementById('spreadQqqIwmLbl').textContent = dict.spreadQqqIwmLbl;
+        document.getElementById('leadershipTag').textContent = dict.leadershipTag;
+        document.getElementById('spreadQqqeLbl').textContent = dict.spreadQqqeLbl;
+        document.getElementById('spreadIwmLbl').textContent = dict.spreadIwmLbl;
 
-        const spQqqeEl = document.getElementById('spreadQqqQqqeVal');
-        spQqqeEl.textContent = fmtPct(ev.spreadQqqQqqe, 2);
-        spQqqeEl.className = `text-base font-mono font-bold mt-0.5 ${ev.spreadQqqQqqe > 2 ? 'text-amber-300' : ev.spreadQqqQqqe < -1 ? 'text-sky-300' : 'text-emerald-400'}`;
+        const spQqqeEl = document.getElementById('spreadQqqeVal');
+        spQqqeEl.textContent = fmtPct(ev.spreadQqqe, 2);
+        spQqqeEl.className = `text-sm 2xl:text-base font-mono font-bold mt-0.5 tabular-nums ${ev.spreadQqqe > 2 ? 'text-amber-300' : ev.spreadQqqe < -1 ? 'text-sky-300' : 'text-emerald-400'}`;
 
-        const spIwmEl = document.getElementById('spreadQqqIwmVal');
-        spIwmEl.textContent = fmtPct(ev.spreadQqqIwm, 2);
-        spIwmEl.className = `text-base font-mono font-bold mt-0.5 ${ev.spreadQqqIwm > 3 ? 'text-amber-300' : ev.spreadQqqIwm < -1 ? 'text-sky-300' : 'text-emerald-400'}`;
+        const spIwmEl = document.getElementById('spreadIwmVal');
+        spIwmEl.textContent = fmtPct(ev.spreadIwm, 2);
+        spIwmEl.className = `text-sm 2xl:text-base font-mono font-bold mt-0.5 tabular-nums ${ev.spreadIwm > 3 ? 'text-amber-300' : ev.spreadIwm < -1 ? 'text-sky-300' : 'text-emerald-400'}`;
 
-        const maxAbs1m = Math.max(10, Math.abs(state.qqq.change1m), Math.abs(state.qqqe.change1m), Math.abs(state.iwm.change1m));
+        const maxAbs1m = Math.max(10, Math.abs(state.qqq.return_1m), Math.abs(state.qqqe.return_1m), Math.abs(state.iwm.return_1m));
         const leaderItems = [
-          { title: dict.qqqBarTitle, price: state.qqq.price, d1: state.qqq.change1d, m1: state.qqq.change1m, dot: 'bg-rose-400' },
-          { title: dict.qqqeBarTitle, price: state.qqqe.price, d1: state.qqqe.change1d, m1: state.qqqe.change1m, dot: 'bg-amber-400' },
-          { title: dict.iwmBarTitle, price: state.iwm.price, d1: state.iwm.change1d, m1: state.iwm.change1m, dot: 'bg-sky-400' },
+          { title: dict.qqqBarTitle, info: 'priceTqqq', price: state.qqq.price, d1: state.qqq.change_pct, m1: state.qqq.return_1m, dot: 'bg-rose-400' },
+          { title: dict.qqqeBarTitle, info: 'qqqVsQqqe', price: state.qqqe.price, d1: state.qqqe.change_pct, m1: state.qqqe.return_1m, dot: 'bg-amber-400' },
+          { title: dict.iwmBarTitle, info: 'iwmSmallCap', price: state.iwm.price, d1: state.iwm.change_pct, m1: state.iwm.return_1m, dot: 'bg-sky-400' },
         ];
 
-        document.getElementById('leadershipBarsContainer').innerHTML = leaderItems
+        document.getElementById('leadershipCardsContainer').innerHTML = leaderItems
           .map((item) => {
             const isPos = item.m1 >= 0;
             const halfW = clamp((Math.abs(item.m1) / maxAbs1m) * 50, 2, 50);
@@ -1618,21 +1801,28 @@
             const m1Cls = item.m1 >= 0 ? 'text-emerald-400' : item.m1 <= -5 ? 'text-rose-400' : 'text-amber-300';
 
             return `
-              <div class="rounded-xl bg-[#0b101d] border border-slate-800/90 px-3.5 py-2.5 flex flex-col gap-2 min-w-0">
-                <div class="flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2 min-w-0">
-                    <span class="w-2.5 h-2.5 rounded-full ${item.dot} shrink-0"></span>
-                    <span class="text-xs font-semibold text-slate-100 truncate">${item.title}</span>
+              <div class="rounded-xl bg-[#0b1120] border border-slate-800/90 px-3 py-2.5 2xl:py-3 flex flex-col gap-1.5 min-w-0">
+                <div class="flex items-center justify-between gap-2 tabular-nums">
+                  <div class="flex items-center gap-1.5 min-w-0">
+                    <span class="w-2 h-2 rounded-full ${item.dot} shrink-0"></span>
+                    <span class="text-xs 2xl:text-sm font-semibold text-slate-100 truncate">${item.title}</span>
+                    <button
+                      type="button"
+                      data-info="${item.info}"
+                      class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center transition-colors cursor-help shrink-0"
+                      aria-label="${item.title} Info"
+                    >i</button>
                   </div>
-                  <span class="font-mono text-xs font-bold text-slate-200 shrink-0">$${item.price.toFixed(2)}</span>
+                  <span class="font-mono text-xs 2xl:text-sm font-bold text-slate-100 shrink-0">$${item.price.toFixed(2)}</span>
                 </div>
 
-                <div class="flex items-center justify-between text-[11px] font-mono">
-                  <span class="text-slate-400">${dict.lbl1dShort} <strong class="${d1Cls}">${fmtPct(item.d1, 2)}</strong></span>
-                  <span class="text-slate-400">${dict.lbl1mShort} <strong class="${m1Cls}">${fmtPct(item.m1, 2)}</strong></span>
+                <div class="flex items-center justify-between text-[11px] 2xl:text-xs font-mono tabular-nums">
+                  <span class="text-slate-400">${dict.lbl1d} <strong class="${d1Cls}">${fmtPct(item.d1, 2)}</strong></span>
+                  <span class="text-slate-400">${dict.lbl1m} <strong class="${m1Cls}">${fmtPct(item.m1, 2)}</strong></span>
                 </div>
 
-                <div class="relative h-2.5 rounded-full bg-slate-800/95 overflow-hidden">
+                <!-- Centered 0% Diverging Relative Return Bar -->
+                <div class="relative h-2 2xl:h-2.5 rounded-full bg-slate-800/95 overflow-hidden">
                   <div class="absolute left-1/2 top-0 bottom-0 w-px bg-slate-400/80 z-10"></div>
                   <div class="absolute top-0 bottom-0 rounded-full ${barCls} transition-all duration-300" style="left: ${leftPos}%; width: ${halfW}%"></div>
                 </div>
@@ -1641,7 +1831,7 @@
           })
           .join('');
 
-        // Regime Diagnostic Card (using setAttribute for SVG class)
+        // Leadership Regime Diagnostic Card (safe setAttribute on SVGElement)
         const regimeCard = document.getElementById('regimeCard');
         const regimeTitle = document.getElementById('regimeTitle');
         const regimeIcon = document.getElementById('regimeIcon');
@@ -1651,53 +1841,67 @@
         regimeDesc.textContent = ev.regimeDesc;
 
         if (ev.regimeTone === 'emerald') {
-          regimeCard.className = 'rounded-xl bg-emerald-950/25 border border-emerald-500/35 p-3.5 transition-colors duration-300 min-w-0';
-          regimeTitle.className = 'text-xs font-bold uppercase tracking-wide text-emerald-300 truncate';
+          regimeCard.className = 'rounded-xl bg-emerald-950/30 border border-emerald-500/40 p-3 2xl:p-3.5 min-w-0 transition-colors';
+          regimeTitle.className = 'text-[11px] 2xl:text-xs font-bold uppercase tracking-wide text-emerald-300 truncate';
           regimeIcon.setAttribute('class', 'w-4 h-4 text-emerald-400 shrink-0');
         } else if (ev.regimeTone === 'amber') {
-          regimeCard.className = 'rounded-xl bg-amber-950/25 border border-amber-500/35 p-3.5 transition-colors duration-300 min-w-0';
-          regimeTitle.className = 'text-xs font-bold uppercase tracking-wide text-amber-300 truncate';
+          regimeCard.className = 'rounded-xl bg-amber-950/30 border border-amber-500/40 p-3 2xl:p-3.5 min-w-0 transition-colors';
+          regimeTitle.className = 'text-[11px] 2xl:text-xs font-bold uppercase tracking-wide text-amber-300 truncate';
           regimeIcon.setAttribute('class', 'w-4 h-4 text-amber-400 shrink-0');
         } else {
-          regimeCard.className = 'rounded-xl bg-sky-950/25 border border-sky-500/35 p-3.5 transition-colors duration-300 min-w-0';
-          regimeTitle.className = 'text-xs font-bold uppercase tracking-wide text-sky-300 truncate';
+          regimeCard.className = 'rounded-xl bg-sky-950/30 border border-sky-500/40 p-3 2xl:p-3.5 min-w-0 transition-colors';
+          regimeTitle.className = 'text-[11px] 2xl:text-xs font-bold uppercase tracking-wide text-sky-300 truncate';
           regimeIcon.setAttribute('class', 'w-4 h-4 text-sky-400 shrink-0');
         }
 
-        // Update Tooltip Labels if open
-        document.getElementById('ttLblMeasure').textContent = dict.ttLblMeasure;
-        document.getElementById('ttLblSignals').textContent = dict.ttLblSignals;
-        document.getElementById('ttLblWhy').textContent = dict.ttLblWhy;
-        if (activeTooltipKey && activeTooltipAnchor) {
-          populateTooltip(activeTooltipKey);
-          positionTooltip(activeTooltipAnchor);
+        // Refresh static labels in Tooltip & Bottom Sheet
+        ['dt', 'ms'].forEach((prefix) => {
+          document.getElementById(`${prefix}LblMeasure`).textContent = dict.lblMeasure;
+          document.getElementById(`${prefix}LblSignals`).textContent = dict.lblSignals;
+          document.getElementById(`${prefix}LblWhy`).textContent = dict.lblWhy;
+        });
+
+        if (activeInfoKey) {
+          populateExplanation(activeInfoKey);
+          if (activeAnchor && isDesktopHoverMode()) positionDesktopTooltip(activeAnchor);
         }
       }
 
       // =====================================================================
-      // HOVER / TOUCH "i" TOOLTIP SYSTEM (120ms GRACE + VIEWPORT CLAMPING)
+      // DUAL-MODE "i" SYSTEM: DESKTOP HOVER POPOVER + MOBILE BOTTOM SHEET
       // =====================================================================
-      const tooltipEl = document.getElementById('hoverTooltip');
-      let hideTimer = null;
-      let activeTooltipKey = null;
-      let activeTooltipAnchor = null;
+      const desktopTooltip = document.getElementById('desktopTooltip');
+      const mobileSheet = document.getElementById('mobileSheet');
+      const mobileSheetBackdrop = document.getElementById('mobileSheetBackdrop');
+      const mobileSheetPanel = document.getElementById('mobileSheetPanel');
 
-      function populateTooltip(key) {
+      let hideTimer = null;
+      let activeInfoKey = null;
+      let activeAnchor = null;
+
+      function isDesktopHoverMode() {
+        return window.innerWidth >= 768 && window.matchMedia('(hover: hover)').matches;
+      }
+
+      function populateExplanation(key) {
         const entry = I18N[lang].info[key];
         if (!entry) return false;
-        document.getElementById('ttTitle').textContent = entry.title;
-        document.getElementById('ttBodyMeasure').textContent = entry.measure;
-        document.getElementById('ttBodySignals').textContent = entry.signals;
-        document.getElementById('ttBodyWhy').textContent = entry.why;
+
+        ['dt', 'ms'].forEach((p) => {
+          document.getElementById(`${p}Title`).textContent = entry.title;
+          document.getElementById(`${p}BodyMeasure`).textContent = entry.measure;
+          document.getElementById(`${p}BodySignals`).textContent = entry.signals;
+          document.getElementById(`${p}BodyWhy`).textContent = entry.why;
+        });
         return true;
       }
 
-      function positionTooltip(anchor) {
+      function positionDesktopTooltip(anchor) {
         if (!anchor) return;
         const margin = 12;
         const gap = 10;
         const rect = anchor.getBoundingClientRect();
-        const ttRect = tooltipEl.getBoundingClientRect();
+        const ttRect = desktopTooltip.getBoundingClientRect();
         const vw = window.innerWidth;
         const vh = window.innerHeight;
 
@@ -1714,111 +1918,150 @@
           }
         }
 
-        tooltipEl.style.left = `${Math.round(left)}px`;
-        tooltipEl.style.top = `${Math.round(top)}px`;
+        desktopTooltip.style.left = `${Math.round(left)}px`;
+        desktopTooltip.style.top = `${Math.round(top)}px`;
       }
 
-      function showTooltip(anchor, key) {
+      function showDesktopTooltip(anchor, key) {
         if (hideTimer) {
           clearTimeout(hideTimer);
           hideTimer = null;
         }
-        if (!populateTooltip(key)) return;
-        activeTooltipKey = key;
-        activeTooltipAnchor = anchor;
+        if (!populateExplanation(key)) return;
+        activeInfoKey = key;
+        activeAnchor = anchor;
 
-        tooltipEl.classList.remove('invisible', 'pointer-events-none', 'opacity-0');
-        tooltipEl.classList.add('opacity-100', 'pointer-events-auto');
-        tooltipEl.setAttribute('aria-hidden', 'false');
-        positionTooltip(anchor);
+        desktopTooltip.classList.remove('invisible', 'pointer-events-none', 'opacity-0');
+        desktopTooltip.classList.add('opacity-100', 'pointer-events-auto');
+        desktopTooltip.setAttribute('aria-hidden', 'false');
+        positionDesktopTooltip(anchor);
       }
 
-      function scheduleHideTooltip() {
+      function scheduleHideDesktopTooltip() {
         if (hideTimer) clearTimeout(hideTimer);
-        hideTimer = setTimeout(hideTooltipImmediate, 120);
+        hideTimer = setTimeout(hideDesktopTooltipNow, 120);
       }
 
-      function hideTooltipImmediate() {
+      function hideDesktopTooltipNow() {
         if (hideTimer) {
           clearTimeout(hideTimer);
           hideTimer = null;
         }
-        activeTooltipKey = null;
-        activeTooltipAnchor = null;
-        tooltipEl.classList.remove('opacity-100', 'pointer-events-auto');
-        tooltipEl.classList.add('opacity-0', 'pointer-events-none', 'invisible');
-        tooltipEl.setAttribute('aria-hidden', 'true');
+        desktopTooltip.classList.remove('opacity-100', 'pointer-events-auto');
+        desktopTooltip.classList.add('opacity-0', 'pointer-events-none', 'invisible');
+        desktopTooltip.setAttribute('aria-hidden', 'true');
+        if (mobileSheet.classList.contains('hidden')) {
+          activeInfoKey = null;
+          activeAnchor = null;
+        }
       }
 
+      function openMobileSheet(key) {
+        hideDesktopTooltipNow();
+        if (!populateExplanation(key)) return;
+        activeInfoKey = key;
+        activeAnchor = null;
+
+        mobileSheet.classList.remove('hidden');
+        mobileSheet.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+
+        requestAnimationFrame(() => {
+          mobileSheetBackdrop.classList.remove('opacity-0');
+          mobileSheetBackdrop.classList.add('opacity-100');
+          mobileSheetPanel.classList.remove('translate-y-full');
+          mobileSheetPanel.classList.add('translate-y-0');
+        });
+      }
+
+      function closeMobileSheet() {
+        mobileSheetBackdrop.classList.remove('opacity-100');
+        mobileSheetBackdrop.classList.add('opacity-0');
+        mobileSheetPanel.classList.remove('translate-y-0');
+        mobileSheetPanel.classList.add('translate-y-full');
+        mobileSheet.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+
+        setTimeout(() => {
+          if (mobileSheet.getAttribute('aria-hidden') === 'true') {
+            mobileSheet.classList.add('hidden');
+            activeInfoKey = null;
+          }
+        }, 240);
+      }
+
+      // Desktop Hover Listeners
       document.addEventListener('mouseover', (e) => {
+        if (!isDesktopHoverMode()) return;
         const trigger = e.target.closest('.info-trigger');
-        if (trigger) showTooltip(trigger, trigger.getAttribute('data-info'));
+        if (trigger) showDesktopTooltip(trigger, trigger.getAttribute('data-info'));
       });
 
       document.addEventListener('mouseout', (e) => {
+        if (!isDesktopHoverMode()) return;
         const trigger = e.target.closest('.info-trigger');
         if (trigger) {
-          const related = e.relatedTarget;
-          if (!related || (!tooltipEl.contains(related) && !trigger.contains(related))) {
-            scheduleHideTooltip();
+          const rel = e.relatedTarget;
+          if (!rel || (!desktopTooltip.contains(rel) && !trigger.contains(rel))) {
+            scheduleHideDesktopTooltip();
           }
         }
       });
 
-      tooltipEl.addEventListener('mouseenter', () => {
+      desktopTooltip.addEventListener('mouseenter', () => {
         if (hideTimer) {
           clearTimeout(hideTimer);
           hideTimer = null;
         }
       });
 
-      tooltipEl.addEventListener('mouseleave', scheduleHideTooltip);
+      desktopTooltip.addEventListener('mouseleave', scheduleHideDesktopTooltip);
 
-      document.addEventListener('focusin', (e) => {
-        const trigger = e.target.closest('.info-trigger');
-        if (trigger) showTooltip(trigger, trigger.getAttribute('data-info'));
-      });
-
-      document.addEventListener('focusout', (e) => {
-        const trigger = e.target.closest('.info-trigger');
-        if (trigger) scheduleHideTooltip();
-      });
-
+      // Click / Tap Handler (Mobile Bottom Sheet on <768px or touch; Toggle Popover on Desktop)
       document.addEventListener('click', (e) => {
         const trigger = e.target.closest('.info-trigger');
         if (trigger) {
           e.stopPropagation();
           const key = trigger.getAttribute('data-info');
-          if (activeTooltipKey === key && activeTooltipAnchor === trigger && tooltipEl.classList.contains('opacity-100')) {
-            hideTooltipImmediate();
+          if (!isDesktopHoverMode()) {
+            openMobileSheet(key);
+          } else if (activeInfoKey === key && activeAnchor === trigger && desktopTooltip.classList.contains('opacity-100')) {
+            hideDesktopTooltipNow();
           } else {
-            showTooltip(trigger, key);
+            showDesktopTooltip(trigger, key);
           }
           return;
         }
-        if (!tooltipEl.contains(e.target)) hideTooltipImmediate();
+
+        if (!desktopTooltip.contains(e.target)) {
+          hideDesktopTooltipNow();
+        }
       });
 
-      document.getElementById('ttCloseBtn').addEventListener('click', (e) => {
-        e.stopPropagation();
-        hideTooltipImmediate();
+      mobileSheetBackdrop.addEventListener('click', closeMobileSheet);
+      document.getElementById('msCloseBtn').addEventListener('click', closeMobileSheet);
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          hideDesktopTooltipNow();
+          if (!mobileSheet.classList.contains('hidden')) closeMobileSheet();
+        }
       });
 
       window.addEventListener('resize', () => {
-        if (activeTooltipAnchor && activeTooltipKey) positionTooltip(activeTooltipAnchor);
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') hideTooltipImmediate();
+        if (activeAnchor && activeInfoKey && isDesktopHoverMode()) {
+          positionDesktopTooltip(activeAnchor);
+        } else if (!isDesktopHoverMode()) {
+          hideDesktopTooltipNow();
+        }
       });
 
       // =====================================================================
-      // CONTROLS & 15-MINUTE AUTO-REFRESH LOOP
+      // INTERACTIVE CONTROLS & 15-MINUTE AUTO-REFRESH TIMER
       // =====================================================================
-      function setTicker(t) {
-        activeTicker = t;
-        try { localStorage.setItem(STORAGE_TICKER_KEY, t); } catch (err) {}
-        hideTooltipImmediate();
+      function setTicker(ticker) {
+        activeTicker = ticker;
+        try { localStorage.setItem(STORAGE_TICKER_KEY, ticker); } catch (err) {}
         render();
       }
 
@@ -1844,17 +2087,17 @@
         fetchLiveData(true);
       });
 
-      // 1-second countdown ticker + 15-minute (900s) automatic re-fetch
+      // 1-second tick for 15-minute auto-refresh countdown
       setInterval(() => {
-        secondsLeft -= 1;
-        if (secondsLeft <= 0) {
+        secondsRemaining -= 1;
+        if (secondsRemaining <= 0) {
           fetchLiveData(true);
         } else {
           updateCountdownDisplay();
         }
       }, 1000);
 
-      // Boot Dashboard
+      // Boot Application
       loadPreferences();
       updateCountdownDisplay();
       render();
