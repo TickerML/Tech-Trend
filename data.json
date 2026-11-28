@@ -1,16 +1,63 @@
 {
-  "asOfDate": "2026-11-27",
-  "updatedAtUTC": "2026-11-28T13:54:27Z",
-  "qqqPrice": 650.99,
-  "qqqChangePct": 2.69,
-  "ema50": 688.73,
-  "ema100": 696.07,
-  "ema200": 679.83,
-  "rsi14": 44.0,
-  "breadth50": 54.1,
-  "breadth100": 56.1,
-  "breadth200": 55.1,
-  "ret1mQQQ": -10.3,
-  "ret1mQQQE": -6.1,
-  "ret1mIWM": -2.7
+  "session_type": "post_close",
+  "updated_et": "Nov 28, 2026 \u00b7 11:17 AM ET",
+  "updated_hkt": "Nov 29, 2026 \u00b7 00:17 HKT",
+  "qqq": {
+    "price": 650.99,
+    "close": 650.99,
+    "change_pct": 2.69,
+    "return_1m": -10.28,
+    "ema50": 688.73,
+    "ema100": 696.07,
+    "ema200": 680.3,
+    "rsi14": 44.02
+  },
+  "tqqq": {
+    "price": 48.85,
+    "close": 48.85,
+    "change_pct": 7.88,
+    "return_1m": -32.49,
+    "ema50": 62.03,
+    "ema100": 65.72,
+    "ema200": 64.35,
+    "rsi14": 40.7
+  },
+  "qqqe": {
+    "price": 112.5,
+    "close": 112.5,
+    "change_pct": 2.42,
+    "return_1m": -6.14,
+    "ema50": 115.81,
+    "ema100": 116.46,
+    "ema200": 113.84,
+    "rsi14": 46.85
+  },
+  "iwm": {
+    "price": 273.79,
+    "close": 273.79,
+    "change_pct": 1.83,
+    "return_1m": -2.67,
+    "ema50": 277.2,
+    "ema100": 280.14,
+    "ema200": 275.53,
+    "rsi14": 50.16
+  },
+  "vxn": {
+    "value": 33.34,
+    "change_pct": -13.47
+  },
+  "vix": {
+    "value": 23.81,
+    "change_pct": -11.16
+  },
+  "breadth": {
+    "ema50": 54.6,
+    "ema100": 56.7,
+    "ema200": 54.6,
+    "sample_size": 97
+  },
+  "fear_greed": {
+    "score": 25,
+    "rating": "extreme fear"
+  }
 }
