@@ -2,9 +2,9 @@ name: Update Market Data
 
 on:
   schedule:
-    # Every 15 minutes starting at 00:00 UTC (08:00 HKT)
+    # Every 15 minutes starting from 00:00 UTC (08:00 HKT)
     - cron: '*/15 * * * *'
-    # Tip: Use '*/15 * * * 1-5' instead if you want to skip weekends
+    # Tip: Change to '*/15 * * * 1-5' if you want to skip weekends
   workflow_dispatch:
 
 concurrency:
