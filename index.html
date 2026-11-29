@@ -702,33 +702,33 @@
       const STORAGE_TICKER_KEY = 'mmm_unified_ticker_v1';
       const AUTO_REFRESH_SECONDS = 900; // 15 minutes
 
-      // Built-in Fallback Snapshot: Nov 27, 2026 Post-Close (Early Close)
+      // Built-in Fallback Snapshot: Nov 27, 2026 Post-Close (exact update_data.py schema)
       const FALLBACK_DATA = {
         session_type: 'post_close',
-        updated_et: 'Nov 27, 2026 · 01:00 PM ET',
-        updated_hkt: 'Nov 28, 2026 · 02:00 HKT',
+        updated_et: 'Nov 27, 2026 · 04:20 PM ET',
+        updated_hkt: 'Nov 28, 2026 · 05:20 HKT',
         qqq: {
           price: 650.99,
           change_pct: 2.65,
           return_1m: -5.72,
-          ema50: 676.40,
-          ema100: 668.20,
-          ema200: 655.80,
+          ema50: 668.40,
+          ema100: 661.20,
+          ema200: 644.80,
           rsi14: 48.93,
         },
         tqqq: {
-          price: 48.85,
-          change_pct: 7.88,
-          return_1m: -21.22,
-          ema50: 57.40,
-          ema100: 55.90,
-          ema200: 53.10,
-          rsi14: 45.60,
+          price: 48.90,
+          change_pct: 7.99,
+          return_1m: -18.40,
+          ema50: 54.20,
+          ema100: 52.80,
+          ema200: 49.60,
+          rsi14: 47.80,
         },
         qqqe: {
           price: 112.50,
           change_pct: 2.42,
-          return_1m: -3.85,
+          return_1m: -3.90,
         },
         iwm: {
           price: 273.79,
@@ -741,17 +741,211 @@
         },
         vix: {
           value: 23.81,
-          change_pct: -15.84,
+          change_pct: -15.80,
         },
         breadth: {
-          ema50: 41.6,
-          ema100: 44.0,
-          ema200: 46.5,
+          ema50: 46.0,
+          ema100: 47.0,
+          ema200: 48.5,
           sample_size: 100,
         },
         fear_greed: {
           score: 25,
           rating: 'fear',
+        },
+      };
+
+      // =====================================================================
+      // 100% DYNAMIC BILINGUAL PHRASE BANK (ZERO HARDCODED NUMBERS / VERBS)
+      // =====================================================================
+      function hashString(str) {
+        let h = 2166136261;
+        const s = String(str || 'default-seed');
+        for (let i = 0; i < s.length; i++) {
+          h ^= s.charCodeAt(i);
+          h = Math.imul(h, 16777619);
+        }
+        return h >>> 0;
+      }
+
+      function pickVariant(list, seedStr, salt = 0) {
+        if (!Array.isArray(list) || list.length === 0) return '';
+        const idx = hashString(`${seedStr}|${salt}`) % list.length;
+        return list[idx];
+      }
+
+      const ACTION_VERBS = {
+        en: {
+          strongUp: ['jumped', 'surged', 'rallied', 'powered higher'],
+          mildUp: ['rose', 'edged up', 'climbed', 'ticked higher'],
+          flat: ['traded flat near', 'hovered around', 'consolidated near'],
+          mildDown: ['pulled back', 'eased', 'slipped', 'softened'],
+          strongDown: ['dropped', 'slid', 'sold off', 'tumbled'],
+        },
+        'zh-TW': {
+          strongUp: ['急升', '強彈', '勁揚', '大漲'],
+          mildUp: ['微升', '小漲', '溫和走高', '震盪上行'],
+          flat: ['窄幅橫行於', '持平整理於', '狹幅震盪於'],
+          mildDown: ['回落', '小跌', '偏軟', '溫和回調'],
+          strongDown: ['急跌', '下挫', '走弱', '顯著回吐'],
+        },
+      };
+
+      function getActionVerb(changePct, language, seedStr, salt = 1) {
+        const bank = ACTION_VERBS[language] || ACTION_VERBS.en;
+        let bucket = 'flat';
+        if (changePct >= 1.5) bucket = 'strongUp';
+        else if (changePct > 0.2) bucket = 'mildUp';
+        else if (changePct >= -0.2) bucket = 'flat';
+        else if (changePct > -1.5) bucket = 'mildDown';
+        else bucket = 'strongDown';
+        return {
+          verb: pickVariant(bank[bucket], seedStr, salt),
+          isFlat: bucket === 'flat',
+        };
+      }
+
+      const PHRASE_BANK = {
+        en: {
+          trend: {
+            bullish: [
+              (c) => `QQQ ${c.movePhrase} to $${c.p} (above 50 EMA $${c.e50} & 200 EMA $${c.e200}, RSI ${c.rsi}) while Nasdaq-100 breadth (${c.b50}% >50d, ${c.b200}% >200d) confirms a broad uptrend.`,
+              (c) => `Bullish trend alignment holds as QQQ ${c.movePhrase} to $${c.p}, clearing both 50 EMA ($${c.e50}) and 200 EMA ($${c.e200}) with healthy constituent participation (${c.b50}% >50d).`,
+              (c) => `Broad tech momentum stays constructive: QQQ ${c.movePhrase} to $${c.p} (RSI ${c.rsi}), backed by ${c.b50}% of Nasdaq-100 stocks above 50 EMA and ${c.b200}% above 200 EMA.`,
+              (c) => `Uptrend structure remains intact with QQQ $${c.p} (${c.chg}) trading above its 50- and 200-day EMAs while internal breadth (${c.b50}% >50d, ${c.b200}% >200d) supports trend continuation.`,
+            ],
+            narrow: [
+              (c) => `QQQ ${c.movePhrase} to $${c.p} above its 50 EMA ($${c.e50}), yet Nasdaq-100 breadth lags at ${c.b50}% (>50d) and ${c.b200}% (>200d)—signaling a narrow, fragile advance.`,
+              (c) => `Headline tech holds up as QQQ ${c.movePhrase} to $${c.p} (RSI ${c.rsi}), but sub-50% participation (${c.b50}% >50d) leaves the rally vulnerable to sharp air-pockets.`,
+              (c) => `Concentration risk is elevated: QQQ ($${c.p}, ${c.chg}) stays above its 50-day EMA ($${c.e50}), while fewer than half of Nasdaq-100 stocks (${c.b50}%) confirm the move.`,
+              (c) => `Index strength is outrunning internal health—QQQ ${c.movePhrase} to $${c.p}, yet weak breadth (${c.b50}% >50d, ${c.b200}% >200d) calls for caution until participation widens.`,
+            ],
+            relief: [
+              (c) => `QQQ ${c.movePhrase} to $${c.p} (RSI ${c.rsi}), but still trades below its 50 EMA ($${c.e50}) with breadth at ${c.b50}% (>50d) and ${c.b200}% (>200d)—treat as a counter-trend relief bounce.`,
+              (c) => `Despite a ${c.chg} rebound to $${c.p}, QQQ remains capped under its 50-day EMA ($${c.e50}) while internal breadth (${c.b50}% >50d) stays below the 50% recovery threshold.`,
+              (c) => `Short-term bounce inside a corrective tape: QQQ ${c.movePhrase} to $${c.p}, yet reclaiming the 50 EMA ($${c.e50}) and >50% breadth (currently ${c.b50}%) is needed to flip bullish.`,
+              (c) => `Buyers stepped in as QQQ ${c.movePhrase} to $${c.p} (RSI ${c.rsi}), though overhead 50 EMA resistance ($${c.e50}) and weak breadth (${c.b50}% >50d) keep the broader trend defensive.`,
+            ],
+            correction: [
+              (c) => `QQQ ${c.movePhrase} to $${c.p} below its 50 EMA ($${c.e50}) with RSI at ${c.rsi} and weak breadth (${c.b50}% >50d, ${c.b200}% >200d), keeping the downtrend bias intact.`,
+              (c) => `Corrective pressure persists as QQQ ${c.movePhrase} to $${c.p}, trading underneath its 50-day EMA ($${c.e50}) while Nasdaq-100 breadth stays muted at ${c.b50}% (>50d).`,
+              (c) => `Technical posture remains defensive: QQQ ($${c.p}, ${c.chg}) sits below its 50 EMA ($${c.e50}) and broad participation (${c.b50}% >50d, ${c.b200}% >200d) has yet to stabilize.`,
+              (c) => `Sellers retain control while QQQ ${c.movePhrase} to $${c.p} (RSI ${c.rsi}) beneath 50 EMA resistance ($${c.e50}), with only ${c.b50}% of Nasdaq-100 stocks above their 50-day trend.`,
+            ],
+          },
+          modifiers: {
+            vxnHigh: (vxn) => `Elevated VXN (${vxn}) warns of heightened tech volatility and faster TQQQ 3x decay.`,
+            vxnCalm: (vxn) => `Calm VXN (${vxn}) provides a supportive backdrop for trend persistence.`,
+            fgExtremeFear: (fg) => `Fear & Greed (${fg}) sits in Extreme Fear—contrarian bounce watch.`,
+            fgExtremeGreed: (fg) => `Fear & Greed (${fg}) signals Extreme Greed and stretched positioning.`,
+            rsiOversold: (rsi) => `RSI-14 (${rsi}) reflects an oversold short-term stretch.`,
+            rsiOverbought: (rsi) => `RSI-14 (${rsi}) flags overbought extension.`,
+          },
+          tqqq: {
+            riskOn: [
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): Constructive trend and breadth alignment supports disciplined 3x trend-following.`,
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}): Favorable EMA stack and controlled VXN (${t.vxn}) allow measured 3x exposure with trailing stops.`,
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): Broad Nasdaq-100 participation reduces whipsaw drag for 3x leveraged positioning.`,
+            ],
+            caution: [
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): Narrow leadership or elevated volatility warrants reduced 3x sizing and tight risk limits.`,
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}): Mixed breadth and VXN at ${t.vxn} raise daily compounding drag—keep leveraged exposure light.`,
+              (t) => `TQQQ 3x ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): Selective tape increases air-pocket risk; avoid full-size 3x leverage until breadth broadens.`,
+            ],
+            defensive: [
+              (t) => `TQQQ 3x Risk ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): Below-EMA structure and volatility drag make 3x long leverage unfavorable—stay defensive.`,
+              (t) => `TQQQ 3x Risk ($${t.p}, 1D ${t.chg}): With VXN at ${t.vxn} inside a below-50-EMA regime, avoid chasing 3x spikes due to rapid decay.`,
+              (t) => `TQQQ 3x Risk ($${t.p}, 1D ${t.chg}, VXN ${t.vxn}): High-risk zone for 3x compounding drawdowns; wait for QQQ to reclaim its 50 EMA.`,
+            ],
+          },
+          leadership: {
+            narrow: [
+              (l) => `Mega-cap tech (QQQ 1M ${l.q1m}, 1D ${l.q1d}) is outpacing equal-weight (QQQE 1M ${l.qe1m}) and small-caps (IWM 1M ${l.iwm1m}), signaling concentrated leadership.`,
+              (l) => `Leadership remains narrow: QQQ (${l.q1m} 1M) leads QQQE (${l.qe1m}) by ${l.sq} and IWM (${l.iwm1m}) by ${l.si}, raising concentration risk.`,
+              (l) => `Capital is crowding into mega-cap weights—QQQ (${l.q1m} 1M, ${l.q1d} 1D) stays ahead of QQQE (${l.qe1m}) and IWM (${l.iwm1m}) while broader participation trails.`,
+            ],
+            rotation: [
+              (l) => `Equal-weight tech (QQQE 1M ${l.qe1m}) and small-caps (IWM 1M ${l.iwm1m}) are outperforming mega-cap QQQ (${l.q1m}), pointing to healthy broadening or mega-cap rotation.`,
+              (l) => `Broader equities are holding the upper hand: QQQ (${l.q1m} 1M, ${l.q1d} 1D) trails QQQE (${l.qe1m}, spread ${l.sq}) and IWM (${l.iwm1m}, spread ${l.si}).`,
+              (l) => `Leadership is rotating beyond mega-cap giants—IWM (${l.iwm1m} 1M) and QQQE (${l.qe1m} 1M) outpace QQQ (${l.q1m} 1M), reflecting wider market participation.`,
+            ],
+            sync: [
+              (l) => `Mega-cap tech (QQQ 1M ${l.q1m}), equal-weight (QQQE ${l.qe1m}), and small-caps (IWM ${l.iwm1m}) are moving in sync (1D: QQQ ${l.q1d} vs IWM ${l.iwm1d}), showing unified risk sentiment.`,
+              (l) => `Cross-cap alignment is tight: QQQ (${l.q1m} 1M), QQQE (${l.qe1m}), and IWM (${l.iwm1m}) track closely together without extreme concentration divergence.`,
+              (l) => `Synchronized tape across cap tiers—QQQ (${l.q1m} 1M, ${l.q1d} 1D), QQQE (${l.qe1m}), and IWM (${l.iwm1m}) reflect broad macro-driven flows.`,
+            ],
+          },
+        },
+
+        'zh-TW': {
+          trend: {
+            bullish: [
+              (c) => `QQQ ${c.movePhrase}至 $${c.p}（站穩 50 日 EMA $${c.e50} 與 200 日 EMA $${c.e200}，RSI ${c.rsi}），納斯達克100 市場寬度（50日 ${c.b50}%、200日 ${c.b200}%）確認全面多頭趨勢。`,
+              (c) => `多頭排列穩固：QQQ ${c.movePhrase}至 $${c.p}，同時守穩 50 日（$${c.e50}）與 200 日（$${c.e200}）均線，且成分股參與度健康（50日 ${c.b50}%）。`,
+              (c) => `科技板塊動能正面，QQQ ${c.movePhrase}至 $${c.p}（RSI ${c.rsi}），搭配 ${c.b50}% 成分股高於 50 日均線、${c.b200}% 高於 200 日均線支撐漲勢。`,
+              (c) => `上升結構延續：QQQ $${c.p}（${c.chg}）位於 50 與 200 日 EMA 之上，內部寬度（50日 ${c.b50}%、200日 ${c.b200}%）維持健康擴張。`,
+            ],
+            narrow: [
+              (c) => `QQQ ${c.movePhrase}至 $${c.p} 並守住 50 日 EMA（$${c.e50}），但納指寬度僅 ${c.b50}%（50日）與 ${c.b200}%（200日），呈現脆弱窄幅上漲格局。`,
+              (c) => `權值指數撐盤下 QQQ ${c.movePhrase}至 $${c.p}（RSI ${c.rsi}），惟低於 50% 的成分股參與度（${c.b50}%）使漲勢易面臨急殺回吐風險。`,
+              (c) => `集中度風險偏高：QQQ（$${c.p}，${c.chg}）雖高於 50 日 EMA（$${c.e50}），但過半納斯達克100 個股仍低於中期均線（僅 ${c.b50}% 高於 50日）。`,
+              (c) => `指數表現領先內部體質——QQQ ${c.movePhrase}至 $${c.p}，在市場寬度（50日 ${c.b50}%、200日 ${c.b200}%）重返 50% 前宜保持警戒。`,
+            ],
+            relief: [
+              (c) => `QQQ ${c.movePhrase}至 $${c.p}（RSI ${c.rsi}），但仍受制於 50 日 EMA（$${c.e50}）下方，且寬度僅 ${c.b50}%（50日）與 ${c.b200}%（200日），宜視為空頭格局中的跌深反彈。`,
+              (c) => `儘管單日反彈 ${c.chg} 至 $${c.p}，QQQ 仍位於 50 日均線（$${c.e50}）之下，且內部寬度（50日 ${c.b50}%）尚未跨越 50% 轉強門檻。`,
+              (c) => `修正格局出現短線反抽：QQQ ${c.movePhrase}至 $${c.p}，須待重新站回 50 日 EMA（$${c.e50}）且寬度突破 50%（現為 ${c.b50}%）方能確認翻多。`,
+              (c) => `低接買盤推升 QQQ ${c.movePhrase}至 $${c.p}（RSI ${c.rsi}），惟上方 50 日 EMA（$${c.e50}）壓力仍在且寬度偏弱（${c.b50}%），整體維持防禦視角。`,
+            ],
+            correction: [
+              (c) => `QQQ ${c.movePhrase}至 $${c.p} 且位於 50 日 EMA（$${c.e50}）下方（RSI ${c.rsi}），搭配疲弱寬度（50日 ${c.b50}%、200日 ${c.b200}%），修正偏空格局延續。`,
+              (c) => `空方壓力尚未解除：QQQ ${c.movePhrase}至 $${c.p}，續處 50 日均線（$${c.e50}）之下，納斯達克100 寬度維持低檔（50日 ${c.b50}%）。`,
+              (c) => `技術面維持防禦格局：QQQ（$${c.p}，${c.chg}）低於 50 日 EMA（$${c.e50}），且廣泛參與度（50日 ${c.b50}%、200日 ${c.b200}%）尚未止穩。`,
+              (c) => `賣壓主導盤面，QQQ ${c.movePhrase}至 $${c.p}（RSI ${c.rsi}）受壓於 50 日 EMA（$${c.e50}），僅 ${c.b50}% 成分股守穩 50 日均線。`,
+            ],
+          },
+          modifiers: {
+            vxnHigh: (vxn) => `VXN 處於高檔（${vxn}），留意科技股劇烈波動與 TQQQ 3倍槓桿加速耗損。`,
+            vxnCalm: (vxn) => `VXN 維持低檔平穩（${vxn}），有利趨勢行情延續。`,
+            fgExtremeFear: (fg) => `恐懼與貪婪指數（${fg}）落入極度恐懼區，留意逆勢反彈契機。`,
+            fgExtremeGreed: (fg) => `恐懼與貪婪指數（${fg}）進入極度貪婪區，提防籌碼擁擠回檔。`,
+            rsiOversold: (rsi) => `RSI-14（${rsi}）顯示短線進入超賣延伸區。`,
+            rsiOverbought: (rsi) => `RSI-14（${rsi}）顯示短線處於超買過熱區。`,
+          },
+          tqqq: {
+            riskOn: [
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：多頭均線與健康寬度共振，有利紀律化順勢操作 3 倍槓桿。`,
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}）：均線結構正向且 VXN（${t.vxn}）受控，可搭配移動停損審慎參與。`,
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：廣泛參與降低震盪磨損，整體環境有利 3 倍順勢部位。`,
+            ],
+            caution: [
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：窄幅領漲或波動偏高易引發急殺，宜縮減倉位並嚴守風控。`,
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}）：市場寬度分歧且 VXN 位於 ${t.vxn}，單日複利耗損上升，建議輕倉應對。`,
+              (t) => `TQQQ 3倍槓桿（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：結構尚待全面擴散，暫勿過度放大 3 倍槓桿曝險。`,
+            ],
+            defensive: [
+              (t) => `TQQQ 3倍風險提示（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：跌破均線疊加波動耗損不利 3 倍做多，宜維持防禦觀望。`,
+              (t) => `TQQQ 3倍風險提示（$${t.p}，單日 ${t.chg}）：VXN 高達 ${t.vxn} 且原型低於 50 日均線，切忌追高 3 倍短線急彈。`,
+              (t) => `TQQQ 3倍風險提示（$${t.p}，單日 ${t.chg}，VXN ${t.vxn}）：空頭震盪格局易造成複利回撤，靜待 QQQ 站回 50 日 EMA。`,
+            ],
+          },
+          leadership: {
+            narrow: [
+              (l) => `超大型科技股（QQQ 近1月 ${l.q1m}，單日 ${l.q1d}）明顯跑贏等權重（QQQE 近1月 ${l.qe1m}）與小型股（IWM 近1月 ${l.iwm1m}），呈現高度集中領漲。`,
+              (l) => `領漲結構偏窄：QQQ（近1月 ${l.q1m}）領先 QQQE（${l.qe1m}）達 ${l.sq}、領先 IWM（${l.iwm1m}）達 ${l.si}，須防權值股回吐風險。`,
+              (l) => `資金集中擁抱大型權值股——QQQ（近1月 ${l.q1m}，單日 ${l.q1d}）強於 QQQE（${l.qe1m}）與 IWM（${l.iwm1m}），整體廣度仍待跟上。`,
+            ],
+            rotation: [
+              (l) => `等權重科技股（QQQE 近1月 ${l.qe1m}）與小型股（IWM 近1月 ${l.iwm1m}）表現優於 QQQ（${l.q1m}），顯示資金正朝廣泛市場輪動或權值股去風險。`,
+              (l) => `廣泛個股相對抗跌：QQQ（近1月 ${l.q1m}，單日 ${l.q1d}）落後於 QQQE（${l.qe1m}，價差 ${l.sq}）與 IWM（${l.iwm1m}，價差 ${l.si}）。`,
+              (l) => `資金輪動擴散至權值巨頭之外——IWM（近1月 ${l.iwm1m}）與 QQQE（${l.qe1m}）跑贏 QQQ（${l.q1m}），市場參與度較為均衡。`,
+            ],
+            sync: [
+              (l) => `超大型科技股（QQQ 近1月 ${l.q1m}）、等權重（QQQE ${l.qe1m}）與小型股（IWM ${l.iwm1m}）走勢同步（單日：QQQ ${l.q1d} vs IWM ${l.iwm1d}），呈現一致性宏觀風險偏好。`,
+              (l) => `跨市值板塊步調一致：QQQ（近1月 ${l.q1m}）、QQQE（${l.qe1m}）與 IWM（${l.iwm1m}）貼近連動，未見極端權值背離。`,
+              (l) => `各市值層級同步反應市場資金流向——QQQ（近1月 ${l.q1m}，單日 ${l.q1d}）、QQQE（${l.qe1m}）與 IWM（${l.iwm1m}）走勢一致。`,
+            ],
+          },
         },
       };
 
@@ -840,14 +1034,8 @@
           lbl1d: '1D:',
           lbl1m: '1M:',
           regimeNarrowTitle: 'Narrow Mega-Cap Leadership',
-          regimeNarrowDesc: (q, qe, iwm, sq, si) =>
-            `Mega-cap tech (QQQ ${fmtPct(q)}) heavily leads equal-weight (QQQE ${fmtPct(qe)}, ${fmtPct(sq)}) and small-caps (IWM ${fmtPct(iwm)}, ${fmtPct(si)}). Narrow concentration raises pullback risk until participation broadens.`,
-          regimeBroadTitle: 'Broad Small-Cap Participation',
-          regimeBroadDesc: (q, qe, iwm) =>
-            `Small-caps (IWM ${fmtPct(iwm)}) and equal-weight tech (QQQE ${fmtPct(qe)}) are confirming or outpacing QQQ (${fmtPct(q)}), signaling healthy risk appetite across the broader market.`,
-          regimeRotationTitle: 'Mega-Cap De-Risking / Rotation',
-          regimeRotationDesc: (q, qe, iwm, sq, si) =>
-            `Mega-cap tech (QQQ ${fmtPct(q)}) lags equal-weight (QQQE ${fmtPct(qe)}, ${fmtPct(sq)}) and small-caps (IWM ${fmtPct(iwm)}, ${fmtPct(si)}), pointing to mega-cap de-risking and rotation rather than broad small-cap panic.`,
+          regimeBroadTitle: 'Broad Small-Cap / Equal-Weight Rotation',
+          regimeSyncTitle: 'Synchronized Cross-Cap Tape',
           // Tooltip / Sheet Labels
           lblMeasure: 'What It Measures',
           lblSignals: 'Signals & Thresholds',
@@ -1024,14 +1212,8 @@
           lbl1d: '單日:',
           lbl1m: '近1月:',
           regimeNarrowTitle: '窄幅超大型科技股主導',
-          regimeNarrowDesc: (q, qe, iwm, sq, si) =>
-            `超大型科技股 (QQQ ${fmtPct(q)}) 明顯領先等權重 (QQQE ${fmtPct(qe)}，價差 ${fmtPct(sq)}) 與小型股 (IWM ${fmtPct(iwm)}，價差 ${fmtPct(si)})。資金高度集中，在廣度擴散前須留意拉回風險。`,
-          regimeBroadTitle: '廣泛小型股同步參與',
-          regimeBroadDesc: (q, qe, iwm) =>
-            `小型股 (IWM ${fmtPct(iwm)}) 與等權重科技股 (QQQE ${fmtPct(qe)}) 同步轉強甚至跑贏 QQQ (${fmtPct(q)})，確認全面且健康的風險偏好。`,
-          regimeRotationTitle: '超大型科技股去風險／資金輪動',
-          regimeRotationDesc: (q, qe, iwm, sq, si) =>
-            `超大型科技股 (QQQ ${fmtPct(q)}) 落後於等權重 (QQQE ${fmtPct(qe)}，價差 ${fmtPct(sq)}) 與小型股 (IWM ${fmtPct(iwm)}，價差 ${fmtPct(si)})，顯示資金正從權值科技股輪動流出，而非小型股恐慌。`,
+          regimeBroadTitle: '廣泛小型股／等權重輪動',
+          regimeSyncTitle: '跨市值板塊同步連動',
           // Tooltip / Sheet Labels
           lblMeasure: '指標定義',
           lblSignals: '判讀標準與門檻',
@@ -1269,15 +1451,18 @@
       // Evaluate Trend, Breadth Health, Risk Posture & Leadership Regime
       function evaluateModel(d) {
         const dict = I18N[lang];
+        const pb = PHRASE_BANK[lang] || PHRASE_BANK.en;
+        const seed = d.updated_hkt || d.updated_et || 'fallback';
         const q = d.qqq;
         const t = d.tqqq;
         const b = d.breadth;
         const qe = d.qqqe;
         const iwm = d.iwm;
         const vxn = d.vxn.value;
+        const fgScore = d.fear_greed.score;
 
-        const qAbove50 = q.price >= q.ema50;
-        const qAbove200 = q.price >= q.ema200;
+        const qAbove50 = q.price > q.ema50;
+        const qAbove200 = q.price > q.ema200;
 
         // Breadth Health Evaluation
         const bAvg = (b.ema50 + b.ema100 + b.ema200) / 3;
@@ -1291,7 +1476,7 @@
         } else if (bAvg >= 55 && bOver50 >= 2) {
           bhState = 'healthy';
           bhLabel = dict.bhHealthy;
-        } else if (bOver50 >= 1 || bAvg >= 48) {
+        } else if (bOver50 >= 1 || bAvg >= 45) {
           bhState = 'mixed';
           bhLabel = dict.bhMixed;
         } else {
@@ -1303,86 +1488,119 @@
         const spreadQqqe = q.return_1m - qe.return_1m;
         const spreadIwm = q.return_1m - iwm.return_1m;
 
-        // Trend Prediction Banner (Vivid Green / Teal-Caution / Vivid Red)
-        let trendMode = 'red'; // 'green' | 'narrow' | 'red'
-        let trendBadge = dict.trendBearish;
-        let trendRationale = '';
-        let trendTqqqNote = '';
+        // Dynamic Action Verb & Move Phrase (Zero Static Verbs)
+        const { verb, isFlat } = getActionVerb(q.change_pct, lang, seed, 11);
+        const movePhrase = isFlat
+          ? verb
+          : lang === 'en'
+            ? `${verb} ${fmtPct(q.change_pct, 2)}`
+            : `${verb} ${fmtPct(q.change_pct, 2)}`;
 
-        if (qAbove50 && qAbove200 && b.ema50 >= 50 && b.ema200 >= 50 && spreadIwm <= 5) {
+        const trendCtx = {
+          movePhrase,
+          p: q.price.toFixed(2),
+          chg: fmtPct(q.change_pct, 2),
+          e50: q.ema50.toFixed(2),
+          e200: q.ema200.toFixed(2),
+          rsi: q.rsi14.toFixed(2),
+          b50: b.ema50.toFixed(1),
+          b200: b.ema200.toFixed(1),
+        };
+
+        // 4 Market Regimes (100% Dynamic Selection & Deterministic Rotation)
+        let trendMode = 'red'; // 'green' | 'narrow' | 'red'
+        let trendKey = 'correction';
+        let trendBadge = dict.trendBearish;
+
+        if (qAbove50 && qAbove200 && b.ema50 >= 50) {
           trendMode = 'green';
+          trendKey = 'bullish';
           trendBadge = dict.trendBullish;
-          trendRationale =
-            lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) holds firmly above its 50- & 200-day EMAs (RSI ${q.rsi14.toFixed(1)}) with healthy Nasdaq-100 breadth (${b.ema50.toFixed(1)}% >50d, ${b.ema200.toFixed(1)}% >200d) confirming a broad uptrend.`
-              : `QQQ（$${q.price.toFixed(2)}）穩健站上 50 日與 200 日 EMA（RSI ${q.rsi14.toFixed(1)}），納斯達克100 市場寬度健康（50日 ${b.ema50.toFixed(1)}%、200日 ${b.ema200.toFixed(1)}%），確認全面多頭趨勢。`;
-          trendTqqqNote =
-            lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}): Constructive trend & breadth alignment supports disciplined 3x leveraged trend-following.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}）：多頭均線與健康寬度共振，有利順勢操作 3 倍槓桿。`;
-        } else if (qAbove50 && qAbove200) {
+        } else if (qAbove50) {
           trendMode = 'narrow';
+          trendKey = 'narrow';
           trendBadge = dict.trendNarrow;
-          trendRationale =
-            lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) trades above key EMAs, but internal breadth remains sub-50% (${b.ema50.toFixed(1)}% >50d) or mega-cap concentration is stretched (QQQ vs IWM ${fmtPct(spreadIwm)}).`
-              : `QQQ（$${q.price.toFixed(2)}）雖站上關鍵均線，但內部寬度仍低於 50%（50日 ${b.ema50.toFixed(1)}%）或資金過度集中於權值股（QQQ vs IWM ${fmtPct(spreadIwm)}）。`;
-          trendTqqqNote =
-            lang === 'en'
-              ? `TQQQ 3x ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}): Narrow leadership elevates whipsaw risk—keep 3x sizing reduced and trail stops.`
-              : `TQQQ 3倍槓桿（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}）：窄幅領漲易引發急殺回吐，宜縮減倉位並嚴守停損。`;
-        } else if (q.change_pct >= 1.5) {
+        } else if (q.change_pct > 0.5) {
           trendMode = 'red';
+          trendKey = 'relief';
           trendBadge = dict.trendRelief;
-          trendRationale =
-            lang === 'en'
-              ? `QQQ jumped ${fmtPct(q.change_pct)} to $${q.price.toFixed(2)} (RSI ${q.rsi14.toFixed(2)}), yet remains below its 50/100/200 EMAs while all breadth tiers (${b.ema50.toFixed(1)}% / ${b.ema100.toFixed(1)}% / ${b.ema200.toFixed(1)}%) stay below 50%. Treat as a counter-trend bounce until QQQ reclaims its 50 EMA.`
-              : `QQQ 單日急彈 ${fmtPct(q.change_pct)} 至 $${q.price.toFixed(2)}（RSI ${q.rsi14.toFixed(2)}），但仍位於 50/100/200 日 EMA 下方，且三項市場寬度（${b.ema50.toFixed(1)}%／${b.ema100.toFixed(1)}%／${b.ema200.toFixed(1)}%）全數低於 50%。站回 50 日均線前宜視為跌深反彈。`;
-          trendTqqqNote =
-            lang === 'en'
-              ? `TQQQ 3x Risk ($${t.price.toFixed(2)}, 1D ${fmtPct(t.change_pct)}, 1M ${fmtPct(t.return_1m)}): High VXN (${vxn.toFixed(2)}) + below-EMA structure creates heavy volatility decay—avoid chasing 3x relief spikes.`
-              : `TQQQ 3倍風險提示（$${t.price.toFixed(2)}，單日 ${fmtPct(t.change_pct)}，近1月 ${fmtPct(t.return_1m)}）：VXN 高波動（${vxn.toFixed(2)}）疊加空頭均線易造成劇烈耗損，切忌追高 3 倍反彈。`;
         } else {
           trendMode = 'red';
+          trendKey = 'correction';
           trendBadge = dict.trendBearish;
-          trendRationale =
-            lang === 'en'
-              ? `QQQ ($${q.price.toFixed(2)}) trades below its 50/100/200 EMAs (RSI ${q.rsi14.toFixed(2)}) with weak Nasdaq-100 breadth (${b.ema50.toFixed(1)}% >50d, ${b.ema200.toFixed(1)}% >200d). Downtrend bias remains intact.`
-              : `QQQ（$${q.price.toFixed(2)}）持續位於 50/100/200 日 EMA 下方（RSI ${q.rsi14.toFixed(2)}），納斯達克100 寬度疲弱（50日 ${b.ema50.toFixed(1)}%、200日 ${b.ema200.toFixed(1)}%），修正偏空格局延續。`;
-          trendTqqqNote =
-            lang === 'en'
-              ? `TQQQ 3x Risk ($${t.price.toFixed(2)}, 1M ${fmtPct(t.return_1m)}): Unfavorable regime for 3x long leverage due to compounded drawdowns and volatility drag.`
-              : `TQQQ 3倍風險提示（$${t.price.toFixed(2)}，近1月 ${fmtPct(t.return_1m)}）：均線空頭格局下 3 倍做多面臨複利回撤與波動耗損風險。`;
         }
+
+        const baseTrendSentence = pickVariant(pb.trend[trendKey], seed, 23)(trendCtx);
+
+        // Secondary Signal Modifiers (Dynamically Appended Context Clauses)
+        const modifiers = [];
+        if (vxn > 30) modifiers.push(pb.modifiers.vxnHigh(vxn.toFixed(2)));
+        else if (vxn < 20) modifiers.push(pb.modifiers.vxnCalm(vxn.toFixed(2)));
+
+        if (fgScore <= 25) modifiers.push(pb.modifiers.fgExtremeFear(fgScore));
+        else if (fgScore >= 75) modifiers.push(pb.modifiers.fgExtremeGreed(fgScore));
+
+        if (q.rsi14 <= 35) modifiers.push(pb.modifiers.rsiOversold(q.rsi14.toFixed(1)));
+        else if (q.rsi14 >= 70) modifiers.push(pb.modifiers.rsiOverbought(q.rsi14.toFixed(1)));
+
+        const trendRationale = modifiers.length > 0
+          ? `${baseTrendSentence} ${modifiers.join(' ')}`
+          : baseTrendSentence;
 
         // Traffic-Light Risk Posture
         let posture = 'red'; // 'green' | 'amber' | 'red'
         let postureText = dict.postureDefensive;
+        let tqqqKey = 'defensive';
         if (trendMode === 'green' && vxn < 25) {
           posture = 'green';
           postureText = dict.postureRiskOn;
+          tqqqKey = 'riskOn';
         } else if (trendMode === 'green' || trendMode === 'narrow' || (qAbove200 && bOver50 >= 1)) {
           posture = 'amber';
           postureText = dict.postureCaution;
+          tqqqKey = 'caution';
         } else {
           posture = 'red';
           postureText = dict.postureDefensive;
+          tqqqKey = 'defensive';
         }
 
-        // Leadership Regime Diagnostic
-        let regimeTone = 'sky';
-        let regimeTitle = dict.regimeRotationTitle;
-        let regimeDesc = dict.regimeRotationDesc(q.return_1m, qe.return_1m, iwm.return_1m, spreadQqqe, spreadIwm);
+        const trendTqqqNote = pickVariant(pb.tqqq[tqqqKey], seed, 37)({
+          p: t.price.toFixed(2),
+          chg: fmtPct(t.change_pct, 2),
+          vxn: vxn.toFixed(2),
+        });
 
-        if (spreadIwm > 2.5 && (spreadQqqe > 1.5 || b.ema50 < 50)) {
+        // Leadership Regime Diagnostic (3 Regimes × 3 Variations Each)
+        const leadCtx = {
+          q1m: fmtPct(q.return_1m, 2),
+          q1d: fmtPct(q.change_pct, 2),
+          qe1m: fmtPct(qe.return_1m, 2),
+          iwm1m: fmtPct(iwm.return_1m, 2),
+          iwm1d: fmtPct(iwm.change_pct, 2),
+          sq: fmtPct(spreadQqqe, 2),
+          si: fmtPct(spreadIwm, 2),
+        };
+
+        let regimeTone = 'sky';
+        let regimeTitle = dict.regimeSyncTitle;
+        let regimeKey = 'sync';
+
+        if (spreadIwm > 2.0 || spreadQqqe > 1.5) {
           regimeTone = 'amber';
           regimeTitle = dict.regimeNarrowTitle;
-          regimeDesc = dict.regimeNarrowDesc(q.return_1m, qe.return_1m, iwm.return_1m, spreadQqqe, spreadIwm);
-        } else if (iwm.return_1m >= 0 && qe.return_1m >= 0 && b.ema50 >= 50) {
+          regimeKey = 'narrow';
+        } else if (spreadIwm < -1.5 || spreadQqqe < -1.0) {
           regimeTone = 'emerald';
           regimeTitle = dict.regimeBroadTitle;
-          regimeDesc = dict.regimeBroadDesc(q.return_1m, qe.return_1m, iwm.return_1m);
+          regimeKey = 'rotation';
+        } else {
+          regimeTone = 'sky';
+          regimeTitle = dict.regimeSyncTitle;
+          regimeKey = 'sync';
         }
+
+        const regimeDesc = pickVariant(pb.leadership[regimeKey], seed, 53)(leadCtx);
 
         return {
           bAvg,
