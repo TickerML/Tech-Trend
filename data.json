@@ -1,7 +1,7 @@
 {
-  "session_type": "post_close",
-  "updated_et": "Nov 28, 2026 \u00b7 11:57 PM ET",
-  "updated_hkt": "Nov 29, 2026 \u00b7 12:57 HKT",
+  "session_type": "pre_open",
+  "updated_et": "Nov 29, 2026 \u00b7 12:52 AM ET",
+  "updated_hkt": "Nov 29, 2026 \u00b7 13:52 HKT",
   "qqq": {
     "price": 650.99,
     "close": 650.99,
