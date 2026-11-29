@@ -1,7 +1,7 @@
 {
   "session_type": "pre_open",
-  "updated_et": "Nov 29, 2026 \u00b7 03:58 AM ET",
-  "updated_hkt": "Nov 29, 2026 \u00b7 16:58 HKT",
+  "updated_et": "Nov 29, 2026 \u00b7 04:51 AM ET",
+  "updated_hkt": "Nov 29, 2026 \u00b7 17:51 HKT",
   "qqq": {
     "price": 650.99,
     "close": 650.99,
@@ -10,7 +10,8 @@
     "ema50": 688.73,
     "ema100": 696.07,
     "ema200": 680.3,
-    "rsi14": 44.02
+    "rsi14": 44.02,
+    "hv30": 42.18
   },
   "tqqq": {
     "price": 48.85,
@@ -20,7 +21,8 @@
     "ema50": 62.03,
     "ema100": 65.72,
     "ema200": 64.35,
-    "rsi14": 40.7
+    "rsi14": 40.7,
+    "hv30": 123.08
   },
   "qqqe": {
     "price": 112.5,
@@ -30,7 +32,8 @@
     "ema50": 115.81,
     "ema100": 116.46,
     "ema200": 113.84,
-    "rsi14": 46.85
+    "rsi14": 46.85,
+    "hv30": 31.77
   },
   "iwm": {
     "price": 273.79,
@@ -40,7 +43,8 @@
     "ema50": 277.2,
     "ema100": 280.14,
     "ema200": 275.53,
-    "rsi14": 50.16
+    "rsi14": 50.16,
+    "hv30": 27.25
   },
   "vxn": {
     "value": 33.34,
@@ -51,13 +55,34 @@
     "change_pct": -11.16
   },
   "breadth": {
-    "ema50": 54.6,
-    "ema100": 56.7,
-    "ema200": 54.6,
-    "sample_size": 97
+    "ema50": 54.1,
+    "ema100": 56.1,
+    "ema200": 55.1,
+    "sample_size": 98
   },
   "fear_greed": {
     "score": 25,
     "rating": "extreme fear"
+  },
+  "credit_stress": {
+    "ig_oas": 0.99,
+    "ig_oas_z": 3.11,
+    "hy_oas": 3.77,
+    "hy_oas_z": 3.39,
+    "ig_proxy_ratio": 0.8813,
+    "ig_proxy_z": 1.51,
+    "composite_z": 2.69,
+    "regime": "STRESS_2SIGMA",
+    "alert_2sigma": true
+  },
+  "strategy_signals": {
+    "iv_val": 33.34,
+    "hv30": 42.18,
+    "iv_hv_spread": -8.84,
+    "vol_regime": "CHEAP_IV",
+    "credit_z": 2.69,
+    "credit_ok": false,
+    "breadth_ok": true,
+    "hedge_status": "HEDGE_ACTIVE"
   }
 }
