@@ -61,11 +61,59 @@
           </div>
         </div>
 
-        <!-- Right Controls: Language Toggle (always visible top-right on mobile) -->
+        <!-- Right Controls: Header Session Badge + Language Toggle -->
         <div class="flex items-center gap-2 shrink-0">
+          <!-- Header Market Session Badge -->
+          <span id="headerSessionBadge" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl font-mono text-[10px] sm:text-[11px] font-bold tracking-wide border bg-indigo-500/20 text-indigo-300 border-indigo-500/40 shrink-0">
+            <span id="headerSessionDot" class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
+            <span id="headerSessionText">OVERNIGHT</span>
+          </span>
+
           <div class="inline-flex items-center p-0.5 rounded-xl bg-[#0b1120] border border-slate-800" role="group" aria-label="Language">
             <button id="langBtnEn" type="button" class="px-2.5 py-1.5 sm:py-1 rounded-lg text-[11px] font-bold transition-all cursor-pointer bg-sky-500/20 text-sky-300 border border-sky-500/40">EN</button>
             <button id="langBtnZh" type="button" class="px-2.5 py-1.5 sm:py-1 rounded-lg text-[11px] font-bold transition-all cursor-pointer text-slate-400 hover:text-slate-200 border border-transparent">繁中</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier 2: Volatility Pill + Traffic-Light Signal + 16:00 ET-Aligned NQ=F Pill + Feed/Timestamps/Countdown -->
+      <div class="grid grid-cols-1 md:flex md:flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-800/80 min-w-0">
+        <!-- Signal Pills (2-col on mobile, inline flex on desktop) -->
+        <div class="grid grid-cols-2 md:flex md:flex-wrap items-center gap-2 min-w-0">
+          <!-- VXN / VIX Volatility Pill -->
+          <div class="flex items-center justify-between gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#0b1120] border border-slate-800 min-w-0">
+            <div class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 min-w-0 font-mono text-[11px]">
+              <span class="text-slate-400 font-semibold">VXN</span>
+              <span id="vxnVal" class="font-bold text-slate-100">--</span>
+              <span id="vxnChg" class="text-[10px] text-slate-400 hidden sm:inline">(--)</span>
+              <span id="vxnRegimeChip" class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase bg-rose-500/20 text-rose-300 border border-rose-500/35">--</span>
+              <span class="text-slate-700 hidden xl:inline">|</span>
+              <span class="text-slate-500 hidden xl:inline">VIX <strong id="vixVal" class="text-slate-300">--</strong></span>
+            </div>
+            <button type="button" data-info="vxnVix" class="info-trigger w-5 h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center shrink-0 cursor-help" aria-label="VXN and VIX Info">i</button>
+          </div>
+
+          <!-- Traffic-Light Risk Posture Signal -->
+          <div id="trafficPill" class="flex items-center justify-between gap-2 px-2.5 py-1.5 rounded-xl bg-[#0b1120] border border-slate-800 min-w-0">
+            <div class="flex items-center gap-2 min-w-0">
+              <div class="flex items-center gap-1 shrink-0" aria-hidden="true">
+                <span id="ledRed" class="w-2.5 h-2.5 rounded-full bg-rose-500/25 border border-rose-500/40"></span>
+                <span id="ledAmber" class="w-2.5 h-2.5 rounded-full bg-amber-500/25 border border-amber-500/40"></span>
+                <span id="ledGreen" class="w-2.5 h-2.5 rounded-full bg-emerald-500/25 border border-emerald-500/40"></span>
+              </div>
+              <span id="trafficText" class="font-mono text-[10px] sm:text-[11px] font-bold tracking-wide text-slate-200 truncate">--</span>
+            </div>
+            <button type="button" data-info="riskPosture" class="info-trigger w-5 h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center shrink-0 cursor-help" aria-label="Risk Posture Info">i</button>
+          </div>
+
+          <!-- 16:00 ET-Aligned Nasdaq-100 Futures Pill (spans 2 cols on mobile) -->
+          <div class="col-span-2 md:col-span-1 flex items-center justify-between gap-1.5 px-2.5 py-1.5 rounded-xl bg-[#0b1120] border border-indigo-500/35 min-w-0">
+            <div class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5 min-w-0 font-mono text-[11px]">
+              <span id="nqPrefix" class="text-indigo-300 font-bold">NQ=F</span>
+              <span id="nqPrice" class="font-bold text-slate-100">--</span>
+              <span id="nqChgAnchor" class="text-[10px] font-semibold text-emerald-400 truncate">(--)</span>
+            </div>
+            <button type="button" data-info="nqFutures" class="info-trigger w-5 h-5 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center shrink-0 cursor-help" aria-label="NQ Futures 16:00 ET Anchor Info">i</button>
           </div>
         </div>
       </div>
@@ -192,14 +240,20 @@
         <div class="bg-[#0b1120] border border-slate-800/90 rounded-xl p-2.5 sm:p-3 space-y-2 min-w-0">
           <div class="flex items-start justify-between gap-2 min-w-0">
             <div class="min-w-0">
-              <div class="flex items-center gap-1.5">
+              <div class="flex flex-wrap items-center gap-1.5">
                 <span id="spotLabel" class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">QQQ Price &amp; 1D</span>
+                <span id="priceSessionBadge" class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md font-mono text-[9px] font-bold tracking-wide border bg-indigo-500/20 text-indigo-300 border-indigo-500/40 shrink-0">
+                  <span id="priceSessionDot" class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>
+                  <span id="priceSessionText">OVERNIGHT</span>
+                </span>
                 <button type="button" data-info="priceTqqq" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[10px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Price and TQQQ Info">i</button>
               </div>
               <div class="flex items-baseline gap-2 mt-0.5">
                 <span id="spotPriceDisplay" class="text-2xl sm:text-3xl font-mono font-bold tracking-tight text-slate-50">--</span>
                 <span id="spot1dPill" class="px-1.5 py-0.5 rounded-md text-xs font-mono font-bold bg-slate-800 text-slate-200 border border-slate-700">--</span>
               </div>
+              <!-- Subtle Overnight ETF vs NQ=F Note (visible only during overnight session) -->
+              <p id="overnightPriceNote" class="hidden text-[10px] text-indigo-300/90 mt-1 leading-snug"></p>
             </div>
             <div class="text-right shrink-0">
               <div id="spot1mLabel" class="text-[10px] uppercase tracking-wider text-slate-500 font-medium">1M Return</div>
@@ -486,9 +540,14 @@
 
       // Built-in Fallback Snapshot (Nov 27, 2026) matching exact update_data.py schema
       const FALLBACK_DATA = {
-        session_type: 'post_close',
-        updated_et: 'Nov 27, 2026 · 01:00 PM ET',
-        updated_hkt: 'Nov 28, 2026 · 02:00 HKT',
+        session_type: 'overnight',
+        updated_et: 'Nov 29, 2026 · 10:15 PM ET',
+        updated_hkt: 'Nov 30, 2026 · 11:15 HKT',
+        nq_futures: {
+          price: 21340.50,
+          anchor_1600_et: 21259.75,
+          change_pct: 0.38,
+        },
         qqq: {
           price: 650.99,
           close: 650.99,
@@ -788,7 +847,17 @@
         en: {
           subtitle: 'US Tech & Breadth Monitor',
           feedLive: 'Live Feed · data',
-          feedSnapshot: 'Built-in Snapshot',
+          feedSnapshot: 'Snapshot · data',
+          sessions: {
+            pre_market: 'PRE-MKT',
+            regular: 'LIVE · REGULAR',
+            after_hours: 'AFTER-HRS',
+            overnight: 'OVERNIGHT',
+            closed: 'CLOSED',
+          },
+          nqPrefix: 'NQ=F',
+          nqAnchorLabel: 'vs 16:00 ET',
+          overnightNote: 'ETF shows last extended-hours/close price; NQ=F tracks live overnight movement.',
           col1Title: 'Index & Momentum',
           col1SubQqq: 'Invesco QQQ Trust (1x Nasdaq-100)',
           col1SubTqqq: 'ProShares UltraPro QQQ (3x Daily)',
@@ -866,6 +935,12 @@
           ttSignals: 'How to Read',
           ttWhy: 'Why It Matters',
           info: {
+            nqFutures: {
+              title: '16:00 ET-Aligned Nasdaq-100 Futures (NQ=F)',
+              measure: 'Tracks live E-mini Nasdaq-100 futures (NQ=F) with % change anchored to the latest 16:00 ET US regular market close.',
+              signals: 'Positive % = overnight/extended-hours upside gap bias; Negative % = downside gap bias relative to QQQ’s 16:00 ET close.',
+              why: 'Avoids CME Globex 17:00/18:00 ET daily reset discrepancies so NQ=F aligns 1-to-1 with QQQ’s official regular close.',
+            },
             vxnVix: {
               title: 'VXN & VIX Volatility Regime',
               measure: 'VXN tracks 30-day implied volatility on the Nasdaq-100; VIX tracks the S&P 500.',
@@ -955,7 +1030,17 @@
         zh: {
           subtitle: '美國科技股與市場寬度監控',
           feedLive: '即時數據 · data',
-          feedSnapshot: '內建快照',
+          feedSnapshot: '快照 · data',
+          sessions: {
+            pre_market: '盤前',
+            regular: '盤中',
+            after_hours: '盤後',
+            overnight: '夜盤',
+            closed: '休市',
+          },
+          nqPrefix: '夜盤期貨 NQ=F',
+          nqAnchorLabel: '對齊16:00 ET',
+          overnightNote: 'ETF 顯示最近盤後／收盤價；夜盤即時走勢請參考上方 NQ=F 期貨。',
           col1Title: '指數與動能狀態',
           col1SubQqq: 'Invesco QQQ Trust（1倍納斯達克100）',
           col1SubTqqq: 'ProShares UltraPro QQQ（3倍單日槓桿）',
@@ -1033,6 +1118,12 @@
           ttSignals: '訊號判讀',
           ttWhy: '實戰重要性',
           info: {
+            nqFutures: {
+              title: '對齊 16:00 ET 之納指期貨 (NQ=F)',
+              measure: '追蹤 E-mini 納斯達克100 期貨（NQ=F）即時報價，並強制以最近一個美股交易日 16:00 ET 正規收盤價為基準計算漲跌幅。',
+              signals: '正值代表相較 QQQ 16:00 ET 收盤具向上跳空動能；負值代表向下跳空壓力。',
+              why: '避開 CME Globex 17:00／18:00 ET 換日重置所造成的基準落差，確保與 QQQ 收盤完全同步。',
+            },
             vxnVix: {
               title: 'VXN 與 VIX 波動率狀態',
               measure: 'VXN 追蹤納斯達克100 未來 30 日隱含波動率；VIX 追蹤標普500。',
@@ -1149,6 +1240,7 @@
         d.updated_et = raw.updated_et || d.updated_et;
         d.updated_hkt = raw.updated_hkt || d.updated_hkt;
 
+        if (raw.nq_futures) Object.assign(d.nq_futures, raw.nq_futures);
         ['qqq', 'tqqq', 'qqqe', 'iwm'].forEach((k) => {
           if (raw[k]) Object.assign(d[k], raw[k]);
         });
@@ -1241,6 +1333,64 @@
         }
         document.getElementById('tsEt').textContent = data.updated_et.replace(' ET', '');
         document.getElementById('tsHkt').textContent = data.updated_hkt.replace(' HKT', '');
+
+        // Market Session Badges (Header + Next to Main Price)
+        const rawSess = String(data.session_type || 'closed').toLowerCase();
+        const sessKey = rawSess === 'pre_open'
+          ? 'pre_market'
+          : rawSess === 'post_close'
+            ? 'after_hours'
+            : (['pre_market', 'regular', 'after_hours', 'overnight', 'closed'].includes(rawSess) ? rawSess : 'closed');
+
+        const sessStyles = {
+          pre_market: {
+            pill: 'bg-amber-500/20 text-amber-300 border-amber-500/40',
+            dot: 'bg-amber-400',
+          },
+          regular: {
+            pill: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40',
+            dot: 'bg-emerald-400 animate-pulse',
+          },
+          after_hours: {
+            pill: 'bg-purple-500/20 text-purple-300 border-purple-500/40',
+            dot: 'bg-purple-400',
+          },
+          overnight: {
+            pill: 'bg-indigo-500/20 text-indigo-300 border-indigo-500/40',
+            dot: 'bg-indigo-400',
+          },
+          closed: {
+            pill: 'bg-slate-700/60 text-slate-300 border-slate-600',
+            dot: 'bg-slate-400',
+          },
+        }[sessKey];
+
+        const sessLabel = t.sessions[sessKey];
+        document.getElementById('headerSessionBadge').className = `inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl font-mono text-[10px] sm:text-[11px] font-bold tracking-wide border shrink-0 ${sessStyles.pill}`;
+        document.getElementById('headerSessionDot').className = `w-1.5 h-1.5 rounded-full ${sessStyles.dot}`;
+        document.getElementById('headerSessionText').textContent = sessLabel;
+
+        document.getElementById('priceSessionBadge').className = `inline-flex items-center gap-1 px-1.5 py-0.5 rounded-md font-mono text-[9px] font-bold tracking-wide border shrink-0 ${sessStyles.pill}`;
+        document.getElementById('priceSessionDot').className = `w-1.5 h-1.5 rounded-full ${sessStyles.dot}`;
+        document.getElementById('priceSessionText').textContent = sessLabel;
+
+        const overnightNoteEl = document.getElementById('overnightPriceNote');
+        if (sessKey === 'overnight') {
+          overnightNoteEl.textContent = t.overnightNote;
+          overnightNoteEl.classList.remove('hidden');
+        } else {
+          overnightNoteEl.classList.add('hidden');
+        }
+
+        // 16:00 ET-Aligned NQ=F Futures Pill
+        const nq = data.nq_futures || { price: 0, anchor_1600_et: 0, change_pct: 0 };
+        const nqPx = Number(nq.price || 0);
+        const nqChg = Number(nq.change_pct || 0);
+        document.getElementById('nqPrefix').textContent = t.nqPrefix;
+        document.getElementById('nqPrice').textContent = nqPx.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+        const nqChgEl = document.getElementById('nqChgAnchor');
+        nqChgEl.textContent = `(${fmtPct(nqChg, 2)} ${t.nqAnchorLabel})`;
+        nqChgEl.className = `text-[10px] font-semibold truncate ${nqChg >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
 
         // VXN / VIX Volatility Pill
         const vxnV = Number(data.vxn.value || 0);
