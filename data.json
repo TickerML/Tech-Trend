@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Nov 30, 2026 \u00b7 02:56 AM ET",
-  "updated_hkt": "Nov 30, 2026 \u00b7 15:56 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Nov 30, 2026 \u00b7 04:22 AM ET",
+  "updated_hkt": "Nov 30, 2026 \u00b7 17:22 HKT",
   "qqq": {
-    "price": 650.99,
+    "price": 656.48,
     "close": 650.99,
-    "change_pct": 0.0,
-    "return_1m": -10.28,
+    "change_pct": 0.84,
+    "return_1m": -9.53,
     "ema50": 688.73,
     "ema100": 696.07,
     "ema200": 680.3,
@@ -14,10 +14,10 @@
     "hv30": 42.18
   },
   "tqqq": {
-    "price": 48.85,
+    "price": 50.09,
     "close": 48.85,
-    "change_pct": 0.0,
-    "return_1m": -32.49,
+    "change_pct": 2.54,
+    "return_1m": -30.78,
     "ema50": 62.03,
     "ema100": 65.72,
     "ema200": 64.35,
@@ -36,10 +36,10 @@
     "hv30": 31.77
   },
   "iwm": {
-    "price": 273.79,
+    "price": 274.8,
     "close": 273.79,
-    "change_pct": 0.0,
-    "return_1m": -2.67,
+    "change_pct": 0.37,
+    "return_1m": -2.31,
     "ema50": 277.2,
     "ema100": 280.14,
     "ema200": 275.53,
@@ -47,17 +47,17 @@
     "hv30": 27.25
   },
   "nq_futures": {
-    "price": 27087.5,
+    "price": 27011.75,
     "anchor_1600_et": 26793.0,
-    "change_pct": 1.1
+    "change_pct": 0.82
   },
   "vxn": {
     "value": 33.34,
     "change_pct": -13.47
   },
   "vix": {
-    "value": 23.81,
-    "change_pct": -11.16
+    "value": 23.45,
+    "change_pct": -1.51
   },
   "breadth": {
     "ema50": 54.1,
