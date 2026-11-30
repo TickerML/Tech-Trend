@@ -1,54 +1,54 @@
 {
   "session_type": "regular",
-  "updated_et": "Nov 30, 2026 \u00b7 12:42 PM ET",
-  "updated_hkt": "Dec 01, 2026 \u00b7 01:42 HKT",
+  "updated_et": "Nov 30, 2026 \u00b7 01:43 PM ET",
+  "updated_hkt": "Dec 01, 2026 \u00b7 02:43 HKT",
   "qqq": {
-    "price": 658.91,
-    "close": 658.91,
-    "change_pct": 1.22,
-    "return_1m": -7.89,
-    "ema50": 687.56,
-    "ema100": 695.34,
-    "ema200": 680.13,
-    "rsi14": 46.39,
-    "hv30": 41.91
+    "price": 659.77,
+    "close": 659.77,
+    "change_pct": 1.35,
+    "return_1m": -7.77,
+    "ema50": 687.59,
+    "ema100": 695.35,
+    "ema200": 680.14,
+    "rsi14": 46.63,
+    "hv30": 41.95
   },
   "tqqq": {
-    "price": 50.63,
-    "close": 50.63,
-    "change_pct": 3.64,
-    "return_1m": -26.9,
-    "ema50": 61.59,
+    "price": 50.83,
+    "close": 50.83,
+    "change_pct": 4.05,
+    "return_1m": -26.61,
+    "ema50": 61.6,
     "ema100": 65.43,
-    "ema200": 64.22,
-    "rsi14": 43.12,
-    "hv30": 122.29
+    "ema200": 64.23,
+    "rsi14": 43.38,
+    "hv30": 122.43
   },
   "qqqe": {
-    "price": 113.07,
-    "close": 113.07,
-    "change_pct": 0.51,
-    "return_1m": -5.15,
-    "ema50": 115.7,
-    "ema100": 116.39,
-    "ema200": 113.83,
-    "rsi14": 48.13,
-    "hv30": 31.31
+    "price": 113.29,
+    "close": 113.29,
+    "change_pct": 0.7,
+    "return_1m": -4.97,
+    "ema50": 115.71,
+    "ema100": 116.4,
+    "ema200": 113.84,
+    "rsi14": 48.61,
+    "hv30": 31.35
   },
   "iwm": {
-    "price": 273.85,
-    "close": 273.85,
-    "change_pct": 0.02,
-    "return_1m": -3.58,
-    "ema50": 277.07,
+    "price": 273.96,
+    "close": 273.96,
+    "change_pct": 0.06,
+    "return_1m": -3.54,
+    "ema50": 277.08,
     "ema100": 280.02,
     "ema200": 275.51,
-    "rsi14": 50.22,
+    "rsi14": 50.33,
     "hv30": 26.78
   },
   "nq_futures": {
-    "price": 27097.25,
-    "anchor_1600_et": 27097.25,
+    "price": 27146.5,
+    "anchor_1600_et": 27146.5,
     "change_pct": 0.0
   },
   "vxn": {
@@ -56,13 +56,13 @@
     "change_pct": -13.47
   },
   "vix": {
-    "value": 22.36,
-    "change_pct": -6.09
+    "value": 22.05,
+    "change_pct": -7.39
   },
   "breadth": {
     "ema50": 51.0,
-    "ema100": 54.1,
-    "ema200": 52.0,
+    "ema100": 55.1,
+    "ema200": 51.0,
     "sample_size": 98
   },
   "fear_greed": {
@@ -74,18 +74,18 @@
     "ig_oas_z": 2.72,
     "hy_oas": 3.68,
     "hy_oas_z": 2.97,
-    "ig_proxy_ratio": 0.8806,
-    "ig_proxy_z": 1.33,
-    "composite_z": 2.35,
+    "ig_proxy_ratio": 0.8808,
+    "ig_proxy_z": 1.36,
+    "composite_z": 2.36,
     "regime": "STRESS_2SIGMA",
     "alert_2sigma": true
   },
   "strategy_signals": {
     "iv_val": 33.34,
-    "hv30": 41.91,
-    "iv_hv_spread": -8.57,
+    "hv30": 41.95,
+    "iv_hv_spread": -8.61,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.35,
+    "credit_z": 2.36,
     "credit_ok": false,
     "breadth_ok": true,
     "hedge_status": "HEDGE_ACTIVE"
