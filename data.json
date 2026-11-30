@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Nov 30, 2026 \u00b7 02:19 AM ET",
-  "updated_hkt": "Nov 30, 2026 \u00b7 15:19 HKT",
+  "updated_et": "Nov 30, 2026 \u00b7 02:40 AM ET",
+  "updated_hkt": "Nov 30, 2026 \u00b7 15:40 HKT",
   "qqq": {
     "price": 650.99,
     "close": 650.99,
@@ -47,9 +47,9 @@
     "hv30": 27.25
   },
   "nq_futures": {
-    "price": 27133.25,
+    "price": 27116.5,
     "anchor_1600_et": 26104.75,
-    "change_pct": 3.94
+    "change_pct": 3.88
   },
   "vxn": {
     "value": 33.34,
