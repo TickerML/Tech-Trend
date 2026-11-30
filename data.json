@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Nov 30, 2026 \u00b7 06:52 AM ET",
-  "updated_hkt": "Nov 30, 2026 \u00b7 19:52 HKT",
+  "updated_et": "Nov 30, 2026 \u00b7 07:58 AM ET",
+  "updated_hkt": "Nov 30, 2026 \u00b7 20:58 HKT",
   "qqq": {
-    "price": 655.47,
+    "price": 656.84,
     "close": 650.99,
-    "change_pct": 0.69,
-    "return_1m": -9.67,
+    "change_pct": 0.9,
+    "return_1m": -9.48,
     "ema50": 688.73,
     "ema100": 696.07,
     "ema200": 680.3,
@@ -14,10 +14,10 @@
     "hv30": 42.18
   },
   "tqqq": {
-    "price": 49.87,
+    "price": 50.19,
     "close": 48.85,
-    "change_pct": 2.09,
-    "return_1m": -31.08,
+    "change_pct": 2.74,
+    "return_1m": -30.64,
     "ema50": 62.03,
     "ema100": 65.72,
     "ema200": 64.35,
@@ -36,10 +36,10 @@
     "hv30": 31.77
   },
   "iwm": {
-    "price": 274.79,
+    "price": 274.88,
     "close": 273.79,
-    "change_pct": 0.37,
-    "return_1m": -2.31,
+    "change_pct": 0.4,
+    "return_1m": -2.28,
     "ema50": 277.2,
     "ema100": 280.14,
     "ema200": 275.53,
@@ -47,17 +47,17 @@
     "hv30": 27.25
   },
   "nq_futures": {
-    "price": 27009.75,
+    "price": 26989.0,
     "anchor_1600_et": 26793.0,
-    "change_pct": 0.81
+    "change_pct": 0.73
   },
   "vxn": {
     "value": 33.34,
     "change_pct": -13.47
   },
   "vix": {
-    "value": 23.48,
-    "change_pct": -1.39
+    "value": 23.62,
+    "change_pct": -0.8
   },
   "breadth": {
     "ema50": 54.1,
@@ -66,8 +66,8 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 25,
-    "rating": "extreme fear"
+    "score": 32,
+    "rating": "fear"
   },
   "credit_stress": {
     "ig_oas": 0.99,
