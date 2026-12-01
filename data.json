@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Nov 30, 2026 \u00b7 10:21 PM ET",
-  "updated_hkt": "Dec 01, 2026 \u00b7 11:21 HKT",
+  "updated_et": "Dec 01, 2026 · 12:39 AM ET",
+  "updated_hkt": "Dec 01, 2026 · 13:39 HKT",
   "qqq": {
     "price": 658.15,
     "close": 658.15,
@@ -11,7 +11,29 @@
     "ema100": 695.32,
     "ema200": 680.12,
     "rsi14": 46.17,
-    "hv30": 41.87
+    "hv30": 41.87,
+    "macd_daily": {
+      "macd": -16.96,
+      "signal": -17.68,
+      "hist": 0.73,
+      "bullish": true
+    },
+    "macd_monthly": {
+      "macd": 61.68,
+      "signal": 63.77,
+      "hist": -2.09,
+      "bullish": false
+    },
+    "macd_regime": "COUNTER_RALLY",
+    "frama": {
+      "value": 645.47,
+      "upper_band": 671.9,
+      "lower_band": 619.04,
+      "dist_pct": 1.96,
+      "fractal_dim": 1.49,
+      "band_pos": "INSIDE",
+      "trend": "BULL"
+    }
   },
   "tqqq": {
     "price": 50.37,
@@ -22,7 +44,29 @@
     "ema100": 65.42,
     "ema200": 64.22,
     "rsi14": 42.77,
-    "hv30": 122.13
+    "hv30": 122.13,
+    "macd_daily": {
+      "macd": -5.37,
+      "signal": -5.49,
+      "hist": 0.12,
+      "bullish": true
+    },
+    "macd_monthly": {
+      "macd": 8.46,
+      "signal": 9.26,
+      "hist": -0.8,
+      "bullish": false
+    },
+    "macd_regime": "COUNTER_RALLY",
+    "frama": {
+      "value": 48.03,
+      "upper_band": 54.71,
+      "lower_band": 41.34,
+      "dist_pct": 4.88,
+      "fractal_dim": 1.43,
+      "band_pos": "INSIDE",
+      "trend": "BULL"
+    }
   },
   "qqqe": {
     "price": 112.97,
@@ -33,7 +77,29 @@
     "ema100": 116.39,
     "ema200": 113.83,
     "rsi14": 47.91,
-    "hv30": 31.29
+    "hv30": 31.29,
+    "macd_daily": {
+      "macd": -1.86,
+      "signal": -1.96,
+      "hist": 0.1,
+      "bullish": true
+    },
+    "macd_monthly": {
+      "macd": 8.13,
+      "signal": 7.86,
+      "hist": 0.27,
+      "bullish": true
+    },
+    "macd_regime": "ALIGNED_BULL",
+    "frama": {
+      "value": 110.9,
+      "upper_band": 114.24,
+      "lower_band": 107.57,
+      "dist_pct": 1.86,
+      "fractal_dim": 1.55,
+      "band_pos": "INSIDE",
+      "trend": "BULL"
+    }
   },
   "iwm": {
     "price": 273.6,
@@ -44,12 +110,46 @@
     "ema100": 280.01,
     "ema200": 275.51,
     "rsi14": 49.96,
-    "hv30": 26.78
+    "hv30": 26.78,
+    "macd_daily": {
+      "macd": -2.61,
+      "signal": -2.8,
+      "hist": 0.19,
+      "bullish": true
+    },
+    "macd_monthly": {
+      "macd": 20.35,
+      "signal": 20.03,
+      "hist": 0.32,
+      "bullish": true
+    },
+    "macd_regime": "ALIGNED_BULL",
+    "frama": {
+      "value": 273.44,
+      "upper_band": 281.04,
+      "lower_band": 265.85,
+      "dist_pct": 0.06,
+      "fractal_dim": 1.54,
+      "band_pos": "INSIDE",
+      "trend": "BULL"
+    }
   },
   "nq_futures": {
-    "price": 27305.25,
+    "price": 27154.75,
     "anchor_1600_et": 27083.75,
-    "change_pct": 0.82
+    "change_pct": 0.26
+  },
+  "us10y": {
+    "yield_pct": 4.92,
+    "change_bps": -1.3,
+    "zn_price": 106.19,
+    "zn_change_pct": -0.4,
+    "regime": "HEADWIND"
+  },
+  "usdjpy": {
+    "rate": 159.76,
+    "change_pct": 0.13,
+    "regime": "CALM"
   },
   "vxn": {
     "value": 30.46,
@@ -89,5 +189,277 @@
     "credit_ok": false,
     "breadth_ok": false,
     "hedge_status": "HEDGE_ACTIVE"
+  },
+  "active_narratives": {
+    "us10y": {
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
+    },
+    "usdjpy": {
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+    },
+    "frama": {
+      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+    },
+    "macd": {
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+    },
+    "credit": {
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+    },
+    "vol_spread": {
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+    }
+  },
+  "wording_bank": {
+    "us10y": {
+      "HEADWIND": {
+        "en": [
+          "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
+          "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+          "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
+          "Rising 10Y yields increase valuation drag; stay selective with 3x leverage."
+        ],
+        "zh": [
+          "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。",
+          "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。",
+          "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。",
+          "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+        ]
+      },
+      "TAILWIND": {
+        "en": [
+          "Falling 10Y yields provide a valuation tailwind for mega-cap tech.",
+          "Treasury rally (ZN=F bid) is easing rate pressure across the Nasdaq-100.",
+          "Lower long-end yields support multiple expansion and growth leadership.",
+          "Rates are cooling off, creating a constructive backdrop for QQQ/TQQQ."
+        ],
+        "zh": [
+          "10 年期美債殖利率回落，為超大型科技股提供估值順風。",
+          "美債期貨（ZN=F）走強帶動債息下行，有效緩解納指利率壓力。",
+          "長端利率降溫有利成長股估值擴張，支撐科技板塊表現。",
+          "利率環境轉趨友善，有助於風險資產與槓桿科技部位延續動能。"
+        ]
+      },
+      "CALM": {
+        "en": [
+          "US 10Y yields are steady—rates are neutral for tech direction today.",
+          "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+          "Contained 10Y yield movement keeps duration risk in the background.",
+          "Treasury yields are calm with no immediate macro shock to QQQ."
+        ],
+        "zh": [
+          "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。",
+          "債市維持區間整理，市場焦點回歸個股動能與市場寬度。",
+          "長端債息波動收斂，暫無顯著估值壓縮風險。",
+          "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+        ]
+      }
+    },
+    "usdjpy": {
+      "UNWIND": {
+        "en": [
+          "Sharp Yen surge (USD/JPY drop) flags active carry-trade unwind risk.",
+          "USD/JPY breakdown signals global liquidity tightening—watch NQ=F spillovers.",
+          "Forced Yen carry-trade deleveraging is underway; prioritize downside hedges.",
+          "Rapid USD/JPY selloff increases cross-asset volatility and gap-down risk."
+        ],
+        "zh": [
+          "日圓急升（USD/JPY 重挫）觸發套利交易平倉警訊，留意風險資產承壓。",
+          "USD/JPY 快速下探反映全球流動性收緊，需防範美股期貨連動回檔。",
+          "日圓套利資金去槓桿跡象明顯，建議維持防禦配置與下檔對沖。",
+          "匯市避險情緒升溫，日圓強彈易放大納指夜盤與開盤波動。"
+        ]
+      },
+      "WATCH": {
+        "en": [
+          "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
+          "Mild USD/JPY pullback warrants watching Asian-session liquidity flows.",
+          "USD/JPY softening suggests early caution in global carry positioning.",
+          "Keep an eye on Yen strength; a deeper break below -1.0% would signal stress."
+        ],
+        "zh": [
+          "日圓溫和轉強，持續觀察 USD/JPY 是否進一步擴大跌幅。",
+          "USD/JPY 小幅回落，留意亞洲時段流動性與期指連動變化。",
+          "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。",
+          "日圓買盤浮現，若單日跌幅擴大至 -1.0% 以下將轉為警訊。"
+        ]
+      },
+      "CALM": {
+        "en": [
+          "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+          "Calm FX backdrop supports orderly global risk appetite.",
+          "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+          "Carry-trade environment remains orderly with minimal FX spillover to tech."
+        ],
+        "zh": [
+          "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。",
+          "匯市環境安定，有利全球風險偏好維持正常運作。",
+          "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。",
+          "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+        ]
+      }
+    },
+    "frama": {
+      "BULL": {
+        "en": [
+          "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+          "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+          "Low fractal dimension signals directional bullish efficiency."
+        ],
+        "zh": [
+          "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。",
+          "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。",
+          "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+        ]
+      },
+      "CHOP": {
+        "en": [
+          "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+          "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+          "Choppy market regime favors patience or defined-risk option spreads."
+        ],
+        "zh": [
+          "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。",
+          "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。",
+          "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+        ]
+      },
+      "BEAR": {
+        "en": [
+          "Price remains below a declining FRAMA—bearish trend structure intact.",
+          "FRAMA confirms directional downside pressure; respect risk limits.",
+          "Clean bearish fractal alignment favors defensive positioning and hedges."
+        ],
+        "zh": [
+          "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。",
+          "FRAMA 確認偏空方向性動能，操作應以風險控管為先。",
+          "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+        ]
+      },
+      "TRANSITION": {
+        "en": [
+          "FRAMA is in a transition phase—wait for clear directional confirmation.",
+          "Price and FRAMA slope are diverging; regime inflection is developing.",
+          "Mixed fractal structure calls for measured sizing until trend resolves."
+        ],
+        "zh": [
+          "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。",
+          "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。",
+          "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+        ]
+      }
+    },
+    "macd": {
+      "ALIGNED_BULL": {
+        "en": [
+          "Daily and Monthly MACD are aligned bullish—secular and tactical trends agree.",
+          "Dual-timeframe MACD resonance supports staying constructive on tech."
+        ],
+        "zh": [
+          "日線與月線 MACD 同步多頭共振，長短線動能一致向上。",
+          "雙週期動能齊步走強，為科技股多頭延續提供穩固支撐。"
+        ]
+      },
+      "PULLBACK": {
+        "en": [
+          "Monthly MACD stays bullish while Daily cools—classic pullback inside an uptrend.",
+          "Long-term momentum remains intact despite short-term daily digestion."
+        ],
+        "zh": [
+          "月線維持多頭但日線轉弱，屬長多架構下的短線回調整理。",
+          "大週期上升動能未破，留意日線止穩後的重新對齊訊號。"
+        ]
+      },
+      "COUNTER_RALLY": {
+        "en": [
+          "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+          "Tactical bounce underway, but monthly momentum still urges leverage discipline."
+        ],
+        "zh": [
+          "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。",
+          "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+        ]
+      },
+      "ALIGNED_BEAR": {
+        "en": [
+          "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
+          "Dual-timeframe downside alignment argues against aggressive dip-buying."
+        ],
+        "zh": [
+          "日線與月線 MACD 雙雙偏空，長短線動能同步向下。",
+          "雙週期空頭排列下防禦優先，避免過早承接高槓桿部位。"
+        ]
+      }
+    },
+    "credit": {
+      "STRESS_2SIGMA": {
+        "en": [
+          "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+          "Corporate credit stress is elevated; keep hedges active until spreads mean-revert."
+        ],
+        "zh": [
+          "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。",
+          "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+        ]
+      },
+      "WIDENING_CAUTION": {
+        "en": [
+          "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+          "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher."
+        ],
+        "zh": [
+          "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。",
+          "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+        ]
+      },
+      "NORMAL": {
+        "en": [
+          "Corporate credit spreads remain well-behaved with no systemic stress.",
+          "Benign IG/HY credit conditions provide a stable floor for equities."
+        ],
+        "zh": [
+          "企業信用利差維持正常區間，未見系統性流動性壓力。",
+          "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+        ]
+      }
+    },
+    "vol_spread": {
+      "CHEAP_IV": {
+        "en": [
+          "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+          "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads."
+        ],
+        "zh": [
+          "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。",
+          "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+        ]
+      },
+      "FAIR_IV": {
+        "en": [
+          "IV−HV30 spread is fairly priced—standard option structures are balanced.",
+          "Options volatility is aligned with realized swings with no major pricing distortion."
+        ],
+        "zh": [
+          "IV − HV30 波動溢價處於合理區間，選擇權定價與實際波動相符。",
+          "隱含與歷史波動率大致平衡，無顯著定價偏離。"
+        ]
+      },
+      "EXPENSIVE_IV": {
+        "en": [
+          "IV carries a steep premium over HV30—use defined-risk spreads to offset Vega crush.",
+          "Rich option pricing favors vertical spreads over naked long puts."
+        ],
+        "zh": [
+          "隱含波動率顯著高於歷史波動，宜採用價差策略抵銷 Vega 回落風險。",
+          "選擇權權利金偏貴，使用風險受控價差比裸買賣權更具效率。"
+        ]
+      }
+    }
   }
 }
