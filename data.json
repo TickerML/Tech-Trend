@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 01, 2026 · 05:29 AM ET",
-  "updated_hkt": "Dec 01, 2026 · 18:29 HKT",
+  "updated_et": "Dec 01, 2026 · 07:48 AM ET",
+  "updated_hkt": "Dec 01, 2026 · 20:48 HKT",
   "qqq": {
-    "price": 660.96,
+    "price": 664.05,
     "close": 658.15,
-    "change_pct": 0.43,
-    "return_1m": -7.6,
+    "change_pct": 0.9,
+    "return_1m": -7.17,
     "ema50": 687.53,
     "ema100": 695.32,
     "ema200": 680.12,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 51.08,
+    "price": 51.82,
     "close": 50.37,
-    "change_pct": 1.41,
-    "return_1m": -26.25,
+    "change_pct": 2.88,
+    "return_1m": -25.18,
     "ema50": 61.58,
     "ema100": 65.42,
     "ema200": 64.22,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 274.59,
+    "price": 275.28,
     "close": 273.6,
-    "change_pct": 0.36,
-    "return_1m": -3.32,
+    "change_pct": 0.61,
+    "return_1m": -3.07,
     "ema50": 277.06,
     "ema100": 280.01,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27215.75,
+    "price": 27333.25,
     "anchor_1600_et": 27082.25,
-    "change_pct": 0.49
+    "change_pct": 0.93
   },
   "us10y": {
     "yield_pct": 4.92,
     "change_bps": -1.3,
-    "zn_price": 106.17,
-    "zn_change_pct": -0.41,
+    "zn_price": 106.05,
+    "zn_change_pct": -0.53,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 159.76,
-    "change_pct": 0.12,
+    "rate": 159.82,
+    "change_pct": 0.16,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -8.64
   },
   "vix": {
-    "value": 21.21,
-    "change_pct": -3.42
+    "value": 20.58,
+    "change_pct": -6.28
   },
   "breadth": {
     "ema50": 49.0,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 29,
+    "score": 34,
     "rating": "fear"
   },
   "credit_stress": {
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
       "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
