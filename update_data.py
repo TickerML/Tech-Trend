@@ -1,6 +1,7 @@
 import io
 import json
 import os
+import random
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
@@ -22,6 +23,254 @@ FALLBACK_NDX = [
     "CSGP", "TEAM", "TTD", "ANSS", "ON", "ZS", "DXCM", "CDW", "GFS", "MDB",
     "BIIB", "ARM", "APP", "PLTR", "MSTR", "AXON", "PDD", "AZN", "TTWO", "SHOP"
 ]
+
+# Pre-scripted bilingual wording bank exported to data.json for dashboard narratives
+WORDING_BANK = {
+    "us10y": {
+        "HEADWIND": {
+            "en": [
+                "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
+                "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+                "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
+                "Rising 10Y yields increase valuation drag; stay selective with 3x leverage."
+            ],
+            "zh": [
+                "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。",
+                "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。",
+                "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。",
+                "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+            ]
+        },
+        "TAILWIND": {
+            "en": [
+                "Falling 10Y yields provide a valuation tailwind for mega-cap tech.",
+                "Treasury rally (ZN=F bid) is easing rate pressure across the Nasdaq-100.",
+                "Lower long-end yields support multiple expansion and growth leadership.",
+                "Rates are cooling off, creating a constructive backdrop for QQQ/TQQQ."
+            ],
+            "zh": [
+                "10 年期美債殖利率回落，為超大型科技股提供估值順風。",
+                "美債期貨（ZN=F）走強帶動債息下行，有效緩解納指利率壓力。",
+                "長端利率降溫有利成長股估值擴張，支撐科技板塊表現。",
+                "利率環境轉趨友善，有助於風險資產與槓桿科技部位延續動能。"
+            ]
+        },
+        "CALM": {
+            "en": [
+                "US 10Y yields are steady—rates are neutral for tech direction today.",
+                "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+                "Contained 10Y yield movement keeps duration risk in the background.",
+                "Treasury yields are calm with no immediate macro shock to QQQ."
+            ],
+            "zh": [
+                "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。",
+                "債市維持區間整理，市場焦點回歸個股動能與市場寬度。",
+                "長端債息波動收斂，暫無顯著估值壓縮風險。",
+                "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+            ]
+        }
+    },
+    "usdjpy": {
+        "UNWIND": {
+            "en": [
+                "Sharp Yen surge (USD/JPY drop) flags active carry-trade unwind risk.",
+                "USD/JPY breakdown signals global liquidity tightening—watch NQ=F spillovers.",
+                "Forced Yen carry-trade deleveraging is underway; prioritize downside hedges.",
+                "Rapid USD/JPY selloff increases cross-asset volatility and gap-down risk."
+            ],
+            "zh": [
+                "日圓急升（USD/JPY 重挫）觸發套利交易平倉警訊，留意風險資產承壓。",
+                "USD/JPY 快速下探反映全球流動性收緊，需防範美股期貨連動回檔。",
+                "日圓套利資金去槓桿跡象明顯，建議維持防禦配置與下檔對沖。",
+                "匯市避險情緒升溫，日圓強彈易放大納指夜盤與開盤波動。"
+            ]
+        },
+        "WATCH": {
+            "en": [
+                "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
+                "Mild USD/JPY pullback warrants watching Asian-session liquidity flows.",
+                "USD/JPY softening suggests early caution in global carry positioning.",
+                "Keep an eye on Yen strength; a deeper break below -1.0% would signal stress."
+            ],
+            "zh": [
+                "日圓溫和轉強，持續觀察 USD/JPY 是否進一步擴大跌幅。",
+                "USD/JPY 小幅回落，留意亞洲時段流動性與期指連動變化。",
+                "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。",
+                "日圓買盤浮現，若單日跌幅擴大至 -1.0% 以下將轉為警訊。"
+            ]
+        },
+        "CALM": {
+            "en": [
+                "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+                "Calm FX backdrop supports orderly global risk appetite.",
+                "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+                "Carry-trade environment remains orderly with minimal FX spillover to tech."
+            ],
+            "zh": [
+                "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。",
+                "匯市環境安定，有利全球風險偏好維持正常運作。",
+                "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。",
+                "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+            ]
+        }
+    },
+    "frama": {
+        "BULL": {
+            "en": [
+                "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+                "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+                "Low fractal dimension signals directional bullish efficiency."
+            ],
+            "zh": [
+                "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。",
+                "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。",
+                "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+            ]
+        },
+        "CHOP": {
+            "en": [
+                "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+                "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+                "Choppy market regime favors patience or defined-risk option spreads."
+            ],
+            "zh": [
+                "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。",
+                "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。",
+                "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+            ]
+        },
+        "BEAR": {
+            "en": [
+                "Price remains below a declining FRAMA—bearish trend structure intact.",
+                "FRAMA confirms directional downside pressure; respect risk limits.",
+                "Clean bearish fractal alignment favors defensive positioning and hedges."
+            ],
+            "zh": [
+                "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。",
+                "FRAMA 確認偏空方向性動能，操作應以風險控管為先。",
+                "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+            ]
+        },
+        "TRANSITION": {
+            "en": [
+                "FRAMA is in a transition phase—wait for clear directional confirmation.",
+                "Price and FRAMA slope are diverging; regime inflection is developing.",
+                "Mixed fractal structure calls for measured sizing until trend resolves."
+            ],
+            "zh": [
+                "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。",
+                "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。",
+                "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+            ]
+        }
+    },
+    "macd": {
+        "ALIGNED_BULL": {
+            "en": [
+                "Daily and Monthly MACD are aligned bullish—secular and tactical trends agree.",
+                "Dual-timeframe MACD resonance supports staying constructive on tech."
+            ],
+            "zh": [
+                "日線與月線 MACD 同步多頭共振，長短線動能一致向上。",
+                "雙週期動能齊步走強，為科技股多頭延續提供穩固支撐。"
+            ]
+        },
+        "PULLBACK": {
+            "en": [
+                "Monthly MACD stays bullish while Daily cools—classic pullback inside an uptrend.",
+                "Long-term momentum remains intact despite short-term daily digestion."
+            ],
+            "zh": [
+                "月線維持多頭但日線轉弱，屬長多架構下的短線回調整理。",
+                "大週期上升動能未破，留意日線止穩後的重新對齊訊號。"
+            ]
+        },
+        "COUNTER_RALLY": {
+            "en": [
+                "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+                "Tactical bounce underway, but monthly momentum still urges leverage discipline."
+            ],
+            "zh": [
+                "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。",
+                "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+            ]
+        },
+        "ALIGNED_BEAR": {
+            "en": [
+                "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
+                "Dual-timeframe downside alignment argues against aggressive dip-buying."
+            ],
+            "zh": [
+                "日線與月線 MACD 雙雙偏空，長短線動能同步向下。",
+                "雙週期空頭排列下防禦優先，避免過早承接高槓桿部位。"
+            ]
+        }
+    },
+    "credit": {
+        "STRESS_2SIGMA": {
+            "en": [
+                "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+                "Corporate credit stress is elevated; keep hedges active until spreads mean-revert."
+            ],
+            "zh": [
+                "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。",
+                "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+            ]
+        },
+        "WIDENING_CAUTION": {
+            "en": [
+                "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+                "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher."
+            ],
+            "zh": [
+                "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。",
+                "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+            ]
+        },
+        "NORMAL": {
+            "en": [
+                "Corporate credit spreads remain well-behaved with no systemic stress.",
+                "Benign IG/HY credit conditions provide a stable floor for equities."
+            ],
+            "zh": [
+                "企業信用利差維持正常區間，未見系統性流動性壓力。",
+                "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+            ]
+        }
+    },
+    "vol_spread": {
+        "CHEAP_IV": {
+            "en": [
+                "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+                "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads."
+            ],
+            "zh": [
+                "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。",
+                "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+            ]
+        },
+        "FAIR_IV": {
+            "en": [
+                "IV−HV30 spread is fairly priced—standard option structures are balanced.",
+                "Options volatility is aligned with realized swings with no major pricing distortion."
+            ],
+            "zh": [
+                "IV − HV30 波動溢價處於合理區間，選擇權定價與實際波動相符。",
+                "隱含與歷史波動率大致平衡，無顯著定價偏離。"
+            ]
+        },
+        "EXPENSIVE_IV": {
+            "en": [
+                "IV carries a steep premium over HV30—use defined-risk spreads to offset Vega crush.",
+                "Rich option pricing favors vertical spreads over naked long puts."
+            ],
+            "zh": [
+                "隱含波動率顯著高於歷史波動，宜採用價差策略抵銷 Vega 回落風險。",
+                "選擇權權利金偏貴，使用風險受控價差比裸買賣權更具效率。"
+            ]
+        }
+    }
+}
 
 
 def detect_market_session(now_et: datetime) -> str:
@@ -99,6 +348,127 @@ def calc_hv30(series: pd.Series) -> float:
     return round(hv30, 2)
 
 
+def calc_macd(series: pd.Series, fast: int = 12, slow: int = 26, signal: int = 9) -> dict:
+    """Calculate standard MACD (12, 26, 9) and return latest values."""
+    if len(series) < slow + signal:
+        return {"macd": 0.0, "signal": 0.0, "hist": 0.0, "bullish": False}
+    ema_fast = series.ewm(span=fast, adjust=False).mean()
+    ema_slow = series.ewm(span=slow, adjust=False).mean()
+    macd_line = ema_fast - ema_slow
+    sig_line = macd_line.ewm(span=signal, adjust=False).mean()
+    hist = macd_line - sig_line
+    m_val = round(float(macd_line.iloc[-1]), 2)
+    s_val = round(float(sig_line.iloc[-1]), 2)
+    h_val = round(float(hist.iloc[-1]), 2)
+    return {
+        "macd": m_val,
+        "signal": s_val,
+        "hist": h_val,
+        "bullish": m_val > s_val,
+    }
+
+
+def get_monthly_macd(symbol: str) -> dict:
+    """Fetch 10y monthly bars to compute accurate Monthly MACD (12, 26, 9)."""
+    try:
+        df_mo = yf.download(
+            symbol, period="10y", interval="1mo", progress=False, auto_adjust=True
+        )
+        if isinstance(df_mo.columns, pd.MultiIndex):
+            df_mo.columns = df_mo.columns.get_level_values(0)
+        close_mo = df_mo["Close"].dropna()
+        return calc_macd(close_mo)
+    except Exception as e:
+        print(f"[WARN] Monthly MACD fetch failed for {symbol}: {e}")
+        return {"macd": 0.0, "signal": 0.0, "hist": 0.0, "bullish": False}
+
+
+def calc_frama(df: pd.DataFrame, period: int = 26, band_mult: float = 1.5) -> dict:
+    """
+    John Ehlers' Fractal Adaptive Moving Average (FRAMA) with ATR bands.
+    - period: 26 (must be an even integer; half = 13)
+    - band_mult: 1.5 (Upper/Lower bands = FRAMA ± 1.5 * ATR(period))
+    """
+    clean = df[["High", "Low", "Close"]].dropna()
+    high = clean["High"].values.astype(float)
+    low = clean["Low"].values.astype(float)
+    close = clean["Close"].values.astype(float)
+    n = len(close)
+    half = period // 2
+
+    if n < period + 2:
+        c = round(float(close[-1]), 2) if n > 0 else 0.0
+        return {
+            "value": c,
+            "upper_band": c,
+            "lower_band": c,
+            "dist_pct": 0.0,
+            "fractal_dim": 1.5,
+            "band_pos": "INSIDE",
+            "trend": "CHOP",
+        }
+
+    price = (high + low) / 2.0
+    frama = np.copy(price)
+    last_d = 1.5
+
+    for i in range(period, n):
+        n1 = (np.max(high[i - half + 1 : i + 1]) - np.min(low[i - half + 1 : i + 1])) / half
+        n2 = (np.max(high[i - period + 1 : i - half + 1]) - np.min(low[i - period + 1 : i - half + 1])) / half
+        n3 = (np.max(high[i - period + 1 : i + 1]) - np.min(low[i - period + 1 : i + 1])) / period
+
+        if n1 > 0 and n2 > 0 and n3 > 0:
+            d = (np.log(n1 + n2) - np.log(n3)) / np.log(2.0)
+            last_d = d
+        else:
+            d = last_d
+
+        alpha = float(np.clip(np.exp(-4.6 * (d - 1.0)), 0.01, 1.0))
+        frama[i] = alpha * price[i] + (1.0 - alpha) * frama[i - 1]
+
+    prev_close = np.roll(close, 1)
+    prev_close[0] = close[0]
+    tr = np.maximum(
+        high - low,
+        np.maximum(np.abs(high - prev_close), np.abs(low - prev_close)),
+    )
+    atr = float(pd.Series(tr).ewm(alpha=1 / period, min_periods=period, adjust=False).mean().iloc[-1])
+
+    curr_frama = float(frama[-1])
+    prev_frama = float(frama[-2])
+    curr_close = float(close[-1])
+
+    upper_band = curr_frama + band_mult * atr
+    lower_band = curr_frama - band_mult * atr
+    dist_pct = ((curr_close - curr_frama) / curr_frama) * 100.0
+
+    if curr_close > upper_band:
+        band_pos = "ABOVE_UPPER"
+    elif curr_close < lower_band:
+        band_pos = "BELOW_LOWER"
+    else:
+        band_pos = "INSIDE"
+
+    if last_d >= 1.65:
+        trend = "CHOP"
+    elif curr_close > curr_frama and curr_frama >= prev_frama:
+        trend = "BULL"
+    elif curr_close < curr_frama and curr_frama <= prev_frama:
+        trend = "BEAR"
+    else:
+        trend = "TRANSITION"
+
+    return {
+        "value": round(curr_frama, 2),
+        "upper_band": round(upper_band, 2),
+        "lower_band": round(lower_band, 2),
+        "dist_pct": round(dist_pct, 2),
+        "fractal_dim": round(float(last_d), 2),
+        "band_pos": band_pos,
+        "trend": trend,
+    }
+
+
 def get_latest_extended_price(symbol: str) -> float | None:
     """Fetch latest 5m price including pre-market and after-hours."""
     try:
@@ -131,11 +501,23 @@ def get_etf_metrics(symbol: str, session_type: str) -> dict:
         if ext_price is not None:
             display_price = ext_price
 
-    # Reference close: during regular session compare vs prior day's close;
-    # during pre/after-hours compare vs latest regular close
     ref_close = prev_close if session_type == "regular" else last_close
     day_chg_pct = ((display_price - ref_close) / ref_close) * 100.0
     m1_chg_pct = ((display_price - month_ago) / month_ago) * 100.0
+
+    macd_daily = calc_macd(close)
+    macd_monthly = get_monthly_macd(symbol)
+
+    if macd_daily["bullish"] and macd_monthly["bullish"]:
+        macd_regime = "ALIGNED_BULL"
+    elif (not macd_daily["bullish"]) and macd_monthly["bullish"]:
+        macd_regime = "PULLBACK"
+    elif macd_daily["bullish"] and (not macd_monthly["bullish"]):
+        macd_regime = "COUNTER_RALLY"
+    else:
+        macd_regime = "ALIGNED_BEAR"
+
+    frama_data = calc_frama(df, period=26, band_mult=1.5)
 
     return {
         "price": round(display_price, 2),
@@ -147,6 +529,10 @@ def get_etf_metrics(symbol: str, session_type: str) -> dict:
         "ema200": round(calc_ema(close, 200), 2),
         "rsi14": calc_wilder_rsi(close, 14),
         "hv30": calc_hv30(close),
+        "macd_daily": macd_daily,
+        "macd_monthly": macd_monthly,
+        "macd_regime": macd_regime,
+        "frama": frama_data,
     }
 
 
@@ -157,7 +543,6 @@ def get_nq_futures_aligned() -> dict:
     and 13:00 ET holiday early closes automatically).
     """
     try:
-        # 1. Get QQQ's latest regular-session 5m bar timestamp
         qqq_reg = yf.download("QQQ", period="5d", interval="5m", prepost=False, progress=False)
         if isinstance(qqq_reg.columns, pd.MultiIndex):
             qqq_reg.columns = qqq_reg.columns.get_level_values(0)
@@ -168,7 +553,6 @@ def get_nq_futures_aligned() -> dict:
             qqq_reg.index = qqq_reg.index.tz_convert("America/New_York")
         last_qqq_bar_ts = qqq_reg.index[-1]
 
-        # 2. Fetch NQ=F 5m bars and align to that exact timestamp (or nearest prior bar)
         df = yf.download("NQ=F", period="5d", interval="5m", progress=False)
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
@@ -198,6 +582,92 @@ def get_nq_futures_aligned() -> dict:
     except Exception as e:
         print(f"[WARN] Failed to fetch NQ=F: {e}")
         return {"price": None, "anchor_1600_et": None, "change_pct": 0.0}
+
+
+def get_us10y_data() -> dict:
+    """
+    Fetch US 10-Year Treasury Yield (^TNX, quoted in %) and 10Y Note Futures (ZN=F).
+    Classifies rates impact on Nasdaq-100 as HEADWIND, TAILWIND, or CALM.
+    """
+    yield_pct = None
+    change_bps = 0.0
+    zn_price = None
+    zn_change_pct = 0.0
+
+    try:
+        tnx = yf.download("^TNX", period="10d", interval="1d", progress=False, auto_adjust=False)
+        if isinstance(tnx.columns, pd.MultiIndex):
+            tnx.columns = tnx.columns.get_level_values(0)
+        tnx_close = tnx["Close"].dropna()
+        if len(tnx_close) >= 2:
+            curr_y = float(tnx_close.iloc[-1])
+            prev_y = float(tnx_close.iloc[-2])
+            yield_pct = round(curr_y, 2)
+            change_bps = round((curr_y - prev_y) * 100.0, 1)
+    except Exception as e:
+        print(f"[WARN] Failed to fetch ^TNX: {e}")
+
+    try:
+        zn = yf.download("ZN=F", period="10d", interval="1d", progress=False, auto_adjust=False)
+        if isinstance(zn.columns, pd.MultiIndex):
+            zn.columns = zn.columns.get_level_values(0)
+        zn_close = zn["Close"].dropna()
+        if len(zn_close) >= 2:
+            curr_zn = float(zn_close.iloc[-1])
+            prev_zn = float(zn_close.iloc[-2])
+            zn_price = round(curr_zn, 2)
+            zn_change_pct = round(((curr_zn - prev_zn) / prev_zn) * 100.0, 2)
+    except Exception as e:
+        print(f"[WARN] Failed to fetch ZN=F: {e}")
+
+    # Higher yields / lower ZN=F = HEADWIND for long-duration tech
+    if change_bps >= 6.0 or zn_change_pct <= -0.40:
+        regime = "HEADWIND"
+    elif change_bps <= -6.0 or zn_change_pct >= 0.40:
+        regime = "TAILWIND"
+    else:
+        regime = "CALM"
+
+    return {
+        "yield_pct": yield_pct,
+        "change_bps": change_bps,
+        "zn_price": zn_price,
+        "zn_change_pct": zn_change_pct,
+        "regime": regime,
+    }
+
+
+def get_usdjpy_data() -> dict:
+    """
+    Fetch USD/JPY (JPY=X) 24/5 rate and 1-day % change to monitor Yen carry-trade risk.
+    Sharp drops (<= -1.0%) flag UNWIND; moderate drops (<= -0.5%) flag WATCH.
+    """
+    try:
+        fx = yf.download("JPY=X", period="10d", interval="1d", progress=False, auto_adjust=False)
+        if isinstance(fx.columns, pd.MultiIndex):
+            fx.columns = fx.columns.get_level_values(0)
+        close = fx["Close"].dropna()
+        if len(close) >= 2:
+            curr = float(close.iloc[-1])
+            prev = float(close.iloc[-2])
+            chg_pct = round(((curr - prev) / prev) * 100.0, 2)
+
+            if chg_pct <= -1.0:
+                regime = "UNWIND"
+            elif chg_pct <= -0.5:
+                regime = "WATCH"
+            else:
+                regime = "CALM"
+
+            return {
+                "rate": round(curr, 2),
+                "change_pct": chg_pct,
+                "regime": regime,
+            }
+    except Exception as e:
+        print(f"[WARN] Failed to fetch JPY=X: {e}")
+
+    return {"rate": None, "change_pct": 0.0, "regime": "CALM"}
 
 
 def get_vol_index(symbol: str) -> dict:
@@ -403,6 +873,29 @@ def build_strategy_signals(qqq: dict, vxn: dict, breadth: dict, credit: dict) ->
     }
 
 
+def pick_active_narratives(
+    qqq: dict, credit: dict, strategy: dict, us10y: dict, usdjpy: dict
+) -> dict:
+    """Select one fresh bilingual phrase per active regime from WORDING_BANK."""
+    def _pick(category: str, key: str) -> dict:
+        bucket = WORDING_BANK.get(category, {}).get(key, {})
+        en_list = bucket.get("en", [""])
+        zh_list = bucket.get("zh", [""])
+        return {
+            "en": random.choice(en_list),
+            "zh": random.choice(zh_list),
+        }
+
+    return {
+        "us10y": _pick("us10y", us10y.get("regime", "CALM")),
+        "usdjpy": _pick("usdjpy", usdjpy.get("regime", "CALM")),
+        "frama": _pick("frama", qqq.get("frama", {}).get("trend", "CHOP")),
+        "macd": _pick("macd", qqq.get("macd_regime", "PULLBACK")),
+        "credit": _pick("credit", credit.get("regime", "NORMAL")),
+        "vol_spread": _pick("vol_spread", strategy.get("vol_regime", "FAIR_IV")),
+    }
+
+
 def main():
     now_et = datetime.now(ZoneInfo("America/New_York"))
     now_hkt = datetime.now(ZoneInfo("Asia/Hong_Kong"))
@@ -416,12 +909,17 @@ def main():
     qqqe_data = get_etf_metrics("QQQE", session_type=session_type)
     iwm_data = get_etf_metrics("IWM", session_type=session_type)
     nq_futures = get_nq_futures_aligned()
+    us10y_data = get_us10y_data()
+    usdjpy_data = get_usdjpy_data()
     vxn_data = get_vol_index("^VXN")
     vix_data = get_vol_index("^VIX")
     breadth_data = get_ndx_breadth(tickers)
     fg_data = get_fear_and_greed()
     credit_data = get_credit_stress_zscore()
     strategy_data = build_strategy_signals(qqq_data, vxn_data, breadth_data, credit_data)
+    active_narratives = pick_active_narratives(
+        qqq_data, credit_data, strategy_data, us10y_data, usdjpy_data
+    )
 
     payload = {
         "session_type": session_type,
@@ -432,16 +930,20 @@ def main():
         "qqqe": qqqe_data,
         "iwm": iwm_data,
         "nq_futures": nq_futures,
+        "us10y": us10y_data,
+        "usdjpy": usdjpy_data,
         "vxn": vxn_data,
         "vix": vix_data,
         "breadth": breadth_data,
         "fear_greed": fg_data,
         "credit_stress": credit_data,
         "strategy_signals": strategy_data,
+        "active_narratives": active_narratives,
+        "wording_bank": WORDING_BANK,
     }
 
     with open("data.json", "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2)
+        json.dump(payload, f, indent=2, ensure_ascii=False)
 
     print("[OK] data.json updated successfully.")
 
