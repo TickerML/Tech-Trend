@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 01, 2026 · 05:36 PM ET",
-  "updated_hkt": "Dec 02, 2026 · 06:36 HKT",
+  "updated_et": "Dec 01, 2026 · 07:17 PM ET",
+  "updated_hkt": "Dec 02, 2026 · 08:17 HKT",
   "qqq": {
-    "price": 667.68,
+    "price": 668.8,
     "close": 670.01,
-    "change_pct": -0.35,
-    "return_1m": -3.3,
+    "change_pct": -0.18,
+    "return_1m": -3.14,
     "ema50": 686.84,
     "ema100": 694.82,
     "ema200": 680.02,
@@ -27,7 +27,7 @@
     "macd_regime": "COUNTER_RALLY",
     "frama": {
       "value": 647.63,
-      "upper_band": 673.78,
+      "upper_band": 673.79,
       "lower_band": 621.48,
       "dist_pct": 3.46,
       "fractal_dim": 1.48,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 52.62,
+    "price": 52.89,
     "close": 53.13,
-    "change_pct": -0.96,
-    "return_1m": -15.14,
+    "change_pct": -0.45,
+    "return_1m": -14.71,
     "ema50": 61.25,
     "ema100": 65.18,
     "ema200": 64.11,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 275.58,
+    "price": 275.67,
     "close": 275.52,
-    "change_pct": 0.02,
-    "return_1m": -1.34,
+    "change_pct": 0.05,
+    "return_1m": -1.31,
     "ema50": 277.0,
     "ema100": 279.92,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27545.0,
-    "anchor_1600_et": 27571.75,
-    "change_pct": -0.1
+    "price": 27513.0,
+    "anchor_1600_et": 27572.25,
+    "change_pct": -0.21
   },
   "us10y": {
     "yield_pct": 5.05,
     "change_bps": 13.1,
-    "zn_price": 105.59,
-    "zn_change_pct": -0.95,
+    "zn_price": 105.62,
+    "zn_change_pct": -0.92,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 160.79,
-    "change_pct": 0.77,
+    "rate": 160.75,
+    "change_pct": 0.71,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
-      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
       "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
