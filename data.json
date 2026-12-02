@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 02, 2026 · 02:09 AM ET",
-  "updated_hkt": "Dec 02, 2026 · 15:09 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 02, 2026 · 04:42 AM ET",
+  "updated_hkt": "Dec 02, 2026 · 17:42 HKT",
   "qqq": {
-    "price": 670.01,
+    "price": 663.06,
     "close": 670.01,
-    "change_pct": 0.0,
-    "return_1m": -2.97,
+    "change_pct": -1.04,
+    "return_1m": -3.97,
     "ema50": 686.84,
     "ema100": 694.82,
     "ema200": 680.02,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.13,
+    "price": 51.53,
     "close": 53.13,
-    "change_pct": 0.0,
-    "return_1m": -14.32,
+    "change_pct": -3.01,
+    "return_1m": -16.9,
     "ema50": 61.25,
     "ema100": 65.18,
     "ema200": 64.11,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 114.82,
+    "price": 115.83,
     "close": 114.82,
-    "change_pct": 0.0,
-    "return_1m": -1.26,
+    "change_pct": 0.88,
+    "return_1m": -0.4,
     "ema50": 115.66,
     "ema100": 116.36,
     "ema200": 113.84,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 275.52,
+    "price": 275.23,
     "close": 275.52,
-    "change_pct": 0.0,
-    "return_1m": -1.36,
+    "change_pct": -0.11,
+    "return_1m": -1.47,
     "ema50": 277.0,
     "ema100": 279.92,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27293.75,
-    "anchor_1600_et": 27572.25,
-    "change_pct": -1.01
+    "price": 27300.75,
+    "anchor_1600_et": 27571.75,
+    "change_pct": -0.98
   },
   "us10y": {
     "yield_pct": 5.05,
     "change_bps": 13.1,
-    "zn_price": 105.59,
-    "zn_change_pct": -0.22,
+    "zn_price": 105.66,
+    "zn_change_pct": -0.16,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 160.77,
-    "change_pct": 0.72,
+    "rate": 161.19,
+    "change_pct": 0.99,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -10.51
   },
   "vix": {
-    "value": 19.26,
-    "change_pct": -12.3
+    "value": 19.83,
+    "change_pct": 2.96
   },
   "breadth": {
     "ema50": 57.1,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 35,
+    "score": 31,
     "rating": "fear"
   },
   "credit_stress": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
       "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
       "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
@@ -208,8 +208,8 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
