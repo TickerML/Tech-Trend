@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 01, 2026 · 09:51 PM ET",
-  "updated_hkt": "Dec 02, 2026 · 10:51 HKT",
+  "updated_et": "Dec 01, 2026 · 11:57 PM ET",
+  "updated_hkt": "Dec 02, 2026 · 12:57 HKT",
   "qqq": {
     "price": 670.01,
     "close": 670.01,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27410.5,
-    "anchor_1600_et": 27572.25,
-    "change_pct": -0.59
+    "price": 27351.0,
+    "anchor_1600_et": 27571.75,
+    "change_pct": -0.8
   },
   "us10y": {
     "yield_pct": 5.05,
     "change_bps": 13.1,
-    "zn_price": 105.59,
-    "zn_change_pct": -0.95,
+    "zn_price": 105.58,
+    "zn_change_pct": -0.97,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 160.74,
-    "change_pct": 0.71,
+    "rate": 160.54,
+    "change_pct": 0.58,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
-      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
-      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
