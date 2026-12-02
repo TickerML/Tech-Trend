@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 01, 2026 · 11:57 PM ET",
-  "updated_hkt": "Dec 02, 2026 · 12:57 HKT",
+  "updated_et": "Dec 02, 2026 · 02:09 AM ET",
+  "updated_hkt": "Dec 02, 2026 · 15:09 HKT",
   "qqq": {
     "price": 670.01,
     "close": 670.01,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27351.0,
-    "anchor_1600_et": 27571.75,
-    "change_pct": -0.8
+    "price": 27293.75,
+    "anchor_1600_et": 27572.25,
+    "change_pct": -1.01
   },
   "us10y": {
     "yield_pct": 5.05,
     "change_bps": 13.1,
-    "zn_price": 105.58,
-    "zn_change_pct": -0.97,
+    "zn_price": 105.59,
+    "zn_change_pct": -0.22,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 160.54,
-    "change_pct": 0.58,
+    "rate": 160.77,
+    "change_pct": 0.72,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
+      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
