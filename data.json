@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 02, 2026 · 05:05 PM ET",
-  "updated_hkt": "Dec 03, 2026 · 06:05 HKT",
+  "updated_et": "Dec 02, 2026 · 07:04 PM ET",
+  "updated_hkt": "Dec 03, 2026 · 08:04 HKT",
   "qqq": {
-    "price": 665.15,
+    "price": 662.42,
     "close": 666.26,
-    "change_pct": -0.17,
-    "return_1m": -2.34,
+    "change_pct": -0.58,
+    "return_1m": -2.74,
     "ema50": 686.03,
     "ema100": 694.25,
     "ema200": 679.89,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 52.02,
+    "price": 51.37,
     "close": 52.27,
-    "change_pct": -0.48,
-    "return_1m": -12.51,
+    "change_pct": -1.72,
+    "return_1m": -13.61,
     "ema50": 60.89,
     "ema100": 64.92,
     "ema200": 64.0,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 276.54,
+    "price": 276.15,
     "close": 276.97,
-    "change_pct": -0.16,
-    "return_1m": -0.93,
+    "change_pct": -0.3,
+    "return_1m": -1.07,
     "ema50": 277.0,
     "ema100": 279.87,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27378.75,
+    "price": 27232.75,
     "anchor_1600_et": 27414.75,
-    "change_pct": -0.13
+    "change_pct": -0.66
   },
   "us10y": {
     "yield_pct": 5.08,
     "change_bps": 2.2,
-    "zn_price": 105.56,
-    "zn_change_pct": -0.25,
+    "zn_price": 105.66,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.81,
-    "change_pct": 0.75,
+    "rate": 160.67,
+    "change_pct": -0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
       "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
