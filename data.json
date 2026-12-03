@@ -1,21 +1,21 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 02, 2026 · 09:32 PM ET",
-  "updated_hkt": "Dec 03, 2026 · 10:32 HKT",
+  "updated_et": "Dec 02, 2026 · 11:53 PM ET",
+  "updated_hkt": "Dec 03, 2026 · 12:53 HKT",
   "qqq": {
-    "price": 670.01,
-    "close": 670.01,
+    "price": 666.26,
+    "close": 666.26,
     "change_pct": 0.0,
-    "return_1m": -2.97,
-    "ema50": 686.84,
-    "ema100": 694.82,
-    "ema200": 680.03,
-    "rsi14": 49.62,
-    "hv30": 42.08,
+    "return_1m": -2.18,
+    "ema50": 686.03,
+    "ema100": 694.25,
+    "ema200": 679.89,
+    "rsi14": 48.56,
+    "hv30": 42.09,
     "macd_daily": {
-      "macd": -14.38,
-      "signal": -17.02,
-      "hist": 2.65,
+      "macd": -12.49,
+      "signal": -16.12,
+      "hist": 3.63,
       "bullish": true
     },
     "macd_monthly": {
@@ -26,29 +26,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 647.63,
-      "upper_band": 673.79,
-      "lower_band": 621.48,
-      "dist_pct": 3.46,
-      "fractal_dim": 1.48,
+      "value": 650.14,
+      "upper_band": 675.75,
+      "lower_band": 624.53,
+      "dist_pct": 2.48,
+      "fractal_dim": 1.43,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "tqqq": {
-    "price": 53.13,
-    "close": 53.13,
+    "price": 52.27,
+    "close": 52.27,
     "change_pct": 0.0,
-    "return_1m": -14.32,
-    "ema50": 61.25,
-    "ema100": 65.18,
-    "ema200": 64.11,
-    "rsi14": 46.43,
+    "return_1m": -12.09,
+    "ema50": 60.89,
+    "ema100": 64.92,
+    "ema200": 64.0,
+    "rsi14": 45.46,
     "hv30": 122.83,
     "macd_daily": {
-      "macd": -4.76,
-      "signal": -5.35,
-      "hist": 0.58,
+      "macd": -4.3,
+      "signal": -5.14,
+      "hist": 0.84,
       "bullish": true
     },
     "macd_monthly": {
@@ -59,29 +59,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 48.6,
-      "upper_band": 55.2,
-      "lower_band": 41.99,
-      "dist_pct": 9.32,
-      "fractal_dim": 1.43,
+      "value": 49.24,
+      "upper_band": 55.7,
+      "lower_band": 42.78,
+      "dist_pct": 6.15,
+      "fractal_dim": 1.37,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "qqqe": {
-    "price": 114.82,
-    "close": 114.82,
+    "price": 114.73,
+    "close": 114.73,
     "change_pct": 0.0,
-    "return_1m": -1.26,
-    "ema50": 115.66,
-    "ema100": 116.36,
-    "ema200": 113.84,
-    "rsi14": 51.97,
-    "hv30": 31.65,
+    "return_1m": -1.0,
+    "ema50": 115.62,
+    "ema100": 116.33,
+    "ema200": 113.85,
+    "rsi14": 51.76,
+    "hv30": 31.56,
     "macd_daily": {
-      "macd": -1.49,
-      "signal": -1.86,
-      "hist": 0.37,
+      "macd": -1.19,
+      "signal": -1.73,
+      "hist": 0.54,
       "bullish": true
     },
     "macd_monthly": {
@@ -92,29 +92,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 111.18,
-      "upper_band": 114.51,
-      "lower_band": 107.86,
-      "dist_pct": 3.27,
-      "fractal_dim": 1.53,
-      "band_pos": "ABOVE_UPPER",
+      "value": 111.63,
+      "upper_band": 114.88,
+      "lower_band": 108.38,
+      "dist_pct": 2.78,
+      "fractal_dim": 1.45,
+      "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "iwm": {
-    "price": 275.52,
-    "close": 275.52,
+    "price": 276.97,
+    "close": 276.97,
     "change_pct": 0.0,
-    "return_1m": -1.36,
+    "return_1m": -0.78,
     "ema50": 277.0,
-    "ema100": 279.92,
-    "ema200": 275.5,
-    "rsi14": 51.99,
-    "hv30": 26.84,
+    "ema100": 279.87,
+    "ema200": 275.51,
+    "rsi14": 53.52,
+    "hv30": 26.45,
     "macd_daily": {
-      "macd": -2.04,
-      "signal": -2.65,
-      "hist": 0.6,
+      "macd": -1.46,
+      "signal": -2.41,
+      "hist": 0.95,
       "bullish": true
     },
     "macd_monthly": {
@@ -125,43 +125,43 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 273.56,
-      "upper_band": 281.13,
-      "lower_band": 266.0,
-      "dist_pct": 0.72,
-      "fractal_dim": 1.49,
+      "value": 274.04,
+      "upper_band": 281.48,
+      "lower_band": 266.59,
+      "dist_pct": 1.07,
+      "fractal_dim": 1.38,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "nq_futures": {
-    "price": 27443.0,
+    "price": 27590.25,
     "anchor_1600_et": 27414.75,
-    "change_pct": 0.1
+    "change_pct": 0.64
   },
   "us10y": {
     "yield_pct": 5.08,
     "change_bps": 2.2,
-    "zn_price": 105.52,
-    "zn_change_pct": -0.3,
+    "zn_price": 105.47,
+    "zn_change_pct": -0.34,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.79,
-    "change_pct": 0.05,
+    "rate": 160.88,
+    "change_pct": 0.11,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 27.26,
-    "change_pct": -10.51
+    "value": 26.46,
+    "change_pct": -2.93
   },
   "vix": {
     "value": 18.38,
     "change_pct": -4.57
   },
   "breadth": {
-    "ema50": 57.1,
-    "ema100": 53.1,
+    "ema50": 58.2,
+    "ema100": 54.1,
     "ema200": 56.1,
     "sample_size": 98
   },
@@ -174,42 +174,42 @@
     "ig_oas_z": 2.3,
     "hy_oas": 3.51,
     "hy_oas_z": 2.23,
-    "ig_proxy_ratio": 0.8801,
-    "ig_proxy_z": 1.2,
-    "composite_z": 1.96,
+    "ig_proxy_ratio": 0.8785,
+    "ig_proxy_z": 0.81,
+    "composite_z": 1.84,
     "regime": "WIDENING_CAUTION",
     "alert_2sigma": false
   },
   "strategy_signals": {
-    "iv_val": 27.26,
-    "hv30": 42.08,
-    "iv_hv_spread": -14.82,
+    "iv_val": 26.46,
+    "hv30": 42.09,
+    "iv_hv_spread": -15.63,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 1.96,
+    "credit_z": 1.84,
     "credit_ok": false,
     "breadth_ok": true,
     "hedge_status": "WATCHING"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Low fractal dimension signals directional bullish efficiency.",
-      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
