@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 03, 2026 · 05:53 PM ET",
-  "updated_hkt": "Dec 04, 2026 · 06:53 HKT",
+  "updated_et": "Dec 03, 2026 · 07:55 PM ET",
+  "updated_hkt": "Dec 04, 2026 · 08:55 HKT",
   "qqq": {
-    "price": 672.95,
+    "price": 672.67,
     "close": 672.16,
-    "change_pct": 0.12,
-    "return_1m": -1.8,
+    "change_pct": 0.08,
+    "return_1m": -1.84,
     "ema50": 685.49,
     "ema100": 693.82,
     "ema200": 679.86,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.84,
+    "price": 53.76,
     "close": 53.67,
-    "change_pct": 0.32,
-    "return_1m": -11.08,
+    "change_pct": 0.17,
+    "return_1m": -11.21,
     "ema50": 60.61,
     "ema100": 64.7,
     "ema200": 63.9,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 276.74,
+    "price": 276.69,
     "close": 276.71,
-    "change_pct": 0.01,
-    "return_1m": -1.09,
+    "change_pct": -0.01,
+    "return_1m": -1.11,
     "ema50": 276.99,
     "ema100": 279.8,
     "ema200": 275.53,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27655.75,
-    "anchor_1600_et": 27652.75,
-    "change_pct": 0.01
+    "price": 27656.75,
+    "anchor_1600_et": 27652.25,
+    "change_pct": 0.02
   },
   "us10y": {
     "yield_pct": 5.08,
     "change_bps": -0.0,
-    "zn_price": 105.38,
-    "zn_change_pct": -0.27,
+    "zn_price": 105.36,
+    "zn_change_pct": -0.28,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.84,
-    "change_pct": 0.08,
+    "rate": 160.89,
+    "change_pct": 0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,19 +192,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
+      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -212,7 +212,7 @@
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
