@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 04, 2026 · 01:32 AM ET",
-  "updated_hkt": "Dec 04, 2026 · 14:32 HKT",
+  "updated_et": "Dec 04, 2026 · 03:09 AM ET",
+  "updated_hkt": "Dec 04, 2026 · 16:09 HKT",
   "qqq": {
     "price": 672.16,
     "close": 672.16,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27032.25,
+    "price": 27009.25,
     "anchor_1600_et": 27652.25,
-    "change_pct": -2.24
+    "change_pct": -2.33
   },
   "us10y": {
     "yield_pct": 5.08,
     "change_bps": 0.0,
-    "zn_price": 105.58,
-    "zn_change_pct": -0.06,
+    "zn_price": 105.61,
+    "zn_change_pct": -0.03,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.75,
-    "change_pct": 0.11,
+    "rate": 160.97,
+    "change_pct": 0.24,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
