@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 03, 2026 · 09:58 PM ET",
-  "updated_hkt": "Dec 04, 2026 · 10:58 HKT",
+  "updated_et": "Dec 03, 2026 · 11:15 PM ET",
+  "updated_hkt": "Dec 04, 2026 · 12:15 HKT",
   "qqq": {
     "price": 672.16,
     "close": 672.16,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27270.25,
-    "anchor_1600_et": 27652.25,
-    "change_pct": -1.38
+    "price": 27143.5,
+    "anchor_1600_et": 27652.75,
+    "change_pct": -1.84
   },
   "us10y": {
     "yield_pct": 5.08,
     "change_bps": -0.0,
-    "zn_price": 105.48,
-    "zn_change_pct": -0.16,
+    "zn_price": 105.56,
+    "zn_change_pct": -0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.8,
-    "change_pct": 0.14,
+    "rate": 160.87,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
