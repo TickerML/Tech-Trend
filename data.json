@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 04, 2026 · 06:22 PM ET",
-  "updated_hkt": "Dec 05, 2026 · 07:22 HKT",
+  "updated_et": "Dec 04, 2026 · 07:22 PM ET",
+  "updated_hkt": "Dec 05, 2026 · 08:22 HKT",
   "qqq": {
-    "price": 650.26,
+    "price": 648.02,
     "close": 654.41,
-    "change_pct": -0.63,
-    "return_1m": -6.03,
+    "change_pct": -0.98,
+    "return_1m": -6.35,
     "ema50": 684.27,
     "ema100": 693.04,
     "ema200": 679.6,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 48.31,
+    "price": 47.8,
     "close": 49.39,
-    "change_pct": -2.19,
-    "return_1m": -22.38,
+    "change_pct": -3.22,
+    "return_1m": -23.2,
     "ema50": 60.17,
     "ema100": 64.4,
     "ema200": 63.76,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 113.6,
+    "price": 114.53,
     "close": 113.6,
-    "change_pct": 0.0,
-    "return_1m": -3.22,
+    "change_pct": 0.82,
+    "return_1m": -2.43,
     "ema50": 115.54,
     "ema100": 116.25,
     "ema200": 113.86,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 275.79,
+    "price": 274.68,
     "close": 275.8,
-    "change_pct": -0.0,
-    "return_1m": -2.9,
+    "change_pct": -0.41,
+    "return_1m": -3.29,
     "ema50": 276.94,
     "ema100": 279.72,
     "ema200": 275.51,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26925.0,
-    "anchor_1600_et": 26924.5,
+    "anchor_1600_et": 26924.25,
     "change_pct": 0.0
   },
   "us10y": {
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.71,
-    "change_pct": 0.08,
+    "rate": 160.93,
+    "change_pct": 0.22,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -209,7 +209,7 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
