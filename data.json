@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 05, 2026 · 03:14 AM ET",
-  "updated_hkt": "Dec 05, 2026 · 16:14 HKT",
+  "updated_et": "Dec 05, 2026 · 04:10 AM ET",
+  "updated_hkt": "Dec 05, 2026 · 17:10 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
