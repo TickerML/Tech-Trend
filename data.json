@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 04, 2026 · 11:53 PM ET",
-  "updated_hkt": "Dec 05, 2026 · 12:53 HKT",
+  "updated_et": "Dec 05, 2026 · 12:53 AM ET",
+  "updated_hkt": "Dec 05, 2026 · 13:53 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,14 +136,14 @@
   },
   "nq_futures": {
     "price": 26925.0,
-    "anchor_1600_et": 26924.5,
+    "anchor_1600_et": 26924.25,
     "change_pct": 0.0
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.92,
-    "zn_change_pct": 0.27,
+    "zn_price": 106.02,
+    "zn_change_pct": 0.35,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
