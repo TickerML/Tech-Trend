@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 05, 2026 · 09:04 AM ET",
-  "updated_hkt": "Dec 05, 2026 · 22:04 HKT",
+  "updated_et": "Dec 05, 2026 · 09:54 AM ET",
+  "updated_hkt": "Dec 05, 2026 · 22:54 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.25,
+    "anchor_1600_et": 26924.5,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -209,10 +209,10 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
