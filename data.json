@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 05, 2026 · 04:10 AM ET",
-  "updated_hkt": "Dec 05, 2026 · 17:10 HKT",
+  "updated_et": "Dec 05, 2026 · 05:03 AM ET",
+  "updated_hkt": "Dec 05, 2026 · 18:03 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 26925.0,
-    "anchor_1600_et": 26924.5,
-    "change_pct": 0.0
+    "price": 26937.75,
+    "anchor_1600_et": 26924.25,
+    "change_pct": 0.05
   },
   "us10y": {
     "yield_pct": 5.02,
@@ -193,15 +193,15 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -209,10 +209,10 @@
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
