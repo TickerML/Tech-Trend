@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 04, 2026 · 09:52 PM ET",
-  "updated_hkt": "Dec 05, 2026 · 10:52 HKT",
+  "updated_et": "Dec 04, 2026 · 10:52 PM ET",
+  "updated_hkt": "Dec 05, 2026 · 11:52 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -142,8 +142,8 @@
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.92,
-    "zn_change_pct": 0.27,
+    "zn_price": 105.88,
+    "zn_change_pct": 0.22,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
