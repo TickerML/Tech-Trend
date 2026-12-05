@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 04, 2026 · 10:52 PM ET",
-  "updated_hkt": "Dec 05, 2026 · 11:52 HKT",
+  "updated_et": "Dec 04, 2026 · 11:53 PM ET",
+  "updated_hkt": "Dec 05, 2026 · 12:53 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -142,8 +142,8 @@
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.88,
-    "zn_change_pct": 0.22,
+    "zn_price": 105.92,
+    "zn_change_pct": 0.27,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
@@ -208,8 +208,8 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
