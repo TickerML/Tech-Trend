@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 03:11 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 16:11 HKT",
+  "updated_et": "Dec 06, 2026 · 04:03 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 17:03 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,19 +192,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -507,6 +507,11 @@
         "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2ZqZlpjT3AxUDhBV2JYejdjUDdidnFGSU9nTWZQZXI0eVl6YzNKc0VYVHh6cEhPMU15QTdPZnhMT3pFX0RDdVpobFY0UVdiaDk4YWpWU0VlWmY4Z0NHQ1AwOHJBYkJJY0dRRHNSMkI2cE4xUEpqRFZwQVN5X3E0OUk4NWROVDRJUjloWldPX3RqSkFydXdIOHVhQWkzTnVNVzBRbWhXQ1ZoQU9IS1FFNm1OSDFyWnhOdDg1QnlZcVRaaFhwS251c01DWFlFZ0xtV1d2YUFLZlg0aUE3R3ZHU3ZsYUJua0NQSEtFRFBwWUNlLTBhdU83ek13NFdfRzUzZkcwc09sQ3k1Y1l3WlVVTVJnN0RGUWpyTENTYkNPbUZKbHByQTBQTnJBVHVWY1BHNU1jaGJ0YnAzSi1nUWEtQkx4YnZ5TDVTcExkT3J3aw?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "美股周一起啟動23小時、每周5天交易模式",
+        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNkdJTzFDX1o5VzlfbkJyRXY4b19WNDFBX192ZDFaeDZDVFpPNVIzR24tenV5cVQtbXZiVno3Vl9qWmJMbnFXNjY5cUc2RXJDNWZCbS16V2hDYmJBNUUwbEEyeFZ4NUJhSE9tMW1EQkV4TjgyZnY2RW5jVG1wdDgya1JkbDBER01DdU53Z0hoWGlTeExoZFlGN3plSVk2bW5YZkNybmtrdko4NjJYYkxEUkFJUGpBWXo5Q1NZYUF3V05DekY5UzJJNlhxU1J2bXFmTEZUWmMwY2Q5TFhRcnZqenBEM3g2TEVIbllpT21vakVueS1LT2xXNmhnZVJ0YnRvUHJIeWh4Ym9nWl9GdW5LSl9LR3JUdC16SXhwNkNHMVM?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
@@ -520,11 +525,6 @@
         "tag": "AI/TECH",
         "title": "法拉第未來收到納斯達克退市決定",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBnbDNlV3hEUVlsLTgyNUNBYzJMT0Y0X2Z2Rm45OFJwZkdHMV85d0IxYTdQTGtoUy0wLXVfdG1QWEdHX3JJUjBFYlhtdzg4cDZHc1ZOZlNnU2Z1NVllZUJaZ2VNdTVvczBrMlE?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
       }
     ]
   }
