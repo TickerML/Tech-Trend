@@ -1,7 +1,7 @@
 {
-  "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 06:29 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 06, 2026 · 06:17 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 07:17 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -143,12 +143,12 @@
     "yield_pct": 5.02,
     "change_bps": -5.4,
     "zn_price": 105.88,
-    "zn_change_pct": 0.22,
+    "zn_change_pct": -0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.66,
-    "change_pct": -0.17,
+    "rate": 160.64,
+    "change_pct": -0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -503,6 +503,16 @@
       },
       {
         "tag": "MACRO",
+        "title": "GPU助量子計算機實時捕獲並糾正錯誤美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmtVV015TllPdWZrNHFtb1E2NmtyakVIU2RsLXV4amwtMjZqNG1mRXVhLTR3OVc2TWZCV1RWYlVlWUtOaS1JdWdmaTVRSWlhWmJyS0Y5cnduR2JSX21nWG0xb3dFZW5HeVQxd3NnbGxMRXh5TWhwb3NNeG55djRfR182UXI1Y09ldXc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美司法部長稱無證據顯示黃仁勳違法 形容輝達是「良好企業公民」",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTTMxMmx0NWNzNVNNVk5sd0M4M0V5X0RMS2RwSFdwYjZ3NF9iRGdUS0VzRHZYYnA5enAzalNJeEkwWW5nNjN4VGZtZXJuSGQxVzNSNnFXRXdRS1dVSmloRWJJcWdTVjZFVzRwZkptVWRpNGJCeE1SUy1NM2hHWmgtbzNBSnZuOS0xV2dwMDIxWHpuRUJiLXhOcXVGZWxYa19nb1VvYUs2b0x5SzVpUFJUOC1LdlpseXVJNDREN3lrLUV4NmFHMmhWTlRGNEdSajJuNmhUWDJxOXI3blUxNXRXN0pVTk04TDA2Q0tRQjUwRU9OMktSMUQyWXBFc2tBMHRWcVhRYTJyS0VSc0o1MGFwdEVCWVhaaW9iOGZhWG42RjRuZnpHWE9jNWQwaHVjakk0N1FiVzZ5ck02RFVEWl9UOGtaYTczMWw4Mk8tLV9jTnVqcGVHa3NCMEJqMHVYV2FmVXQ3eDZQNHVwVTk4NjZ3MnlhX1NmZGxkcDNXSFhmUGVpb2ZTYU13OFR3Q1JseXJYalRwSUFpYi1kZXZ1bWlfN204SUs?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "全天候買賣 | 美股今起交易加時至23小時 吸走港股資金？",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSVEE4cFUybW9WQUxlczYzbGJxUXl1WTl1RDlueDk4Zl9QTEJFYTVSb0Q2cEFsekN4eUgxQ2U4UVJvV3RFMWxTT2Z6enl1elA5RDVEREJNS21OYVBMTVpfcVRrRGNPNjNaaTh1ZVh6MVdvZ3RPaXNN?oc=5"
       },
@@ -513,18 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美聯儲本週加息25個基點的概率為96.6%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWDZwZkplaU1RMTJmVjFUdnpWVDgtYWRkOTFHa3AwcHBxeGlNRGU0d2tiUXdPVkxibkFiOHZJWUlrakZzbkxHTlptSEpMZW9vbGlhU3JqMklhbTB4WDJJNVZmMjNzeXR1S3U3Q2FZVVJ1NG5tZl9WNWRhZHZOTUxSYlBrR0JQb3NBdkE?oc=5"
-      },
-      {
-        "tag": "MACRO",
         "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
         "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股交易時間拉長至23小時！游庭皓揭最大問題 網友苦笑：全天候虧錢",
-        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
       }
     ]
   }
