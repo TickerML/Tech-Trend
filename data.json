@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 11:20 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 00:20 HKT",
+  "updated_et": "Dec 06, 2026 · 12:15 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 01:15 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,8 +192,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
@@ -205,10 +205,10 @@
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -497,14 +497,14 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "美國司法部長：沒有證據表明英偉達或黃仁勛犯有罪行美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcU83RHFwSTFlT28zRl9rSzQ5LWI4M0x0emE1WU5JdHBhTm9QOFYwbzBRS3VhREgxS0czM3Y4NG9xQ19lTnhuSHdJbk9fSnp4VFA2N1F2VkhzNHp0VFpjVDFvU3MwZi1udjhRMmZpX1RTSDZHVnB1WXRXTzJQb3VkRE9ZTllHejJfalE?oc=5"
+        "tag": "MACRO",
+        "title": "全天候買賣 | 美股今起交易加時至23小時 吸走港股資金？",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSVEE4cFUybW9WQUxlczYzbGJxUXl1WTl1RDlueDk4Zl9QTEJFYTVSb0Q2cEFsekN4eUgxQ2U4UVJvV3RFMWxTT2Z6enl1elA5RDVEREJNS21OYVBMTVpfcVRrRGNPNjNaaTh1ZVh6MVdvZ3RPaXNN?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美國司法部長稱目前沒有證據顯示英偉達及黃仁勳涉嫌犯罪- 國際",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wcmgyRjc4UXFKZm5SSVBrZHJVTzUtV25VOGIwcmFlWHJrWFBGMVRWMUVSU190YldONl8wOHhiN3ZDcDE3M2UzMWdHUnlLdlVSdXFmMGItX0Z3TVVnd0ZnSjYzRlQ5UWVGY0VSS3hBVlE1alA3V2N3?oc=5"
+        "title": "美國司法部長：沒有證據表明英偉達或黃仁勛犯有罪行美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcU83RHFwSTFlT28zRl9rSzQ5LWI4M0x0emE1WU5JdHBhTm9QOFYwbzBRS3VhREgxS0czM3Y4NG9xQ19lTnhuSHdJbk9fSnp4VFA2N1F2VkhzNHp0VFpjVDFvU3MwZi1udjhRMmZpX1RTSDZHVnB1WXRXTzJQb3VkRE9ZTllHejJfalE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "MACRO",
-        "title": "【美股加時】美股推23小時交易 華爾街冷對通宵班、亞洲券商搶攻商機",
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQZW5KaTRZa2N6Slh5TmRuSEhEVlVzZGx5N2NMcjhJUzRxVEJpQUwybThQSWh2Nm5qQTdNSjdfZW92MFRVZ1lTRXdHRTRpcEdIT1JFcGxObFJ3Qm9NRGlXaGxvajZoY2kzWjFXdm5GeENuRGJrZElGTzJnS1NoNTduUU5NN2RrLXNiMDRncG9ORjFNUmFxTm5PeG1QMUdWekd6Uzh6WkZrMlhjdXdRakFDZ2FMb3FQVER0M1JGSmFkUGVCMTdKdWU5VkFmMnZWRnhBWkNTSktNRkpfZmlUMGRVS0NheDZwcVAwNi1GTGs4eldBYXFXMHNRTXNfRTRpOXZualYyamlrMTdka29DVUkxLVRsTVpoQjlqMzlXbF9JT2F4RWtrbmZUU2dINGZPOWxiQk1GN3ljamNkcTBLd2pKN1JMbE4tUmI5blVsRU9oS0dFZjdmNkhjLVduRTdzQXJzN2VXYUxsZkFZRnh3UHdBS2I4RE1ZLURYWWgzak5iMU5qZGRQalFQNkRnaEJOSmFhbEViTlhZamM1NTBhZnlEMERudjhjUElCZS1GbjI3NW1rSXNIazFXejRTcFJTYkVGSDYxSVZkMFdDcno3U045cnNVZ28?oc=5"
+        "title": "美股交易時間拉長至23小時！游庭皓揭最大問題 網友苦笑：全天候虧錢",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達延交季度報告 股價勢再受壓|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQeElOUXo1d1dZV0pGVDh2blpyQmhOUXc3dWZzdmhEUkV1ZlJFcE9kWkliMTJQV093cjV0TEloS0FEUEt2LW5GVXJuZzB6Qi0zaEFpYWJVTGpoTEd2RlFKcThCQlhkMVhnNENaempjZFlfdEtGZ3RNcU1BLWMzZFVlc3RoUTdrRjFJaDVKWDN1MWlVNDFCLTdfTnJIR0lKa1RuVGhVNE1vaGkwMWRVREtwRTNROVdPMHpPZWtrMnM4c2xCY3VEM2U3ejk2aElIQ25CWGt1NGhvMW8xZEhVT3AyNmRCc2VPbFVndGtZYjdLcHFxdG1ZeE9rRXVKWG5xaHlPdHpWOWRRSkRfc1FOUDMyRWRkdnlzak1Fa3ptamhTbzA0R2FNUC1SdUNwSjdHQWVvMWw5Qw?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "整理包／美股即將23小時交易五QA看懂對亞洲的影響| 全球財經| 全球",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuWDZqUnhFeGsxUzNLcmEydFBlREFKZ3I4ODJWdmhuY20xSV8xRENpajJER0VhVzBaRHNVMGJ1eEhlTlZqeVgta3ZhZUcwTG5O?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
       }
     ]
   }
