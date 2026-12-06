@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 10:28 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 23:28 HKT",
+  "updated_et": "Dec 06, 2026 · 11:20 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 00:20 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.25,
+    "anchor_1600_et": 26924.5,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -518,13 +518,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
+        "title": "整理包／美股即將23小時交易五QA看懂對亞洲的影響| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuWDZqUnhFeGsxUzNLcmEydFBlREFKZ3I4ODJWdmhuY20xSV8xRENpajJER0VhVzBaRHNVMGJ1eEhlTlZqeVgta3ZhZUcwTG5O?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "CIA局長評英偉達風波：黃仁勳握機密權限 有義務申報與黃樂關係",
-        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQVDhoRVVaenIwQWxXN1RCRHlEMG1QMl9qTURMUjFNLXRFektNeVhvT1VUVkpMdEppODdfRmZFY3RlaTZWcC1PTnA1WlZYejhtZUtGRHZGWTZZWjZEU3JsWG91dXlWcUVuMU5SNkVETzdsdGhtU1JIdEhtNk9oUVBuUFlwRGtfeXNCYmlUd01mMlo4dEhuR3dqOGpWY256ZkFjTW10QUNLekI4d1ozbHVXYzkzNW9FZy1vdDdhTFZsRUJKVXUtbExWTUhJc21NdXg1RUZPLW4yRWthRXFqbmZxaGZjLU45QzBpQ2hqTDI4VENQRV9BRFl6TFZJcFNPUkJwQUYyUktkemZXX190YVd2VTh2clFsQ0NjNkRiay1wYU5tUlluWmNNelFPaERHVVFwaXBBemIwYWtKWmZiQm9LS0Q2VUxDbmh1YmtsS3VHMFFGTFNrXzE3T1pxRWNnVkJxS3NHYVR2bHQ2NUVaTUNVYXk4eG5PQy1wbDByUU9YVkVQVmZzYWgtYVRSaUpsMFNjZlhaLXQ3VzlwbVdfSnZQS3dJVzVhdGo4S1Bld0xrbTZHTldF?oc=5"
+        "tag": "MACRO",
+        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
       }
     ]
   }
