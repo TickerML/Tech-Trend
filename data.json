@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 08:56 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 21:56 HKT",
+  "updated_et": "Dec 06, 2026 · 09:41 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 22:41 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+        "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
         "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
@@ -488,23 +493,23 @@
         "tag": "AI/TECH",
         "title": "AI notetakers are spreading at work. The legal risks are growing",
         "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
-        "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
       }
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "美股即將邁入23小時交易時代，但大型機構投資者暫不計劃參與夜盤交易",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjQzNEhneXpPXzlDZ0g1TnBCRWZmY25ZQVJRTzE0VHlYT3pYNjhZZlZJS0sydVk1cnVqMVNRR0dTTDZoclZlWFdjbDBHRkwtUlN3d0dKc2tCazdlSnRvTEJhR1h2b28tcGhoRjZhbl9zd3U1VFJ1VlVacUFQMHdrT0ZSY21wY2VjWEE?oc=5"
+        "tag": "SEMI",
+        "title": "美國司法部長：沒有證據表明英偉達或黃仁勛犯有罪行美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcU83RHFwSTFlT28zRl9rSzQ5LWI4M0x0emE1WU5JdHBhTm9QOFYwbzBRS3VhREgxS0czM3Y4NG9xQ19lTnhuSHdJbk9fSnp4VFA2N1F2VkhzNHp0VFpjVDFvU3MwZi1udjhRMmZpX1RTSDZHVnB1WXRXTzJQb3VkRE9ZTllHejJfalE?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "【美股加時】美股推23小時交易 華爾街冷對通宵班、亞洲券商搶攻商機",
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPS3AwM3JpM1VobkxfV0JlZjh0N0dYT242Y0RaRWlfSmYzcHBIYy10cUwtaHlrWkpHT2pUcXdwZ0tVT2F6c1ljMllfZEtVSFBhVG5WN1NnbjY4S00zTmpqVjRYUXJsdjRBdjl2dm5DbTA0X3JJcXVabDU2OFRDV1ZoYmFBQmVCb08xNWlKM3VwZFdLUUlvalV4ZnY3X2Nqai0xUVhRNHk2enBKdDc1NFloU25FN1o5dG4wbWYtX01scHN0R0tJUzJQZGo3ckZIcllwMHpuWC1FNHVoank3Qno4eXJQdGVZWUg3a0hNOTFhY3dTUXdUSTFEUU9KVHBjMkFaZEFfOWZ0S2NVOGdtUkVBR1h5M3ZhcUlXM1MwcUY3VUhRRzdPeUFwTFd4bFdzNHk0bEdaMFo2dzltWkc3YU9EU1VqUlRWVWFvNU5ydlM5UEx3UjhqN1dwczB6R1ZGaTJZTVNSSGNLTHJlS3lOclhKQk1USXpSTzE3SmZGaENGZXdhTm9PeXcxUTFrYVdXWV81aGRXZE93SGRLUGV5VmxhWkltbFlPUkRoU3FmSlNkZHMyQXIxSUxSWDBXMjhsR3hmbEt0TEcyVUlIaVpuQkFxWkFHOU4?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOWndaTnI1M3VLeG9GTEZteVU5ZEJKMG9JeXlISkhmbklOUzZPVzZfTnU0REUxVm1RMV90ZG1QbHhxR0ZaZEx1S2lJcElXb2tTNXNxdExBSU9RNG9ZOTdkYm51VW9qLVVuMWtoZGpwa1Izbkw4TjlEZTVMZEN2NHozY19raV9vTWpCZFVTLUwybmFWaWlrRzRoRkVTcjJ6U2ZWZVY5QVNwS1pWcGd0TGxhd1MzVmQ4SVoyZ2kzZXZHVjlFc1RUaWdTRUpNTkRwUmY0Z0lNNy1ScHFWYzEtSVZmWF9HNHl5bVl4U3FZVlZCN1VxUzhJSlVUQjB6MjU3LUJxYTVoNFcxN29PeWYwZ28yaVVZSUFiOFpuZzRobm8zUXpiU3BqWWkwV3R5dDdOc2VCbTVwTFgwQWx0UDdXa2xyLUVyN3RqMVhFSU0tZVFNNl96dm9mQWxNWkY1NVZvcmJ4YnlmSXU5R2UxdkE4dFVnVFRhUkJ0OXFUNGtWeU41dG5sVWJfRTlYSFdpMjFkSVVBRFdPQm5DSmNXSkQ2eVFxa3hDQm1vTXJZaDBEMjdSREFycWctOUduSGl4OUp0RW5lQ3pGVVZTOA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
       },
       {
         "tag": "MACRO",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "CIA局長評英偉達風波：黃仁勳握機密權限 有義務申報與黃樂關係",
-        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQVDhoRVVaenIwQWxXN1RCRHlEMG1QMl9qTURMUjFNLXRFektNeVhvT1VUVkpMdEppODdfRmZFY3RlaTZWcC1PTnA1WlZYejhtZUtGRHZGWTZZWjZEU3JsWG91dXlWcUVuMU5SNkVETzdsdGhtU1JIdEhtNk9oUVBuUFlwRGtfeXNCYmlUd01mMlo4dEhuR3dqOGpWY256ZkFjTW10QUNLekI4d1ozbHVXYzkzNW9FZy1vdDdhTFZsRUJKVXUtbExWTUhJc21NdXg1RUZPLW4yRWthRXFqbmZxaGZjLU45QzBpQ2hqTDI4VENQRV9BRFl6TFZJcFNPUkJwQUYyUktkemZXX190YVd2VTh2clFsQ0NjNkRiay1wYU5tUlluWmNNelFPaERHVVFwaXBBemIwYWtKWmZiQm9LS0Q2VUxDbmh1YmtsS3VHMFFGTFNrXzE3T1pxRWNnVkJxS3NHYVR2bHQ2NUVaTUNVYXk4eG5PQy1wbDByUU9YVkVQVmZzYWgtYVRSaUpsMFNjZlhaLXQ3VzlwbVdfSnZQS3dJVzVhdGo4S1Bld0xrbTZHTldF?oc=5"
+        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "納指調整期間為何還要買增長股 這隻股息王每年都在默默提高派息",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOdnpuY1IySHBFWDRjN0xfTVJiMlRtYkttWmdwUjFId09sTjlNYXZJdFhHZE0tRU5jOWtpU1YtUk1xUnZvVThXdG5XbG9TRXVBQ2NDaFJRSzhYRWRyLWRiNzg4QjNtOWZONTJ1ZjVVeV9UZmxrc2RHano2Skx1OHBBWURVZ2Y0dnJqcVJIbjVmaWpvTTFoYXQ0cjdDYXhkMGsyY1FBQm9LLVI0MjgzN2h3Z3hhSzJXOThsbDB0ZjZISy0tSV9uZzZmWUk5YkxGLW9TVVVHOENhTlNrUVJOQ1FjTDVWdXVHdFNwVlFxdnRkcUM0UlRPbmZ0RmhfQkxjUkRUMEN4ei02TThyai0wYnNNRmRTWGFCelBvTUkwWEdzeHRubmwtSGk0V1B6R3dCQUFZdEZzeUgzX2FaM3EwdzJPWEgtTHNnbzhTTXc2dG85ZVRIUTFpMDIxMGpBMGN5NWFLdkhhTk9YY0xQa1pIanlLQTJBd3ZzajZTV25xTFVRMVB4WHV5dGMzUm5ab01wOHZOTUlLYVMtUmd5RWVFOHM2RnNXYkVQVnM5cGNCb2pwMzRJZmZWUVlqUW9jbw?oc=5"
+        "tag": "FED/RATES",
+        "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
+        "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOLUxmZmRmQTlBd2o4TVRaNHJoX1Z3c3cyLTFqXy0tTHktbTNILV9kZVJEVmlWNzNScDNnd2plN1ZxcFdMZHdTVXhhRUxOWm5vQnoxSzV1Q1g3c2s3VmhMUVVTb0Y2VFhEQUpnTHRlX3RpbUpOb3c2bHRma3Z0MTRycVhsY3FBNGtxWkZPY2NrYXBiLUtac3FYUUItRlZ6R0RUQVVuQ0gxcWNYOG11SzVKR3JmcGV6OU85bWp6SGhuaEw3ZzByeVVGWXdwbVpCS0s2Q2lzWWVYYmlHRlloTkNUSmVweFpndFlqeks5QmtoRi0zckNaaWNlUTdFeTNwN3FYaXZVeklhdW9TWWlRckt2MUliYjhFYnVJZ1E1Qy1sTjhlSGVCMVpEcG5DVHlOM1FWdzFLdlFyZ1JLU2ZHNE9NTG94RlcxaENVSWNGZHVKQ1FZTk1feHR6WW8zaEZHeWlqckNOcmtTNjZvNGdPRDBWQU5taEVxNEdiVXdXdTZ6Z1VobF9UVS1jZ3ZQYTlKUlZGaFJ6N2FlMDlNMFNBS0h0cW5hYmhPNGF5TUNXUVFhbnFqaS13UWs1M2NhQS1wZUpjTzJQZXd5eFd4UQ?oc=5"
       }
     ]
   }
