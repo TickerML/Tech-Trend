@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 09:41 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 22:41 HKT",
+  "updated_et": "Dec 06, 2026 · 10:28 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 23:28 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -196,23 +196,23 @@
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -502,14 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcU83RHFwSTFlT28zRl9rSzQ5LWI4M0x0emE1WU5JdHBhTm9QOFYwbzBRS3VhREgxS0czM3Y4NG9xQ19lTnhuSHdJbk9fSnp4VFA2N1F2VkhzNHp0VFpjVDFvU3MwZi1udjhRMmZpX1RTSDZHVnB1WXRXTzJQb3VkRE9ZTllHejJfalE?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "【美股加時】美股推23小時交易 華爾街冷對通宵班、亞洲券商搶攻商機",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOWndaTnI1M3VLeG9GTEZteVU5ZEJKMG9JeXlISkhmbklOUzZPVzZfTnU0REUxVm1RMV90ZG1QbHhxR0ZaZEx1S2lJcElXb2tTNXNxdExBSU9RNG9ZOTdkYm51VW9qLVVuMWtoZGpwa1Izbkw4TjlEZTVMZEN2NHozY19raV9vTWpCZFVTLUwybmFWaWlrRzRoRkVTcjJ6U2ZWZVY5QVNwS1pWcGd0TGxhd1MzVmQ4SVoyZ2kzZXZHVjlFc1RUaWdTRUpNTkRwUmY0Z0lNNy1ScHFWYzEtSVZmWF9HNHl5bVl4U3FZVlZCN1VxUzhJSlVUQjB6MjU3LUJxYTVoNFcxN29PeWYwZ28yaVVZSUFiOFpuZzRobm8zUXpiU3BqWWkwV3R5dDdOc2VCbTVwTFgwQWx0UDdXa2xyLUVyN3RqMVhFSU0tZVFNNl96dm9mQWxNWkY1NVZvcmJ4YnlmSXU5R2UxdkE4dFVnVFRhUkJ0OXFUNGtWeU41dG5sVWJfRTlYSFdpMjFkSVVBRFdPQm5DSmNXSkQ2eVFxa3hDQm1vTXJZaDBEMjdSREFycWctOUduSGl4OUp0RW5lQ3pGVVZTOA?oc=5"
+        "tag": "SEMI",
+        "title": "美國司法部長稱目前沒有證據顯示英偉達及黃仁勳涉嫌犯罪- 國際",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wcmgyRjc4UXFKZm5SSVBrZHJVTzUtV25VOGIwcmFlWHJrWFBGMVRWMUVSU190YldONl8wOHhiN3ZDcDE3M2UzMWdHUnlLdlVSdXFmMGItX0Z3TVVnd0ZnSjYzRlQ5UWVGY0VSS3hBVlE1alA3V2N3?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
+        "title": "突發利好！英偉達暗盤大升近7%",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03UXMtRV9wa1dSdjM1MF91X28tOEFUSXljdjBRWllPYm82SUlWNkMxVTUyc1o5SFQ0ZWJUbDRkMmtRc0lCN1BkdWxLMThuUW4xMXN6Mi0tSHFiYTU2VGYtX1YyOFkybDdrOFE?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "【美股加時】美股推23小時交易 華爾街冷對通宵班、亞洲券商搶攻商機",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQZW5KaTRZa2N6Slh5TmRuSEhEVlVzZGx5N2NMcjhJUzRxVEJpQUwybThQSWh2Nm5qQTdNSjdfZW92MFRVZ1lTRXdHRTRpcEdIT1JFcGxObFJ3Qm9NRGlXaGxvajZoY2kzWjFXdm5GeENuRGJrZElGTzJnS1NoNTduUU5NN2RrLXNiMDRncG9ORjFNUmFxTm5PeG1QMUdWekd6Uzh6WkZrMlhjdXdRakFDZ2FMb3FQVER0M1JGSmFkUGVCMTdKdWU5VkFmMnZWRnhBWkNTSktNRkpfZmlUMGRVS0NheDZwcVAwNi1GTGs4eldBYXFXMHNRTXNfRTRpOXZualYyamlrMTdka29DVUkxLVRsTVpoQjlqMzlXbF9JT2F4RWtrbmZUU2dINGZPOWxiQk1GN3ljamNkcTBLd2pKN1JMbE4tUmI5blVsRU9oS0dFZjdmNkhjLVduRTdzQXJzN2VXYUxsZkFZRnh3UHdBS2I4RE1ZLURYWWgzak5iMU5qZGRQalFQNkRnaEJOSmFhbEViTlhZamM1NTBhZnlEMERudjhjUElCZS1GbjI3NW1rSXNIazFXejRTcFJTYkVGSDYxSVZkMFdDcno3U045cnNVZ28?oc=5"
       },
       {
         "tag": "MACRO",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美銀示警全球升息潮恐引爆美股修正！美債實質殖利率逼近3% AI股面臨考驗",
-        "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOLUxmZmRmQTlBd2o4TVRaNHJoX1Z3c3cyLTFqXy0tTHktbTNILV9kZVJEVmlWNzNScDNnd2plN1ZxcFdMZHdTVXhhRUxOWm5vQnoxSzV1Q1g3c2s3VmhMUVVTb0Y2VFhEQUpnTHRlX3RpbUpOb3c2bHRma3Z0MTRycVhsY3FBNGtxWkZPY2NrYXBiLUtac3FYUUItRlZ6R0RUQVVuQ0gxcWNYOG11SzVKR3JmcGV6OU85bWp6SGhuaEw3ZzByeVVGWXdwbVpCS0s2Q2lzWWVYYmlHRlloTkNUSmVweFpndFlqeks5QmtoRi0zckNaaWNlUTdFeTNwN3FYaXZVeklhdW9TWWlRckt2MUliYjhFYnVJZ1E1Qy1sTjhlSGVCMVpEcG5DVHlOM1FWdzFLdlFyZ1JLU2ZHNE9NTG94RlcxaENVSWNGZHVKQ1FZTk1feHR6WW8zaEZHeWlqckNOcmtTNjZvNGdPRDBWQU5taEVxNEdiVXdXdTZ6Z1VobF9UVS1jZ3ZQYTlKUlZGaFJ6N2FlMDlNMFNBS0h0cW5hYmhPNGF5TUNXUVFhbnFqaS13UWs1M2NhQS1wZUpjTzJQZXd5eFd4UQ?oc=5"
+        "title": "CIA局長評英偉達風波：黃仁勳握機密權限 有義務申報與黃樂關係",
+        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxQVDhoRVVaenIwQWxXN1RCRHlEMG1QMl9qTURMUjFNLXRFektNeVhvT1VUVkpMdEppODdfRmZFY3RlaTZWcC1PTnA1WlZYejhtZUtGRHZGWTZZWjZEU3JsWG91dXlWcUVuMU5SNkVETzdsdGhtU1JIdEhtNk9oUVBuUFlwRGtfeXNCYmlUd01mMlo4dEhuR3dqOGpWY256ZkFjTW10QUNLekI4d1ozbHVXYzkzNW9FZy1vdDdhTFZsRUJKVXUtbExWTUhJc21NdXg1RUZPLW4yRWthRXFqbmZxaGZjLU45QzBpQ2hqTDI4VENQRV9BRFl6TFZJcFNPUkJwQUYyUktkemZXX190YVd2VTh2clFsQ0NjNkRiay1wYU5tUlluWmNNelFPaERHVVFwaXBBemIwYWtKWmZiQm9LS0Q2VUxDbmh1YmtsS3VHMFFGTFNrXzE3T1pxRWNnVkJxS3NHYVR2bHQ2NUVaTUNVYXk4eG5PQy1wbDByUU9YVkVQVmZzYWgtYVRSaUpsMFNjZlhaLXQ3VzlwbVdfSnZQS3dJVzVhdGo4S1Bld0xrbTZHTldF?oc=5"
       }
     ]
   }
