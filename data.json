@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 03:57 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 04:57 HKT",
+  "updated_et": "Dec 06, 2026 · 04:43 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 05:43 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.25,
+    "anchor_1600_et": 26924.5,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -513,13 +513,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股韓股週一價格預告：SK海力士預計開盤漲約3.5%，美股盤前普遍走強",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanVxY2MyUHVxR0xVWjVXOEZSMnBqSVZEbGRPM2F4NVlsT3d5YjFjZWxsazd0bWNJUDdveEZlcVhIS2QtSlRJTDNQM2FDTzczT043WnhrUDhlbGlKZlpkLXBYS3VwV0diVmIxeDJyWU03MjFFdXpReDN6SEU4TWJUaTFPeWtHRGtnb1E?oc=5"
+        "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
+        "title": "美股韓股週一價格預告：SK海力士預計開盤漲約3.5%，美股盤前普遍走強",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanVxY2MyUHVxR0xVWjVXOEZSMnBqSVZEbGRPM2F4NVlsT3d5YjFjZWxsazd0bWNJUDdveEZlcVhIS2QtSlRJTDNQM2FDTzczT043WnhrUDhlbGlKZlpkLXBYS3VwV0diVmIxeDJyWU03MjFFdXpReDN6SEU4TWJUaTFPeWtHRGtnb1E?oc=5"
       },
       {
         "tag": "MACRO",
