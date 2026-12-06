@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 06:00 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 19:00 HKT",
+  "updated_et": "Dec 06, 2026 · 06:48 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 19:48 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -196,24 +196,24 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -512,6 +512,11 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "納指調整期間為何還要買增長股 這隻股息王每年都在默默提高派息",
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOdnpuY1IySHBFWDRjN0xfTVJiMlRtYkttWmdwUjFId09sTjlNYXZJdFhHZE0tRU5jOWtpU1YtUk1xUnZvVThXdG5XbG9TRXVBQ2NDaFJRSzhYRWRyLWRiNzg4QjNtOWZONTJ1ZjVVeV9UZmxrc2RHano2Skx1OHBBWURVZ2Y0dnJqcVJIbjVmaWpvTTFoYXQ0cjdDYXhkMGsyY1FBQm9LLVI0MjgzN2h3Z3hhSzJXOThsbDB0ZjZISy0tSV9uZzZmWUk5YkxGLW9TVVVHOENhTlNrUVJOQ1FjTDVWdXVHdFNwVlFxdnRkcUM0UlRPbmZ0RmhfQkxjUkRUMEN4ei02TThyai0wYnNNRmRTWGFCelBvTUkwWEdzeHRubmwtSGk0V1B6R3dCQUFZdEZzeUgzX2FaM3EwdzJPWEgtTHNnbzhTTXc2dG85ZVRIUTFpMDIxMGpBMGN5NWFLdkhhTk9YY0xQa1pIanlLQTJBd3ZzajZTV25xTFVRMVB4WHV5dGMzUm5ab01wOHZOTUlLYVMtUmd5RWVFOHM2RnNXYkVQVnM5cGNCb2pwMzRJZmZWUVlqUW9jbw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股周一起啟動23小時、每周5天交易模式",
         "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNkdJTzFDX1o5VzlfbkJyRXY4b19WNDFBX192ZDFaeDZDVFpPNVIzR24tenV5cVQtbXZiVno3Vl9qWmJMbnFXNjY5cUc2RXJDNWZCbS16V2hDYmJBNUUwbEEyeFZ4NUJhSE9tMW1EQkV4TjgyZnY2RW5jVG1wdDgya1JkbDBER01DdU53Z0hoWGlTeExoZFlGN3plSVk2bW5YZkNybmtrdko4NjJYYkxEUkFJUGpBWXo5Q1NZYUF3V05DekY5UzJJNlhxU1J2bXFmTEZUWmMwY2Q5TFhRcnZqenBEM3g2TEVIbllpT21vakVueS1LT2xXNmhnZVJ0YnRvUHJIeWh4Ym9nWl9GdW5LSl9LR3JUdC16SXhwNkNHMVM?oc=5"
@@ -520,11 +525,6 @@
         "tag": "SEMI",
         "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "澆亞洲散戶冷水 美股23小時交易明登場！花旗高層直言：期待爆量的人可能會相當失望",
-        "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOa0RzTFZhaVdFYm1EeWVkV2o3SnhNWUpOUXFnODVtbFpUNG81SFFLb2VLNzRwaXFUZ0Y5MjVoektTYkVsMU5YejlzUE9mOVBRa3R1NmdQM3VDbkh6NTNTRXl3S090eE1yeExySmlKVHpBMlVMNGJudU9ZX2RNYldXTnp4czkyR0wyY1k2NzRnUEJPR251cDh2OGpQMzlNVy1BV2RYd05yaEo5cGRiTnBNcHFMeF9yeU1NSi15VmZIRE5fSENEaDZVMGdLZkxJSzVUS2c4WWtGT0N2T3dlN1JkM1pHV0EwRHFpSk4tc1Y0VlNoUTZRblBTQlk4Y3g1UjJXSExDVkVHWnNTOFhfNF8wTWp0V0h6RVdwclhZNGxIUnl2YU4xUzh2TFpQUzdabWhWY0VaSUdoaWNIaDI2UlhxMlJIX1h2OGNoc3I2cG15UXFyUlRkaUhHSWZwRl9wdXRfSHZfcmwwM0VPTHYtV1lmNExEdXN4a0NLZGtVbkszbFAyU1Z6bVp2T09JeXA2dV80Z01VaXJ4ci1ObE9QVThlaFktNEhjU1NjNVZ2cW5RRnhaRkl0c25BM2NneE1MWkhGemNVelVCN0I5bFc5R21scHFoNU5JQUZyU2RsenItMjlQM3Z3T04tNVQ5T0NpRnJaMTV3eEQzaVQxN1BCUmVDMXRDY1FWQQ?oc=5"
       }
     ]
   }
