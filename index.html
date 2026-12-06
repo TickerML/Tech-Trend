@@ -51,6 +51,66 @@
     .pulse-dot {
       animation: pulseDot 1.6s ease-in-out infinite;
     }
+    /* Breaking News Scrolling Ticker */
+    .ticker-wrap {
+      width: 100%;
+      height: 32px;
+      background: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      font-size: 12px;
+    }
+    .ticker-badge {
+      flex-shrink: 0;
+      background: #dc2626;
+      color: #fff;
+      font-weight: 800;
+      font-size: 11px;
+      padding: 0 12px;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      letter-spacing: 0.04em;
+      z-index: 2;
+    }
+    .ticker-track {
+      display: flex;
+      white-space: nowrap;
+      gap: 36px;
+      padding-left: 16px;
+      animation: ticker-scroll 55s linear infinite;
+    }
+    .ticker-wrap:hover .ticker-track {
+      animation-play-state: paused;
+    }
+    .ticker-item {
+      color: #e2e8f0;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 0.15s ease;
+    }
+    .ticker-item:hover {
+      color: #38bdf8;
+    }
+    .ticker-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: rgba(30, 41, 59, 0.9);
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    @keyframes ticker-scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
     #desktopPopover {
       transition: opacity 0.14s ease, transform 0.14s ease;
       pointer-events: none;
@@ -64,6 +124,16 @@
   </style>
 </head>
 <body class="min-h-screen font-sans antialiased selection:bg-sky-500/30 selection:text-sky-100">
+
+  <!-- 0. BREAKING NEWS SCROLLING TICKER -->
+  <div class="ticker-wrap" id="newsTickerWrap" style="display:none;">
+    <div class="ticker-badge">
+      <span class="w-1.5 h-1.5 rounded-full bg-white pulse-dot"></span>
+      <span id="tickerBadgeLabel">焦點快訊</span>
+    </div>
+    <div class="ticker-track" id="newsTickerTrack"></div>
+  </div>
+
   <div class="max-w-[1880px] mx-auto px-3 sm:px-4 lg:px-5 py-2.5 flex flex-col gap-2.5">
 
     <!-- 1. UNIFIED TOP HEADER & MACRO BAR -->
@@ -134,7 +204,7 @@
             <button type="button" data-info="nqFutures" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="NQ Futures Info">i</button>
           </div>
 
-          <!-- d) NEW: US 10-Year Yield & Futures (ZN=F) Pill -->
+          <!-- d) US 10-Year Yield & Futures (ZN=F) Pill -->
           <div class="subpanel rounded-lg px-2.5 py-1 flex items-center gap-1.5 font-mono">
             <span class="font-sans text-sky-300 font-semibold">US10Y</span>
             <span id="us10yYield" class="text-slate-100 font-bold">--%</span>
@@ -146,7 +216,7 @@
             <button type="button" data-info="us10y" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="US 10Y Info">i</button>
           </div>
 
-          <!-- e) NEW: USD/JPY Carry-Trade Pill -->
+          <!-- e) USD/JPY Carry-Trade Pill -->
           <div class="subpanel rounded-lg px-2.5 py-1 flex items-center gap-1.5 font-mono">
             <span class="font-sans text-cyan-300 font-semibold">USD/JPY</span>
             <span id="usdjpyRate" class="text-slate-100 font-bold">--</span>
@@ -632,7 +702,7 @@
       'use strict';
 
       // =====================================================================
-      // 1. REALISTIC FALLBACK DATA (Includes us10y, usdjpy, MACD, FRAMA 26/1.5x)
+      // 1. REALISTIC FALLBACK DATA (Includes us10y, usdjpy, MACD, FRAMA, News)
       // =====================================================================
       const FALLBACK_DATA = {
         session_type: 'overnight',
@@ -771,6 +841,16 @@
           credit_ok: false,
           breadth_ok: true,
           hedge_status: 'HEDGE_ACTIVE',
+        },
+        breaking_news: {
+          en: [
+            { tag: 'AI/TECH', title: 'Live US Tech & Macro RSS headlines will populate automatically on the next data.json refresh.', url: '#' },
+            { tag: 'FED/RATES', title: 'Monitor US 10Y Treasury yields and Fed policy expectations alongside Nasdaq-100 breadth.', url: '#' },
+          ],
+          zh: [
+            { tag: 'AI/TECH', title: '美股科技與總經即時焦點快訊將於下一次 data.json 更新後自動載入。', url: '#' },
+            { tag: 'FED/RATES', title: '持續關注美國 10 年期公債殖利率、聯準會動向與納斯達克 100 市場寬度變化。', url: '#' },
+          ],
         },
       };
 
@@ -1267,6 +1347,41 @@
         secondsLeft: 900,
       };
 
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderBreakingNews(newsObj, lang) {
+        const wrap = document.getElementById('newsTickerWrap');
+        const track = document.getElementById('newsTickerTrack');
+        const badge = document.getElementById('tickerBadgeLabel');
+
+        const list = (newsObj && (newsObj[lang] || newsObj.en)) || [];
+        if (!list.length) {
+          wrap.style.display = 'none';
+          return;
+        }
+
+        wrap.style.display = 'flex';
+        badge.textContent = lang === 'zh' ? '焦點快訊' : 'BREAKING';
+
+        const html = list.map((item) => {
+          const url = item.url && item.url !== '#' ? escapeHtml(item.url) : '#';
+          const targetAttr = url !== '#' ? 'target="_blank" rel="noopener noreferrer"' : '';
+          return `<a class="ticker-item" href="${url}" ${targetAttr}>
+            <span class="ticker-tag">${escapeHtml(item.tag || 'MACRO')}</span>
+            <span>${escapeHtml(item.title)}</span>
+          </a>`;
+        }).join('');
+
+        // Duplicate once for seamless infinite scrolling
+        track.innerHTML = html + html;
+      }
+
       function hashString(str) {
         let h = 2166136261;
         for (let i = 0; i < str.length; i++) {
@@ -1413,7 +1528,6 @@
         const lead = pickVariant(seed + '|lead', leadTemplates[l][regime]);
         const extras = [];
 
-        // Flag macro alerts first if active
         if (us10yReg === 'TECH_HEADWIND') {
           extras.push(
             l === 'zh'
@@ -1501,6 +1615,9 @@
         const l = state.lang;
         const dict = I18N[l];
 
+        // 0. Breaking News Ticker
+        renderBreakingNews(d.breaking_news || FALLBACK_DATA.breaking_news, l);
+
         // Language state
         document.documentElement.lang = l === 'zh' ? 'zh-Hant' : 'en';
         document.getElementById('appTitle').textContent = dict.appTitle;
@@ -1578,7 +1695,7 @@
         nqChgEl.textContent = `(${fmtPct(nqChgVal)})`;
         nqChgEl.className = `font-semibold ${pctColor(nqChgVal)}`;
 
-        // d) NEW: US 10-Year Yield & ZN=F Pill
+        // d) US 10-Year Yield & ZN=F Pill
         const us10y = d.us10y || FALLBACK_DATA.us10y;
         const yPct = Number(us10y.yield_pct) || 0;
         const yBps = Number(us10y.change_bps) || 0;
@@ -1599,7 +1716,7 @@
         u10Badge.textContent = u10RegCfg.text;
         u10Badge.className = `px-1.5 py-0.5 rounded text-[10px] font-sans font-bold border ${u10RegCfg.cls}`;
 
-        // e) NEW: USD/JPY Pill
+        // e) USD/JPY Pill
         const fx = d.usdjpy || FALLBACK_DATA.usdjpy;
         const fxRate = Number(fx.rate) || 0;
         const fxChg = Number(fx.change_pct) || 0;
