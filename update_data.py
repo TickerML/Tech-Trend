@@ -2,7 +2,9 @@ import io
 import json
 import os
 import random
+import xml.etree.ElementTree as ET
 from datetime import datetime
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 import numpy as np
@@ -896,6 +898,70 @@ def pick_active_narratives(
     }
 
 
+def _tag_headline(title: str) -> str:
+    t = title.lower()
+    if any(k in t for k in ("fed", "fomc", "powell", "yield", "treasury", "rate", "cpi", "inflation", "聯準會", "聯儲局", "美債", "息口", "利率", "通膨", "通脹")):
+        return "FED/RATES"
+    if any(k in t for k in ("nvda", "nvidia", "tsmc", "amd", "chip", "semi", "asml", "avgo", "輝達", "英偉達", "台積電", "晶片", "半導體")):
+        return "SEMI"
+    if any(k in t for k in ("ai", "openai", "microsoft", "apple", "meta", "google", "amazon", "tesla", "qqq", "nasdaq", "納斯達克", "納指", "科技股", "人工智能")):
+        return "AI/TECH"
+    if any(k in t for k in ("tariff", "war", "crash", "selloff", "credit", "default", "vix", "關稅", "暴跌", "拋售", "危機", "避險")):
+        return "RISK"
+    return "MACRO"
+
+
+def get_breaking_news() -> dict:
+    """Fetch EN (CNBC/Yahoo) and ZH (Google News HK) tech/macro RSS headlines with no API key."""
+    headers = {"User-Agent": "Mozilla/5.0"}
+
+    # 1. English RSS (CNBC Tech/Finance + Yahoo Finance)
+    en_feeds = [
+        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",  # CNBC Tech
+        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",  # CNBC Finance
+        "https://feeds.finance.yahoo.com/rss/2.0/headline?s=QQQ,NVDA,^TNX&region=US&lang=en-US",
+    ]
+    en_keywords = (
+        "nasdaq", "qqq", "tech", "ai", "openai", "nvidia", "nvda", "chip", "semi",
+        "fed", "fomc", "powell", "yield", "treasury", "inflation", "cpi", "jobs",
+        "tariff", "earnings", "rate", "stock", "market", "credit"
+    )
+    en_items, seen_en = [], set()
+
+    for url in en_feeds:
+        try:
+            resp = requests.get(url, headers=headers, timeout=10)
+            root = ET.fromstring(resp.content)
+            for item in root.findall(".//item")[:10]:
+                title = (item.findtext("title") or "").strip()
+                link = (item.findtext("link") or "").strip()
+                if title and title not in seen_en and any(k in title.lower() for k in en_keywords):
+                    seen_en.add(title)
+                    en_items.append({"tag": _tag_headline(title), "title": title, "url": link})
+        except Exception as e:
+            print(f"[WARN] EN RSS fetch failed ({url}): {e}")
+
+    # 2. Traditional Chinese RSS (Google News HK, past 24h)
+    zh_query = quote("(美股 OR 納斯達克 OR 納指 OR 輝達 OR 英偉達 OR 聯儲局 OR 聯準會 OR 美債) when:1d", safe="")
+    zh_url = f"https://news.google.com/rss/search?q={zh_query}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
+    zh_items, seen_zh = [], set()
+
+    try:
+        resp = requests.get(zh_url, headers=headers, timeout=10)
+        root = ET.fromstring(resp.content)
+        for item in root.findall(".//item")[:12]:
+            raw_title = (item.findtext("title") or "").strip()
+            title = raw_title.rsplit(" - ", 1)[0].strip() if " - " in raw_title else raw_title
+            link = (item.findtext("link") or "").strip()
+            if title and title not in seen_zh:
+                seen_zh.add(title)
+                zh_items.append({"tag": _tag_headline(title), "title": title, "url": link})
+    except Exception as e:
+        print(f"[WARN] ZH RSS fetch failed: {e}")
+
+    return {"en": en_items[:6], "zh": zh_items[:6]}
+
+
 def main():
     now_et = datetime.now(ZoneInfo("America/New_York"))
     now_hkt = datetime.now(ZoneInfo("Asia/Hong_Kong"))
@@ -920,6 +986,7 @@ def main():
     active_narratives = pick_active_narratives(
         qqq_data, credit_data, strategy_data, us10y_data, usdjpy_data
     )
+    breaking_news = get_breaking_news()
 
     payload = {
         "session_type": session_type,
@@ -940,6 +1007,7 @@ def main():
         "strategy_signals": strategy_data,
         "active_narratives": active_narratives,
         "wording_bank": WORDING_BANK,
+        "breaking_news": breaking_news,
     }
 
     with open("data.json", "w", encoding="utf-8") as f:
