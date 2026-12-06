@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 02:06 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 03:06 HKT",
+  "updated_et": "Dec 06, 2026 · 03:02 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 04:02 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.25,
+    "anchor_1600_et": 26924.5,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQQjhuUzNPSU9wdFE3STJXQTlQUmhkYnB5dUNOWXViaEVpbldhVWxmZjVJXzdkbG9GMG1Tdy1IRE1LdkkxNUZ5eU16RlMyQng0cHhJYjVxY0xxQW5venl1aFhhUkVabXB4anFHOHdQXzI0a2JtNFRFaFpZVGEtemtZUDBkSDVuNUdZdWVtdlRnM3ZJUWMyUUltNGNfeUN5YTJVZElwTHRrbmVHRDhGWHhTckY5UElsVGZ3cFhFLTFKWFJVM3dBRjBRU3lkbEhmNGh0YkRmNzJKMEJCejR2OG8tZC1SZ0FFQ1ZkdFR4Q0xqTHJNRGZFOEtjNUJyLUlVRWd3UHMtakRESUtxdE9VMFNiZzVjeXdnTjJfeTRYTTd1TjMwOWMzQmVub0x0QnBoRm1KT2pzb0ZLVU5BMDNlMlJhTEpTb2twX3FPWlNEYW9QczlBeTVXT1FDS0g4bzZmT0dzVlE1ZnVaR3Z2dThMSVNta2VkbTdLdmVNd0xZQnlXdEhnZ0owQlpENXI5TU83MlRUTnJ5WWpNdEpuaG41b2ExS2h1cjJ1c184dGVjWG1mSUlPQQ?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "美股每周5/23交易 衝擊加密幣屬性",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNR3g4cXRyWUdJTXc2eE4taks5cFVvSV8tUnpaREFzbUFXSXhaVGxxNll5b2JvaEp0TVhvazI1QWVRNzYxbU1COWJqUk50VDl1ckNfTi11R2lCZy02WjdGLU9ZY3pkaFlSTkJsVlpFa1M3WmpDSGwxMmlkeFlMeDFvVDhfQW5XSURkZWF1dUJPMlhlTkF3bjZMV2NlZFM4eC00d0tlMkdnSVM5TWZycDZmemt3elZoeVZVSUUtcGhlMXNBMVg0cjZ3ZGhUZWVzdklOd0hPenJvMThRVXNfbkU2eU02dDhhWVhFd0NBdDEzWm1VLWxLYW1vcHZNMHJ6aE0xbURWcjFHRFJSdHlI?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "納斯達克12月7日起開啓23小時交易",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PZFVQakxjMklGd1RGUlNJTzdzbWZNekdURjRJLWlsLWp5c3I1VVpQWjFGZExmejBCSGluamszS0wwc0Z4N1g0QUliX2lVVUVRYy1Da2hyS2V4bFVtbVFxdUhGT3o?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "58整理包／美股即將23小時交易5QA看懂對亞洲的影響| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuWDZqUnhFeGsxUzNLcmEydFBlREFKZ3I4ODJWdmhuY20xSV8xRENpajJER0VhVzBaRHNVMGJ1eEhlTlZqeVgta3ZhZUcwTG5O?oc=5"
       }
     ]
   }
