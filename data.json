@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 06:48 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 19:48 HKT",
+  "updated_et": "Dec 06, 2026 · 07:47 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 20:47 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,9 +497,14 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "法拉第未來收到納斯達克退市決定美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbHJqRlY2RzlqYzBWaFNpcTNIMkl4dFZiYkFCcFhSUlhIM0RPT1JKeDRBWXVKanNXSTF6ZUVtcWZjTkFEOElVOXc2TTNCODZLQUNCQmIxbnRuT1hYTDJOeFVXTDVzbEdNR0xNNHlUT3FtWjY5NTlrMnJpN3llOFRHclgzSUZuLVVuT3c?oc=5"
+        "tag": "MACRO",
+        "title": "美股即將邁入23小時交易時代，但大型機構投資者暫不計劃參與夜盤交易",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjQzNEhneXpPXzlDZ0g1TnBCRWZmY25ZQVJRTzE0VHlYT3pYNjhZZlZJS0sydVk1cnVqMVNRR0dTTDZoclZlWFdjbDBHRkwtUlN3d0dKc2tCazdlSnRvTEJhR1h2b28tcGhoRjZhbl9zd3U1VFJ1VlVacUFQMHdrT0ZSY21wY2VjWEE?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -508,8 +513,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
+        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股周一起啟動23小時、每周5天交易模式",
-        "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNkdJTzFDX1o5VzlfbkJyRXY4b19WNDFBX192ZDFaeDZDVFpPNVIzR24tenV5cVQtbXZiVno3Vl9qWmJMbnFXNjY5cUc2RXJDNWZCbS16V2hDYmJBNUUwbEEyeFZ4NUJhSE9tMW1EQkV4TjgyZnY2RW5jVG1wdDgya1JkbDBER01DdU53Z0hoWGlTeExoZFlGN3plSVk2bW5YZkNybmtrdko4NjJYYkxEUkFJUGpBWXo5Q1NZYUF3V05DekY5UzJJNlhxU1J2bXFmTEZUWmMwY2Q5TFhRcnZqenBEM3g2TEVIbllpT21vakVueS1LT2xXNmhnZVJ0YnRvUHJIeWh4Ym9nWl9GdW5LSl9LR3JUdC16SXhwNkNHMVM?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
+        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
       }
     ]
   }
