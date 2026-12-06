@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 01:55 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 14:55 HKT",
+  "updated_et": "Dec 06, 2026 · 02:06 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 15:06 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -461,5 +461,71 @@
         ]
       }
     }
+  },
+  "breaking_news": {
+    "en": [
+      {
+        "tag": "AI/TECH",
+        "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+        "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+        "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
+        "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "AI notetakers are spreading at work. The legal risks are growing",
+        "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+        "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+        "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html"
+      }
+    ],
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳閃電復職內幕：特朗普力保英偉達千億豪賭背後的國安危機",
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQSElLVHlBTVZCSEU4SGhWcU9hYzhYS3lIVEZ1b2ZxckN6YzBSZzdVRHR5R2hpX2lYQnVlYmwxRnliY1N6M2xJZWFrLXRtOTZvQy1fbGxsSHRJeFZ0elptVlZUd1NVNkdsNjAwOU0zd1NXSDFLemVtdU04a1U1SXc3ZldXWERtN1h1QXlpWER6Vi1oNDRpYl90ZElPU2Fyb2l6TWJoRHJXcEhoeVo1WG4zdktfeFBveDZTU2xXQ3NCd0h5ZHV4ejFDbnFURHBhdlEzZEk5STFNRTUwbnVqeXVvVk5wZWJsTGROZ1RRVGdJb1BRcDdnelVUTEtGYUl4NXNNR1VibXF3QTZnM1M2b1VzNWpmX0FRcWlXNlFRSzJRQ0dHUDBCN3piYU40SnlKN0NDZWFCaVA5UXpNWHBEVW9fZ1c2cWdMVVNjbGk3ZjVUemdUNTJoNUE1S2tYNWJ0WVpXSkJkS3p3RUs1RXpNMy16ckRVZm4zbGlhSEttZ3ZZOGhMYWo5R3RTX3BSMkFLSFJnX0VhR3Juc3piWldxYkJTSmticXN1bzItR2NseElUd0ZTMnctWXoyOTVTSUZZN1ZRRlhmeWZKMA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達頂級GPU租賃價格首次環比下跌，馬斯克回應：算力市場已嚴重分化",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2UwSG0zT1lqTDEwaXIzZGg0bzdtSmtQZXBiV1l5cmRabGhSTm9uYjNOVnl1UGs3dTUwRWNUc0FwYVBnV1o0QW5nRXM2aC13c3UtMWNBdmRtbTVOTnRfaGpscENYU3NzblR5QzlMeVhpaEZQWVdVU2NVajlUYVJPbi1mbmhWSnlNT2c?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByT081QTgtNUIxVkpnS2VYZ3FybFJaZEtfeGpPaTRtR29sTVVqbFdWRFJmQjNDa1hQb2s0Tm52a3pIRGJRRW1yNzFwY1c3MnNZTUZXRzN3SXVJS212dzhKRC0tS3loclU?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股下週迎2考驗 分析師：恐震盪3至6個月",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPMk5IRlJzejNxMFU3RXJfQ1lVSnc4RFBZSGNJQk1wZThXeWMwa3AtV3I0NGZoMVpfQVJVcldiRWdpcG5uSVEtSkRqR1dDcE1LYklfbDlrQUNod2U2SFNPTWMxcEhSYVFoaXU3dm1Bb3YxVXFrM3d6bjhIcVRQdHZiTW9feS1sbzJNMVZPOXdqTlFIWjdPR0tlNjV5OVozbDAwdjhlbnFMLS1HR052Z2RDWE8tQUFpUWRfbmh2MnF4ZlVKNWxMcEhhNnpxSkROSDJZQmVGdTlhWFJGdVpXUG5pMEZRQXctZ2NGa0t6d1JYdmJlUHVmbFZVR1BoY0d4bEptWm9qdWFwYmUtNlNDNUJOTDUxaFJzZzhHZVE?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股交易時間大變革！那斯達克、紐交所12/6起開放23小時交易",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RenRkcEpldFVyMzFmT0JnNS1FczJHVUpIM25jbE4xTDNFeFVGb09BYTYyd1ItY0puUnFkeENBSUNXUzZ0MUZBTU1xYUtVeUdIbTlISzN1eDZrTUo3elpn0gFkQVVfeXFMTUJNQjU2T3B0enF5VmJhLURaZXBfX2JLZm1ZUHVLRFRZZGZhTFkwY3hXb2xydXJrRmg4azVpeFhuZ0I1TG9oSW1uMk1TWFZtNXZmSTJBaXJtakVkc0t0R3BmUzlEXw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "這會是納斯達克的底部嗎？",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTQ3QWxEeWEtRXNndTc3WGl0QjUyRVNTbjBadTRnSk1JUW9MRFRNUU1kNTVxZnl6dFBuWXlrUXJPa0htTlFkUVNRSE1KT2R4bG1rVmFyLV95RU1jb2N2VjJEcVQwc2NWclBxMzlqelNDejlqQTBCR0dUZzJUc19VXzVlMXp4UUZET3BPX2VXZzF1V3A2a3JPcEJtN2l6Z1E?oc=5"
+      }
+    ]
   }
 }
