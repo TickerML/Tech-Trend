@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 07:47 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 20:47 HKT",
+  "updated_et": "Dec 06, 2026 · 08:56 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 21:56 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.5,
+    "anchor_1600_et": 26924.25,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
       "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -502,9 +502,14 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcjQzNEhneXpPXzlDZ0g1TnBCRWZmY25ZQVJRTzE0VHlYT3pYNjhZZlZJS0sydVk1cnVqMVNRR0dTTDZoclZlWFdjbDBHRkwtUlN3d0dKc2tCazdlSnRvTEJhR1h2b28tcGhoRjZhbl9zd3U1VFJ1VlVacUFQMHdrT0ZSY21wY2VjWEE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
+        "tag": "MACRO",
+        "title": "【美股加時】美股推23小時交易 華爾街冷對通宵班、亞洲券商搶攻商機",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPS3AwM3JpM1VobkxfV0JlZjh0N0dYT242Y0RaRWlfSmYzcHBIYy10cUwtaHlrWkpHT2pUcXdwZ0tVT2F6c1ljMllfZEtVSFBhVG5WN1NnbjY4S00zTmpqVjRYUXJsdjRBdjl2dm5DbTA0X3JJcXVabDU2OFRDV1ZoYmFBQmVCb08xNWlKM3VwZFdLUUlvalV4ZnY3X2Nqai0xUVhRNHk2enBKdDc1NFloU25FN1o5dG4wbWYtX01scHN0R0tJUzJQZGo3ckZIcllwMHpuWC1FNHVoank3Qno4eXJQdGVZWUg3a0hNOTFhY3dTUXdUSTFEUU9KVHBjMkFaZEFfOWZ0S2NVOGdtUkVBR1h5M3ZhcUlXM1MwcUY3VUhRRzdPeUFwTFd4bFdzNHk0bEdaMFo2dzltWkc3YU9EU1VqUlRWVWFvNU5ydlM5UEx3UjhqN1dwczB6R1ZGaTJZTVNSSGNLTHJlS3lOclhKQk1USXpSTzE3SmZGaENGZXdhTm9PeXcxUTFrYVdXWV81aGRXZE93SGRLUGV5VmxhWkltbFlPUkRoU3FmSlNkZHMyQXIxSUxSWDBXMjhsR3hmbEt0TEcyVUlIaVpuQkFxWkFHOU4?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "據報英偉達正審查涉台灣供應鏈 CBS︰英偉達的香港合作批發商涉與北京、解放軍有關",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBtN2lIRU1QeUJZQm9TRzczcTc5c0lRRnlFZGt4T2RFelFBZWdRNXFZeklVcTdBSVRYOTBjOTJaNWRwUXZFclpPWFZGRDlUQW1WYmtfN3p2Y0JiR1ZxUGR6MFdwaURrSW80NU55bQ?oc=5"
+        "title": "輝達台灣員工涉嫌經日本向中國大陸走私半導體被起訴",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5QXZzVHRlVWdTdE5wbThiODFUb3BLaXBhdEREWGJIakVJQ2JfMlMwRWVXMnlnVEdZRHVPWjlhVkRsXzJTYm1oM1EyeDFMcEMyd3BOYWZSNnc?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "納指調整期間為何還要買增長股 這隻股息王每年都在默默提高派息",
         "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOdnpuY1IySHBFWDRjN0xfTVJiMlRtYkttWmdwUjFId09sTjlNYXZJdFhHZE0tRU5jOWtpU1YtUk1xUnZvVThXdG5XbG9TRXVBQ2NDaFJRSzhYRWRyLWRiNzg4QjNtOWZONTJ1ZjVVeV9UZmxrc2RHano2Skx1OHBBWURVZ2Y0dnJqcVJIbjVmaWpvTTFoYXQ0cjdDYXhkMGsyY1FBQm9LLVI0MjgzN2h3Z3hhSzJXOThsbDB0ZjZISy0tSV9uZzZmWUk5YkxGLW9TVVVHOENhTlNrUVJOQ1FjTDVWdXVHdFNwVlFxdnRkcUM0UlRPbmZ0RmhfQkxjUkRUMEN4ei02TThyai0wYnNNRmRTWGFCelBvTUkwWEdzeHRubmwtSGk0V1B6R3dCQUFZdEZzeUgzX2FaM3EwdzJPWEgtTHNnbzhTTXc2dG85ZVRIUTFpMDIxMGpBMGN5NWFLdkhhTk9YY0xQa1pIanlLQTJBd3ZzajZTV25xTFVRMVB4WHV5dGMzUm5ab01wOHZOTUlLYVMtUmd5RWVFOHM2RnNXYkVQVnM5cGNCb2pwMzRJZmZWUVlqUW9jbw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股「23小時交易」12·7啟動亞洲散戶需求升溫華爾街大行反應冷淡- 財經快訊",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12eXNUTzFEaVEySmdKMW51VmYwV283Zzh3NnJwdmViN0J4clF2TUdQVGpGblFuanRZLTdMNHZQejlwMkdJZ2Y3S2ZSQ1NCQ0ZkY1VTUlpyaTVvTlRuQzV1aTF0R29QYWlYV09RbUtFWm1RakhrVURvZ3BR?oc=5"
       }
     ]
   }
