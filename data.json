@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 01:39 AM ET",
-  "updated_hkt": "Dec 06, 2026 · 14:39 HKT",
+  "updated_et": "Dec 06, 2026 · 01:55 AM ET",
+  "updated_hkt": "Dec 06, 2026 · 14:55 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -196,16 +196,16 @@
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
+      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
