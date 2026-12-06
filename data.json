@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 06, 2026 · 12:15 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 01:15 HKT",
+  "updated_et": "Dec 06, 2026 · 01:12 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 02:12 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26937.75,
-    "anchor_1600_et": 26924.5,
+    "anchor_1600_et": 26924.25,
     "change_pct": 0.05
   },
   "us10y": {
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQeElOUXo1d1dZV0pGVDh2blpyQmhOUXc3dWZzdmhEUkV1ZlJFcE9kWkliMTJQV093cjV0TEloS0FEUEt2LW5GVXJuZzB6Qi0zaEFpYWJVTGpoTEd2RlFKcThCQlhkMVhnNENaempjZFlfdEtGZ3RNcU1BLWMzZFVlc3RoUTdrRjFJaDVKWDN1MWlVNDFCLTdfTnJIR0lKa1RuVGhVNE1vaGkwMWRVREtwRTNROVdPMHpPZWtrMnM4c2xCY3VEM2U3ejk2aElIQ25CWGt1NGhvMW8xZEhVT3AyNmRCc2VPbFVndGtZYjdLcHFxdG1ZeE9rRXVKWG5xaHlPdHpWOWRRSkRfc1FOUDMyRWRkdnlzak1Fa3ptamhTbzA0R2FNUC1SdUNwSjdHQWVvMWw5Qw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "整理包／美股即將23小時交易五QA看懂對亞洲的影響| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuWDZqUnhFeGsxUzNLcmEydFBlREFKZ3I4ODJWdmhuY20xSV8xRENpajJER0VhVzBaRHNVMGJ1eEhlTlZqeVgta3ZhZUcwTG5O?oc=5"
+        "tag": "AI/TECH",
+        "title": "納斯達克12月7日起開啓23小時交易",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PZFVQakxjMklGd1RGUlNJTzdzbWZNekdURjRJLWlsLWp5c3I1VVpQWjFGZExmejBCSGluamszS0wwc0Z4N1g0QUliX2lVVUVRYy1Da2hyS2V4bFVtbVFxdUhGT3o?oc=5"
       }
     ]
   }
