@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 07, 2026 · 01:27 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 14:27 HKT",
+  "updated_et": "Dec 07, 2026 · 03:13 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 16:13 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26740.5,
+    "price": 26822.0,
     "anchor_1600_et": 26924.5,
-    "change_pct": -0.68
+    "change_pct": -0.38
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.81,
-    "zn_change_pct": -0.19,
+    "zn_price": 105.88,
+    "zn_change_pct": -0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.73,
-    "change_pct": -0.13,
+    "rate": 160.61,
+    "change_pct": -0.2,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,9 +502,14 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "Anthropic(ANT.US)CEO呼籲全球應暫停發展AI美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1dxT2dRX1VsVVAtdzVHNzQ1clA0SDZFeUdycHEtci1URlUwYUtsYjNmdUxGckdXVHNwSlIwc1N5VTQ5eDZRZzhxNXdlVzFSdVBWc0NZZmtVVEtSWWZnamNJdGdfUU9NQWswMzkxVmRTUnBZNHNCcXNHRkhPRDZld29qdTNJTmVGbWVJ?oc=5"
+        "tag": "MACRO",
+        "title": "國家外交部：對美出口管制措施中方立場一貫美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYS04ZGQtMlhlWWd0S1ZIeFhWUGEtM2dBNEF4bENJUlA4VS1Kd3Q1VTNOa1VrU0d1cHpqT2dWRmJKMHhHSjc3cEFMSnRfbVpIaGdoUS1CYjR1bVFmWnRDX2dubTdPbWtGREIxMFBFVm5iX1h4aXNpc2FYUFRkY3FIZHVjdjgzdm5qVTY4?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達晶片走私與間諜風波 黃仁勳背後8律師身分曝光",
+        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNeEl0UHJwZjFmZFV2RjVteHEzdDFwMmtxUU1YdHFPMUQzZ28zSDlKT2U3MVFYcU16eU51bUt4dXN3bmZnUnV1SVhXdlhaOEtwZFNuN0NmTk9vZVdsTHY4Y1BncFd1MWRrcG9PMU5OY0FHbVF5Y1h6MnVBeTlKQzJDUkdzakVoY09sQlp2NWxhQWlQZGk3THFheU5ybGpuR0JnRXNndG5ZVWVRZm5HMXc3YzhoU1BGTzNQdEdveXZXRFlnTjIyRXRfVlZUaHlPcUhGa1ZEbFNhNDFLTDdVRl9EOWxpQlJkcDlDSEE1UDBGdTAxYlZvMTB3VDIzeE9iZXVkUXVyNmlicEZHUDNGUFk4eURHWVI4WnFzTW5nci1FU0RlY08zRHVRNXM5VGI3VnJpa0htbHRaWEVCS3pKMXl1QWtKSXA5dlVaMXFtdWF1dzdLN2xWLUc1RHVpZUdpY0hkY0h0TGJvdFZ3QnRsVFM5QUVIaVZiN3A1N0tKUWhLS1ctWGRWZWpPZVMydkw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股開啟23小時交易制",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "黃金連續第四日上漲，交易員在聯準會會議前重新評估利率前景",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNZ0dfOEdHTWVoYVZUSkVKREZPOXhLUDNaY0ZfY3pqbXhwX2RPdDRvMVJYTTFUNFhjdC11NWJHWW56MjFxX1JyX3ZYQVlmMmpsNkdFMHZ4VWhDdm1Vc3JnQ3Z3N21yUnlzdVJuVmFBR1ZWeWxHV0dZd0dKR3ZFUHNkQm93MEZtdE5nbEJQV3pIVEZGcnZpMDg3RzBRdTFYR3dMVmwtblktSklYYXNpcXg1UWNNMk1LRW5adVpqaUNKTXpwaEE4d0thQTJua2MwVzc5NWpTUWtwZ0ZndG9IUXdBSWY2WnpPdFRYY0UtT0NCT3NEVENWOTZCb1FNYkZLdEFCdG5xMHJ3NGNNYk9KNC13MV9DRHVpSkhTalZWY1o3YmphU0I1QlIySzVSQ3lrWTYxcC15eEpwT3RNOUlfeC15LThhTF9QYk5PU2Y4NFQ0bVZyb0RxREpUVjFyelBsOG1FcHZDcTFicW5ZbXR0eUZxck5UUjNQWFBpTy1MbTJEQWI1cDd2enQ1RExpU0VVZF9VNmVxSVRGa1U4dncwQVR2d0t4OA?oc=5"
+        "title": "正常開收盤不變…解答美股23小時交易的五個疑問",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tOUVaaWlxQm5HX2RsZFJaSXNLYjcwVVBWcHkybkl0T0dMSzJlSjZJOGlvZWZhVlpTSGM0dzZkQlJkSXV6UzN0emE1Q2w0S18yQTJqajZfVG43cFRB0gFiQVVfeXFMTk5jNm9FZ0FhNG10T2g2Mm90UDBNamd0ODh5UzV6eWRGdDZXTTdBSXVRTXFIRXJMY3hZaC16aWFTMlpuVjBGZ3lENS00SkdoZnBKenp4NWduQkJSU3puUGNZNWc?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "快訊：美股啟動「23小時交易」",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82ekx6OGxvaFZ5YzluS3gxa01iWk5PalUwQzdlcFd4c1VIWkRRQlEyS3N3ZDBQUXphMVQxTURrX25CM3ZKZWFQbFNKYXRFUEhZMHJvZmFULTg?oc=5"
+        "title": "美股開啟23小時交易制",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
       }
     ]
   }
