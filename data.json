@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 07, 2026 · 12:07 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 13:07 HKT",
+  "updated_et": "Dec 07, 2026 · 01:27 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 14:27 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26815.0,
+    "price": 26740.5,
     "anchor_1600_et": 26924.5,
-    "change_pct": -0.41
+    "change_pct": -0.68
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 106.02,
-    "zn_change_pct": 0.35,
+    "zn_price": 105.81,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.87,
-    "change_pct": -0.04,
+    "rate": 160.73,
+    "change_pct": -0.13,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -497,34 +497,34 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股開展23小時交易 紐約證交所：便利亞太區投資者參與",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Anthropic(ANT.US)CEO呼籲全球應暫停發展AI美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPN1dxT2dRX1VsVVAtdzVHNzQ1clA0SDZFeUdycHEtci1URlUwYUtsYjNmdUxGckdXVHNwSlIwc1N5VTQ5eDZRZzhxNXdlVzFSdVBWc0NZZmtVVEtSWWZnamNJdGdfUU9NQWswMzkxVmRTUnBZNHNCcXNHRkhPRDZld29qdTNJTmVGbWVJ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股23小時交易時代來臨 亞洲股民不再捱夜 懶人包拆解6大重點",
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUVdiSHdmQlluM2RidEU5YVVWSUVQM0JYUnBTODZKS1VEZVhhRWpGLVEyNy1ZNmJCRm1XNHZNMlI3bGlTY3VpUUJoTzh5bkc5YWliekpRVjFZWmFLU0F3b3MyRlhHZUxDSTdSWFJOZkVBcGljOFN2VWFRMGh2SmNaWXpiNlVCUHpfTURJeHNlNF9UYkNjLXp2NjZmQ3dJWWIwVU5LX3RsNWQ1N0xxWTdrUFBQZmZzWi0tVHlndzdkWnlQNldNd3k5QlFQcGJnR3NGZnlGRl9vOEkySDdFcUo4MmFidXU1VTR5ajc3RkxIeVh1Z3FNNGVTQ3gydnRnQTlxMjdPMlVROGFnQ0d1NkRmb2JwUHhudUFicVMtLVVscjJnVHlQUkJ5YVhCMHR1SzlfN2c3TnhMLXJJN3pRY20zVjhGaW1pbVJ1MGhsZVR3TU11SEFyYWV0RzBLbFo3SGJhQ2ZEQm52S1EyRF81YzRaZmk5U2lxRTZUYko2S2ZvVmVERHFLQzhVd3pGUmtTaDJJT2s2QWtDQXRxWndhMFhqb1dMakoxUjEwM1dZbmlrdVpHTHc?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股開啟23小時交易制",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
+      },
+      {
         "tag": "FED/RATES",
-        "title": "《大行》高盛：聯儲局本周料加息25基點 2027年點陣圖中位數或僅再加一次",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDNORXJWMWNTWmNYTnkzYTNUR0l3b284cHZlUVAtaXByU2tZQlJLdlFrNnZZZ1ZUNGVRY0RFR1Zxc211eWMxZ0ZkdU5JdTJ4OGNfbk1kZUJfWHd0Nzd2aHA4eFdFTkdhWDhzY0ttVGgxWGtNYzQ1SEdTVzh2LXliQkpQV1h5bC1EUi04?oc=5"
+        "title": "黃金連續第四日上漲，交易員在聯準會會議前重新評估利率前景",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNZ0dfOEdHTWVoYVZUSkVKREZPOXhLUDNaY0ZfY3pqbXhwX2RPdDRvMVJYTTFUNFhjdC11NWJHWW56MjFxX1JyX3ZYQVlmMmpsNkdFMHZ4VWhDdm1Vc3JnQ3Z3N21yUnlzdVJuVmFBR1ZWeWxHV0dZd0dKR3ZFUHNkQm93MEZtdE5nbEJQV3pIVEZGcnZpMDg3RzBRdTFYR3dMVmwtblktSklYYXNpcXg1UWNNMk1LRW5adVpqaUNKTXpwaEE4d0thQTJua2MwVzc5NWpTUWtwZ0ZndG9IUXdBSWY2WnpPdFRYY0UtT0NCT3NEVENWOTZCb1FNYkZLdEFCdG5xMHJ3NGNNYk9KNC13MV9DRHVpSkhTalZWY1o3YmphU0I1QlIySzVSQ3lrWTYxcC15eEpwT3RNOUlfeC15LThhTF9QYk5PU2Y4NFQ0bVZyb0RxREpUVjFyelBsOG1FcHZDcTFicW5ZbXR0eUZxck5UUjNQWFBpTy1MbTJEQWI1cDd2enQ1RExpU0VVZF9VNmVxSVRGa1U4dncwQVR2d0t4OA?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "快訊：美股啟動「23小時交易」",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82ekx6OGxvaFZ5YzluS3gxa01iWk5PalUwQzdlcFd4c1VIWkRRQlEyS3N3ZDBQUXphMVQxTURrX25CM3ZKZWFQbFNKYXRFUEhZMHJvZmFULTg?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股23小時交易開跑 輝達夜盤成交值稱王 一度跌3.7%",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE42aUt6UFJLMHR1bmkwQ0RtTGhReTlCSVdxOExvdHhIZF9xbVVhQUM3VTN6dERjTEktM21XcDNTVEhzZk9zM0FIdWRqQndUQndC?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達估值下調股價承壓 港股則有望迎回升拐點",
-        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNNkdyV0tNT3JGa0dQZmtxc1M5MVdTb0RRZVJ0dFpmY2VqaE5vMG01MGtwLXVHRUhGT0VXX2cwZW9Sci13ejVvSmM2cnJ1Y0xadlRJWnFiamlkUXFKREp4MWU2RmxWTUxSUVFuWEs5cldJY2pHREdickVjblZsQ2pfWG9qR0xuQkFCeW9NWDh4VlpjdEF1bl92VEVsbFNlYW04SlU3dUZZcDBZWUhIZzItUDEtNk1aVEdLM0ZER2RqNi1tX1ZYT3VaOU5HUjlyS1EweDU4c3hEbmpBakwydTJSZmlLNjQ3eFRwbVN1SEhMRTF6MVpodGYzYlJMcGxxWG9TSTdER2hUdUZybk8yZ3Y5ZGJPaTdZUm9KSDdPM0JuYzVlTVU5N2VGSWNPb191WW9PcG1odDlYWDdkb0k5bGN6Vmh2bUJ0NVEtS3NMU2h6UFphNlREZHpCNTRrQQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "本周焦點：超級央行周、美國CPI、美股開展23小時交易",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPaWRGUDZBUWlVY0ZyZTB6ckR2X1lVUmgxcFRCZDdEazZ0SGl1QUt6WXRRa3llS3M5eTFEX3VqdFVyV2JPRnRRc0NqS1VLNEFsSXpuQ19iMUJLOUZZRG16cmIyTm1LTUZZcTVDTW5Xdw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "晶片走私丨輝達重新評估台灣部分產品出貨合規性",
-        "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNczZHeU0wckRLMHRQM2NJV0RyX1ZOeGRkMU9UVmFDVzZjQU5pOVZ5TnRSeVJITW9UZV93MXVadWVHaTR2V3JOcXFVS3lrcDBEWUc1aVlDRGVpVTItbm9hdU5BUDgtWFF1N1NrbFliQVZvOEFKWm96Vk1WVFJvZ1dIR2swQjg1VU5DUjU0ZUFQN2NnNXhobHc2cnhxN2pCV3NqRk5WaUtSUGZPUTZWMmk4dTlVMDFfWUZvbkxYQXAxUVJaSFdlei1wOWNzRW9GMUxRU011c2wtVGtJQTU4cTNuaklyU2JDVlJUU0o2ck9QSmNPTkJDZ0tfREZ4Tnlna1NrRXk0ZUYtdE50M1BaMjZ2RnFYZ0lEeWxubFcwNDJyUUp3NUU5X1lGMVRjRzdsbTA1QVdvVVVUbXJqRGpGQ09nNWtxYnN3b1EtOGpkV09fQ1dCRkx5cjhseTFzcHh4V0M3V2ZBbmtTMzM5NUVwcmc?oc=5"
       }
     ]
   }
