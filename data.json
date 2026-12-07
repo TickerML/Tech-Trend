@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 06, 2026 · 06:17 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 07:17 HKT",
+  "updated_et": "Dec 06, 2026 · 07:12 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 08:12 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26937.75,
-    "anchor_1600_et": 26924.5,
-    "change_pct": 0.05
+    "price": 27068.25,
+    "anchor_1600_et": 26924.25,
+    "change_pct": 0.53
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.88,
-    "zn_change_pct": -0.13,
+    "zn_price": 105.83,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.64,
-    "change_pct": -0.18,
+    "rate": 160.77,
+    "change_pct": -0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -197,23 +197,23 @@
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,14 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPaWRGUDZBUWlVY0ZyZTB6ckR2X1lVUmgxcFRCZDdEazZ0SGl1QUt6WXRRa3llS3M5eTFEX3VqdFVyV2JPRnRRc0NqS1VLNEFsSXpuQ19iMUJLOUZZRG16cmIyTm1LTUZZcTVDTW5Xdw?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "美股期指週一走升 AI概念股領軍反彈",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOW0yR1RpaVlxMTdYVXctOXlyZEtZNGVlQ2loclNrd3hTc2tabFdONFJIRHNPTnNxRzZsOVZTNnM2d0hiMGlhRml6OFdIV2p1RnhXR3QtSmFzQXV2YWs1LS1BYVI2SkRJbzU1enVQdmJxckVYLVRNN3ViMTNnRXFpeFp5LV9qdEc2WjlOYjBhSmtoWkFVUklFMWRTNFE3UzllWmVzR2JUNFlVQkpHUUUxdWpicEJJZkFueE15bURVUXFHQlFoSHRENXF3ampxaVVNSmtzT24xcHd5Vko1MXpYc0JkMThTVDJvR0RvNzgxczA3cUZDY2tHNzNQRHJhRWM2bG1MVkxlQ1Y?oc=5"
+      },
+      {
         "tag": "MACRO",
-        "title": "GPU助量子計算機實時捕獲並糾正錯誤美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmtVV015TllPdWZrNHFtb1E2NmtyakVIU2RsLXV4amwtMjZqNG1mRXVhLTR3OVc2TWZCV1RWYlVlWUtOaS1JdWdmaTVRSWlhWmJyS0Y5cnduR2JSX21nWG0xb3dFZW5HeVQxd3NnbGxMRXh5TWhwb3NNeG55djRfR182UXI1Y09ldXc?oc=5"
+        "title": "美股邁入每週五天、每天23小時交易時代亞洲投資者迎來新機會美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0FDMGRwRDdqbWZtT0tUT3h2dHNUVHdESWVsNTU2a2tzUEp4QTVvOTNnUnBGZXlBUkg2Ujc1V1hUYW1SUERNRGJmeDM1VWlvMFVwR1JWM1I0U21tM0hkZE5Dcm5fSDZHWll6eWJBNkljTXJ0c2k3cTRtTGFIZDRlZXlOdWkxZUluOXc?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美司法部長稱無證據顯示黃仁勳違法 形容輝達是「良好企業公民」",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPTTMxMmx0NWNzNVNNVk5sd0M4M0V5X0RMS2RwSFdwYjZ3NF9iRGdUS0VzRHZYYnA5enAzalNJeEkwWW5nNjN4VGZtZXJuSGQxVzNSNnFXRXdRS1dVSmloRWJJcWdTVjZFVzRwZkptVWRpNGJCeE1SUy1NM2hHWmgtbzNBSnZuOS0xV2dwMDIxWHpuRUJiLXhOcXVGZWxYa19nb1VvYUs2b0x5SzVpUFJUOC1LdlpseXVJNDREN3lrLUV4NmFHMmhWTlRGNEdSajJuNmhUWDJxOXI3blUxNXRXN0pVTk04TDA2Q0tRQjUwRU9OMktSMUQyWXBFc2tBMHRWcVhRYTJyS0VSc0o1MGFwdEVCWVhaaW9iOGZhWG42RjRuZnpHWE9jNWQwaHVjakk0N1FiVzZ5ck02RFVEWl9UOGtaYTczMWw4Mk8tLV9jTnVqcGVHa3NCMEJqMHVYV2FmVXQ3eDZQNHVwVTk4NjZ3MnlhX1NmZGxkcDNXSFhmUGVpb2ZTYU13OFR3Q1JseXJYalRwSUFpYi1kZXZ1bWlfN204SUs?oc=5"
+        "title": "美司法部長：無證據顯示英偉達或黃仁勳涉及犯罪",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNRVQ5QnY5QkMzVHZkZkdjc2FoblRjTmtxNF9BOFVnUmJFMi1LeG10N0k4OFA4XzVJbVZGWVlDbTdJRF9oNlFKdlkxNkVBWjc5RTA4eGZPNFNyMzlubnVwMUhQZ2RIVkU5cUF6ajBmOWZpVXNoMkI3b1RQZXluNTBuWU1DaVdzeGJuYWlRNHF1bVJ0VmdQUFJDVlZBU1h0N0s3UWR2dU03Y0ZoWHhqaF9SWktuRmtWM0k0RFBaQWliTE9MY0ZpcG9pYTdwUndTYXdlS1J1WVAteTlacE45YWVuVnlJTGRJcHJiNFg0VUNSSTdEM2plRjZzajlxRjJ6Q01vNWxkMXpLVlAyaFA2aUo5bGR1SGsxa0taZ3Y5NldCbjYtNFpKRjU2T2lzS0xuYkE0TlY0ZzFWUmMwOW9LWFJIWGJLMzBfQjV4QXpvUXFTRHIxaGhwQnZ0ekdhVnM4bnNmOVZaSVVpMXoxUWljT1g2QzVhbw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -520,11 +525,6 @@
         "tag": "SEMI",
         "title": "突發利好！英偉達暗盤大升近7%",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03UXMtRV9wa1dSdjM1MF91X28tOEFUSXljdjBRWllPYm82SUlWNkMxVTUyc1o5SFQ0ZWJUbDRkMmtRc0lCN1BkdWxLMThuUW4xMXN6Mi0tSHFiYTU2VGYtX1YyOFkybDdrOFE?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "富達國際：美股明年仍看好 惟續波動 - 20261207 - 經濟",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxONTBtOWsweEhGNHN0Tl9TR0tnWU9OREdIckhnZzdKdkstajhRLUEwWk8xZURjMThuWWdKRnFmSWNZdDhMX3Zpd1ZITV9BSEFaeWpGRjR5LUx1cGU1bHJPaDFpbHVZdktsRnNXVW1wMDNjV3lnenB3LVdhOUVYVDY4aGowdU9qRmpfTGxnUDJGX1pTcnoyQlFmR2M0aDluQ2VzS19aS2o5UUd4RDJ1T2xOMUtNMDRnY3paa0xKbTE4c0tmQ2o5SHpTNElQc3R1eFJEcDdyVGVJWjVnczhZRm41TXNVV2xjbV94Q2YyM3JyRTZmc3JINk9SNk5vNjF3bDZXMTRpSDRibE81YjhiM2J6dHg4TFd1ajBxSzNLS2xJbGtod2JIR1BuNnJjZGZWZS1FRlJTejVkUDh3R2xRWUluTlFWQVpmdw?oc=5"
       }
     ]
   }
