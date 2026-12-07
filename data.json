@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 06, 2026 · 08:32 PM ET",
-  "updated_hkt": "Dec 07, 2026 · 09:32 HKT",
+  "updated_et": "Dec 06, 2026 · 09:44 PM ET",
+  "updated_hkt": "Dec 07, 2026 · 10:44 HKT",
   "qqq": {
     "price": 654.41,
     "close": 654.41,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26733.75,
+    "price": 26843.75,
     "anchor_1600_et": 26924.5,
-    "change_pct": -0.71
+    "change_pct": -0.3
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.92,
-    "zn_change_pct": -0.09,
+    "zn_price": 105.81,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.86,
-    "change_pct": -0.05,
+    "rate": 160.92,
+    "change_pct": -0.01,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
       "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -508,13 +508,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "重大調整！美股要“通宵”了",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MVFhZZFF4Z2RxTzJtQy1QTVA2dE9rcnFVNE1nYS02NlQ1bUg4M0wxM2ZGQnpuSzN2MjBubXowTXJrSXJwbjNNOTNSNVQ2TTBXWGtZRF8wOGFNQkVpbjFHZEt4TXFCQUFVaHhrSVRZNA?oc=5"
+        "title": "美股啟動23小時交易制 亞洲白天時段也能下單買賣",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeW16UlE2TjlBUzVvcFlySHpoR0ZiRXMtaGxJZEdSdjZzY29iRUVsclNmNmVub3Z2NzNGUng2aUZ5OEFyZEREbXU4SFphM3ljQ1BCbDZod1ZoZUZIU1VEYVYwZnllbVZ1bmhhMUltbjlWaGxxWkpNM3BnOHlETWo4cEZVY2dRbmpmXzR2ZkNKZlJ5bncyb2EwOS1CVHFuMi1kaE1YOFhpazdkUndrUDVQdmkyWlo1RUtHVlJtT2RrbFhMOWhWQWV6ZEx0SGRaYlRodzhhd2UyNmxoWFg1Q0JsdEIzTGZUaWRuaEJQR2NzeE92SmxZM19sc1BOdHNLSEdIT1FaSGFhYXFNQl9vOFVWcFUzdUl1TWVEMk9uMGtoSlB1QzdCSWlrTnVCS25TTTN5ZVI5akJsTEVXMXJxNml2bUNxbkxsQTVMalpYc0lqM0h0Q01IWmRfSDYyUQ?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股邁入每周五天、每天23小時交易時代 亞洲投資者迎來新機會",
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPdmtKTkZpQkt5eWdXVDNkdTZ4b1BNeDg5Z0pxZmt3YUhEWjVieDR3VHB2azhIWTF1MFZXX2lpUlRtOGFVSzFaRmRhRkNuWUhvTHRiMTE4TGJLSjlrNlZxWDd3Ym8xZlhhWlpLRUxOeGNaUFdnb00wRk5zbzVWTXF6eVJudkhBaGh1bzVlNXU5QXZnOVB2ZVRyU05tMGhPZ1JRZFhYSnhvNi1rZHlaTjNLQ1d4VUhQX09mazhzVjFnVVczU1ZpNmx2eU1JNWIwcjVjbzBZNFBfc1pjZHFxay1yWC1CQ0MzSmpodFU1RElCZ211b3NsTTNnc0E3a3dXUFd3b0R0QkxmWWhzMGJVUE1ReThkQWZnZWhFMlVwZ0Zyb3RNcDJDUDd4RXFYcl9wWndtaXZVX1pXTEphN3lZRzYyZHZ1eUlmQ2pVM09yVzJwOU9rQjZEUmZ3WWY3cHZ1TDVnelJNeGtmZEd1ZkdKbklETVBDcVlzVzBncHdYam1lR1dVVElSNE5nYVZQSmZuRlI3cTl2Yl92dFVCOFk?oc=5"
+        "title": "重大調整！美股要“通宵”了",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MVFhZZFF4Z2RxTzJtQy1QTVA2dE9rcnFVNE1nYS02NlQ1bUg4M0wxM2ZGQnpuSzN2MjBubXowTXJrSXJwbjNNOTNSNVQ2TTBXWGtZRF8wOGFNQkVpbjFHZEt4TXFCQUFVaHhrSVRZNA?oc=5"
       },
       {
         "tag": "MACRO",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "美股23小時交易殺到！特朗普逼減息 聯儲局照加？英偉達急挫 AI網安股成避風港？",
-        "url": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPR0FsMzdJYlVqZm1PNy1DSVNzZEtFYW5wZ0pqRV9wN2ZIS3FkYUF6OUNfa2Y2Zk5IVE53TzM0Ql9qUVYyeEhZXzlUU3VRdHVBWkRQUFNPRXNwR1Y2UW40ZEdWNUZVeTk5MmRkbXZubUI4ZWtESGlIR21vdzRPWXozam05aHBjdE1aVVFPZDJ3TkhjeWtjQjJta0dVUDZFNVNmbjBWZjhKM1dfLWtGNDB5U3oyWnJ1RXg0Wlg5WTNyQ2l5UnZMblV3WTVfb0FWMkFZaGx1RGdvWmNQMlZmZkU2RURneFVaTUUzWXFyd3ZHblZyaEV4Q1E5NnQ5VmpsTlM0V05PaVZ1X2pLN0YtTTBSQndlVGtyM1J3Y1dlZkEzU2RHTEYyOWtfaUJoeFc0djBFNEtFdFk5LTFQaGNvckJBMVpZMS12Tmhha1AwRDZVOTlQdmp2ek5WMzNsSlZoNU5lT2VFVWdLci0ybllvRmVGYlVqa1FNcHl1S1ZfS3gyUF9PWHlpQkJvTDVIWjd5ODY5UG9fSm0tTzc3MFZ3Tjh4LVA4UXpZb19GQWkxWVFFTnhYRFI3RFUzQVE5Z1hrNFMtY0RMNFBPc2lEYzhCeGo2S3JDMklHeEZSbkRoTmhFeHdDUnU4RnFJUmY2VjcyUW9yWE9wSVhB?oc=5"
+        "title": "特朗普在聯儲局議息前夕要求大幅減息美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX1VsMDBpR3FWMW9scjd4aUxZZ0JzVVNBTTVLdkVkMTZMWWhpejdCQmFfZnZrVzc3T3dGRGR3LXZFNmpSU0cxRlNEUFoyQ05MdVk0VklpMTdZWGdvOG1TTnVFZ3duTVNkZTZNU2VBdkhKZzRCWXVLZkIzZVQ5RW5RWHIzVktmSWRvOEo4?oc=5"
       }
     ]
   }
