@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 07, 2026 · 07:58 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 20:58 HKT",
+  "updated_et": "Dec 07, 2026 · 09:27 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 22:27 HKT",
   "qqq": {
-    "price": 648.4,
+    "price": 647.08,
     "close": 654.41,
-    "change_pct": -0.92,
-    "return_1m": -6.29,
+    "change_pct": -1.12,
+    "return_1m": -6.48,
     "ema50": 684.27,
     "ema100": 693.04,
     "ema200": 679.6,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.93,
+    "price": 47.68,
     "close": 49.39,
-    "change_pct": -2.96,
-    "return_1m": -22.99,
+    "change_pct": -3.46,
+    "return_1m": -23.39,
     "ema50": 60.17,
     "ema100": 64.4,
     "ema200": 63.76,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 275.38,
+    "price": 275.01,
     "close": 275.8,
-    "change_pct": -0.15,
-    "return_1m": -3.04,
+    "change_pct": -0.29,
+    "return_1m": -3.17,
     "ema50": 276.94,
     "ema100": 279.72,
     "ema200": 275.51,
@@ -141,14 +141,14 @@
   },
   "us10y": {
     "yield_pct": 5.02,
-    "change_bps": -5.4,
-    "zn_price": 106.06,
-    "zn_change_pct": 0.04,
+    "change_bps": 0.2,
+    "zn_price": 105.89,
+    "zn_change_pct": -0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.45,
-    "change_pct": -0.3,
+    "rate": 160.41,
+    "change_pct": -0.32,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 14.63
   },
   "vix": {
-    "value": 22.55,
-    "change_pct": 4.06
+    "value": 22.67,
+    "change_pct": 4.61
   },
   "breadth": {
     "ema50": 54.1,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 41,
+    "score": 38,
     "rating": "fear"
   },
   "credit_stress": {
@@ -196,19 +196,19 @@
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
@@ -503,28 +503,28 @@
       },
       {
         "tag": "MACRO",
+        "title": "美股開啟23小時交易制",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股今起實施「23/5」交易 紐約證券交易所在港舉行啟動儀式",
         "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPS3RlY2FqT1NvTW9BTkF4R3ZKVWZmRGtZRHVyOHJ4RVZoSnYxbFJJR2trVGlfNm0xZ1NSdE0yVU9kSk50a2FfSEdPWTJfVGNTQV94aG9RNVhNblVvYXhYTkc3ZFZvZ1R3QVZ3QzAyVlBTeHdpRldQLVVKbVd1QU5jbGFJUmFEZ25zZGZYX0NkaVRIYXRJQmJSV0tSZGd0VFBQaDZVbGRJakxmazdyZHl3Y3VkTXNYVkFWeWRteW9QMkwzMVdqTjZzNHd3enBHYnVtVHdpdXg4RTdaRTIyVmw2WTFON0xobGhZX0dLYlN4bFNTdm9DU3F5RGpzWG83TjY3Nm1Jek5ERzR5WDNobjdxMGJYcjQ1TUJHbE5lbnRiR3dXRGFua2stUU96Tk84UmdRejk1T2xndFUzdW5RVFFPdUdsVENNLUhldUdKajVFeUEwNTBGZW1GMFdWNG1ReEp5T2NpVGtVNzh2X3dWRnNSYTJwcGI1UQ?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "正常開收盤不變…解答美股23小時交易的五個疑問",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tOUVaaWlxQm5HX2RsZFJaSXNLYjcwVVBWcHkybkl0T0dMSzJlSjZJOGlvZWZhVlpTSGM0dzZkQlJkSXV6UzN0emE1Q2w0S18yQTJqajZfVG43cFRB0gFiQVVfeXFMTk5jNm9FZ0FhNG10T2g2Mm90UDBNamd0ODh5UzV6eWRGdDZXTTdBSXVRTXFIRXJMY3hZaC16aWFTMlpuVjBGZ3lENS00SkdoZnBKenp4NWduQkJSU3puUGNZNWc?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "輝達行政總裁黃仁勳稱 特朗普曾要求中國晶片銷售收入50%作為費用",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbTV2cXB0dmQ0bzdobEFPU19kVXZ4RV9seUhSaUswZFlrRDBYNlBZa1J3aGJ0N0U1UFRiSC1WeWxQS2hfQ0pMOVEzVUdXXzVpQmJhcHR6THRLV3pzYmZzX2tnTlk3cE1kanN1S0ZrclBDbnd6OFVGSVlOUlNPaFhzaVo1WkxiSmlUTWRF?oc=5"
+        "title": "超越英偉達，太一量生實現1.87微秒實時互連，刷新量子糾錯性能紀錄",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWxPSFlPT3lDWnRFandNN25haXduMlEyNmk3Mnp6NVRUT00wNTlWeHFJd3o1ZWlTUUdDM0xSWEttZC1nc3R5UjA5eXlvVnh3elR4am9USkxnd3FIZjUxVzUtWTdXYXhzZTc4WjQtcEZhbnZ2bVBOYkVWMUdvaFFUd2FpMDQxNVhnOWc?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "摩根士丹利：美股回調或已結束，預計本週美聯儲會議將帶來利好",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVk5cnJMWmUxaklBaHJBY25lMUlEWndyeDdCVVJ3QTZERHBmRFlJbzE1cFgyRUNtQjNsbWw0a1kta25mdlZqVTVURTZjNzdaU1NGdVg2Ni1VMmFUa3FSdFcxYnR6SC0yeFhWX2FNeHFteTR5LWtET3AwZEh3eXBPY2lCRldTZVIyd1E?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股前瞻 | 三大股指期貨漲跌不一 特斯拉與SpaceX終止合併談判 美聯儲議息會議本週來襲",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGx0RkZOQVRwTDMtd1pQcWFVVVdKSm5mYVVycmpKTHhSNVE5eVd3WkR5Mm5HaWhTcGZCMzJ4RVpvWHlRbnMxc2pMM05Rb1Z1em1NWFJSSnBlVnZ1MFdCbmZ4LURJcHZ0enkwUHR5ZnlUMVN2Q0JYZzhlajNrZ2gyMFNZdmNiTnNaWkFsaA?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "摩根士丹利：美聯儲決議或為美股年末漲勢再添動力美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUE2QzdFdzQwMzc2QVZvUDBiRkk4VVpDX1loc29USVpFV2xjcm5hdHh4Qm5MVV9nX2thQVBmc3pKNW4wUWYwMjJ1a0RjdkhjdFlfUFphdndnYjRKUHlIdVJxaDQ5WVhHMkRiN3hMWHoweTJ3VjVQNWd5X0VpY0k3ZW5xV1N4dU9tcnc?oc=5"
       }
     ]
   }
