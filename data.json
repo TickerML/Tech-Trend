@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 07, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 08, 2026 · 06:29 HKT",
+  "updated_et": "Dec 07, 2026 · 06:30 PM ET",
+  "updated_hkt": "Dec 08, 2026 · 07:30 HKT",
   "qqq": {
-    "price": 645.1,
+    "price": 644.32,
     "close": 644.16,
-    "change_pct": 0.15,
-    "return_1m": -0.3,
+    "change_pct": 0.02,
+    "return_1m": -0.42,
     "ema50": 682.7,
     "ema100": 692.07,
     "ema200": 679.25,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.2,
+    "price": 47.06,
     "close": 47.02,
-    "change_pct": 0.38,
-    "return_1m": -6.48,
+    "change_pct": 0.09,
+    "return_1m": -6.76,
     "ema50": 59.65,
     "ema100": 64.05,
     "ema200": 63.59,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 271.45,
+    "price": 271.25,
     "close": 271.44,
-    "change_pct": 0.0,
-    "return_1m": 0.17,
+    "change_pct": -0.07,
+    "return_1m": 0.1,
     "ema50": 276.73,
     "ema100": 279.56,
     "ema200": 275.47,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 26503.5,
+    "price": 26515.25,
     "anchor_1600_et": 26488.5,
-    "change_pct": 0.06
+    "change_pct": 0.1
   },
   "us10y": {
     "yield_pct": 5.0,
@@ -147,7 +147,7 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.34,
+    "rate": 160.35,
     "change_pct": -0.37,
     "regime": "CALM"
   },
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
       "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -498,13 +498,18 @@
     "zh": [
       {
         "tag": "AI/TECH",
-        "title": "美股｜道指收市跌340點 納指挫1.49% Tesla瀉一成",
-        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOLTlVMHFzRlZuaGhuVG5UTFB6bk9WbkNNUFVnaUt1VkJqUDBSTlNvLUxSenBVV2MxQmExTlhCbmFhVi1ZR1N6aUF6OWNxdWhyUElMZmI0c0pBRXV2cUhtcTlFanQwcXkya2FzQ0xGTTBMS3h5aFg1cVVIaU0wVFV1eHl4QVhpcFBYbHU1RkRIQ09aeUhFdnNHeFNuQzVRaXo5bHhIVHR4bFY5aU1FWS0wR1BDWEthTUNPeEdjaEZEaXFkd0tTTW02ZUZwMEo1YmZ0SzJKU2Y1b2N1aklua016MXF4TEJoWEFLM2dVSEtyclNVV08wM0Jqei1BeEVxTlNGdjJjOTZYNG1UVUUzTVN2Sk1STEl6VndfT05jX25USXF0UTEyMFQzOG5FZHc5MC12Vmc?oc=5"
+        "title": "美股低收近1%或以上 Tesla與SpaceX終止合併談判",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ua2Z4RFVyaHRjQ0FsNFJKb2VNZGt2R0hfZlJWMWZsOWExSE9xUlhpbk5rS0VKcWpCYjVQcmlsQnBpQVpnV2tkZ01iSmVOeFd0ZGtWXzdtTWRwZ2Y5aWNlMk93UDkwWGhWYnJnT1NSUQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股開啟“23小時”交易時代 機構：初期夜盤流動性偏弱 對中國市場衝擊有限",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHkzaC01NzlUYVRiX2JKUjZjTFFrV3ZRQ3h0ZUk4TTZjS0t6NWlzeGQxTFFiNDhCd3ZYZ1MzdFJDa05WazVsWkE4dnhLN1N6Zi1XdlNCU3N6RnlWSmFUMllYYzMyUlpGcFYxUmQ5a0YwdnFQMl9EbTczQlB2bHVLT0kzaURidXNGVnc?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "美股低收近1%或以上 Tesla與SpaceX終止合併談判",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ua2Z4RFVyaHRjQ0FsNFJKb2VNZGt2R0hfZlJWMWZsOWExSE9xUlhpbk5rS0VKcWpCYjVQcmlsQnBpQVpnV2tkZ01iSmVOeFd0ZGtWXzdtTWRwZ2Y5aWNlMk93UDkwWGhWYnJnT1NSUQ?oc=5"
+        "title": "美股｜道指收市跌340點 納指挫1.49% Tesla瀉一成",
+        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOLTlVMHFzRlZuaGhuVG5UTFB6bk9WbkNNUFVnaUt1VkJqUDBSTlNvLUxSenBVV2MxQmExTlhCbmFhVi1ZR1N6aUF6OWNxdWhyUElMZmI0c0pBRXV2cUhtcTlFanQwcXkya2FzQ0xGTTBMS3h5aFg1cVVIaU0wVFV1eHl4QVhpcFBYbHU1RkRIQ09aeUhFdnNHeFNuQzVRaXo5bHhIVHR4bFY5aU1FWS0wR1BDWEthTUNPeEdjaEZEaXFkd0tTTW02ZUZwMEo1YmZ0SzJKU2Y1b2N1aklua016MXF4TEJoWEFLM2dVSEtyclNVV08wM0Jqei1BeEVxTlNGdjJjOTZYNG1UVUUzTVN2Sk1STEl6VndfT05jX25USXF0UTEyMFQzOG5FZHc5MC12Vmc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUFpZcERKR2FIaGU4bUZTek9PUVhLYzJ6cDdueExLX3ctNk0zaXRwNzlWUk1LcUNsVzRYR29sV0dJcjI2NnY3NllHTmFEVXFJM1l5Ty1WTDY4T1NxLVluVnYzZjVZa3dPTERKX0VKbUtYZHY1eEdtNzZfbUFiR29FQ0w4ZHVodG1vNTE5V0pUS2U4OWVHVEVSS2hMRDdHVDBRcl9rWUk3dHVsaDVFTXM5NDJUNy1VLVVsWmZBaXE5X1FCOXVNdzVZY0paWV9ObW0tcm8wWkloRGI4dTJVRmpncWRtNllqQQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股收盘Neocloud、光模块/高速互联普跌，闪迪跌超11%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vN2hOcHBUVVdBOE5BTU9TVjgtNS1lcWlKR0ZMU0J3cTBXMlJqVUhZTFJyUHZLWEZOazJ3NmYzQTU2YUtDaGNRSEZqelo1SU4wT3N1ZjJHUVZiam9mV0RfMzZacEtVUQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "UBS指輝達延遲提交10-Q或反映新問題 Wedbush則認為AG言論紓緩風險",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWdTYXVjNlFsc0FfcE9fSTQzQUVZQmRfNlJZd0JCT2h1Vl82b3d0dU5YdlpsSzBITXhiR1RBd2dJMi11cWhIczdzM1FBSVVsTXo1S19VSXMwYUN6d2paZVRHTnl4NmNXRE5rS0F4bTJ3SWZhQmhZeml6RUM2QlhzWXVUblB5M2JqTk1Z?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "美股日誌｜3大指數齊跌 Nvidia兩日累跌13% Tesla與SpaceX婚事告吹",
         "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTGZ0eGlkUWhzZ1lUXzNxVzhRSndPU3hlSDNrM3Q0YjlWSFN1YldLejRyTjE4bjUxZDhfQmVxWFduR2p5RW50Q25CYy1KWXFpcFItMFloVTdIZEg2aU94QnBwVExvYlhMVTVXaFRLMThWSHRDckNKS3AxRG9qTHJYWkFVbXd0S3B6RmZwZkxhSUJ4U2F2VnB2N2V0R2hib2lCd0RIOTVieTVjaW9FOHpIaVRrczlraFBhMU95N1pkYm9KcFBQTklya2pfSkdMQ1h3YmRUdDBXOVE1WDRoeW5BM01mLTBCVUZNeGE0SVhidG5QOTRQQkItZXNyTnltN3YwV1UyMW5PWUlDYVZqUFJhalUxaFZkU3o4UmJ5amoxazBYS0tNMjFJUVNOcF90MEVtLVo0MnZ3V3NVakIweXg0VXpveWQ2SFdITWtZMWxPc0o2Zw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達股東起訴董事會 指控其在調查未結束時恢復黃仁勳職務",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNNlZGaGpNOXNwQ19JbkVUdHdlTHg5dUFHT0dySGhfZk1EdHhpdWdGaDFOZTkwYjNPWFBmanpFeXBHUUVFYm1YQXJ6RHphbTRFN0xhMDItZ0thdXFvbDFCZU5BLTh0LXhCa0lRVDAtbHZZVWZLQ2dNZ2F0SVQ2cnZZdkVuNXpCbnJISjU5eVFFeDJIcGdidzc5WHhSM1JmZTB3VDAxc2RyXy05dFBreWJyVVZRcWtCUzl4U0ZmcVY5dXZJSGNWUVk3RUYtemd6UEc3c2VhdlBMZjFHZVBlcm9ZSHBkV0xVT0xMZXZiNkV1bWt1a0xsb2NLRGxOc19zWGZOOGZkbllOY0RVcUhCXzhrX0dOQVdDRVRJaE1JNUZnU2tuSFZrUjNNczVaclZXbUlDOVRCX3JXRmlBNEZzTW44Mjd6NmY2d1QyQjFsRVo3Z2hlQUZla05wYkM2VHNzc0JJSjFiMk1NX2RVNWZsMkZRTFhnbnhXMXhkUmc2WFFPRjV3Nl9QbVIwS2VwMkNJUmtZNTd1TWdXbw?oc=5"
       }
     ]
   }
