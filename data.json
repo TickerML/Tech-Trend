@@ -1,11 +1,11 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 07, 2026 · 03:13 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 16:13 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 07, 2026 · 04:41 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 17:41 HKT",
   "qqq": {
-    "price": 654.41,
+    "price": 654.39,
     "close": 654.41,
-    "change_pct": 0.0,
+    "change_pct": -0.0,
     "return_1m": -5.43,
     "ema50": 684.27,
     "ema100": 693.04,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 49.39,
+    "price": 49.35,
     "close": 49.39,
-    "change_pct": 0.0,
-    "return_1m": -20.65,
+    "change_pct": -0.08,
+    "return_1m": -20.71,
     "ema50": 60.17,
     "ema100": 64.4,
     "ema200": 63.76,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 113.6,
+    "price": 114.53,
     "close": 113.6,
-    "change_pct": 0.0,
-    "return_1m": -3.22,
+    "change_pct": 0.82,
+    "return_1m": -2.43,
     "ema50": 115.54,
     "ema100": 116.25,
     "ema200": 113.86,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 275.8,
+    "price": 276.33,
     "close": 275.8,
-    "change_pct": 0.0,
-    "return_1m": -2.89,
+    "change_pct": 0.19,
+    "return_1m": -2.71,
     "ema50": 276.94,
     "ema100": 279.72,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26822.0,
-    "anchor_1600_et": 26924.5,
-    "change_pct": -0.38
+    "price": 26936.0,
+    "anchor_1600_et": 26924.25,
+    "change_pct": 0.04
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.88,
-    "zn_change_pct": -0.13,
+    "zn_price": 105.83,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.61,
-    "change_pct": -0.2,
+    "rate": 160.52,
+    "change_pct": -0.26,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 14.63
   },
   "vix": {
-    "value": 21.67,
-    "change_pct": 17.39
+    "value": 21.38,
+    "change_pct": -1.34
   },
   "breadth": {
     "ema50": 54.1,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -498,23 +498,18 @@
     "zh": [
       {
         "tag": "MACRO",
+        "title": "美股異動｜美股開啟“通宵”交易模式，紐交所母公司洲際交易所盤前漲超2%",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRm03VTdWSGxXNTdZNEJNMXA1b3Jianp6ZGVQUmJLbk1DZk5rN2E2b2YzOE1VTGlsSnJRcHE2Ty14X2sydDJ3aTlzb0VhV1JINjAyZ3ZNeTN0Z3QzaGxjeFhRcE9oaVMwdkpkYk5vZzBkZjZiY1BJR3FnQjcxbmRBUWZzU2x0Qm1ucWc?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股開啟23小時交易制",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股開展23小時交易 紐約證交所：便利亞太區投資者參與",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "國家外交部：對美出口管制措施中方立場一貫美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYS04ZGQtMlhlWWd0S1ZIeFhWUGEtM2dBNEF4bENJUlA4VS1Kd3Q1VTNOa1VrU0d1cHpqT2dWRmJKMHhHSjc3cEFMSnRfbVpIaGdoUS1CYjR1bVFmWnRDX2dubTdPbWtGREIxMFBFVm5iX1h4aXNpc2FYUFRkY3FIZHVjdjgzdm5qVTY4?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達晶片走私與間諜風波 黃仁勳背後8律師身分曝光",
-        "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNeEl0UHJwZjFmZFV2RjVteHEzdDFwMmtxUU1YdHFPMUQzZ28zSDlKT2U3MVFYcU16eU51bUt4dXN3bmZnUnV1SVhXdlhaOEtwZFNuN0NmTk9vZVdsTHY4Y1BncFd1MWRrcG9PMU5OY0FHbVF5Y1h6MnVBeTlKQzJDUkdzakVoY09sQlp2NWxhQWlQZGk3THFheU5ybGpuR0JnRXNndG5ZVWVRZm5HMXc3YzhoU1BGTzNQdEdveXZXRFlnTjIyRXRfVlZUaHlPcUhGa1ZEbFNhNDFLTDdVRl9EOWxpQlJkcDlDSEE1UDBGdTAxYlZvMTB3VDIzeE9iZXVkUXVyNmlicEZHUDNGUFk4eURHWVI4WnFzTW5nci1FU0RlY08zRHVRNXM5VGI3VnJpa0htbHRaWEVCS3pKMXl1QWtKSXA5dlVaMXFtdWF1dzdLN2xWLUc1RHVpZUdpY0hkY0h0TGJvdFZ3QnRsVFM5QUVIaVZiN3A1N0tKUWhLS1ctWGRWZWpPZVMydkw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股23小時交易時代來臨 亞洲股民不再捱夜 懶人包拆解6大重點",
-        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUVdiSHdmQlluM2RidEU5YVVWSUVQM0JYUnBTODZKS1VEZVhhRWpGLVEyNy1ZNmJCRm1XNHZNMlI3bGlTY3VpUUJoTzh5bkc5YWliekpRVjFZWmFLU0F3b3MyRlhHZUxDSTdSWFJOZkVBcGljOFN2VWFRMGh2SmNaWXpiNlVCUHpfTURJeHNlNF9UYkNjLXp2NjZmQ3dJWWIwVU5LX3RsNWQ1N0xxWTdrUFBQZmZzWi0tVHlndzdkWnlQNldNd3k5QlFQcGJnR3NGZnlGRl9vOEkySDdFcUo4MmFidXU1VTR5ajc3RkxIeVh1Z3FNNGVTQ3gydnRnQTlxMjdPMlVROGFnQ0d1NkRmb2JwUHhudUFicVMtLVVscjJnVHlQUkJ5YVhCMHR1SzlfN2c3TnhMLXJJN3pRY20zVjhGaW1pbVJ1MGhsZVR3TU11SEFyYWV0RzBLbFo3SGJhQ2ZEQm52S1EyRF81YzRaZmk5U2lxRTZUYko2S2ZvVmVERHFLQzhVd3pGUmtTaDJJT2s2QWtDQXRxWndhMFhqb1dMakoxUjEwM1dZbmlrdVpHTHc?oc=5"
       },
       {
         "tag": "MACRO",
@@ -523,8 +518,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股開啟23小時交易制",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
+        "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWFVTOEp6OGZELUNqQklIeXRjNGpqR09rTm1ESjhxVnhjNmQyTXd5Z2dRSGhoUVIydUlMb2tELWRMMjlRR0J3R3FYNTRaQTA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股23小時交易時代來臨 亞洲股民不再捱夜 懶人包拆解6大重點",
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPUVdiSHdmQlluM2RidEU5YVVWSUVQM0JYUnBTODZKS1VEZVhhRWpGLVEyNy1ZNmJCRm1XNHZNMlI3bGlTY3VpUUJoTzh5bkc5YWliekpRVjFZWmFLU0F3b3MyRlhHZUxDSTdSWFJOZkVBcGljOFN2VWFRMGh2SmNaWXpiNlVCUHpfTURJeHNlNF9UYkNjLXp2NjZmQ3dJWWIwVU5LX3RsNWQ1N0xxWTdrUFBQZmZzWi0tVHlndzdkWnlQNldNd3k5QlFQcGJnR3NGZnlGRl9vOEkySDdFcUo4MmFidXU1VTR5ajc3RkxIeVh1Z3FNNGVTQ3gydnRnQTlxMjdPMlVROGFnQ0d1NkRmb2JwUHhudUFicVMtLVVscjJnVHlQUkJ5YVhCMHR1SzlfN2c3TnhMLXJJN3pRY20zVjhGaW1pbVJ1MGhsZVR3TU11SEFyYWV0RzBLbFo3SGJhQ2ZEQm52S1EyRF81YzRaZmk5U2lxRTZUYko2S2ZvVmVERHFLQzhVd3pGUmtTaDJJT2s2QWtDQXRxWndhMFhqb1dMakoxUjEwM1dZbmlrdVpHTHc?oc=5"
       }
     ]
   }
