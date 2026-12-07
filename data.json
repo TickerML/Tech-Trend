@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 07, 2026 · 06:49 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 19:49 HKT",
+  "updated_et": "Dec 07, 2026 · 07:58 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 20:58 HKT",
   "qqq": {
-    "price": 653.08,
+    "price": 648.4,
     "close": 654.41,
-    "change_pct": -0.2,
-    "return_1m": -5.62,
+    "change_pct": -0.92,
+    "return_1m": -6.29,
     "ema50": 684.27,
     "ema100": 693.04,
     "ema200": 679.6,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 49.02,
+    "price": 47.93,
     "close": 49.39,
-    "change_pct": -0.75,
-    "return_1m": -21.24,
+    "change_pct": -2.96,
+    "return_1m": -22.99,
     "ema50": 60.17,
     "ema100": 64.4,
     "ema200": 63.76,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 276.48,
+    "price": 275.38,
     "close": 275.8,
-    "change_pct": 0.25,
-    "return_1m": -2.65,
+    "change_pct": -0.15,
+    "return_1m": -3.04,
     "ema50": 276.94,
     "ema100": 279.72,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26861.25,
-    "anchor_1600_et": 26924.25,
-    "change_pct": -0.23
+    "price": 26639.5,
+    "anchor_1600_et": 26924.5,
+    "change_pct": -1.06
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.91,
-    "zn_change_pct": -0.1,
+    "zn_price": 106.06,
+    "zn_change_pct": 0.04,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.39,
-    "change_pct": -0.34,
+    "rate": 160.45,
+    "change_pct": -0.3,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 14.63
   },
   "vix": {
-    "value": 21.89,
-    "change_pct": 1.02
+    "value": 22.55,
+    "change_pct": 4.06
   },
   "breadth": {
     "ema50": 54.1,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 40,
+    "score": 41,
     "rating": "fear"
   },
   "credit_stress": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "SEMI",
+        "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+        "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
+      },
+      {
+        "tag": "SEMI",
         "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
         "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
       },
@@ -486,11 +491,6 @@
       },
       {
         "tag": "SEMI",
-        "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-        "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
-      },
-      {
-        "tag": "SEMI",
         "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
         "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
       }
@@ -507,19 +507,19 @@
         "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPS3RlY2FqT1NvTW9BTkF4R3ZKVWZmRGtZRHVyOHJ4RVZoSnYxbFJJR2trVGlfNm0xZ1NSdE0yVU9kSk50a2FfSEdPWTJfVGNTQV94aG9RNVhNblVvYXhYTkc3ZFZvZ1R3QVZ3QzAyVlBTeHdpRldQLVVKbVd1QU5jbGFJUmFEZ25zZGZYX0NkaVRIYXRJQmJSV0tSZGd0VFBQaDZVbGRJakxmazdyZHl3Y3VkTXNYVkFWeWRteW9QMkwzMVdqTjZzNHd3enBHYnVtVHdpdXg4RTdaRTIyVmw2WTFON0xobGhZX0dLYlN4bFNTdm9DU3F5RGpzWG83TjY3Nm1Jek5ERzR5WDNobjdxMGJYcjQ1TUJHbE5lbnRiR3dXRGFua2stUU96Tk84UmdRejk1T2xndFUzdW5RVFFPdUdsVENNLUhldUdKajVFeUEwNTBGZW1GMFdWNG1ReEp5T2NpVGtVNzh2X3dWRnNSYTJwcGI1UQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股開啟23小時交易制",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股開展23小時交易 紐約證交所：便利亞太區投資者參與",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "輝達行政總裁黃仁勳稱 特朗普曾要求中國晶片銷售收入50%作為費用",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbTV2cXB0dmQ0bzdobEFPU19kVXZ4RV9seUhSaUswZFlrRDBYNlBZa1J3aGJ0N0U1UFRiSC1WeWxQS2hfQ0pMOVEzVUdXXzVpQmJhcHR6THRLV3pzYmZzX2tnTlk3cE1kanN1S0ZrclBDbnd6OFVGSVlOUlNPaFhzaVo1WkxiSmlUTWRF?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "摩根士丹利：美股回調或已結束，預計本週美聯儲會議將帶來利好",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNVk5cnJMWmUxaklBaHJBY25lMUlEWndyeDdCVVJ3QTZERHBmRFlJbzE1cFgyRUNtQjNsbWw0a1kta25mdlZqVTVURTZjNzdaU1NGdVg2Ni1VMmFUa3FSdFcxYnR6SC0yeFhWX2FNeHFteTR5LWtET3AwZEh3eXBPY2lCRldTZVIyd1E?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股前瞻 | 三大股指期貨漲跌不一 特斯拉與SpaceX終止合併談判 美聯儲議息會議本週來襲",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdGx0RkZOQVRwTDMtd1pQcWFVVVdKSm5mYVVycmpKTHhSNVE5eVd3WkR5Mm5HaWhTcGZCMzJ4RVpvWHlRbnMxc2pMM05Rb1Z1em1NWFJSSnBlVnZ1MFdCbmZ4LURJcHZ0enkwUHR5ZnlUMVN2Q0JYZzhlajNrZ2gyMFNZdmNiTnNaWkFsaA?oc=5"
       },
       {
         "tag": "MACRO",
