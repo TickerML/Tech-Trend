@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 07, 2026 · 04:41 AM ET",
-  "updated_hkt": "Dec 07, 2026 · 17:41 HKT",
+  "updated_et": "Dec 07, 2026 · 05:54 AM ET",
+  "updated_hkt": "Dec 07, 2026 · 18:54 HKT",
   "qqq": {
-    "price": 654.39,
+    "price": 651.83,
     "close": 654.41,
-    "change_pct": -0.0,
-    "return_1m": -5.43,
+    "change_pct": -0.39,
+    "return_1m": -5.8,
     "ema50": 684.27,
     "ema100": 693.04,
     "ema200": 679.6,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 49.35,
+    "price": 48.76,
     "close": 49.39,
-    "change_pct": -0.08,
-    "return_1m": -20.71,
+    "change_pct": -1.28,
+    "return_1m": -21.66,
     "ema50": 60.17,
     "ema100": 64.4,
     "ema200": 63.76,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 276.33,
+    "price": 276.14,
     "close": 275.8,
-    "change_pct": 0.19,
-    "return_1m": -2.71,
+    "change_pct": 0.12,
+    "return_1m": -2.77,
     "ema50": 276.94,
     "ema100": 279.72,
     "ema200": 275.51,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26936.0,
-    "anchor_1600_et": 26924.25,
-    "change_pct": 0.04
+    "price": 26772.75,
+    "anchor_1600_et": 26924.5,
+    "change_pct": -0.56
   },
   "us10y": {
     "yield_pct": 5.02,
     "change_bps": -5.4,
-    "zn_price": 105.83,
-    "zn_change_pct": -0.18,
+    "zn_price": 105.92,
+    "zn_change_pct": -0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.52,
-    "change_pct": -0.26,
+    "rate": 160.39,
+    "change_pct": -0.34,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 14.63
   },
   "vix": {
-    "value": 21.38,
-    "change_pct": -1.34
+    "value": 22.22,
+    "change_pct": 2.54
   },
   "breadth": {
     "ema50": 54.1,
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "Mixed fractal structure calls for measured sizing until trend resolves.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
@@ -490,26 +490,21 @@
         "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
       },
       {
-        "tag": "AI/TECH",
-        "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
-        "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
+        "tag": "SEMI",
+        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
       }
     ],
     "zh": [
       {
         "tag": "MACRO",
-        "title": "美股異動｜美股開啟“通宵”交易模式，紐交所母公司洲際交易所盤前漲超2%",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRm03VTdWSGxXNTdZNEJNMXA1b3Jianp6ZGVQUmJLbk1DZk5rN2E2b2YzOE1VTGlsSnJRcHE2Ty14X2sydDJ3aTlzb0VhV1JINjAyZ3ZNeTN0Z3QzaGxjeFhRcE9oaVMwdkpkYk5vZzBkZjZiY1BJR3FnQjcxbmRBUWZzU2x0Qm1ucWc?oc=5"
+        "title": "摩根士丹利：美聯儲決議或為美股年末漲勢再添動力美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUE2QzdFdzQwMzc2QVZvUDBiRkk4VVpDX1loc29USVpFV2xjcm5hdHh4Qm5MVV9nX2thQVBmc3pKNW4wUWYwMjJ1a0RjdkhjdFlfUFphdndnYjRKUHlIdVJxaDQ5WVhHMkRiN3hMWHoweTJ3VjVQNWd5X0VpY0k3ZW5xV1N4dU9tcnc?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美股開啟23小時交易制",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOekFoTzlZU2JHYkZRVlN0a2htVnE3Z25DUzREbnJKUXA2NDRSOTItSk9hdTdEOXlMRWdmN3ZoQmNud1R0RWRaYUo2VUxHT3hfbkQyTEc5eTNPNGhWZE81WjJ1NkpuVWlRdHNsMmtZc1U1TTE2eVVONjlkcWVTMEc0WXVNVXo1RWJuZS1n?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股開展23小時交易 紐約證交所：便利亞太區投資者參與",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
       },
       {
         "tag": "MACRO",
@@ -520,6 +515,11 @@
         "tag": "MACRO",
         "title": "告別「朝九晚四」！美股開啟23小時交易時代但華爾街大型機構不捧場 流動性與夜盤考驗並行",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CWFVTOEp6OGZELUNqQklIeXRjNGpqR09rTm1ESjhxVnhjNmQyTXd5Z2dRSGhoUVIydUlMb2tELWRMMjlRR0J3R3FYNTRaQTA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股開展23小時交易 紐約證交所：便利亞太區投資者參與",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GWFhOWGdUZElMSDVPVm9VakNjLVpPY1RhRl93ZGxGOFlTalEtR3lnenhkUm8wVUVJN3hpR3BHTlZtN3d4d0ZDVUpIQ19OdHNRTV91YmU2MkdzLWNZRlNOOUVjUThGR3V4TlBJblFKWQ?oc=5"
       },
       {
         "tag": "MACRO",
