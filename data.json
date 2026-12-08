@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 08, 2026 · 12:30 AM ET",
-  "updated_hkt": "Dec 08, 2026 · 13:30 HKT",
+  "updated_et": "Dec 08, 2026 · 01:29 AM ET",
+  "updated_hkt": "Dec 08, 2026 · 14:29 HKT",
   "qqq": {
     "price": 644.16,
     "close": 644.16,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 26686.0,
-    "anchor_1600_et": 26490.75,
-    "change_pct": 0.74
+    "price": 26720.25,
+    "anchor_1600_et": 26488.5,
+    "change_pct": 0.87
   },
   "us10y": {
     "yield_pct": 5.0,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.54,
-    "change_pct": -0.12,
+    "rate": 160.5,
+    "change_pct": -0.15,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
+      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,13 +498,13 @@
     "zh": [
       {
         "tag": "SEMI",
-        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
+        "title": "美股異動丨英偉達夜盤漲超2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDJwVFc5dUJZdXN6VHF3TVVJTFhjRHJudjg2ZGdWXzY1R3hRTi1ZRkFQdTg0ME1LYUExaDBzRXVuUFkyd2g0ZFVYWUliY3pQVTZVQVN6eXFWNjR1S2JyY19sQXdtLUg2UGVhMmVDVU1Ed0pzY2RUNnJZWnRPR2tEWFpfOUdaWWdZQmc?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股啟動每日23小時交易 成交集中英偉達等熱門科技股",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQWNwRUZ4MnhPMlExMmR1elFjM0xtNWptM21lMUY2Z0xmVEltWTVrWkNod1NLdlhfcHVrRXdkRm1sOHVpMDAxODIxaG8zOUpZZmFqRW1ReGtiMGVmQ2VlSERQYlE5dFp0Wk5IME54Zw?oc=5"
+        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,8 +513,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股異動丨英偉達夜盤漲超2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDJwVFc5dUJZdXN6VHF3TVVJTFhjRHJudjg2ZGdWXzY1R3hRTi1ZRkFQdTg0ME1LYUExaDBzRXVuUFkyd2g0ZFVYWUliY3pQVTZVQVN6eXFWNjR1S2JyY19sQXdtLUg2UGVhMmVDVU1Ed0pzY2RUNnJZWnRPR2tEWFpfOUdaWWdZQmc?oc=5"
+        "title": "美股啟動每日23小時交易 成交集中英偉達等熱門科技股",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQWNwRUZ4MnhPMlExMmR1elFjM0xtNWptM21lMUY2Z0xmVEltWTVrWkNod1NLdlhfcHVrRXdkRm1sOHVpMDAxODIxaG8zOUpZZmFqRW1ReGtiMGVmQ2VlSERQYlE5dFp0Wk5IME54Zw?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYXh4bEJhc191cEFDN0FrV0k1SVdzb3gzbnlrdExvQWYyRFRJNHQzbXZ2SF9IeFV0b1NLWnp3THFTamw5Y1BEUGlqYUlfMEQ1OXFaOGlfOEMxZk9tWUljYXcwVHk2a29UcUJXc1lFWjBxcHVXaDMyekFjdEtwVEV0ZkxtSnpUWWNSSzRRSF9fSmFRdnNFblRuSmVvT2JYNmlXRW15UnpKOWZYeWVTdkZmc1NqaDV0ZTZ0dkVpd3NHR1Vmd0lJWTlMSTFFY1A4UGtWaXYxRFhvUWYwTy1XejJISmNTbnRlYVM0LXltRnMxX182WEZNTmJfZzM1Y1hmT2xxai1UR0RGWnJaUjhicm01RjdxS21aRW9EZ202a193dnpDZDJTSzh1V25qRW1JU3AyUkpZOXp6MlFwdkVka1hCSlNNSUlsSEYxdUNFN0txRHpqWWJfVEVmT1daenRiSFZ5ZmhLZnBsaw?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "理財有計｜避險買美債？五厘之選？",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdmVFVFRFaFU4aDB1NTNnTHlQWkVSMVZEV2JyMEt2QlVVLTNVek96RXc1RjRqV25CalNFMGFoVWJkanBLUGljLWFtQjdlT0RyWGc2Nl9tWm03cHRUNzVXa3pMME5lQWNlSDNXTE9VdmpfWEFhNlZPOGtYb0NZODRldmxPbnU4bmVyREthbWJoaVJSQWdudVkybU1xLVk5bkhBdkc1YkNyZTlvb2NrUUlEWmI3VWFUVm9xOXY0d1FVbEtobzlpRU5NX2gtbU45RjBPc0g0REFmN0pjRjRyTFlmWW1SWQ?oc=5"
+        "tag": "SEMI",
+        "title": "【美股期貨】道指期貨升37點、納指期貨升0.7% 英偉達夜盤升逾1%、Tesla微彈0.3%（不斷更新）",
+        "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxNZU5XZUIxM0VuU2pPeC1UWXo5NXBfQ3NnSUp3RnBHeDU1NEtkUE1Sa3dJRVBNbmZraWJveENyMU5MU0Y5M2o1LXgzczUydHBPZmdQVmRLcnZaLWtyc0kzeUx5d2ZyYnFCQ3ZaYl8xRkg3SVg5dWtnb29vUjA5MTlfUHpzQlNNTUs4RFRTTXFXR2UwdU5zNzB0VmJFbnQ3RXVtYW9wVzY0OFRuNkItbGJrblh4R1U5MVBhTHRDcV96cmE1a3V2emNuekhJM3QxbnRMX2xSM055QXh3b1RDUVMxYTV5UG1SXzJ4Tm5KUE9RZXNfUmNqODkxVm5icUlsS1g4ZXVZRTM4M1lrYjlUV2o1bmdMYjlOc1R5TVJJNVAwWnExRTZMT05oWUNDZ1hON2lvcnB4c0RIZ1NLaUt0RHgyekt2YXNlQnpjYXdxUUh5bjl2R015UXlHV2pCM2lHV1hRNFFWbHZCWUtkeFA3dWtGbnkyTE5OSjZ6Q2dUd3ZxdzVqcnhNRzloWmRLOE9FOHFGVnpOWGNaWWJWbFMzQU15Y0o4eklPSTZtMVlwYk03bmdZMWlHVmJod3VUc25lNmp0UDAwZDhacU55UHM3c0RScTRadm1tNGVGaU1QRFc2OWhlYzBPNW9FaWZGVE1MZEZjWWFEWmloZjFKV3VYaVltZ0FaeXU1ZWpzNTFZ?oc=5"
       }
     ]
   }
