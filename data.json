@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 07, 2026 · 10:08 PM ET",
-  "updated_hkt": "Dec 08, 2026 · 11:08 HKT",
+  "updated_et": "Dec 07, 2026 · 11:17 PM ET",
+  "updated_hkt": "Dec 08, 2026 · 12:17 HKT",
   "qqq": {
     "price": 644.16,
     "close": 644.16,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26632.5,
-    "anchor_1600_et": 26490.75,
-    "change_pct": 0.54
+    "price": 26636.75,
+    "anchor_1600_et": 26488.5,
+    "change_pct": 0.56
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": -1.8,
-    "zn_price": 106.11,
-    "zn_change_pct": 0.09,
+    "zn_price": 106.09,
+    "zn_change_pct": 0.07,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.4,
-    "change_pct": -0.21,
+    "rate": 160.44,
+    "change_pct": -0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,19 +192,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -497,34 +497,34 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "黃金價格漲跌互見，投資者靜待聯準會年末政策會議",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYXh4bEJhc191cEFDN0FrV0k1SVdzb3gzbnlrdExvQWYyRFRJNHQzbXZ2SF9IeFV0b1NLWnp3THFTamw5Y1BEUGlqYUlfMEQ1OXFaOGlfOEMxZk9tWUljYXcwVHk2a29UcUJXc1lFWjBxcHVXaDMyekFjdEtwVEV0ZkxtSnpUWWNSSzRRSF9fSmFRdnNFblRuSmVvT2JYNmlXRW15UnpKOWZYeWVTdkZmc1NqaDV0ZTZ0dkVpd3NHR1Vmd0lJWTlMSTFFY1A4UGtWaXYxRFhvUWYwTy1XejJISmNTbnRlYVM0LXltRnMxX182WEZNTmJfZzM1Y1hmT2xxai1UR0RGWnJaUjhicm01RjdxS21aRW9EZ202a193dnpDZDJTSzh1V25qRW1JU3AyUkpZOXp6MlFwdkVka1hCSlNNSUlsSEYxdUNFN0txRHpqWWJfVEVmT1daenRiSFZ5ZmhLZnBsaw?oc=5"
+        "tag": "SEMI",
+        "title": "美股走勢丨道指收市跌340點 輝達Anthropic特斯拉急挫",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE53N3FnSEdZTUJYN3FPc1ZLdUQxbFlxN1F0a1o3V28zMmY5QVI3Mi1XYzNoakpUOWtrT1hXRVNqaEduWi1YWU5MN05Td0Y2bEJjTUFEZlZLRzlDNDlxR3c?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達快馬加鞭趕週三完成10-Q季報！部分董事考慮再延後申報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnFqU1dCRGN1U2VrQnUweGNwOUNHamRwSXBVTWN3cEpxZWphcVBfUXNNSE5FWEdTc0VtRmxGWTN0UDduR1VaUXkyMFYtUG54ckpPcmVVaWNIQ0tCRUZ1ZW5BeVhlTlBESFdEWkFGcmZ5bVNNZHhQaEF4Qkdsenk0NXJTbVdlUkZt?oc=5"
+        "title": "美股啟動每日23小時交易 成交集中英偉達等熱門科技股",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQWNwRUZ4MnhPMlExMmR1elFjM0xtNWptM21lMUY2Z0xmVEltWTVrWkNod1NLdlhfcHVrRXdkRm1sOHVpMDAxODIxaG8zOUpZZmFqRW1ReGtiMGVmQ2VlSERQYlE5dFp0Wk5IME54Zw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達投資者入稟控董事會 批評未完成調查便讓黃仁勳復職",
-        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNUTBqcEJBenFPWUN2dndIQkxTdDRVbkh3aXBLV1RnRlY0TktKUGFITVlTWHd2ck40VWFwTUVSVm9KWS1SekczRkZUNEpyb25qSHEya3NZQ05sY3Rta211d1pMdVEwT1BQc3pTUWR1bUh1dkwySWxwMlJ6SWRmRWFNUk1QVWxNNmV3VzZyaWxPSWEtQUR1ZzcwY1NWN19qTkVmam9XYW1CMHRvem5Mc2lhWEo4TjV1NTNmd2hMUzhNWXh1a1I4ZE5nMUNHSy1lR0hvTWZ4Zk1DenNqdGRBaWl4Zks3WHJZaGJLbzFfdUl4SGNUTUdheFFtNjAzMGR1NDNLZm5CcGg0THJSMnBWZGRFbzk5NHBLYXpwelVkemNHbHEzN2dlZy04NFhOQ2JaQ2VMRU1WY3ZROHBBT2N6d0Uzb3NPMjU2X0RUdFFLQ250Zm82V2E3djN5ZmlLU1RvZUl5YktMN2RoZnFXVHlJY196LVo5d3VUN1Z4d29MU1JTV1UtTGNLaFEtY0hKeVN2bUhzSzBGajVuc1BtYUUzRnhtTUNzUXg0NWQ2TTkxa1VGRQ?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股低收近1%或以上 Tesla與SpaceX終止合併談判",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ua2Z4RFVyaHRjQ0FsNFJKb2VNZGt2R0hfZlJWMWZsOWExSE9xUlhpbk5rS0VKcWpCYjVQcmlsQnBpQVpnV2tkZ01iSmVOeFd0ZGtWXzdtTWRwZ2Y5aWNlMk93UDkwWGhWYnJnT1NSUQ?oc=5"
+        "title": "美股異動丨英偉達夜盤漲超2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDJwVFc5dUJZdXN6VHF3TVVJTFhjRHJudjg2ZGdWXzY1R3hRTi1ZRkFQdTg0ME1LYUExaDBzRXVuUFkyd2g0ZFVYWUliY3pQVTZVQVN6eXFWNjR1S2JyY19sQXdtLUg2UGVhMmVDVU1Ed0pzY2RUNnJZWnRPR2tEWFpfOUdaWWdZQmc?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美眾院公布英偉達法律顧問約談紀錄 部分涉Megaspeed內容與黃仁勳有出入(周凱勁報道)",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rYUJnUnRqTlpyNWR5MThJQ3J3aDVIanViT3cwLW1oVThabVNCZl9OdmJmMEdsRlV3blFXY2c0SzE4dHFsY042Qkk2TWZrOVEtVFFHMWlSbEhCMGRfeUotbEJtUDVZRGJ2Z3JvSUJmSQ?oc=5"
+        "title": "英偉達法律總顧問證詞曝光：不理解黃仁勳為何帶私人設備到中國",
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQbzAtMzJ3aUw2dlRyVHhEMDlJa0RBdU5nUjQtVDJqYzZjc1pFaHZrUUxvYWZDaHhjMTRVdDUxWEVVU182ZWRJcEhMYV8tTGFiUnYzSDRGeFh3NllwTlE3U3RLTnQ1RklHTUczR1RDR1ZyNk5LNHVIWThQR1pUWU4wX0dfVnJXY2RqVy05QjdLdDZyQnVOWE9rMjhTTDV3dkYxSzZZVkJCeDVGYUd4ZTA2Q3lXejhuV3B0cUxsMFJzTl8xSmVrbEtmcXNXamU2eGZRTUEycVRuTTlwV0Y0TC14RXNGSGdZZU9qN3F0dEo1UFh6NmpPd0wyRmNmNWJCeDF6ckpORmN1ZlA3bGd3ZURXMHEwSEtXSE5iWnNWLUpXcjlQT0d4RFYwLUZSQThvVjA2OVlPOWxpR3lvUFNMT2oxZFdBUFFldS1xSGVaal92blU0aXNTeFJhekJ6OU9jeEV3THNXQnhHeTdIVGFxNFBOT3N2YkVJTHlhQlFSWlpnNUx4MFBJSkZXSE0zQU5WYkdNa1hRRFk2UHJwRnhod2I4akVzN1RYM054bFIyNi1NVldEbVk2alpwQ21sQ3lXd0toY3JTOHllbw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達股東提訴 指控董事會調查未結束恢復黃仁勳職務",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kTzNfR3d5OFRQbWVFeS1XOW15STBZUWpvYkt1NWlXd0FfVTdUell4OVJXc0NZbndTM1pWZzFzRm13Y0REX3pZMjA0TWJPUmsxQ0NsM1FZM1dvTkJESmhZ?oc=5"
+        "title": "英偉達捐2500萬即獲准賣H200予中國？ 美參議員致函黃仁勳批涉利益交換",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQkVySjZFSFIzMkVEQ2VUNFFPZG4wYnh4NkhzTk5SeVRWMjFIc2h3Sy0zbUYwUDAzY1N2NG9pMFFpWkwxdE1TN1NaY3o4RVNKVGR1alQ3bEtMeVQxc04xWTczaF94U3RWdGxFdFNWRG96UGpGOFpEdFEyRFgtbnc1ZDJBc0FseGgxU2dzNy02SQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "傳英偉達(NVDA.US)力爭如期發布季度財務報告 惟董事正考慮應否進一步延後提交",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYlN2Y3ZMQ0RGeUFFdGhqeHFHNWVJcW5rNFF1RUtwdFJ4Q2R6QnFQTDZERFhSbUlKcktpWkgyVE9KdVJmZUpIbUljeGY1UkFXQ0VVaU4zZFdSTDd3dTFuR1JqU0RpYnNrdXpVUEROTHRYcE8xeHZVdjZfQzMzcTNFUnRFY09vMWxLX2Vv?oc=5"
       }
     ]
   }
