@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 08, 2026 · 06:08 AM ET",
-  "updated_hkt": "Dec 08, 2026 · 19:08 HKT",
+  "updated_et": "Dec 08, 2026 · 07:14 AM ET",
+  "updated_hkt": "Dec 08, 2026 · 20:14 HKT",
   "qqq": {
-    "price": 647.6,
+    "price": 648.45,
     "close": 644.16,
-    "change_pct": 0.53,
-    "return_1m": 0.09,
+    "change_pct": 0.67,
+    "return_1m": 0.22,
     "ema50": 682.7,
     "ema100": 692.07,
     "ema200": 679.25,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.78,
+    "price": 47.97,
     "close": 47.02,
-    "change_pct": 1.62,
-    "return_1m": -5.33,
+    "change_pct": 2.02,
+    "return_1m": -4.95,
     "ema50": 59.65,
     "ema100": 64.05,
     "ema200": 63.59,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 271.82,
+    "price": 271.95,
     "close": 271.44,
-    "change_pct": 0.14,
-    "return_1m": 0.31,
+    "change_pct": 0.19,
+    "return_1m": 0.36,
     "ema50": 276.73,
     "ema100": 279.56,
     "ema200": 275.47,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26596.25,
+    "price": 26656.5,
     "anchor_1600_et": 26490.75,
-    "change_pct": 0.4
+    "change_pct": 0.63
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": -1.8,
-    "zn_price": 105.92,
-    "zn_change_pct": -0.22,
+    "zn_price": 105.97,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.55,
-    "change_pct": -0.12,
+    "rate": 160.61,
+    "change_pct": -0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 6.96
   },
   "vix": {
-    "value": 22.43,
-    "change_pct": -3.57
+    "value": 22.13,
+    "change_pct": -4.86
   },
   "breadth": {
     "ema50": 55.1,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
-      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,14 +497,14 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "美股前瞻 | 三大股指期貨齊漲 科技股盤前多數走高 英偉達擬週三提交10-Q文件",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0xEUjZXSDcxcEVRY0EwTE1RWnp0VnQySkU0aXI2dl9Uc3ZVOUxQclVQRWQ5elB5MzhWcTh0bllTQzBCaEhmZlRiZmRTM09zZEU1V2tHZ2hvUDUzZGtRV0ZSZFhwam9TZklHSlZ0WDMxTi1HNDhhZWVRYWVmWVRuTVRMZ0hrZmk5OTQ3aw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股延長交易時間初見成效 亞洲投資者反應熱烈",
         "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQcEpvMWVmSF96emNSMmRMclRscmVsNFdlT0xjRTNVbmJRNFdoQ2taYl85a29rbWRVMlVWTzlkdTM0WUhndURkMi03UEJwaWEzVjJPU2ktVlJIZERlYnM5eF8wU2J0MXBMTy1EWGFFdlhVNGJSREJPckk0cEFiOFVvREdhWjZVby1aREV0eHJYakVSVkNRckVEZGE4VWdRRERHLWFlQmEwYkI4R3I0WTBPMncxaWxyM0lSbjZ6UzJ2b3gweVh2YUhzQ1AxekdLWkFGM3Vtd2FDc2ZVOHBwU2hIaDZ1X0Y0ZDRwNFg3d2lyNHljQ0dtUkhyZVlQOWtpSUlTLW00eXdpTU1sTjMxeGVFNVJ4ZGpraWN6RmNkZS1nNFN4STczb1NtTE1pMVVkQjJucjg3S3FxbHJkTFM2bmtGeGJjcVVIbmhWMjBsMEZMaDZ1eWVOT1NQVmxYWQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股異動丨英偉達盤前漲2.5%，消息稱其有望於9日補交延遲季報",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdXpVbFFkekw4V0kxS1JjeW04TXlORWU0RTdiSXdPZzh2eGlCYm43NzZNcFZ4NEFfcDM5Ti1XLTZsM2JldGhfVHdadm53NzRlYkFhMkNQZmpjYzBsS2F4aHhnLVIydFJ0VS1FSzNiWGxGcmNYdDNza0JZUXN5Z1hfOGRISkMtVDdMZlE?oc=5"
       },
       {
         "tag": "MACRO",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "財經HOY視野｜等待聯儲局議息 美股指數期貨穩",
-        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNS1lWSTR2QmZCUEVnZElCYTNSOGQ0ekhEcXBJX2J0Y2J2Xzg4ajdTNkpfUGsxY2pCTnJWbmMwanhvbzhkVVp0Z3pQYTluNlREV1VFaG1JSU1rdkhFc2lGNzBIdjVNcVgzbTA3dF8yUGFheXJ0aDAxTjJaQnhvT0gteTYxRzZFUndVSDdfOWpJbnRfamRPcUoyZGx4NlFGMEFFQldEMlNKU2R3N1Rxb0VvN2pyM2RMWmdnd1BFVjhkLXFiRlFBTHFqWnhJQXRIcEd3aEpHMDUxalRxTUhObGpjN0hFZnIwR056c2FTaFdKYjBXLVlLdU9wZWNLVFBaZHVHUEdBZlh4NW9nejVOaEZzZXdrd1NoeXJNNkJBVkdKeTVoNC1mSmNtbktXSVFweTQyUzVMMktRZmFJNTh5WXBjckczUmxYZW4zRDE3eGkyN0t0N3NnekE?oc=5"
+        "title": "聯儲局：從防禦性加息到進攻性加息（有片）",
+        "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMExFc2tQVmY2d2FOM0x0ZHRScXFZc0tzUjhTRnZmVV8zWFRRakRVckpnOV9NR19aSl84Qm4tR2ZfOGhwck5oYVczWEx5allFdEQ2ZlA5cV9xMmZCcGtTNWdCQzZERWhaMjg1VlIyemJYbjlsR3l4RHNCaldqYlpPUkRnRXdWeGNQRERKdS1NcVZLZkV2N2tvMGVvamRHRnpIbllzRlVLZ2NEWXFsSFJQY3E3LVM5OTRUOGk1aUtrRjRQWVFHVXBOWlloNG1VYy1sRklTdXF4VlpaUDI1eEVNWmt4c2YtWkVGWHVhVlpKcmpUQmc0RXcwTGxXR0FUMDR3WWVDSkwwT2huZlFFSE5HQXlZS2t0enVDY3JEQU9kSUUyblpKUFJyNEIwb0lqYlc1Z3UwN1BkYnhBVzRrTmQ0cVdKMlZKX2lQZFNmXzVR?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "【美股盤前1208】費半再跌！Meta傳出利多消息、股價逆勢走強？｜豐雲學堂 2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOUjhueU04clhkLXJUWW1zT01NWlJGMkg3OGhXQ1lCR3ZzVkcwU3lJU3J2aHBiR2JQa3czUEFxMkp2eHJ6b0VuQ3JuaUFELWM4Y2p4aWJmQTNibTdiTkJWa2NoMmxDR3VlMG03bUU2UjNSc2wySUxuc1dKeWF1dnFvNkVEaWVjajFVUjJGWGxzUWxHR0RyQTdudDMwbUV6b0E1MGs5cGdEUlA4WU1HMVpydE9fN05BakdfSzMyT0JrTlI2VEFqUTl3RjlxV2Y1UEpPZGs1TUExRGpqdmdvVi0wOHVQY1VKQ0FwSUpqNXZWS0lkc3FuN25kSjBHc0JDMWVFNXh5MVIwT3o2cUo0ZWFRcnBDTDR1bWNzQXFSaml6TXVxbUlLck5SV0xzOGtoZk9UZGhkZS1ZQVBGS3VZMGlpbUNTZ1BmbWt2M1M0d3pSb0REYUJpaVN6RGNTT2FpWGMyX1VIUTVBazJxVzZWX0l4OHozWXM0RkpwcEtLRjE0YWhFZS14Y1E?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達法律總顧問證詞曝光：不理解黃仁勳為何帶私人設備到中國",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQbzAtMzJ3aUw2dlRyVHhEMDlJa0RBdU5nUjQtVDJqYzZjc1pFaHZrUUxvYWZDaHhjMTRVdDUxWEVVU182ZWRJcEhMYV8tTGFiUnYzSDRGeFh3NllwTlE3U3RLTnQ1RklHTUczR1RDR1ZyNk5LNHVIWThQR1pUWU4wX0dfVnJXY2RqVy05QjdLdDZyQnVOWE9rMjhTTDV3dkYxSzZZVkJCeDVGYUd4ZTA2Q3lXejhuV3B0cUxsMFJzTl8xSmVrbEtmcXNXamU2eGZRTUEycVRuTTlwV0Y0TC14RXNGSGdZZU9qN3F0dEo1UFh6NmpPd0wyRmNmNWJCeDF6ckpORmN1ZlA3bGd3ZURXMHEwSEtXSE5iWnNWLUpXcjlQT0d4RFYwLUZSQThvVjA2OVlPOWxpR3lvUFNMT2oxZFdBUFFldS1xSGVaal92blU0aXNTeFJhekJ6OU9jeEV3THNXQnhHeTdIVGFxNFBOT3N2YkVJTHlhQlFSWlpnNUx4MFBJSkZXSE0zQU5WYkdNa1hRRFk2UHJwRnhod2I4akVzN1RYM054bFIyNi1NVldEbVk2alpwQ21sQ3lXd0toY3JTOHllbw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "老虎證券：港個人客戶昨日間炒美股成交急增62% (17:24) - 20261208 - 即時財經新聞",
-        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORkF4RlVHRm1zVEtGVXZuTWVwNUhsTmYyRGVFYjVnYjdYVk9DNmVNLXR1NmNjVUU5N05ST1BhRVFZMjhnckZWV0RmVG1kVHVuLVBzOFNPLUpkbkJhQ3dRZVJzalhPcEp3YTNaV0ZIOTZwWEt5YnNyZ1FQWHFzTldxcEotN2FQc0FidmxYbDl3bEVwa25yRFVSLS1lUGNJcndWeV92UFBfZkU2QjlvcUlxaFB3ZEZlZWNFbGw5VWZ0ek5qOTBybWdmN1FkcHVCdTRMSFM1N1ZJVGJrd1BoN0hxX3pDNnFCcl9nQW42Q0dUeEJPMjlDbWJYTWhMbEZHenBjT3pCWE9aZC1EdHJlaW84aEZuSml4cm1KNGR5eUxyckNUcjMwQnNsY0NBRk1JNFozRmNVUWVwUS1LdWhxSWYwSXBZVDZYdk9mMG00cmRqSFRFbzJKN0pWb1VB?oc=5"
+        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
       }
     ]
   }
