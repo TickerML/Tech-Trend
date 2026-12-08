@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 08, 2026 · 07:14 AM ET",
-  "updated_hkt": "Dec 08, 2026 · 20:14 HKT",
+  "updated_et": "Dec 08, 2026 · 08:37 AM ET",
+  "updated_hkt": "Dec 08, 2026 · 21:37 HKT",
   "qqq": {
-    "price": 648.45,
+    "price": 646.75,
     "close": 644.16,
-    "change_pct": 0.67,
-    "return_1m": 0.22,
+    "change_pct": 0.4,
+    "return_1m": -0.05,
     "ema50": 682.7,
     "ema100": 692.07,
     "ema200": 679.25,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.97,
+    "price": 47.57,
     "close": 47.02,
-    "change_pct": 2.02,
-    "return_1m": -4.95,
+    "change_pct": 1.17,
+    "return_1m": -5.75,
     "ema50": 59.65,
     "ema100": 64.05,
     "ema200": 63.59,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 112.18,
+    "price": 112.83,
     "close": 112.18,
-    "change_pct": -0.0,
-    "return_1m": 0.59,
+    "change_pct": 0.58,
+    "return_1m": 1.17,
     "ema50": 115.41,
     "ema100": 116.17,
     "ema200": 113.85,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 271.95,
+    "price": 271.77,
     "close": 271.44,
-    "change_pct": 0.19,
-    "return_1m": 0.36,
+    "change_pct": 0.12,
+    "return_1m": 0.29,
     "ema50": 276.73,
     "ema100": 279.56,
     "ema200": 275.47,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26656.5,
+    "price": 26644.0,
     "anchor_1600_et": 26490.75,
-    "change_pct": 0.63
+    "change_pct": 0.58
   },
   "us10y": {
-    "yield_pct": 5.0,
-    "change_bps": -1.8,
+    "yield_pct": 5.01,
+    "change_bps": 0.6,
     "zn_price": 105.97,
     "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.61,
-    "change_pct": -0.08,
+    "rate": 160.6,
+    "change_pct": -0.09,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 6.96
   },
   "vix": {
-    "value": 22.13,
-    "change_pct": -4.86
+    "value": 22.43,
+    "change_pct": -3.57
   },
   "breadth": {
     "ema50": 55.1,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 32,
+    "score": 33,
     "rating": "fear"
   },
   "credit_stress": {
@@ -193,26 +193,26 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
       "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -465,6 +465,21 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+        "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-chip-sellers-us-data-centers.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Nvidia is bouncing, but analyst says shares are stuck in 'the penalty box'",
+        "url": "https://www.cnbc.com/2026/12/08/nvidia-is-bouncing-but-analyst-says-shares-are-stuck-in-the-penalty-box.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
         "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
@@ -475,31 +490,21 @@
         "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html"
       },
       {
-        "tag": "SEMI",
-        "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-        "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-        "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
-      },
-      {
         "tag": "FED/RATES",
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
         "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-        "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
       }
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "美股前瞻 | 三大股指期貨齊漲 科技股盤前多數走高 英偉達擬週三提交10-Q文件",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0xEUjZXSDcxcEVRY0EwTE1RWnp0VnQySkU0aXI2dl9Uc3ZVOUxQclVQRWQ5elB5MzhWcTh0bllTQzBCaEhmZlRiZmRTM09zZEU1V2tHZ2hvUDUzZGtRV0ZSZFhwam9TZklHSlZ0WDMxTi1HNDhhZWVRYWVmWVRuTVRMZ0hrZmk5OTQ3aw?oc=5"
+        "tag": "FED/RATES",
+        "title": "英偉達止跌反彈提振美股期貨市場聚焦美聯儲利率決議美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTDFiWFAyMloyWG93ZzVQZktoLXFuWDdYcTczdUVfY2RTQjJXUElhODFoN2lzSV9qdjJJUDdzUjZhNGEwaFBib2M3NEdxVF9YRkF2a3psdld5d2dEVV9WdmFWOXhjdFM0S3NWRjh1RVhnSnZqcGxIZnZPRWlxTjFkSlZfV2VhNDdvN1E?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股變“23小時交易” 如何影響內地、香港股市？",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0NGp6V3d5WGw2eVNJSnZmcTRvQjllQ3M0dXVUX0QyZXJmM1NjY2Vzb2NlSXFQM1BIbEx4WVR4dWtIWVNCZTVSOXJjSWVlR1lhQUlwZ1ZPZHFJckxPZ29YNHhnc2ItX0Z0SGpQcWZycw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQcEpvMWVmSF96emNSMmRMclRscmVsNFdlT0xjRTNVbmJRNFdoQ2taYl85a29rbWRVMlVWTzlkdTM0WUhndURkMi03UEJwaWEzVjJPU2ktVlJIZERlYnM5eF8wU2J0MXBMTy1EWGFFdlhVNGJSREJPckk0cEFiOFVvREdhWjZVby1aREV0eHJYakVSVkNRckVEZGE4VWdRRERHLWFlQmEwYkI4R3I0WTBPMncxaWxyM0lSbjZ6UzJ2b3gweVh2YUhzQ1AxekdLWkFGM3Vtd2FDc2ZVOHBwU2hIaDZ1X0Y0ZDRwNFg3d2lyNHljQ0dtUkhyZVlQOWtpSUlTLW00eXdpTU1sTjMxeGVFNVJ4ZGpraWN6RmNkZS1nNFN4STczb1NtTE1pMVVkQjJucjg3S3FxbHJkTFM2bmtGeGJjcVVIbmhWMjBsMEZMaDZ1eWVOT1NQVmxYWQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股“通宵營業”背後：一場瞄準亞洲錢包的暗戰",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOaTR4Y0FCYW5mTHlpODRKZGJRV3J2aW9tWDBBTVdHZGNBXzRBYWVtSVprN0haN0t4THJaS01rSDBRU0hIRzEyQUprNDA0SGpFY2Q1b1hiNmxaU29WeU5XNHVvMExtV2xPUENMV1JIMA?oc=5"
-      },
-      {
         "tag": "FED/RATES",
         "title": "聯儲局：從防禦性加息到進攻性加息（有片）",
         "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQMExFc2tQVmY2d2FOM0x0ZHRScXFZc0tzUjhTRnZmVV8zWFRRakRVckpnOV9NR19aSl84Qm4tR2ZfOGhwck5oYVczWEx5allFdEQ2ZlA5cV9xMmZCcGtTNWdCQzZERWhaMjg1VlIyemJYbjlsR3l4RHNCaldqYlpPUkRnRXdWeGNQRERKdS1NcVZLZkV2N2tvMGVvamRHRnpIbllzRlVLZ2NEWXFsSFJQY3E3LVM5OTRUOGk1aUtrRjRQWVFHVXBOWlloNG1VYy1sRklTdXF4VlpaUDI1eEVNWmt4c2YtWkVGWHVhVlpKcmpUQmc0RXcwTGxXR0FUMDR3WWVDSkwwT2huZlFFSE5HQXlZS2t0enVDY3JEQU9kSUUyblpKUFJyNEIwb0lqYlc1Z3UwN1BkYnhBVzRrTmQ0cVdKMlZKX2lQZFNmXzVR?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "【美股盤前1208】費半再跌！Meta傳出利多消息、股價逆勢走強？｜豐雲學堂 2026 年 12 月",
-        "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOUjhueU04clhkLXJUWW1zT01NWlJGMkg3OGhXQ1lCR3ZzVkcwU3lJU3J2aHBiR2JQa3czUEFxMkp2eHJ6b0VuQ3JuaUFELWM4Y2p4aWJmQTNibTdiTkJWa2NoMmxDR3VlMG03bUU2UjNSc2wySUxuc1dKeWF1dnFvNkVEaWVjajFVUjJGWGxzUWxHR0RyQTdudDMwbUV6b0E1MGs5cGdEUlA4WU1HMVpydE9fN05BakdfSzMyT0JrTlI2VEFqUTl3RjlxV2Y1UEpPZGs1TUExRGpqdmdvVi0wOHVQY1VKQ0FwSUpqNXZWS0lkc3FuN25kSjBHc0JDMWVFNXh5MVIwT3o2cUo0ZWFRcnBDTDR1bWNzQXFSaml6TXVxbUlLck5SV0xzOGtoZk9UZGhkZS1ZQVBGS3VZMGlpbUNTZ1BmbWt2M1M0d3pSb0REYUJpaVN6RGNTT2FpWGMyX1VIUTVBazJxVzZWX0l4OHozWXM0RkpwcEtLRjE0YWhFZS14Y1E?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達法律總顧問證詞曝光：不理解黃仁勳為何帶私人設備到中國",
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQbzAtMzJ3aUw2dlRyVHhEMDlJa0RBdU5nUjQtVDJqYzZjc1pFaHZrUUxvYWZDaHhjMTRVdDUxWEVVU182ZWRJcEhMYV8tTGFiUnYzSDRGeFh3NllwTlE3U3RLTnQ1RklHTUczR1RDR1ZyNk5LNHVIWThQR1pUWU4wX0dfVnJXY2RqVy05QjdLdDZyQnVOWE9rMjhTTDV3dkYxSzZZVkJCeDVGYUd4ZTA2Q3lXejhuV3B0cUxsMFJzTl8xSmVrbEtmcXNXamU2eGZRTUEycVRuTTlwV0Y0TC14RXNGSGdZZU9qN3F0dEo1UFh6NmpPd0wyRmNmNWJCeDF6ckpORmN1ZlA3bGd3ZURXMHEwSEtXSE5iWnNWLUpXcjlQT0d4RFYwLUZSQThvVjA2OVlPOWxpR3lvUFNMT2oxZFdBUFFldS1xSGVaal92blU0aXNTeFJhekJ6OU9jeEV3THNXQnhHeTdIVGFxNFBOT3N2YkVJTHlhQlFSWlpnNUx4MFBJSkZXSE0zQU5WYkdNa1hRRFk2UHJwRnhod2I4akVzN1RYM054bFIyNi1NVldEbVk2alpwQ21sQ3lXd0toY3JTOHllbw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
+        "title": "美股前瞻 | 三大股指期貨齊漲 科技股盤前多數走高 英偉達擬週三提交10-Q文件",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM0xEUjZXSDcxcEVRY0EwTE1RWnp0VnQySkU0aXI2dl9Uc3ZVOUxQclVQRWQ5elB5MzhWcTh0bllTQzBCaEhmZlRiZmRTM09zZEU1V2tHZ2hvUDUzZGtRV0ZSZFhwam9TZklHSlZ0WDMxTi1HNDhhZWVRYWVmWVRuTVRMZ0hrZmk5OTQ3aw?oc=5"
       }
     ]
   }
