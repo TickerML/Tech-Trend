@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 08, 2026 · 02:55 AM ET",
-  "updated_hkt": "Dec 08, 2026 · 15:55 HKT",
+  "updated_et": "Dec 08, 2026 · 03:56 AM ET",
+  "updated_hkt": "Dec 08, 2026 · 16:56 HKT",
   "qqq": {
     "price": 644.16,
     "close": 644.16,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26683.75,
+    "price": 26676.25,
     "anchor_1600_et": 26490.75,
-    "change_pct": 0.73
+    "change_pct": 0.7
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": -1.8,
-    "zn_price": 105.98,
-    "zn_change_pct": -0.16,
+    "zn_price": 105.97,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.5,
-    "change_pct": -0.15,
+    "rate": 160.59,
+    "change_pct": -0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 6.96
   },
   "vix": {
-    "value": 23.26,
-    "change_pct": 7.34
+    "value": 22.36,
+    "change_pct": -3.87
   },
   "breadth": {
     "ema50": 55.1,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
       "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -495,6 +495,37 @@
         "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "MACRO",
+        "title": "美股延長交易時間初見成效 亞洲投資者反應熱烈",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQcEpvMWVmSF96emNSMmRMclRscmVsNFdlT0xjRTNVbmJRNFdoQ2taYl85a29rbWRVMlVWTzlkdTM0WUhndURkMi03UEJwaWEzVjJPU2ktVlJIZERlYnM5eF8wU2J0MXBMTy1EWGFFdlhVNGJSREJPckk0cEFiOFVvREdhWjZVby1aREV0eHJYakVSVkNRckVEZGE4VWdRRERHLWFlQmEwYkI4R3I0WTBPMncxaWxyM0lSbjZ6UzJ2b3gweVh2YUhzQ1AxekdLWkFGM3Vtd2FDc2ZVOHBwU2hIaDZ1X0Y0ZDRwNFg3d2lyNHljQ0dtUkhyZVlQOWtpSUlTLW00eXdpTU1sTjMxeGVFNVJ4ZGpraWN6RmNkZS1nNFN4STczb1NtTE1pMVVkQjJucjg3S3FxbHJkTFM2bmtGeGJjcVVIbmhWMjBsMEZMaDZ1eWVOT1NQVmxYWQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達法律總顧問證詞曝光：不理解黃仁勳為何帶私人設備到中國",
+        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQbzAtMzJ3aUw2dlRyVHhEMDlJa0RBdU5nUjQtVDJqYzZjc1pFaHZrUUxvYWZDaHhjMTRVdDUxWEVVU182ZWRJcEhMYV8tTGFiUnYzSDRGeFh3NllwTlE3U3RLTnQ1RklHTUczR1RDR1ZyNk5LNHVIWThQR1pUWU4wX0dfVnJXY2RqVy05QjdLdDZyQnVOWE9rMjhTTDV3dkYxSzZZVkJCeDVGYUd4ZTA2Q3lXejhuV3B0cUxsMFJzTl8xSmVrbEtmcXNXamU2eGZRTUEycVRuTTlwV0Y0TC14RXNGSGdZZU9qN3F0dEo1UFh6NmpPd0wyRmNmNWJCeDF6ckpORmN1ZlA3bGd3ZURXMHEwSEtXSE5iWnNWLUpXcjlQT0d4RFYwLUZSQThvVjA2OVlPOWxpR3lvUFNMT2oxZFdBUFFldS1xSGVaal92blU0aXNTeFJhekJ6OU9jeEV3THNXQnhHeTdIVGFxNFBOT3N2YkVJTHlhQlFSWlpnNUx4MFBJSkZXSE0zQU5WYkdNa1hRRFk2UHJwRnhod2I4akVzN1RYM054bFIyNi1NVldEbVk2alpwQ21sQ3lXd0toY3JTOHllbw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達總法律顧問證詞與黃仁勳說法不一",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1obmU3a1VqdldSeVozbXZoMUtZSjk4ODFsODhxblozR3BuZ1NBdkpDVW1QWkFrVkR0LUwybE1zUS15b0U3ZmJQTUduVnUxMl9YYmVsaE9fVDRGWGY2ZVpRd3dlckhFNWViRGpVT1huaw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "報道稱英偉達有望9日提交季度報告，軟銀股價走高美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdzhGWHNCNEJTbUo1ZUtSSGlUSmJzNi1SODBtNjVWUWIwUmdpMy1vdm11SUtybmtud0tIUG1lM050YXV3MTNkX2ZHUnhlY0JHY2tTc0VET01abXlENTN4cFlmT1FvWHJOYmVMSHdUZUotWnBnd1RrcFl6WVV0aDlzMmJkOEZWNThCWmc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳婚外情｜輝達法律顧問不理解為何黃攜個人裝置到中國 疑漠視安全守則",
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPRmVtMzZzaS1NRDdCdXptdXNHZ1UxMGQzWndHenpYa1NjeHBpYTRCT3Rsa2RBeUNNcTd1bnBUbnNkSGxnZ0lPOGFMdWJXbFdQbS1tbVdRanpwRmxCN1F5Uzh2cUxmYjJ2bkpXNFZqdi11Vk9OVmtnZi12eldZcjI0Y3VHYVJCakhhZUpnT1ZrWW45ZXVSSTdRc3pEcWhmb3RXclo1cGVFTzdIdG1LTDJwTmpGc1BsTzlfakJDaVQ4VkM1dngzalg0enFURFNQRkdVYnpTSmx1clhIYkdidTRpbTdsRGFqSG5Sb0ZVX0ZvbEl2OVEzYmNRSzlzLXdEaEFVdUdVazl4bmt0cFU2OTNyUmNnNDlRckQtVDFmcDJ6SFU2RXowQjlZU0VId2lvcjdEYkVYNWVJRHdMaFBoaXBwbUhsbVNhZi1EZ0g5dnNMXzJleTctQmRha3dLSG1ISWs1SUc2WDdzdWptNFJJbHBfaV9KM3NDZllNT2duOEVjRHdIU0tuM1hpRXpnUEpHR2FVSENCY3VtbVhBcEVSWlJLRnYyMW52cC0tckZGbW5NTlZxUl80ZHBPbHNSQVQxYkxhS1dGZlBhU0JnVmN3ZkItbC00Yw?oc=5"
+      }
+    ]
   }
 }
