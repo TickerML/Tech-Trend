@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 07, 2026 · 06:30 PM ET",
-  "updated_hkt": "Dec 08, 2026 · 07:30 HKT",
+  "updated_et": "Dec 07, 2026 · 07:34 PM ET",
+  "updated_hkt": "Dec 08, 2026 · 08:34 HKT",
   "qqq": {
-    "price": 644.32,
+    "price": 644.29,
     "close": 644.16,
     "change_pct": 0.02,
-    "return_1m": -0.42,
+    "return_1m": -0.43,
     "ema50": 682.7,
     "ema100": 692.07,
     "ema200": 679.25,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.06,
+    "price": 47.04,
     "close": 47.02,
-    "change_pct": 0.09,
-    "return_1m": -6.76,
+    "change_pct": 0.04,
+    "return_1m": -6.8,
     "ema50": 59.65,
     "ema100": 64.05,
     "ema200": 63.59,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 271.25,
+    "price": 271.13,
     "close": 271.44,
-    "change_pct": -0.07,
-    "return_1m": 0.1,
+    "change_pct": -0.11,
+    "return_1m": 0.06,
     "ema50": 276.73,
     "ema100": 279.56,
     "ema200": 275.47,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26515.25,
-    "anchor_1600_et": 26488.5,
-    "change_pct": 0.1
+    "price": 26461.5,
+    "anchor_1600_et": 26490.75,
+    "change_pct": -0.11
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": -1.8,
-    "zn_price": 106.08,
-    "zn_change_pct": 0.06,
+    "zn_price": 106.12,
+    "zn_change_pct": 0.1,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.35,
-    "change_pct": -0.37,
+    "rate": 160.25,
+    "change_pct": -0.31,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
-      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
@@ -480,11 +480,6 @@
         "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
       },
       {
-        "tag": "SEMI",
-        "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-        "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
-      },
-      {
         "tag": "FED/RATES",
         "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
         "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
@@ -493,6 +488,11 @@
         "tag": "MACRO",
         "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
         "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html"
       }
     ],
     "zh": [
@@ -502,29 +502,29 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ua2Z4RFVyaHRjQ0FsNFJKb2VNZGt2R0hfZlJWMWZsOWExSE9xUlhpbk5rS0VKcWpCYjVQcmlsQnBpQVpnV2tkZ01iSmVOeFd0ZGtWXzdtTWRwZ2Y5aWNlMk93UDkwWGhWYnJnT1NSUQ?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "英偉達投資者入稟控董事會 批評未完成調查便讓黃仁勳復職",
+        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNUTBqcEJBenFPWUN2dndIQkxTdDRVbkh3aXBLV1RnRlY0TktKUGFITVlTWHd2ck40VWFwTUVSVm9KWS1SekczRkZUNEpyb25qSHEya3NZQ05sY3Rta211d1pMdVEwT1BQc3pTUWR1bUh1dkwySWxwMlJ6SWRmRWFNUk1QVWxNNmV3VzZyaWxPSWEtQUR1ZzcwY1NWN19qTkVmam9XYW1CMHRvem5Mc2lhWEo4TjV1NTNmd2hMUzhNWXh1a1I4ZE5nMUNHSy1lR0hvTWZ4Zk1DenNqdGRBaWl4Zks3WHJZaGJLbzFfdUl4SGNUTUdheFFtNjAzMGR1NDNLZm5CcGg0THJSMnBWZGRFbzk5NHBLYXpwelVkemNHbHEzN2dlZy04NFhOQ2JaQ2VMRU1WY3ZROHBBT2N6d0Uzb3NPMjU2X0RUdFFLQ250Zm82V2E3djN5ZmlLU1RvZUl5YktMN2RoZnFXVHlJY196LVo5d3VUN1Z4d29MU1JTV1UtTGNLaFEtY0hKeVN2bUhzSzBGajVuc1BtYUUzRnhtTUNzUXg0NWQ2TTkxa1VGRQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳復職爭議持續發酵！輝達總法律顧問183頁證詞曝光 美副總統籲強化晶片出口管制",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV0g0UHFfb00tdl9yTlNoeVUtMnlLSW1lczZXdHdFd28zVnJmSXJubkFoZzdRQW1hY2loNGVZNnhaTzhTS0xibHk3Zk14WXl4alhZdy16aGlnLWtqaER4RTdramFSbXFqX3JWZVVwRUN6MEVVRWVUdjNUaDFqR2Y1NG5aTk9wcDlq?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股走勢丨道指收市跌340點 輝達Anthropic特斯拉急挫",
+        "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPbVBzMTNrTzZNUUJIN3V6Y19Fd2pjZ0w4TmVsTGh3dFJBZmpBdTgzTDQ3Zkp1ZDlzOUhhb2tCX0F0ZHpmNURCdkRNcW1GbFp1TGZqM1R0UXp1LVVId2N3TU5hbDFYMjNwdW1oY014S05ORDk2VnJzRWRSamRfWmVzTXpIUUJUY3RMNElPN0wzcmM3cFVQY1otaUZ3Q19EaDUxZHVGbnBHY1pSVGZIWkI5OU53WnpVWjNSOHRudFBqaU9WLVVqcVVjdHJyQWtSeFc2YVdiUm9vVXlxWC1hd2I4dnNLUGExa2tpVXJPNGpTX1VtWm5JMGlKVjBjemR0UWZoRXhQb0o1bHpmckxYeEVuaHFGTzhFektZWElPdmxkYUJHR1dZUFAyT251cHFhQjNOOFotazB2ZUZsRlhoZHBaajhMRzRPWlhMVFRz?oc=5"
+      },
+      {
         "tag": "MACRO",
-        "title": "美股開啟“23小時”交易時代 機構：初期夜盤流動性偏弱 對中國市場衝擊有限",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHkzaC01NzlUYVRiX2JKUjZjTFFrV3ZRQ3h0ZUk4TTZjS0t6NWlzeGQxTFFiNDhCd3ZYZ1MzdFJDa05WazVsWkE4dnhLN1N6Zi1XdlNCU3N6RnlWSmFUMllYYzMyUlpGcFYxUmQ5a0YwdnFQMl9EbTczQlB2bHVLT0kzaURidXNGVnc?oc=5"
+        "title": "美股收盘Neocloud、光模块/高速互联普跌，闪迪跌超11%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vN2hOcHBUVVdBOE5BTU9TVjgtNS1lcWlKR0ZMU0J3cTBXMlJqVUhZTFJyUHZLWEZOazJ3NmYzQTU2YUtDaGNRSEZqelo1SU4wT3N1ZjJHUVZiam9mV0RfMzZacEtVUQ?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股｜道指收市跌340點 納指挫1.49% Tesla瀉一成",
-        "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOLTlVMHFzRlZuaGhuVG5UTFB6bk9WbkNNUFVnaUt1VkJqUDBSTlNvLUxSenBVV2MxQmExTlhCbmFhVi1ZR1N6aUF6OWNxdWhyUElMZmI0c0pBRXV2cUhtcTlFanQwcXkya2FzQ0xGTTBMS3h5aFg1cVVIaU0wVFV1eHl4QVhpcFBYbHU1RkRIQ09aeUhFdnNHeFNuQzVRaXo5bHhIVHR4bFY5aU1FWS0wR1BDWEthTUNPeEdjaEZEaXFkd0tTTW02ZUZwMEo1YmZ0SzJKU2Y1b2N1aklua016MXF4TEJoWEFLM2dVSEtyclNVV08wM0Jqei1BeEVxTlNGdjJjOTZYNG1UVUUzTVN2Sk1STEl6VndfT05jX25USXF0UTEyMFQzOG5FZHc5MC12Vmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達曾插9% 花旗削目標價",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUFpZcERKR2FIaGU4bUZTek9PUVhLYzJ6cDdueExLX3ctNk0zaXRwNzlWUk1LcUNsVzRYR29sV0dJcjI2NnY3NllHTmFEVXFJM1l5Ty1WTDY4T1NxLVluVnYzZjVZa3dPTERKX0VKbUtYZHY1eEdtNzZfbUFiR29FQ0w4ZHVodG1vNTE5V0pUS2U4OWVHVEVSS2hMRDdHVDBRcl9rWUk3dHVsaDVFTXM5NDJUNy1VLVVsWmZBaXE5X1FCOXVNdzVZY0paWV9ObW0tcm8wWkloRGI4dTJVRmpncWRtNllqQQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股日誌｜3大指數齊跌 Nvidia兩日累跌13% Tesla與SpaceX婚事告吹",
-        "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOTGZ0eGlkUWhzZ1lUXzNxVzhRSndPU3hlSDNrM3Q0YjlWSFN1YldLejRyTjE4bjUxZDhfQmVxWFduR2p5RW50Q25CYy1KWXFpcFItMFloVTdIZEg2aU94QnBwVExvYlhMVTVXaFRLMThWSHRDckNKS3AxRG9qTHJYWkFVbXd0S3B6RmZwZkxhSUJ4U2F2VnB2N2V0R2hib2lCd0RIOTVieTVjaW9FOHpIaVRrczlraFBhMU95N1pkYm9KcFBQTklya2pfSkdMQ1h3YmRUdDBXOVE1WDRoeW5BM01mLTBCVUZNeGE0SVhidG5QOTRQQkItZXNyTnltN3YwV1UyMW5PWUlDYVZqUFJhalUxaFZkU3o4UmJ5amoxazBYS0tNMjFJUVNOcF90MEVtLVo0MnZ3V3NVakIweXg0VXpveWQ2SFdITWtZMWxPc0o2Zw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達股東起訴董事會 指控其在調查未結束時恢復黃仁勳職務",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNNlZGaGpNOXNwQ19JbkVUdHdlTHg5dUFHT0dySGhfZk1EdHhpdWdGaDFOZTkwYjNPWFBmanpFeXBHUUVFYm1YQXJ6RHphbTRFN0xhMDItZ0thdXFvbDFCZU5BLTh0LXhCa0lRVDAtbHZZVWZLQ2dNZ2F0SVQ2cnZZdkVuNXpCbnJISjU5eVFFeDJIcGdidzc5WHhSM1JmZTB3VDAxc2RyXy05dFBreWJyVVZRcWtCUzl4U0ZmcVY5dXZJSGNWUVk3RUYtemd6UEc3c2VhdlBMZjFHZVBlcm9ZSHBkV0xVT0xMZXZiNkV1bWt1a0xsb2NLRGxOc19zWGZOOGZkbllOY0RVcUhCXzhrX0dOQVdDRVRJaE1JNUZnU2tuSFZrUjNNczVaclZXbUlDOVRCX3JXRmlBNEZzTW44Mjd6NmY2d1QyQjFsRVo3Z2hlQUZla05wYkM2VHNzc0JJSjFiMk1NX2RVNWZsMkZRTFhnbnhXMXhkUmc2WFFPRjV3Nl9QbVIwS2VwMkNJUmtZNTd1TWdXbw?oc=5"
+        "tag": "MACRO",
+        "title": "科技巨頭利空連環爆！美股四大指數齊挫 費半摔近4％",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPM3E3THhqR3E1NVV1aE41Ri1UYTJUemJycmJlQ2dnYkZqenRudW1PRXVETG1hWkRveC1GMUR6elZWWHktMm9TZ2dnUjlFd0tGdmViSnE5RXpMcVZXcnBUaTN2YWlLcUpnQnRWYjVpdUxlZmdBTjdIR2E3LWkwNV9Od3NsOHYyTUNjTDM2cThqYUpla0xOZnJtZkhISkxFNGVZZjcwUWxyV0c1c2dMazh3SzFyOGlISEF1MmRqX3lkOVQ0SFNoMFdsNzZtQ0FzT0RTamlTTDNhcGpxTk42MHZpX3dPQ0dvMXhCSmJZaG9HcVRyUTdJcURLLXVUZ0piR1ctWlNnbGFfV2VMS002MlFHcDBfcjVXTk1zOG0tZzU4V0pPdFNQUzJidW9yeDZOdFpmZ1doY1BvaW96UlhyazBSYUJES0E4RFJuWmd6aDg4Q2hEdnFfVjdCd1NWZw?oc=5"
       }
     ]
   }
