@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 08, 2026 · 01:29 AM ET",
-  "updated_hkt": "Dec 08, 2026 · 14:29 HKT",
+  "updated_et": "Dec 08, 2026 · 02:55 AM ET",
+  "updated_hkt": "Dec 08, 2026 · 15:55 HKT",
   "qqq": {
     "price": 644.16,
     "close": 644.16,
@@ -135,15 +135,15 @@
     }
   },
   "nq_futures": {
-    "price": 26720.25,
-    "anchor_1600_et": 26488.5,
-    "change_pct": 0.87
+    "price": 26683.75,
+    "anchor_1600_et": 26490.75,
+    "change_pct": 0.73
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": -1.8,
-    "zn_price": 106.05,
-    "zn_change_pct": -0.1,
+    "zn_price": 105.98,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
       "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
@@ -208,7 +208,7 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -495,37 +495,6 @@
         "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "SEMI",
-        "title": "美股異動丨英偉達夜盤漲超2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWDJwVFc5dUJZdXN6VHF3TVVJTFhjRHJudjg2ZGdWXzY1R3hRTi1ZRkFQdTg0ME1LYUExaDBzRXVuUFkyd2g0ZFVYWUliY3pQVTZVQVN6eXFWNjR1S2JyY19sQXdtLUg2UGVhMmVDVU1Ed0pzY2RUNnJZWnRPR2tEWFpfOUdaWWdZQmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "就黃仁勳復職英偉達股東起訴董事會- 國際",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TUEtjQWU3Y25MeFBpRnlvN014OWxxUWthWEVieDIyT2x2MXRBOGl3WmxyS3JUSWV5Szg5Q3hqM2ZoV0VRNFl4aEtlZWhtYjJnaDN3bEl4dGd3dmlXcjFnVEdTWGo5dU05TTdwbmZZc21GcFZSUEtB?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達法律總顧問證詞曝光：不理解黃仁勳為何帶私人設備到中國",
-        "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxQbzAtMzJ3aUw2dlRyVHhEMDlJa0RBdU5nUjQtVDJqYzZjc1pFaHZrUUxvYWZDaHhjMTRVdDUxWEVVU182ZWRJcEhMYV8tTGFiUnYzSDRGeFh3NllwTlE3U3RLTnQ1RklHTUczR1RDR1ZyNk5LNHVIWThQR1pUWU4wX0dfVnJXY2RqVy05QjdLdDZyQnVOWE9rMjhTTDV3dkYxSzZZVkJCeDVGYUd4ZTA2Q3lXejhuV3B0cUxsMFJzTl8xSmVrbEtmcXNXamU2eGZRTUEycVRuTTlwV0Y0TC14RXNGSGdZZU9qN3F0dEo1UFh6NmpPd0wyRmNmNWJCeDF6ckpORmN1ZlA3bGd3ZURXMHEwSEtXSE5iWnNWLUpXcjlQT0d4RFYwLUZSQThvVjA2OVlPOWxpR3lvUFNMT2oxZFdBUFFldS1xSGVaal92blU0aXNTeFJhekJ6OU9jeEV3THNXQnhHeTdIVGFxNFBOT3N2YkVJTHlhQlFSWlpnNUx4MFBJSkZXSE0zQU5WYkdNa1hRRFk2UHJwRnhod2I4akVzN1RYM054bFIyNi1NVldEbVk2alpwQ21sQ3lXd0toY3JTOHllbw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股啟動每日23小時交易 成交集中英偉達等熱門科技股",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zQWNwRUZ4MnhPMlExMmR1elFjM0xtNWptM21lMUY2Z0xmVEltWTVrWkNod1NLdlhfcHVrRXdkRm1sOHVpMDAxODIxaG8zOUpZZmFqRW1ReGtiMGVmQ2VlSERQYlE5dFp0Wk5IME54Zw?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "黃金價格漲跌互見，投資者靜待聯準會年末政策會議",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOYXh4bEJhc191cEFDN0FrV0k1SVdzb3gzbnlrdExvQWYyRFRJNHQzbXZ2SF9IeFV0b1NLWnp3THFTamw5Y1BEUGlqYUlfMEQ1OXFaOGlfOEMxZk9tWUljYXcwVHk2a29UcUJXc1lFWjBxcHVXaDMyekFjdEtwVEV0ZkxtSnpUWWNSSzRRSF9fSmFRdnNFblRuSmVvT2JYNmlXRW15UnpKOWZYeWVTdkZmc1NqaDV0ZTZ0dkVpd3NHR1Vmd0lJWTlMSTFFY1A4UGtWaXYxRFhvUWYwTy1XejJISmNTbnRlYVM0LXltRnMxX182WEZNTmJfZzM1Y1hmT2xxai1UR0RGWnJaUjhicm01RjdxS21aRW9EZ202a193dnpDZDJTSzh1V25qRW1JU3AyUkpZOXp6MlFwdkVka1hCSlNNSUlsSEYxdUNFN0txRHpqWWJfVEVmT1daenRiSFZ5ZmhLZnBsaw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "【美股期貨】道指期貨升37點、納指期貨升0.7% 英偉達夜盤升逾1%、Tesla微彈0.3%（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxNZU5XZUIxM0VuU2pPeC1UWXo5NXBfQ3NnSUp3RnBHeDU1NEtkUE1Sa3dJRVBNbmZraWJveENyMU5MU0Y5M2o1LXgzczUydHBPZmdQVmRLcnZaLWtyc0kzeUx5d2ZyYnFCQ3ZaYl8xRkg3SVg5dWtnb29vUjA5MTlfUHpzQlNNTUs4RFRTTXFXR2UwdU5zNzB0VmJFbnQ3RXVtYW9wVzY0OFRuNkItbGJrblh4R1U5MVBhTHRDcV96cmE1a3V2emNuekhJM3QxbnRMX2xSM055QXh3b1RDUVMxYTV5UG1SXzJ4Tm5KUE9RZXNfUmNqODkxVm5icUlsS1g4ZXVZRTM4M1lrYjlUV2o1bmdMYjlOc1R5TVJJNVAwWnExRTZMT05oWUNDZ1hON2lvcnB4c0RIZ1NLaUt0RHgyekt2YXNlQnpjYXdxUUh5bjl2R015UXlHV2pCM2lHV1hRNFFWbHZCWUtkeFA3dWtGbnkyTE5OSjZ6Q2dUd3ZxdzVqcnhNRzloWmRLOE9FOHFGVnpOWGNaWWJWbFMzQU15Y0o4eklPSTZtMVlwYk03bmdZMWlHVmJod3VUc25lNmp0UDAwZDhacU55UHM3c0RScTRadm1tNGVGaU1QRFc2OWhlYzBPNW9FaWZGVE1MZEZjWWFEWmloZjFKV3VYaVltZ0FaeXU1ZWpzNTFZ?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
