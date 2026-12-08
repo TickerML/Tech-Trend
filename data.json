@@ -1,27 +1,27 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 08, 2026 · 02:58 PM ET",
-  "updated_hkt": "Dec 09, 2026 · 03:58 HKT",
+  "updated_et": "Dec 08, 2026 · 03:51 PM ET",
+  "updated_hkt": "Dec 09, 2026 · 04:51 HKT",
   "qqq": {
-    "price": 649.39,
-    "close": 649.39,
-    "change_pct": 0.81,
-    "return_1m": -1.02,
-    "ema50": 681.39,
-    "ema100": 691.22,
+    "price": 649.8,
+    "close": 649.78,
+    "change_pct": 0.88,
+    "return_1m": -0.96,
+    "ema50": 681.41,
+    "ema100": 691.23,
     "ema200": 678.95,
-    "rsi14": 44.36,
-    "hv30": 42.02,
+    "rsi14": 44.5,
+    "hv30": 42.04,
     "macd_daily": {
-      "macd": -10.3,
+      "macd": -10.27,
       "signal": -12.69,
-      "hist": 2.39,
+      "hist": 2.42,
       "bullish": true
     },
     "macd_monthly": {
-      "macd": 55.68,
-      "signal": 62.15,
-      "hist": -6.47,
+      "macd": 55.72,
+      "signal": 62.16,
+      "hist": -6.44,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
@@ -29,32 +29,32 @@
       "value": 652.74,
       "upper_band": 677.52,
       "lower_band": 627.95,
-      "dist_pct": -0.51,
+      "dist_pct": -0.45,
       "fractal_dim": 1.39,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "tqqq": {
-    "price": 48.15,
-    "close": 48.15,
-    "change_pct": 2.4,
-    "return_1m": -7.85,
-    "ema50": 59.2,
+    "price": 48.24,
+    "close": 48.24,
+    "change_pct": 2.59,
+    "return_1m": -7.67,
+    "ema50": 59.21,
     "ema100": 63.74,
     "ema200": 63.44,
-    "rsi14": 41.69,
-    "hv30": 122.66,
+    "rsi14": 41.82,
+    "hv30": 122.71,
     "macd_daily": {
-      "macd": -3.65,
+      "macd": -3.64,
       "signal": -4.29,
-      "hist": 0.64,
+      "hist": 0.65,
       "bullish": true
     },
     "macd_monthly": {
-      "macd": 6.77,
+      "macd": 6.78,
       "signal": 8.76,
-      "hist": -1.99,
+      "hist": -1.98,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
@@ -62,24 +62,24 @@
       "value": 49.37,
       "upper_band": 55.57,
       "lower_band": 43.17,
-      "dist_pct": -2.47,
+      "dist_pct": -2.29,
       "fractal_dim": 1.35,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "qqqe": {
-    "price": 113.07,
-    "close": 113.07,
-    "change_pct": 0.79,
-    "return_1m": 0.95,
-    "ema50": 115.31,
+    "price": 113.13,
+    "close": 113.13,
+    "change_pct": 0.85,
+    "return_1m": 1.0,
+    "ema50": 115.32,
     "ema100": 116.11,
     "ema200": 113.84,
-    "rsi14": 47.91,
-    "hv30": 31.76,
+    "rsi14": 48.06,
+    "hv30": 31.77,
     "macd_daily": {
-      "macd": -0.75,
+      "macd": -0.74,
       "signal": -1.18,
       "hist": 0.43,
       "bullish": true
@@ -95,22 +95,22 @@
       "value": 112.56,
       "upper_band": 115.7,
       "lower_band": 109.43,
-      "dist_pct": 0.45,
+      "dist_pct": 0.51,
       "fractal_dim": 1.42,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "iwm": {
-    "price": 270.45,
-    "close": 270.45,
-    "change_pct": -0.36,
-    "return_1m": -1.18,
+    "price": 270.52,
+    "close": 270.52,
+    "change_pct": -0.34,
+    "return_1m": -1.15,
     "ema50": 276.48,
     "ema100": 279.38,
     "ema200": 275.42,
-    "rsi14": 45.41,
-    "hv30": 26.82,
+    "rsi14": 45.49,
+    "hv30": 26.81,
     "macd_daily": {
       "macd": -0.98,
       "signal": -1.51,
@@ -120,7 +120,7 @@
     "macd_monthly": {
       "macd": 18.77,
       "signal": 19.78,
-      "hist": -1.01,
+      "hist": -1.0,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
@@ -128,26 +128,26 @@
       "value": 274.04,
       "upper_band": 281.18,
       "lower_band": 266.89,
-      "dist_pct": -1.31,
+      "dist_pct": -1.28,
       "fractal_dim": 1.43,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "nq_futures": {
-    "price": 26697.0,
-    "anchor_1600_et": 26697.0,
+    "price": 26743.5,
+    "anchor_1600_et": 26743.5,
     "change_pct": 0.0
   },
   "us10y": {
     "yield_pct": 5.0,
-    "change_bps": -0.8,
-    "zn_price": 106.05,
-    "zn_change_pct": -0.1,
+    "change_bps": 0.0,
+    "zn_price": 105.97,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.78,
+    "rate": 160.77,
     "change_pct": 0.02,
     "regime": "CALM"
   },
@@ -156,17 +156,17 @@
     "change_pct": 6.96
   },
   "vix": {
-    "value": 21.91,
-    "change_pct": -5.8
+    "value": 21.7,
+    "change_pct": -6.71
   },
   "breadth": {
-    "ema50": 52.0,
-    "ema100": 53.1,
+    "ema50": 53.1,
+    "ema100": 51.0,
     "ema200": 51.0,
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 30,
+    "score": 31,
     "rating": "fear"
   },
   "credit_stress": {
@@ -175,15 +175,15 @@
     "hy_oas": 3.63,
     "hy_oas_z": 2.55,
     "ig_proxy_ratio": 0.8804,
-    "ig_proxy_z": 1.24,
+    "ig_proxy_z": 1.25,
     "composite_z": 2.06,
     "regime": "STRESS_2SIGMA",
     "alert_2sigma": true
   },
   "strategy_signals": {
     "iv_val": 32.44,
-    "hv30": 42.02,
-    "iv_hv_spread": -9.58,
+    "hv30": 42.04,
+    "iv_hv_spread": -9.6,
     "vol_regime": "CHEAP_IV",
     "credit_z": 2.06,
     "credit_ok": false,
@@ -193,15 +193,15 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
-      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
+      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -212,8 +212,8 @@
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -498,6 +498,11 @@
     "zh": [
       {
         "tag": "MACRO",
+        "title": "貝萊德上調美股評級美聯儲加息料溫和- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ybmF2eEluNnJhUjA5RUxCSUtoaHV0bFlMMkpXUl9RQ0s4Zl9sdmhEOXlnRGZrU0RtSmlXQjRRaThzMHZsa09kZ0JlbElnS2V4TF9qWGJ3enJJTm1NSWFEY3M2cUZxbGRCWlNtQjFjYU42eW1KTFZZ?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股初段上升",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yVVZPTzVQeFlFYXJhUkdwZWFJdUN5UWV6UXM4cUQ1Rk5aMU5CdUJQNkZrU01adFZCQVJpdENmbFNoNHIxOTVNenhNSXlac2JVTGc5OXFuampYT1Q2U0FWeGhhTmhpYkxXX3NUNVBHcw?oc=5"
       },
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeFF1U01jaTBNWlVaVV9iY0txUXhaUnBEZG52NGIwR1RWNUdlakJIUy1XT0ZhbnlRVTlBNm1xbTRaU1BjNVFwWklEcDExb0h4M1pWT3JhOFFob3VzVkRaZmZfejBhQnZYSlFLTXlSMHFWcXN3QzgyN3VtZmhHZUlJTFRDMTZkU2FHMUE4?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美股｜觀望聯儲局議息 道指早段升逾百點 納指最新漲1%",
-        "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQZVlSUHFEY1RfMEd1bW9meTd3ZXp0ZHNETHJUNVZ2WVRyYUlDUENDcHpyQkdud1EzQjh6eDd1LURzdFdXUVBBVEhYRjUyT21RdXV0VHgzaW55aEdRNnlOcXlHNDZaT1NXbENQOEtJcVpQYzJfYXR2LWUzaWF5T19RUmdCMHp2ZFBMcmw1aUtTTkVvcXdtUGpvZjFvaFV0RE90WldLS1dZcFViUTRnRHM3b1I3b25wSDRmUWJOM29WcmRLMW9rd0lIQTVJRzluZ1RsQjBQMy1IalkzX0s3NTJvTkJvWHNfWEdnRHg0ZUlJdXg5R1dIYnF2SXBTV180TFQ0QzNsQVlyZVdqdWJCc2hsMEI1SGJVejMzRkhocjBrSzJ6aVQ1Qk1ack5Qcnl2Q215QTB2Z3JVVXp3R0xtcU81Y1dwM1ZYX3Q5ZWpqWmFLRWY0dWlqMjZvZEc4RGZ6RjRCb081MThGSzg3MXRMOTdlMVNXNWZlSlRJcERXMkY0WTFWdG8?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "受對華禁令影響 輝達晶片銷售商轉為優先供應美國數據中心",
         "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOd2U5TWdHRE9xQ3FHWExoVVE5SFlUVUdlLVRtRnlzWHAtOHBTREI2NDMzMzI5MWltUEVUWExqSVQxcDc5cWFSaG9Wem1ORW9BY3RYalFyZVhOR0VwelFTbUFnVklRMFVtdWVQYjFUS0FEYnZhcUl5SXlRY19TM1FrSnVLNldjOXdkUGZ3MVJZMUNpVkpicVRGelBqb3hmMUwtbXNka2pVdk9JVk9pMDFUbVIxV3FDak1ORnB0TlU1S2NWZVk2RXlyeFhoREdNOWpoSmpFbFFxbk4wcG0xR200MGt2TUFPNXZONXRkM3hTSlN6eU5DdXc5SzBiVW1BR2xzazFxSGpacVNEelJldUczYXlNVjZYREwzalYtR1NhWHBEZlV3OUlJdFpuQXcwZmpwZmNhcEM1UnpnNkZ4eWJ4Ml90UlRzd3hCOXNNX0VGcjlObkhnTXdFczdqc1g0dlBLdm9Wa05oUEdpVmwyaWJPUGpuNE1sYnRLaGxuc1Z3cVBCSFllV3Y4el9oSTN6QVppNWNQMFJ6YkF3aDE2RGp2VHN1SmlESXZtVGc?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股變“23小時交易” 如何影響內地、香港股市？",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0NGp6V3d5WGw2eVNJSnZmcTRvQjllQ3M0dXVUX0QyZXJmM1NjY2Vzb2NlSXFQM1BIbEx4WVR4dWtIWVNCZTVSOXJjSWVlR1lhQUlwZ1ZPZHFJckxPZ29YNHhnc2ItX0Z0SGpQcWZycw?oc=5"
+        "tag": "FED/RATES",
+        "title": "美股｜觀望聯儲局議息 道指早段升逾百點 納指最新漲1%",
+        "url": "https://news.google.com/rss/articles/CBMigwNBVV95cUxQZVlSUHFEY1RfMEd1bW9meTd3ZXp0ZHNETHJUNVZ2WVRyYUlDUENDcHpyQkdud1EzQjh6eDd1LURzdFdXUVBBVEhYRjUyT21RdXV0VHgzaW55aEdRNnlOcXlHNDZaT1NXbENQOEtJcVpQYzJfYXR2LWUzaWF5T19RUmdCMHp2ZFBMcmw1aUtTTkVvcXdtUGpvZjFvaFV0RE90WldLS1dZcFViUTRnRHM3b1I3b25wSDRmUWJOM29WcmRLMW9rd0lIQTVJRzluZ1RsQjBQMy1IalkzX0s3NTJvTkJvWHNfWEdnRHg0ZUlJdXg5R1dIYnF2SXBTV180TFQ0QzNsQVlyZVdqdWJCc2hsMEI1SGJVejMzRkhocjBrSzJ6aVQ1Qk1ack5Qcnl2Q215QTB2Z3JVVXp3R0xtcU81Y1dwM1ZYX3Q5ZWpqWmFLRWY0dWlqMjZvZEc4RGZ6RjRCb081MThGSzg3MXRMOTdlMVNXNWZlSlRJcERXMkY0WTFWdG8?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "摩根資管估利率見頂 薦買美債",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNUUxrZjhYNE1BS3d5bmIwcXBnLTV4dS11YmxMb0E3V3g4WUZrQVpId3A4a2wyaHJGY3JqMzEzUTdSdy1vRFRoOXlwZ0FUWVhqQWZpSmxTb296RnQtbTNwMzczN3psNFNNQ0ROdlRBSkdCTmlFYXRzam83LU9UTTFnanFZRG9jQnY0cXQyY1EyR2pUN3VxbUI2ekhNNzdvbjVtd3NSdU9rZE9kLUtLeU9rd0JXYnlkX0p4X255Um83R05mbUpWY3N1RXJ0UUZnVjVwdEN5dGtncU94QjJqUTNyLUdreVl0M3daZllvdWxVeGd0a0ZLNDNnM2VuZXhGWHM2QzE1dVBEOWZaNm0xOUpoODN2UjZaVkZyOEVtTTRVWFp5X3ZFV2tVR1B3?oc=5"
+        "title": "摩根資管：聯儲局本周加息1/4厘 明年投資債券好時機 - 20261209 - 經濟",
+        "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOQUt1czd4MHJkU2xfYVduRmVON3lQd2hacUZleDRZTHdVNjlJTGh6aWwwNjlYZHhFZ0Z5SENkb3puREs0RUtxY3JhTk1wbERIa1pCeWREam95STRXLTViLXZPYU14OVJ3SlJMRWtNSmI2VjhKZnZNWGxPV0thS3J5alVtN2FtQlFiMHVZbk1rMVhjcF9laXRENTVOWGRkTzVTY1l3ZU56c2ZzemNvdWpER2dpME1MdmRzZ3pzazhhS1ZfT1F2b1gtMFMxQkdRNjBzUU1xLWJBaDJHMS1HTkdDLU5YNUxvbUt6MVJsNzI2VDNBb05wN3BFUGFFVjdsR21lYUNsSGRjWWQwX2VFRFZhNDhheTZqb2xtQTA3WGhROXhKRXVuRXNhMzV2U2ppRjNYZ1l3YlNQYWFfV1RhRmZIUXJVU1ZlSjJhM0NjTjZlcHRMUDNMS0Q1R0pycGx2dlpPQlpuRi1pYzdJeDlvX3lNMms1RDZ2bUk5UVVmckpFNVlSTlZ3MXcyeEI4SmozWHR2aWc?oc=5"
       }
     ]
   }
