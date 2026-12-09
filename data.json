@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 09, 2026 · 05:59 AM ET",
-  "updated_hkt": "Dec 09, 2026 · 18:59 HKT",
+  "updated_et": "Dec 09, 2026 · 07:34 AM ET",
+  "updated_hkt": "Dec 09, 2026 · 20:34 HKT",
   "qqq": {
-    "price": 643.84,
+    "price": 643.79,
     "close": 649.73,
     "change_pct": -0.91,
-    "return_1m": -1.87,
+    "return_1m": -1.88,
     "ema50": 681.4,
     "ema100": 691.23,
     "ema200": 678.95,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 46.91,
+    "price": 46.9,
     "close": 48.19,
-    "change_pct": -2.66,
-    "return_1m": -10.22,
+    "change_pct": -2.68,
+    "return_1m": -10.24,
     "ema50": 59.21,
     "ema100": 63.74,
     "ema200": 63.44,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 269.47,
+    "price": 269.77,
     "close": 270.49,
-    "change_pct": -0.38,
-    "return_1m": -1.53,
+    "change_pct": -0.27,
+    "return_1m": -1.43,
     "ema50": 276.48,
     "ema100": 279.38,
     "ema200": 275.42,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26451.25,
+    "price": 26443.25,
     "anchor_1600_et": 26716.5,
-    "change_pct": -0.99
+    "change_pct": -1.02
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": 0.0,
-    "zn_price": 106.17,
-    "zn_change_pct": 0.04,
+    "zn_price": 106.19,
+    "zn_change_pct": 0.06,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.23,
-    "change_pct": 0.56,
+    "rate": 161.25,
+    "change_pct": 0.58,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -5.98
   },
   "vix": {
-    "value": 22.95,
-    "change_pct": 5.13
+    "value": 22.62,
+    "change_pct": 3.62
   },
   "breadth": {
     "ema50": 52.0,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
-      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+        "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
         "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
       },
@@ -488,18 +493,18 @@
         "tag": "MACRO",
         "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
         "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-        "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
       }
     ],
     "zh": [
       {
+        "tag": "FED/RATES",
+        "title": "美股前瞻 | 三大股指期貨齊跌 美聯儲利率決議今夜重磅來襲 博通盤後公佈財報",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1d5N2lqWExncU9YY2xPR1JWOTYweW9iMEFITUZQb3Q0djZIbzlGdHZqeFdrMkFtM0o1bWM2Z0pzX3FodHNudm9rUG9hTzRKQ2k0OXUta3JFeUVfOU1nWTB3WF9lT2lXal9UelZxOTR5VzFEdFNROVQ5VngzeEU4UEtFclQyaDF2REFuMw?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "道指期貨跌逾200點 英偉達(NVDA.US)10-Q死線迫近盤前偏軟 歐股早段全面造好 跨國車廠Stellantis創新低",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTUZhZjR1WFctUDdLU2psZzlsNkREMllOSWhON0p0dExVM1lfRjM3YXVQT2JXX3p6UHpsT1FPY1dnalROaHdQYzhYQjV3WlhoN08yS2tUa3NUQW1weUctQ2lVYThTR3p6UjNvMnBYbXNaN2F1MUV2NGxHOGlkQVpaMWJDRzU1bTFxV3Fv?oc=5"
+        "title": "英偉達國安風波升級：美司法部起訴3人，涉透過新加坡公司秘密轉運AI晶片至中國",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNM3M1bGR5ODRJQkRyVDl4WGY4UjduYW9CS202SVpWLXc1Z3hRQlI1aVFibWs3dDRmTUpidDZya3BNcEZtVks0V0FFbFBpTk1sREdYRFRUd0dxRjd2YUxicUN0X1ZFREozNTVjekQzUWR5cXBTM0h5Ry1VTVd3ZmJ0VGVnRWlrc3lpb2dxc1dOQlpvQ0U2YWFpMlpCWmF3bFY0RVNTZFdxajVhbHJiTmRFb3VLdXpZbS1tdUdLckFRVWFjQnpTam5Qb2FGLVd6VlpnMWZ1NkFDenJabjFIV2lBZHktQjd5SDQzemNUY2E5dUdyU2JnUU9lTXFBSU5iOGw4U0VvSHlFNVFERlVZaWJKStIBkAJBVV95cUxOTzJ5Z1ZiUEh2MG92WEp0M3pDTGVSb25nOEZzcUlsZzBCU082VzNRVWFmV3d4MkcxRkdVRk94aEpHYlhwWDJ0cThBMXM3S3hveGotaGdHQkxTYXVYZzNWNnc3X1ZpOHVTRE5pUXktTEFMcDNPY1FqSzQ0RkhDc0dUdHVaUFFBSTlFTmJmTnBLQlA2RjhTVU9EV0EwOE55a2FZejhOMDVoRWZ2OTluYmIyaXBrYlBWd1ZmYWFZQy1iWm1iQ0hqZnJpUXZ5cnpHYjk2YnB5OUdFWjBpRHVzRTlwdWRWOFRMSDBrSTBlMTBtN09nbW1mNGJyZTdBc09JNWg5Snp2S1lRRzU3cWxTRURhdw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股異動丨泰納瑞斯鋼鐵盤前漲2%，完成Artrom收購，歐洲佈局擴張",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUHBqbm5ZN3FxTjZIR2ZKMEhCVFVxdzcxX0dIY0pIUjBrTklBcTlMY1F1YUxuZmxJRV9xYVMzQXFKekotS2U4YVFEVVhJZXdONldBNU5RTkdCOHFXaVpjZ2o5VTVkaDlLZUlRMHA3SW5HUTlXckNyNVVSeHAxQ1VtV2ZaMklGYTh3N1E?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "定期存款｜聯儲局料再加息 富邦1年定存息加至3.75厘 全港最高",
-        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNQi0yZ3I5QVpweEVfSGFpa3RTRDhEeUZRclJvYllIUEYwNmkySlR0SzEydHZmSVVCWDlQUjJOU1RULXpYaWR3SV9UZ1VvRE9hVm1RQXFSQnV0Z1Fwc1JhU2RKS09VWHoxM2NxZlI2SG5PbkZuZERGa290ZWd2eEJpYWZHd1dTWUlyVk8xb3gxeDFVU2FhRF96NmpPa1lZRWF2VWlhYmY5TzNnODNCczlWVXl2ZTJvT3hlQmhaRzFMYXdnaTJxMW9xeEhyQl94ek5ZVzNyYk5pa1h3b2kwc25RSUNkUlNPb1Uxa0JDYy1xb2xVdW1UZGtrQWFHQWdvOXpuSWQ5RW5UMkF6Z2wyRERjNUNGNDFRY2ZjRkxQNXBrSmJDQ0N1LXpmV3pTX0pUeVJvTlBBTUV0ODhqYThTWkxmQWFRNnBweEJxVE0waWRxTGVEdzVuTkRENGhqRS14Ym1RbUpOYXlMTm5LVWRfWHd0S3o2QkZHS2RjeTNHamt5dzB5OTRJaVlYUS1oVzAxbWxJZlZFRDhrUEh6c1dHSGI2NA?oc=5"
+        "title": "美股期貨在反彈後小幅回落；市場關注美聯儲動向",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aQTNDR0lCOTNkV2tmU0hHM2xnTURwVk9HWTRhUjhSVlRSSnpCdkFWWTBCR3o5bEUyNUNRNG5VWGRZRkk3N3J6UUg4ZTFLaVpiSTlRbDRtRGRZTFpfRGRDMWJGNnhMeUZJSVh4MVBJb0VHaUF2YUdj?oc=5"
       }
     ]
   }
