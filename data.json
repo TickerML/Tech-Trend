@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 09, 2026 · 02:08 AM ET",
-  "updated_hkt": "Dec 09, 2026 · 15:08 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 09, 2026 · 04:12 AM ET",
+  "updated_hkt": "Dec 09, 2026 · 17:12 HKT",
   "qqq": {
-    "price": 649.73,
+    "price": 644.0,
     "close": 649.73,
-    "change_pct": 0.0,
-    "return_1m": -0.97,
+    "change_pct": -0.88,
+    "return_1m": -1.84,
     "ema50": 681.4,
     "ema100": 691.23,
     "ema200": 678.95,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 48.19,
+    "price": 46.9,
     "close": 48.19,
-    "change_pct": 0.0,
-    "return_1m": -7.77,
+    "change_pct": -2.68,
+    "return_1m": -10.24,
     "ema50": 59.21,
     "ema100": 63.74,
     "ema200": 63.44,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 113.13,
+    "price": 113.14,
     "close": 113.13,
-    "change_pct": 0.0,
-    "return_1m": 1.0,
+    "change_pct": 0.01,
+    "return_1m": 1.01,
     "ema50": 115.32,
     "ema100": 116.11,
     "ema200": 113.84,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 270.49,
+    "price": 270.06,
     "close": 270.49,
-    "change_pct": 0.0,
-    "return_1m": -1.16,
+    "change_pct": -0.16,
+    "return_1m": -1.32,
     "ema50": 276.48,
     "ema100": 279.38,
     "ema200": 275.42,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26416.25,
-    "anchor_1600_et": 26716.5,
-    "change_pct": -1.12
+    "price": 26492.75,
+    "anchor_1600_et": 26715.75,
+    "change_pct": -0.83
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": 0.0,
-    "zn_price": 106.11,
-    "zn_change_pct": -0.01,
+    "zn_price": 106.12,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.28,
-    "change_pct": 0.59,
+    "rate": 161.22,
+    "change_pct": 0.55,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -5.98
   },
   "vix": {
-    "value": 21.83,
-    "change_pct": -6.15
+    "value": 22.6,
+    "change_pct": 3.53
   },
   "breadth": {
     "ema50": 52.0,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
+      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,34 +497,34 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "人民幣即期收跌35點報6.6758一美元美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORlJ3V19IWVdweEJxV2pHMGdZRXRiZTc4dFRWRmZpc2VCblVLZ1hGR2xra3Bma1FWZDE1b1VSaEhhSGV5cVFrSDRPblVTYzNiUzJNVi05TDdSMjBNOTJObmRaSE1wU0JvQUxMRDV3Q1FEdFBJekdkRmgybzgzUmctZUFDUVVmbkxEdGZn?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美元定存2026丨聯儲局加息無懸念 港銀1周存期速賺20.6厘 最新賺息行情 - 專題",
+        "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNWHB6UDdKYVZndk5SamItU1pYbHRUWnNyYmhBeXRZWHNEeXJIUFhLd3NTZHRYdzRyWmVLS3FaY19MbFllRkx3VU9Kb0NIWmw0NGcxZmxra3Zadk5ZX0gzUGJESDBsaDM2ZHJkSTRjYVJNUHBkQndYdTZ6RFM2OElRVGQyT3liOE5ralhzSWJYYk4wTFktT3BiQjZsbUlMaFV4S3E0dENoWmthcGwzTk9UUkxENXNRYnBIRXR0MUQybi1NSlRIOWdLcGREcGpsaHNqNXd3UFREcTRRY0ZOWEJPYy1DcGFuNHZFUEZ1V1NDX2dFMklob1ZrMnE4NGhZUldodmt2WTMtdnE1WHc5aW9SZUVsdkVXTUs1X3ZiMUlpT09sYkpsTlNYcEZVS2dDYmtyY3I5cnhJeW9mZGJhYU56V2x6M1lIZW5ycTRyRHR5OXBQc0xibUN6VjRQWFQ4ZXZBMHdBdmhHSXdva1lueElNeVI0ZDRmdkFiTmplNDF1aFlfU0FBSm1Od2hDZWJyMTdrM2lhaG9JUjBFU0dYckl2MWJ6SEdnbTRSX1FPakJzaw?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "明年加息過度定價？大行重新押注美債 料10年期回報12%媲美股市 短中長配置策略一文看清",
         "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPM1lsQ1ZPUThFY1NyS0MxV0VlcmZoN2lvU0IzWUp0aTB6Rk1XbW5BUXZCbnhWcFVrZFlGLTV4SmFpTVJmZVM1U3BBcWs2VTVBU2pLNTZVVzlTV083cUl3TFNvZGE1YzRhWUk0alVfQU82M3drbE8xcy1OWWN5NWFScXpkVVJqZ3BUQzdBbmNxdkc4NTVnd0VfVmgtVW93VVhMb0xxaDFLcEcwQ1VWOHdVMG9xcDUwOEVFUkdzRmxJTnhOU1JjdkxTdElNR0M5ZkNWZFdtZFJnMDZDeEd2MXotc19qYXhTczRla1Zsd0g5M2JQblIzdnNPMnN1eHd1OU52S0l3U3FiX2FPdzZvMHFpRnpJdnZ5VEtHaXNEaGZsS0VOSHFvVXRnWTh5cGNzQ3VieGljTEo3UXlpRHlIZVgtOFY4Y1EtYTk4YzI4VnZOM0NTem1GOV9ZbVJNdlJDNlc1SWZGaC12ekhDamZMY1o5akdoQllXOWtkdy1jbWlHUWFhNVZTOHN5V2kycGpqdko3M21ocWRZX1NtUE54a1c3UkRxZEVBSWJWTndNemVzV1RlOFBweUhULU55bjNEMkZoRWtHbXNoZVhNbHV4ck5GX2haX0NyRHhvOTd0bUdhSC1OaFNCVXN1OURIUUJjVmFhbXdfNXkteE1JOWU2ZGJ6ME0wcUtwWllxY25QVjhiYkpmNzNfOXFONWFPc0ttQ0VHRkNEdFN0LWttUU9OeDczUV93OXJZVEhFNGc?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "美銀料聯儲局至明年3月將加息三次共75基點 港息或跟隨向上 樓價升幅收窄",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPME14Z1BDNG9qdUZLeWZyaTdoa3pZSzhtS0R3TE0wRzhGX2NPVmdOUmg0WEpBaDRXbzdRdTZ3eFhWNzQ4enFaSXNYbnNuM1NsOGRWQUhOU1d6ZS1JZjBvMko0VWhiMnhrdlJxUG5iYjJ0TV9xNTlVR1RHb0NuV0pwbkhiTml2TzZLOTJz?oc=5"
+        "title": "定期存款｜聯儲局料再加息 富邦1年定存息加至3.75厘 全港最高",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQX1paUk9peWhzNHJfVUFfVHBjVTBIaDZsdUlSZkZMWU1LQTRKaGZBSFNpY3BOU0VfTkUxdENoamJUV2hIa2dqSFVBSE9rWVE4V09qazNDMWZnVzVEU1lDdGdleE1RVVVrUm9fdzdOUGZlX3Z2MmNEX2lGVDZZQmc0aUVfZnJreGVPbFd6RHlhOTJkV1VKWGNKcUJGTURRQ1NhdVhveWdUYUVzSlQ1VGtKWFpDMUlRVHhRbjVxeFB6Y2RVRUswdmhMWnRSZ2pFQXhuUUo1TTB4cjBLcmRHZU9zX0xCN3FEN0tfNDVrZVZ5RmhZQ3E4bW9oN3JVRVh1NUlQUUNxbnlXR1JRbElpcjMzZ2Q0TEptblRnNGJoOTNkN3RPU2VoY1dUcFFkc1I2N1R6VkcwMTMyb0tNUW9ENVVCU1JDWjBtTE1UbHRLVWI5UzhoaVVSa1FxNVZpRlZkY0xOWEFIMFJ2UVF3STNLcHFEYm4xVjZIaERRU0FqTkR4dFptOUh5NWd2LXB5eDV4a3FMdlZKRThzMjh5RHk4aHNENQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "涉偷運 Nvidia 芯片到中國 美國起訴 Megaspeed 關聯人士",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dy1qc25VQkNIY1pTQkM0U3UzZ1VqSUNXR1Qwd2FlMVNRTU1ubzR1UG5fRmhMYVdEV1I4VGgxZmpBRVdpSE5TcWtrUU1oMlpZcUJzZ0swbzRBU3EzZl9RcVZzMHJkdTDSAWxBVV95cUxOZFR4ckQxVXdubUh2dGNFb0xoQ2Vpd3h0eGYxbTFsenpOdjcwS2h1MlBoakl0ZzRDNG9FMDRnbzR6UlQ5WlJZSml4VUdZdUNySHVXLUU2WHMzWVNxb2xuOVozN25CWnpVQ0hucUk?oc=5"
+        "tag": "AI/TECH",
+        "title": "據報馬來西亞同意美國參與大馬旗艦AI項目美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQkttY3VGaDBkMzZVNnY1dnlRSTRVNXlSdVJaT01YYWhrRmFCdXFkUWY5SlJoUjVKdy1lVFpoMVQ5eFg1eGx4LXoxMGpwcEZtMENzQUFxUDRiZzFUdUJ2X1JnRVVjbkpOZGpLcXJoemd3bHdVamZEZXN4bXVwSERMeW1UOHZQbHp4aGhR?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "輝達風波折射出市場估值奧妙 美國大選政經分析文章 - 專題",
         "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPU19jMWhiQVhYSktZRVQyVmZ5RzlISHlKYk1NalQwXzRzWTRaSW5OakdTRG82LWVjWmpPcUFWOHMxLUJ0ejMzSzF6UUljSHFzZllrZ0JNZFRVTkpfRVkwdURmbV92X2N5V19EU09OSktmOGpKRGVKb0cyMkJHeG1JNEtHVUY5U3Y4QU1HcDNuM0gwSVBwUUx1OEd1ZnZRazNuZU40TlU4SWIxazd3RkVrZVpVcnRkU1V5THlXYW1YbXh6M1l1SURlSi1jdWdvcHk5RGFNdC1ZYTBZUWQ4bGRqNC1ybWJXbmtqQTFjX193WWNVazBpREl2eElGMzAtR0lTTHlwRURqTTdzODRxekpycURGMFc2a0ktbVF5U2ljdzh1OGFWQkN0c3Y5azF1VUFpN3RyWkNlNUZxSWhRQXNmb0VJMHIxM0ZHSVpQdmx2dHFZV3NoX3p3VTB3c1VzX0d4dXFHbW56WVRORmpaaHVvRkJhZw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達補交季報今死線 傳羅兵咸考慮辭任核數師 斬斷22年合作",
-        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNamZOaC14TGJENjFmM1l2VlUxSGJwdXFhdEVnNVIzQ2RXOW93M2IxUnR6RzB5cXE2Y09kRnlKOWhvZnBDSkhTRnVGTkZyT0hyNmFCT3BCUWZoZ2ZUZmxkd1pqYkZWSDBPaWVmWGU4R2N2V0ZUWVRqTmVkdkUzUXE2MmU4LU0wcE1MT0taZlNsUGVtQVZKaWpNdmx6c1FhY3k5MVhSZHI3Z21abTFNRGdybG1EcWJnbkw5MFdyZU0yOFphbUtPNERZclpoZzBsQ3RRZC1GTzFQTW9oWHFQZjF4bFFLSUd0NEEzMFVjbUN1UnQ4b0QwbllaMlRYQXVDMWRTV0EzYk9wOExXOFdxZFNFZ0JOU19rdHVlaU9pSVRjaXVveTVPQzIxOE1pT0lNVER1eTFaSjZNVnZmWmJ3YXk3X25TZHJjZFFyTzdvUzY3UzBvamNNTnVGTWp2R28xWlJUdFdCTjhMTzJtZ1E2SmhPUGpGdW1JeWhXTjhHNEVnMktZU240TEFydWVoQ012NzBxTFVfamMxbWlPdGE2U3RrZnZBZWdVOWFfMzJBWjUtY2pvT0U?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "今日我咁睇｜美股反彈港股料跌 議息前市場信心弱 恒指料再試22000點｜小編苟豪",
-        "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQdHU2R2M4Z1JyZjZ2eGJZWjhPTVNlVGp5VXU4VWhWc1poY25CNGp4ZFVkUlBFTEEtOTZCSFI0YUpyV29RSjJQbFFqcktxQUdyYkNiR2IxUk1Ba3lzSXczMnBZSWVlR3gyeFlMU1ozZWJUT2prdnh5cTlDczg1N1V5SnJCZUUxYkQ3UW1sRTZYTks1TEk0aklGalA5ZnV1T3RZMzJRSWJQUm00WTJiTV9qS3psSDVvMHZKa1JXTktWZE8zZWMxb1ppMEFjaFpxNWVFa1ZtMWZSbDc1bVUtd2ZRdG1GM3dVVHB4c1I3VTA3UDV1N0JHRkRqRURRT0w0MTE2NjFCUlZlX1c2al9mblFneTB3N2Y1NVlkRm9XZE5UZTBPRWVZTFg0R204NnFvZXpYM0xRcWhoMVhvcVotZnBPWlZlQXdINFRjS19uR25TYkstNzhNdm9sekxhQ2ZKT05zQnA0ZzhEQkVaMW83SWZzMlRiN2d1bUVnWU0xTzVFNnZZbmtPYmdNRVFhYzA5R1hCVGN0MjRwUGFHMzNjZWI5SEE4Yk0tWlo3cFA1ZEtmb3YxZEgwTVQ4eXV0OHdrX2hWSmxrQjVxd01WTVFOenJBNzBYRDZhczBFSHNDOHR3?oc=5"
       }
     ]
   }
