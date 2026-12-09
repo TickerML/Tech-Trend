@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 08, 2026 · 09:22 PM ET",
-  "updated_hkt": "Dec 09, 2026 · 10:22 HKT",
+  "updated_et": "Dec 08, 2026 · 10:52 PM ET",
+  "updated_hkt": "Dec 09, 2026 · 11:52 HKT",
   "qqq": {
     "price": 649.73,
     "close": 649.73,
@@ -69,19 +69,19 @@
     }
   },
   "qqqe": {
-    "price": 112.18,
-    "close": 112.18,
+    "price": 113.13,
+    "close": 113.13,
     "change_pct": 0.0,
-    "return_1m": 0.59,
-    "ema50": 115.41,
-    "ema100": 116.17,
-    "ema200": 113.85,
-    "rsi14": 45.58,
-    "hv30": 31.75,
+    "return_1m": 1.0,
+    "ema50": 115.32,
+    "ema100": 116.11,
+    "ema200": 113.84,
+    "rsi14": 48.06,
+    "hv30": 31.77,
     "macd_daily": {
-      "macd": -0.81,
-      "signal": -1.29,
-      "hist": 0.48,
+      "macd": -0.74,
+      "signal": -1.18,
+      "hist": 0.43,
       "bullish": true
     },
     "macd_monthly": {
@@ -92,13 +92,13 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 112.52,
-      "upper_band": 115.72,
-      "lower_band": 109.33,
-      "dist_pct": -0.31,
+      "value": 112.56,
+      "upper_band": 115.7,
+      "lower_band": 109.43,
+      "dist_pct": 0.51,
       "fractal_dim": 1.42,
       "band_pos": "INSIDE",
-      "trend": "TRANSITION"
+      "trend": "BULL"
     }
   },
   "iwm": {
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26619.0,
+    "price": 26433.25,
     "anchor_1600_et": 26715.75,
-    "change_pct": -0.36
+    "change_pct": -1.06
   },
   "us10y": {
     "yield_pct": 5.0,
     "change_bps": 0.0,
-    "zn_price": 105.95,
-    "zn_change_pct": -0.19,
+    "zn_price": 106.08,
+    "zn_change_pct": -0.07,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 160.95,
-    "change_pct": 0.39,
+    "rate": 160.86,
+    "change_pct": 0.33,
     "regime": "CALM"
   },
   "vxn": {
@@ -160,9 +160,9 @@
     "change_pct": -6.15
   },
   "breadth": {
-    "ema50": 53.1,
-    "ema100": 51.0,
-    "ema200": 49.0,
+    "ema50": 52.0,
+    "ema100": 52.0,
+    "ema200": 51.0,
     "sample_size": 98
   },
   "fear_greed": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
-      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+        "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+      },
+      {
         "tag": "FED/RATES",
         "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
         "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
@@ -488,14 +493,19 @@
         "tag": "AI/TECH",
         "title": "Anthropic restricts Claude AI models from being used to break cryptography",
         "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-        "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
       }
     ],
     "zh": [
+      {
+        "tag": "SEMI",
+        "title": "輝達風波折射出市場估值奧妙 美國大選政經分析文章 - 專題",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPU19jMWhiQVhYSktZRVQyVmZ5RzlISHlKYk1NalQwXzRzWTRaSW5OakdTRG82LWVjWmpPcUFWOHMxLUJ0ejMzSzF6UUljSHFzZllrZ0JNZFRVTkpfRVkwdURmbV92X2N5V19EU09OSktmOGpKRGVKb0cyMkJHeG1JNEtHVUY5U3Y4QU1HcDNuM0gwSVBwUUx1OEd1ZnZRazNuZU40TlU4SWIxazd3RkVrZVpVcnRkU1V5THlXYW1YbXh6M1l1SURlSi1jdWdvcHk5RGFNdC1ZYTBZUWQ4bGRqNC1ybWJXbmtqQTFjX193WWNVazBpREl2eElGMzAtR0lTTHlwRURqTTdzODRxekpycURGMFc2a0ktbVF5U2ljdzh1OGFWQkN0c3Y5azF1VUFpN3RyWkNlNUZxSWhRQXNmb0VJMHIxM0ZHSVpQdmx2dHFZV3NoX3p3VTB3c1VzX0d4dXFHbW56WVRORmpaaHVvRkJhZw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達法律總顧問證詞逐字稿公開 與黃仁勳「七大矛盾」一次看",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNREVzMzdQN29qYXVhMnVHei1mckNVM1dXWlJtSEtueEpwTXdQbHEtSXJDTFJnWXlkQlNHWnduYTFFU0lVTkJFanFnTktkM0FPUnBlWDVSd1NDZXZ6Qk1fZzNBR3hPTFJyOWVVVFpwS3JkY3JMbUNGaEp2RjN5NWZTZWx5QTVSSWpQTEx0VW1Td3dvYUFZOVJ6VGhJem9UcDc0ZjY1NzBPc1NRQUZOTzZVaVpoTzQ5RXRObmtCd2xNYVphN2RPblVQc3VWZEQ2Q0M4VWdWelJvVzhlUFI1R3k3MjBrOG9CUTAyRzRCRWJWZEUxREhqZU5PZWxyMUNvYUJIekZ6OGlSbDA4Y0lWb3pJYmpMbTBXV0J1UFhzWmUxRkdLTEhHNURGZUNYSXNTa3pDSzBPTXdoamhkRFROYmRpVUgya1Y2ZWZOdFlQejRKRXBMaFp0REtpNkg0RUNxRVdzbUxFMWFYNkV0SXR6dHYzNWFGeW1fN2dZeHhtanZuNF9RZGJIc3ZGT1dxNm1PMWdFSTBkdkJLMjlaNURDWWFhNXhLT1RSNVJzM24tTGRTZ0QyZw?oc=5"
+      },
       {
         "tag": "FED/RATES",
         "title": "特朗普在聯儲局利率決議前要求美國利率成為「全球最低」美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
@@ -508,23 +518,13 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "美股反彈 道指升318點 觀望聯儲局議息結果",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OcHlXUmpxVk9YSTdZakJ2Si1oT0dvRzVkQk1NcFlleHNGcV95cXlOdW8wNnhnMVplbkJRVlRLa3RwU1VvanIzQ2RscDFMeGkyRGx0S2VpNk9KQTBrUEZXc3BOWEFjMkQtTDlIaTM3QQ?oc=5"
+        "title": "據報特朗普助手向聯儲局理事會成員發電郵施壓要求減息美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd19OMlZtRHRwVU5qSjhSTUE3TjU0RTIxLS1PVzhobVlFcVlmM1FYSFRpUlFBblVzZ1BzOHlCc0lNNm1MUEh6dGhubFZNWEF5YmFjVlJMQmR0eDlTZFpqYzBvOWpjMElhN2lEN213d3pldEZVa0ZrVExfazlkMTE5TWNXVWJxbFFfYTdF?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達AI晶片據報轉經歐洲走私中國",
-        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPRnU0YWY5RlJxWWlwbFY2Q0hXd0lyZC1hUm5oaVVMTTFYQVlyT3FDM1RHcFBJcXlhdGRnQmZiQ1djRzdTOWx4MF9zQ3k0VkhGZm9BQWppMnpDOC1ZLWxqUmp2VHhVYTI4NzRzRUppM0NRV3c5aWRfbW9Fa3g3Q3ZxS3dIb3E5ZGVtaU04RDlkVjlLNVFXblFXUkJoamxaU0oxMHNyRlRISjY5RmdLeUNIZUJwRUEzVjhMdEtYZTJBQk52RlU5b2Nxb0g5Zm9VMm5LZ1Q3MlpEYlRxRjNGcUdEZGNfb2dzZFF1MzhRV0JPb1BxWXJCbE1aaDJNSXlyMUhqdmdwZHJtdzVxVmRDMFU1UUJ6YmpVZkt5ajlN?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "分析師：英偉達10-Q報告面臨最後期限核心融資渠道或受衝擊美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZkc4SENCdHBuY2FBZU1sSWhiZGtEVUFQM2tmNUQ5UGZMUGZmMEYyWFdQS2ZJdjBlZG1WdW15SzdtWVZTNUk4LTc2UW5iNkwxV01TUXNDOWRoRjltaWo0OHdzSk9JTGNUWnRGUnF0X0pFeFRhaVNpOGhEUmM4WEVDTm1YaE03T3FTSUE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "中企舵手被控串謀將英偉達技術轉運至中國美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUzc0cnR1X0w1V1BUTGdqWWtZR3FiUXpkYWlmd0dFelBzY1VLcXpWb19NdjZNVEhxVGQtOXhvMWYzRnBfQm5sN1JWcGpScV9hTXdQd0pFbTNnSW5qbXU1dzRuUHBSd0lzMFhXUDZoTmRNSm5MN0FBaTdIZnY2SFJHM0JpTDE2S3hFamR3?oc=5"
+        "title": "陷中美博弈風眼 輝達兩面不是人 美國大選政經分析文章 - 專題",
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONEQ1aVQ2RWF5RG14MjRDb183eUdLNy1ESmt2eVhJcEgzaHlOWmxFTDlEU2xHMUM3MWdjZmhweE5fVVYwdTVDbE15ZEFEdEkyS3FXdkM1ejdaU2xreUl4RWhnbW44RjF6MDFRLWxOa1FBZEVzVjM1ckhBWW4zbDRwT2ZHWlB1TVF4VHRvMDVPYmktNWI0SXEzSUVvYVNibE4wU0p1NmMzdk92c3I0T2ppbU96Mm5QWDluTzJCSzkzSFVqWWhKbmsxR3RpdnhzUHY0ZVVpSGFWWU5zd01EQWt0U1RsQlN5ZllFQ1hoNEU4TnVVbHp1aUJkdHZZNVRzOUswNkE0SXZPanVDWmhBUTdNQmNSaklZNzNzZjN0bF9DX3Y2WF9vUkR2X1Bmc0EyeldiTVk1ZUQ0VjFjRHNUa3h4NFR4UEh0blVaUW5HX3phX3VkVkVoSHlSTFVPSWpuRHNRMTNseF93RnFOZWxsQ1lCX01xMlptMmx5MWFZY2RfMA?oc=5"
       }
     ]
   }
