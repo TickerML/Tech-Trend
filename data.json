@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 09, 2026 · 06:43 PM ET",
-  "updated_hkt": "Dec 10, 2026 · 07:43 HKT",
+  "updated_et": "Dec 09, 2026 · 07:52 PM ET",
+  "updated_hkt": "Dec 10, 2026 · 08:52 HKT",
   "qqq": {
-    "price": 656.91,
+    "price": 654.0,
     "close": 653.69,
-    "change_pct": 0.49,
-    "return_1m": -3.3,
+    "change_pct": 0.05,
+    "return_1m": -3.73,
     "ema50": 680.32,
     "ema100": 690.49,
     "ema200": 678.69,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 49.82,
+    "price": 49.17,
     "close": 49.12,
-    "change_pct": 1.43,
-    "return_1m": -13.48,
+    "change_pct": 0.1,
+    "return_1m": -14.61,
     "ema50": 58.81,
     "ema100": 63.45,
     "ema200": 63.29,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 273.19,
+    "price": 272.13,
     "close": 272.44,
-    "change_pct": 0.28,
-    "return_1m": -3.3,
+    "change_pct": -0.11,
+    "return_1m": -3.67,
     "ema50": 276.32,
     "ema100": 279.24,
     "ema200": 275.38,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26974.5,
+    "price": 26954.25,
     "anchor_1600_et": 26885.5,
-    "change_pct": 0.33
+    "change_pct": 0.26
   },
   "us10y": {
     "yield_pct": 4.94,
     "change_bps": -6.7,
-    "zn_price": 106.28,
-    "zn_change_pct": 0.15,
+    "zn_price": 106.22,
+    "zn_change_pct": 0.09,
     "regime": "TAILWIND"
   },
   "usdjpy": {
-    "rate": 161.08,
-    "change_pct": 0.47,
+    "rate": 161.03,
+    "change_pct": 0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Falling 10Y yields provide a valuation tailwind for mega-cap tech.",
-      "zh": "美債期貨（ZN=F）走強帶動債息下行，有效緩解納指利率壓力。"
+      "en": "Treasury rally (ZN=F bid) is easing rate pressure across the Nasdaq-100.",
+      "zh": "長端利率降溫有利成長股估值擴張，支撐科技板塊表現。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
       "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -498,13 +498,13 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "聯儲局加息0.25厘 料明年至少加0.5厘 沃什稱通脹仍偏高",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wUVBUcW5jTkF6MHJJX0UzNTFXbkRCNmZIcEdmT3FacmVsVDdJRWwxM25zTEw4Q3cyeGV6ZlpfUWFOUWIybUFrNUNFclh4NnJLOVZZalhCNHlHYWZaUWxncXIyOHlwSnFwa3VjbUpFbw?oc=5"
+        "title": "沃什：聯儲局並未落後於形勢 料其他央行同步收緊貨幣政策",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTZfRW9wSG01d3d2eHZ1V2xuaUZnMGFrbkxxamlIeFBpalowVXVCOEVxYmlrTVF1cUV4RmgtY21COTZGRzVJQXo0WndxNFhfUDVkVktqX1M2VUxSXzJKNEhSc0V5aVE4OVFfM2NrVQ?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "隔夜美股 | 美聯儲如期加息25基點 三大指數漲跌不一 比特幣重返5萬美元上方",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTERJUnk5c3ZWcVY0UlhwX3hWY0VrUmUtbWRvaWZOZTB1cGZqV0J2Vlpad2U5UGg3RmhabDJYUnFhcmd3bk1IVmp5MmVJS2pOVmZFVjc1V0dsblZfR0V0a0FfVzUtTEhSa0xHT0psN2dKdWpZOVI4OHZva3VXVklwOEwzT18zcjhJRGExRQ?oc=5"
+        "title": "分析師：美聯儲加息後，亞洲股市情緒樂觀美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHBKUi1NcTVTbG1KNi03VXRJalhHRklXYkYyT0lzNGtBOVpiaFZscEt0UHRkQXp4dTJDbHhNZW11M2xzc2ZLWXhyUXd1TVFldG44TEYzbW9NWC1mX1piUTJtZlFOdGcxQ212VVRSazNfQ2h6MFdGWHBhRW1kSjhVX3N6VUcxTHlDb3c?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "美股日誌｜聯儲局按預期加息 3大指數有驚無險現Deep V",
-        "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPVmw5Q0xDaEk1eU1USl9wQjY4Y1BQYUVFX180OHR1RGhzNUdmLTFfeExoMW1nblhaalZHNHFYSzN6RDdpRFJWRHMzaTZxQjk4V0h3ZW5iN1J2NlRPUzJkcUk4R3FXWEJOTmFhZkVZZ3pzN19WYVBwQUhubTJ6c043UXU4b1NiWmxmUFl6YVllWHJYTldfUDU4d3FsUFhwazFvQk90dmc3RURLdGdhOUhRRlVjMFBSRDlDdDYyTi1IRTkwdmxzYmpaRS1BRldtT2VPZWowU0JRY0F1UUlFX3VTY2h6Y0NxTklMMkFVNnF6UU5GS3o4TDRCMXRvdHpCR0Nzak1sdTV6UkRRaDJtZm43MmxkcGFFQjRPNTdSN0NBOXgzdEIyWXFrN3RXendPTW9oVVhMQjQ5RlliU1oxQW1zYjBSdXRybW9qODVDOVpUUGk1SGV0RWJV?oc=5"
+        "title": "聯儲局料明年再加息兩次 美股怎走？ 博通績優盤後升3%可追？",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPN2lRVGMzR1ZfT1p5c2pCQndZQm5wZi1FTFp3djhPTWhsVWd2eW5ZUkJVUGdhdHRjMHBIOGFxY1NZb2lLVjl3ZUFyc1JjZU5yVEVFLWJ2V2pDVm1CNXJCbnF2VEZFQmRkSlI3VEhaZ3dhWTgzTHF0NjRkVWl1NzBqYmdXemJBYXVKUXlpcWRwRjBzTldZaUdhemVMenBHZnJEd2NXTWJlZkE2cUtLMVIzQ19tMzl1eHNXdWlHZzIzRVI4Y3BvNGZZMjhRdGZZbDJZNmpsMFdoODVMUW5ReUhFRWNjUEtkWmxBVktoUEVTbXo3OTFJZGp0REd1a2xqRzUzTV93cFVSdXczVmo1a3dpaWZESWVBS242RWI4ZFQ3SV9EYUtGaE1jbzhobGk3bllsT0xqVmRWQ0dSZF9IVUVtU1o3bkZMZHA3cVdyOUs0bjZSQ1pZVVIxV29SR1NaSlJPUWtLMEpkQzkwTUtUQ3FNc3c4b3dyRHBXdENGcUdwYkw3UXdhd0p2VmN3b1lobVExN1NoZjZTZHRSNUE?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "沃什：聯儲局並未落後於形勢 料其他央行同步收緊貨幣政策",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTZfRW9wSG01d3d2eHZ1V2xuaUZnMGFrbkxxamlIeFBpalowVXVCOEVxYmlrTVF1cUV4RmgtY21COTZGRzVJQXo0WndxNFhfUDVkVktqX1M2VUxSXzJKNEhSc0V5aVE4OVFfM2NrVQ?oc=5"
+        "title": "美股收盤／華許說通膨未惡化 三大指數收斂跌幅 費半大漲3.3%",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JR1NWQU1XaDFYeWV3MDFXZkpxTXhNUDdRQUJGbmRSYnBOcVVLNXZ1Y1dkcFRmMEkxWTU5U0JkMkxZZU81OFpfdThUdUlVMzFu?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "特朗普：美聯儲正在全力扼殺美國經濟應該降息美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYjBlUzlmR0dXSUp5bTB5UWJHTkVmNVdPMlFfTkdHZnotdk42d3NRWXAyXzNORjNGNDhqUkRjeHBfalE3SmNiUVlhR2tpaHVCNklmVzhCVm9tcllEeGt2cllKNGdSVGJiMTEzel92cmZjc0JQSzVCVUFoNi1WS1dBN1VXUUVubklybWc?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局加息0.25厘 料明年至少加0.5厘 沃什稱通脹仍偏高",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wUVBUcW5jTkF6MHJJX0UzNTFXbkRCNmZIcEdmT3FacmVsVDdJRWwxM25zTEw4Q3cyeGV6ZlpfUWFOUWIybUFrNUNFclh4NnJLOVZZalhCNHlHYWZaUWxncXIyOHlwSnFwa3VjbUpFbw?oc=5"
       }
     ]
   }
