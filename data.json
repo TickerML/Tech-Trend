@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 09, 2026 · 09:45 PM ET",
-  "updated_hkt": "Dec 10, 2026 · 10:45 HKT",
+  "updated_et": "Dec 09, 2026 · 11:37 PM ET",
+  "updated_hkt": "Dec 10, 2026 · 12:37 HKT",
   "qqq": {
     "price": 653.69,
     "close": 653.69,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26559.75,
+    "price": 26652.25,
     "anchor_1600_et": 26885.5,
-    "change_pct": -1.21
+    "change_pct": -0.87
   },
   "us10y": {
     "yield_pct": 4.94,
     "change_bps": -6.7,
-    "zn_price": 106.34,
-    "zn_change_pct": 0.21,
+    "zn_price": 106.38,
+    "zn_change_pct": 0.24,
     "regime": "TAILWIND"
   },
   "usdjpy": {
-    "rate": 161.08,
-    "change_pct": 0.22,
+    "rate": 161.03,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -196,12 +196,12 @@
       "zh": "利率環境轉趨友善，有助於風險資產與槓桿科技部位延續動能。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -212,8 +212,8 @@
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "SEMI",
+        "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+      },
+      {
+        "tag": "SEMI",
         "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
         "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
       },
@@ -488,18 +493,28 @@
         "tag": "SEMI",
         "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
         "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-        "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
       }
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "NVDA｜英偉達趕及限期前交季績 警告或面臨重大罰款 黃仁勳基本年薪將降至1美元",
+        "url": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxPSWtQeGdzR0lSYl9jQlJkRkhaU0NfbElQTERIWWdrZ3p3RXFVRU1XSHJJMXlzeXNpZm5YUnQxMllsVi0tOWxLZDdyc0JYMzg4eVhJTEg1QUtKN2QxZlRsNHgydVBISlFnUWp2UkF0SHl1ZUg0VnA0SUpkYkltVFFiZEM3bFdHM3VUYm9ydXpjUVRxakZzanVndVV5em9ZMUV6M09pS28ybENMWGJrTHczY3RfVU5TWFppQkRzc3Rfa2xvQ180NTZyYWFKX0ZxYzdqT29uVzhVLVdza2tTWktLcE1fYk1HUjlkcG83eVhuVVFUWVlVaU1jSmJKRkFIa1RtcF96ZFJUY09yN0ZvSmlPR1BwT1RDM3VqZFlWNUk3Q2tFNGJING14enlERnJobW5FbHh0NjhZT3Zzb3A1bGxTNm91ZUlWT2s5ZkpPV2FKcWttVGFDazA2X0wyVEdBck45YXhLRWJGN3JuX1UyZEw4eDkyZWlpbm84UGcxdkp2Ynh6QjNLbXN6c3pzajExdmNvbWpZMTRzTExhbDZocEQwUUhXZmRPS1J4Tkpqa0RHQXdkLS00cEw3VVEtX0lkYU5sT1VqbFRBVlRfQzBHcW9wZnp2d3J1bDJnQXRZd2h5aWRLaVBzT05Bag?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "大華銀行：美聯儲2027年或加息兩次美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFA4SWpRQXA3MTNUNElyQjVobDVUQktuNi1veXVxWkZPMUNzXzFPRjJRX0FXNVBlN2NsNlNCd2x3RHdma01DMjBqR3MwaDdSUm9KU0pXOGRLTlNFTlZSeHZTeFpXeWgzcVdaNnVIMkNOU2o4em9NTDIwX2xzZFdIOUlZNFRCa21ZdHc?oc=5"
+      },
+      {
         "tag": "FED/RATES",
-        "title": "華許稱未收到川普降息郵件 強調聯準會獨立但不「孤立」",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNDQ4Z1NMYXNKZGZXVVFWRklqWTFYUEk0NkljS0l5Z1hFTi1DbDY2ZFZBOXdjY2JTQkxieXpkRnFzRVlLT1M1cWo3SndxYXF4UExFUWQ1b1FycFVxeTZXV09NTUMzZGNJUEpBWTc0U1JvN2FWZEpiWjFXNndXRDlLbFZzNlJGSFBMeVZIamlaZTEyOU8zakJqTzRTb2dTZWFiVmFTWkVkZ2ZjQ2RpUkEySVNJRXFEZ1ZsbEc3RFB0eGFFbmUydTBmQ2Y1dVpVd0RyMHk0OE4zU19rZFRDUG1TVVdVeFNBc0JuSzIwdGllNmlwNTF5NHRpYWNzVjBvX3NIYTNHLXRJcmp6aVI1MmFqRkxsU1pDZWhIbXZVYkEySnlncjZJc05ET0RJbnNnYS1SeU9aUFBnM2EtNklIU1lQanNiSER4alZDT3hVb05kTm5OYXMtLU9SZ0RUb3NWdXVDakJ2bWFyNmZvaTh2S1BiSXBab3k?oc=5"
+        "title": "聯儲局明年底轉軚 比特幣展新升浪 美國大選政經分析文章 - 專題",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPcXBnb2Z4NDRjbzNyTUloSmVzbm5wWGFKSktzYld5Z0FvOVRuN0lWd2F1cmxNU0VVNVBtb2FOUU42T0hkM2lrY0JfVHZBNjNsSW1CNHU1c3AyYkxSM19aX3lWR1NQbnZtRmhfYV9ZWl94eVpwb2tzUEZuWkRtaE11UndHTmQ3OVVabXR0RzlnaXVFWlFuNFY4WWFsRm1Tbk1mQmx6RmQ4OC1PLWJzd0txS0VvZndkS3FtTHdWOEk1amxxaU5EUWg4WmhGWGxSUml5TlhsajNJWHVSRlNUeUdYa0JsQmxlWjFOc1dHSEVFLXhvcEpPX1VBNXZiNzVBNk9zejBXcGZGYU1qWHdyc2dJQ3F0U3RBalhDekJGRDhKSmNHaEFtaGdOQV9LWUk4RDhkdW5fN2V3UFl1UnByV3JuOTg1TkhfaVJLRjNUU3NIcEJlYTdPeVc3bTBUdGJHWU5kc1hIV3QwWVZQTm1qeUFMdkJfaDlPeWxZMU10SjVSRHN6Qy14TVJNdk03cDZZUQ?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -507,24 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51bENiMWEtZFp4cXlwVzNlRllhcUtrZjZwSm1MWkZTbnFVMVlJd3plNlNzeTFiMVlmalZEeFN6bTVyY2RjSGVZMEhQX19nLWZHeG15dUNVQXRianlRUHA2cFljdzBnb2RlWWwxMHRwUQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局加息四分一厘特朗普批評扼殺美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOERBcmdySHJkUEd1V1QtZXl2QjRKZUM3VWI2SEk3VDExUW1tSFg0Tk9QR0RWN1NQRzhWNm40bDJpblpHaUZMTUNfZnZiQ19jakhKVlJRajg5WlRzVmJpdkg3MjhHTW5Kbzd0YmlsOXVSaXZORzdfTENhZUEtb1lLLXUyTFgzVS1rdHdN?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "英偉達將黃仁勳年薪降至一美元 承認業務正受多個部門調查",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FcElUdUNEd3BqOWdaZ1BRcWJBbjhYal9RTVlUR2xOT05iejBoRUN6VlEyYWg2TmRrZ091cnczZFMwRDNGclozT3VVbWg3YXhrQnRxMWlGM195Ny1HU2F0cnRIbGtVSlE?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "聯儲局料明年再加息兩次 美股怎走？ 博通績優盤後升3%可追？",
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPN2lRVGMzR1ZfT1p5c2pCQndZQm5wZi1FTFp3djhPTWhsVWd2eW5ZUkJVUGdhdHRjMHBIOGFxY1NZb2lLVjl3ZUFyc1JjZU5yVEVFLWJ2V2pDVm1CNXJCbnF2VEZFQmRkSlI3VEhaZ3dhWTgzTHF0NjRkVWl1NzBqYmdXemJBYXVKUXlpcWRwRjBzTldZaUdhemVMenBHZnJEd2NXTWJlZkE2cUtLMVIzQ19tMzl1eHNXdWlHZzIzRVI4Y3BvNGZZMjhRdGZZbDJZNmpsMFdoODVMUW5ReUhFRWNjUEtkWmxBVktoUEVTbXo3OTFJZGp0REd1a2xqRzUzTV93cFVSdXczVmo1a3dpaWZESWVBS242RWI4ZFQ3SV9EYUtGaE1jbzhobGk3bllsT0xqVmRWQ0dSZF9IVUVtU1o3bkZMZHA3cVdyOUs0bjZSQ1pZVVIxV29SR1NaSlJPUWtLMEpkQzkwTUtUQ3FNc3c4b3dyRHBXdENGcUdwYkw3UXdhd0p2VmN3b1lobVExN1NoZjZTZHRSNUE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
-        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
+        "title": "從內衣店到AI硬體 被美國指控走私輝達晶片的中國商人上演極限跨界",
+        "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNalg3WmZQWXVyNE90T296Wm9oMkNQVFh4b3lUeHFka3RFcDladHUwZ0VjNklBMjdUT1JRMFZiYVdVal9DWXJCSzZ6OWVUclpfaENQZlVrNVBSUFlxMWhnRDlxRmZWTXpZMmE1TGM1dkVrQXQ3aEZodDNseTljNmdLT1l1Rm4tcm0wSW5lMkFTbzhDYVFrRTdJaEJNZTlhcGlDd2VrUkpFM2FzUTYwMDhzSWJSSVkwbF9zSGctR3NrbUpjSzU4S0tMbUZnbDZmUFpJY3RpQkhjS3NGQklSWGZMNkI5ZmR6bkJKSDMyNWxVVVhrSXpNNDBhMGxSazNxX2dFR28tNC1CVncwLUNYYkRmVmtfM3B4Q2FPV0o2OWlJWUpNeXk1VFRKSTNJMDkwTzdHS2Q0VUF3cWg2YnE1cEFWT0c5SHZWdlVFWWxZdUF5QmdmX2JNUExaYlRNU2NLa0RFTjE0UlUweHRVZFpSTkhoR1VvSFlQT0ZMYkRZaHh3QTdCZndXQzU5QzVRZGpfUXJhLUt2a3ZLcWZHZnFSb3VpRmNjS1BraE1DOEhmNy0yaF9mS2lNY2V3el8zempYZw?oc=5"
       }
     ]
   }
