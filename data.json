@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 10, 2026 · 01:29 AM ET",
-  "updated_hkt": "Dec 10, 2026 · 14:29 HKT",
+  "updated_et": "Dec 10, 2026 · 03:47 AM ET",
+  "updated_hkt": "Dec 10, 2026 · 16:47 HKT",
   "qqq": {
     "price": 653.69,
     "close": 653.69,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26583.0,
+    "price": 26538.75,
     "anchor_1600_et": 26885.5,
-    "change_pct": -1.13
+    "change_pct": -1.29
   },
   "us10y": {
     "yield_pct": 4.94,
     "change_bps": -6.7,
-    "zn_price": 106.33,
-    "zn_change_pct": -0.21,
+    "zn_price": 106.34,
+    "zn_change_pct": -0.19,
     "regime": "TAILWIND"
   },
   "usdjpy": {
-    "rate": 160.95,
-    "change_pct": 0.13,
+    "rate": 161.14,
+    "change_pct": 0.25,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -5.34
   },
   "vix": {
-    "value": 20.73,
-    "change_pct": -5.04
+    "value": 21.92,
+    "change_pct": 5.74
   },
   "breadth": {
     "ema50": 52.0,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Falling 10Y yields provide a valuation tailwind for mega-cap tech.",
-      "zh": "利率環境轉趨友善，有助於風險資產與槓桿科技部位延續動能。"
+      "en": "Lower long-end yields support multiple expansion and growth leadership.",
+      "zh": "美債期貨（ZN=F）走強帶動債息下行，有效緩解納指利率壓力。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
-      "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
+      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "SEMI",
+        "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+        "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+      },
+      {
+        "tag": "SEMI",
         "title": "TSMC’s November sales jump as AI chip demand stays strong",
         "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
       },
@@ -488,18 +493,23 @@
         "tag": "AI/TECH",
         "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
         "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-        "url": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
       }
     ],
     "zh": [
       {
         "tag": "SEMI",
+        "title": "《大行》花旗：英偉達(NVDA.US)延遲提交10-Q凸顯潛在出口罰款風險",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGNGa3lXamhaVGFTU2VlajgzRWdGQndlNEswcGRUY2dieTVkSzduOHQxRjRjdlAta0p0RkdyRjNDQk9aeFNlcEZqTXVzVE05TzhuZTkzMVRqSDhIaVZ3c0xvbzcyLXUzTXRxdTExV2F2blNXbTVCSzEwX1ZjTktjdXV0TXhaS1dDTUhF?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
         "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【美股收市】沃什：儲局警惕AI可能衝擊金融體系美股急挫後喘穩英偉達彈2% 美光急漲11% 金價升債息跌",
+        "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxPejN5dk5DZUxrRWxrZElQaDdVa211d3lnUnM0WjRsOUhqdjJJSUg0NDk1QnlRVUtPRUxCaEpDMFplbHYyU1dNNWt5T3hHejFPdDFWb1FCdndxdU91Z3RCMnBvQ0lJRGdXX3NLTTZxQW1qM0Q4U1J0YVlnZHBoRnlMYWJMSnpGalJwaGh3WHFadldRODlEeWtRa25mMm80blhuMXBZdngySWhpOEJSM0ozWWo0MjlxajZmbHNvcmZKM3NISklHckp2aFZpUm1NamI4SXk3UUxkU01UMFJXUWFpNS00dXJjcE45SldSYmtBWFQxYWtLZHNsUE5XZ2YxUklMamNmTkRtSXZodGZ0dHdNR2o1VFBOMVN4ck9EMHJrc1phV2RHM0RKWU9qNkI2UUJVaVF5REJTcWpMUDNEM2RDaGZiNjdhWUJSMDN1WE1RMUdveWVRc3RLek9XVHFWaHZMNkR4eVRPYlJBTi1pV3BxUTA1WHBMVHBYWnFtNGtiWEtTeV9qeWRYcXdLNDh6ZE9WTHNGbHJqNndOQnlKdTdGWGs1bnZaTjNFZktoWS1vc3VmSng4bkRXeWRTaGZlN3BLb0ZaUXN0VDlqRjV0aUVuaVQzY3ViSnlkU1VDdDdlYlJldVZWVGtjLWUwdFpDSnA3UXNlenBsMWM1WFpsZzdLbExUc01RQ1J4aTAtemFoRXduVTQxVW01UjZXSDR3TkpXLS1nT25oZEJjQ21pT1plOEQyOERScm9MejR5R0wzMGJsUnFDdVJLSTRpbHEwckVNd1dvM2t0TVVZdTRqRXotTDRkQ0FpZw?oc=5"
       },
       {
         "tag": "SEMI",
@@ -508,23 +518,13 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "聯儲局明年底轉軚 比特幣展新升浪 美國大選政經分析文章 - 專題",
-        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPcXBnb2Z4NDRjbzNyTUloSmVzbm5wWGFKSktzYld5Z0FvOVRuN0lWd2F1cmxNU0VVNVBtb2FOUU42T0hkM2lrY0JfVHZBNjNsSW1CNHU1c3AyYkxSM19aX3lWR1NQbnZtRmhfYV9ZWl94eVpwb2tzUEZuWkRtaE11UndHTmQ3OVVabXR0RzlnaXVFWlFuNFY4WWFsRm1Tbk1mQmx6RmQ4OC1PLWJzd0txS0VvZndkS3FtTHdWOEk1amxxaU5EUWg4WmhGWGxSUml5TlhsajNJWHVSRlNUeUdYa0JsQmxlWjFOc1dHSEVFLXhvcEpPX1VBNXZiNzVBNk9zejBXcGZGYU1qWHdyc2dJQ3F0U3RBalhDekJGRDhKSmNHaEFtaGdOQV9LWUk4RDhkdW5fN2V3UFl1UnByV3JuOTg1TkhfaVJLRjNUU3NIcEJlYTdPeVc3bTBUdGJHWU5kc1hIV3QwWVZQTm1qeUFMdkJfaDlPeWxZMU10SjVSRHN6Qy14TVJNdk03cDZZUQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "大華銀行：美聯儲2027年或加息兩次美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNFA4SWpRQXA3MTNUNElyQjVobDVUQktuNi1veXVxWkZPMUNzXzFPRjJRX0FXNVBlN2NsNlNCd2x3RHdma01DMjBqR3MwaDdSUm9KU0pXOGRLTlNFTlZSeHZTeFpXeWgzcVdaNnVIMkNOU2o4em9NTDIwX2xzZFdIOUlZNFRCa21ZdHc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達10-Q終於出爐！黃仁勳年薪降至1美元，逾千億美元AI擔保背後有何隱憂？",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcnZjdjNEUF8tcTRxaU1VX3otc0NjWHNuajhNQmZ0VkFlLWZnbnM5dUN3NGlFZjdTdTNhWktjM1dSbURXemJLT1o0OGlKVVgwM3piaDVwckFqQzRYMlplZGFkOGJYT1pBRjE3dlNBOHI3WktsenJFRTAwV0ZUa3NlZU5n?oc=5"
+        "title": "美國議息丨中銀香港：聯儲局短線仍偏緊 明下半年加息壓力有望紓緩",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOZHNQTWZQTE5yVjlNNnlLSlkxTXhjRTRlQnVKQzVBcGQ3SElFSS01RkkyYjBNZjZrT0NGX2JlMGZGeDJRQUZMbkRfX1NtdmZzemVqTmx1S1dla2FLZ0hnRVZaSFV1VWZFSnpHWUw4a2RySWo3dnQ1c0pCSlFsY2lBSlFvMXhib0dJUnVLRW1WckJXTDJuNk1MUHVzSElQbGJ3Ql9NN05UbFBCUDR2SjRlUWdZWl9MU1haazJURU5raTZqRFBITkpnem4xR0VmYWtGM3E0cU4wdThvcmZhSmlEQ0NqSFZlLW8ydmo4aHk1VGZ1UFdMMlZOVTFtMVc5eXZlRmpvX2Z1Wm0wTDIzUURqMGV0dkc5N19mWlRpblZyUEFnblZ1aXpKdnZyMEwyQXdsZzJEMmpwVTROTG0tY29md1VQUWFBdTVoUXo1RnZqYlhpeDVkOE9Qc2EwR3VOVzd2ZC1EdXlhSDdpU1hjZlEwa0JLSGNDZk9zcHh1UTZJbzZRZjNGd2hlM1Q3QkFoT3BNQzZWdXZFNklRY193UkFfaWtzWFJEOEg1VFF3?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "姜靜：聯儲局點陣圖偏鷹 但經濟未必支持到明年多次加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SeTNLTWRKTXJFZWJfcnBzV2NLUmdwcmRSOWVsOUFERXp0ZjB3UXpGYWt2NVRCSVoxaUlCVGF4Uy1Xd2NadFZWSmtXRWlIWFBsVkN1NlprSDlKMkNRWHV1Y25HMVhQdjBzQlNMcXZnUQ?oc=5"
+        "title": "余偉文：聯儲局加息符合預期 美息仍有頗大不確定性",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51bENiMWEtZFp4cXlwVzNlRllhcUtrZjZwSm1MWkZTbnFVMVlJd3plNlNzeTFiMVlmalZEeFN6bTVyY2RjSGVZMEhQX19nLWZHeG15dUNVQXRianlRUHA2cFljdzBnb2RlWWwxMHRwUQ?oc=5"
       }
     ]
   }
