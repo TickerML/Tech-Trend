@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 10, 2026 · 07:18 AM ET",
-  "updated_hkt": "Dec 10, 2026 · 20:18 HKT",
+  "updated_et": "Dec 10, 2026 · 09:25 AM ET",
+  "updated_hkt": "Dec 10, 2026 · 22:25 HKT",
   "qqq": {
-    "price": 647.64,
+    "price": 644.99,
     "close": 653.69,
-    "change_pct": -0.93,
-    "return_1m": -4.67,
+    "change_pct": -1.33,
+    "return_1m": -5.06,
     "ema50": 680.32,
     "ema100": 690.49,
     "ema200": 678.69,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.73,
+    "price": 47.14,
     "close": 49.12,
-    "change_pct": -2.83,
-    "return_1m": -17.11,
+    "change_pct": -4.03,
+    "return_1m": -18.13,
     "ema50": 58.81,
     "ema100": 63.45,
     "ema200": 63.29,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 270.56,
+    "price": 269.64,
     "close": 272.44,
-    "change_pct": -0.69,
-    "return_1m": -4.23,
+    "change_pct": -1.03,
+    "return_1m": -4.56,
     "ema50": 276.32,
     "ema100": 279.24,
     "ema200": 275.38,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26614.5,
+    "price": 26524.5,
     "anchor_1600_et": 26885.5,
-    "change_pct": -1.01
+    "change_pct": -1.34
   },
   "us10y": {
-    "yield_pct": 4.94,
-    "change_bps": -6.7,
-    "zn_price": 106.34,
-    "zn_change_pct": -0.19,
-    "regime": "TAILWIND"
+    "yield_pct": 4.96,
+    "change_bps": 2.4,
+    "zn_price": 106.3,
+    "zn_change_pct": -0.23,
+    "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.17,
-    "change_pct": 0.27,
+    "rate": 161.28,
+    "change_pct": 0.34,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -5.34
   },
   "vix": {
-    "value": 21.4,
-    "change_pct": 3.23
+    "value": 21.87,
+    "change_pct": 5.5
   },
   "breadth": {
     "ema50": 52.0,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 29,
+    "score": 28,
     "rating": "fear"
   },
   "credit_stress": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Lower long-end yields support multiple expansion and growth leadership.",
-      "zh": "10 年期美債殖利率回落，為超大型科技股提供估值順風。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
       "zh": "FRAMA 處於多空轉換過渡期，等待更明確的方向確認。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -465,6 +465,21 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+        "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "The Fed hiked — now all eyes are on CPI",
+        "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
         "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
@@ -478,23 +493,39 @@
         "tag": "SEMI",
         "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
         "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-        "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-        "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-        "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "美股盤前要點｜英偉達壓線提交10-Q季報，Nscale叫停數據中心建設加劇AI擔憂",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTEthTE10UHJUa1N3TzFTbURCa3Y4MllaeWdTRGc0azRXMkV4cVQwWDNzSUI0OTVBZWFoblpUeTEzLXBWR0lkYmUzeERwQjhDVUYtRmt0NTlxOXhjU1hQMXh1YVk5Y3FtMWhZSUdjN2RNZDlDTWRRTDk4TzdFTngzdVVCT1FrR0xyb3c?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達補交財報：台灣出貨或違規恐遭重罰，黃仁勳年薪降至1美元",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWVhic1RhMjYzNGpRc0VOLVRxYVViRkhVcHhncjJOM3pqM0hoZVJSeHI3M2FTLXlFMU1jNW50SnVtVXlfRlZWdW0yRFZmWUNRNUJCZEJBcEh4X3VfcEF3RGJHcXMybWh1UFRMOGh2ZUowd2dRcXB2aE1idXBRbXNLWW9BMTBtRmdJQjhRbkhEeG81cWV0amxpMzNhN0kxMmJaU01TYTVMTEZJTmRZUGxQaTNtVk1OXy1ZSXc5SnlzM3RoYU4xYk1SSk1UOE9yZWFWaHdvemVsWjF6T1pqZ1NZUXVUOGtoMV9va0duVU1RRnRVdXRXVXdGUkIwZXNaNF9ndjN5T0lHdlZlRFBWQm9VWVZNa05CX190T081TTk0WXF6UG5qZkd2ddIBqAJBVV95cUxNVnM4bEJZZjNzT1kzYldmd2liWThxZ3I2SEZPLUlwZjA5YzZCd0ZLN0dfeVlTU1lZSVhidGl6TE9vR1FqejZPendfcGxqdlppeW1WZ09YTkx1TzNWT0twa1Z5aEpDazNGV21KMUNZRGEtWFVCMEk3eUZmRWw1TUNLR0JuWW9lNDE5Z19lZURiNFEtM2hUQlM0Z0pLbnpYWGJ4eWhLaXNXNnoyTU5GRGY4M2NXX3FuMFFKSTJtZk9POVVwWjk0LWt6TFM0XzRtQnZxMVpkUzN3Ujl6R2FZc3NHak8xOG9mWHdVUUkyTHdtY0hhbjdUMTBTaE1jZ1hFMVZ3MGVWWlhjb20zT0J3TUVIMEE0ZThJTkEtUWdrdEFsNjdrVC1yTElhXw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美國加息丨大摩巴克萊上調聯儲局明年加息預測 美國大選選情追蹤 - 專題",
+        "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxNMVpIcEtjblZWempmd2VaTHZPdHgwVlQxaV9BUzBGMFNLVktHVERDNm9fdmJ1Ql9JZlRaMXhrY1NHOHZUVGdPMUQtelRKZzNnaWRfOEZBang0ZzlWd0Mxb1ZjejNNN1dqSGtwUXQxS1VNc0NfakhfQnREc0Y5N1FJQVFwZVhpdG83bjVZeFBwRmZkNlRFcjA4S1FNN2NlcHM4S0hUXzROcjQ0bVRId0dzRTd3WnZ6azdpQ1oyaHZCTXBFX0xQbmNaS1J2YnBRd2o1UFhfekNodlFqSkdTMVFnd0ViSUZmNm1pNnRpaElXS1A4U01saVZsX2tnd2ZMdVFock9GRnVKUFlNZTB3d3VLbmx0cGZZVElpNkJOemtlbUF1RmJrRzNQTlZVUWxRcng3ekM3dHpKeW1lMWt1d2lzZTlzMkdDMHdPcGd4dUcxV3gzQU1XUHZibEVDQ0JxU2l0aDltNTJqbGtkMXJRckJ0UkpING5TN0ozRkFtT094VzFYNUpvTWNDZ21WU01TSE5XRElPWjJaNnJzcnlCSmprMzlPeG1xRVh3UlJ5UDV0elZpeHJsX0hTMmVR?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "【美股盤前】11月CPI公布前 道指期貨跌368點、納指期貨跌0.9%（不斷更新）",
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxNTHhtNExqZ2FNbzc2VzJJRTZGUUlYdTRlYXhrQkZBSjl5LWhEeUhDd3FiLWd5TWF4TktzNUZjZW5tam0xRXF2cDFFbUF5SWh6V3dMRlRtQTNfcUVZS0JsVDVyWFpBVlpUUzNFNnFSZ0I1RnpjcWxIOWFDcEVNUTdjUU0tZ2d2anhnX2NLVXZEN2ZyZEtXeG1KQzE5WUNXZVA3SkJBWWR5bGVxV1BsdnZ0emhtdHlLeVl3VjNJU0VRMVNfWk9TU1pjYUV4M0prNnRDTjczbGdMdDAySGpob1lWc0ZVU0Rkam0xRUp1bWl5cnZ4Z1N3bzgteXlJajNGc0xjb2cyTmlVbXpXMGx0Wjd3MFo2WUV1cVBNZC1udHV2R2VXRk9FeWQ5Nlc0bnlLMEJNNC0wUHdQLWZGcUswZGtPMXJmdHFOcXFlZV9URl9ramMyUVV6OV9uMEQ2TG1ZQ2NHaWJLai04bi1YbzBsTElMbVprVl9jWTgxVGxyeFU5bXlGNmZ3VWJybkNTZXo5U05sbUdPMFdwZDhTeGpsN190OXlmWV9SM1gtZDkwUWxUcWwzUWVMSWhwWTY5U3E?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "金價下跌，因聯準會暗示2027年將進一步加息，美國CPI數據即將公布",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdENENmhrM2tOaF9yY1lvUExqbzROZXd0cWtSWE5IQzkyRkh5RlF6TTVSNjZaOHhMWlpDckJ6bEpIOFJYcnFWNU5ocTR0Mkp5T2NxWmRHdHcwVHlsTW1xREd5cnpQTXNrVjFUdzNjeEROSjMzaVdFcGs3SGc5QXNzS2N0V3B4QTF0clhtWFktZHREQ3RTdTk4Q0FZUGJrckN5NHVpc3ZBV3NWbVRJcURhRlc4Q2h1MnFuTFg3T3d6d1pFaExieGUzb2w1VDZpd1lYa3JNQnhjamFXZVJ3elBN?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
+      }
+    ]
   }
 }
