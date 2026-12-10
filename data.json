@@ -1,12 +1,12 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Dec 09, 2026 · 07:52 PM ET",
-  "updated_hkt": "Dec 10, 2026 · 08:52 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 09, 2026 · 09:45 PM ET",
+  "updated_hkt": "Dec 10, 2026 · 10:45 HKT",
   "qqq": {
-    "price": 654.0,
+    "price": 653.69,
     "close": 653.69,
-    "change_pct": 0.05,
-    "return_1m": -3.73,
+    "change_pct": 0.0,
+    "return_1m": -3.78,
     "ema50": 680.32,
     "ema100": 690.49,
     "ema200": 678.69,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 49.17,
+    "price": 49.12,
     "close": 49.12,
-    "change_pct": 0.1,
-    "return_1m": -14.61,
+    "change_pct": 0.0,
+    "return_1m": -14.69,
     "ema50": 58.81,
     "ema100": 63.45,
     "ema200": 63.29,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 114.0,
+    "price": 113.96,
     "close": 113.96,
-    "change_pct": 0.04,
-    "return_1m": -1.33,
+    "change_pct": 0.0,
+    "return_1m": -1.37,
     "ema50": 115.26,
     "ema100": 116.07,
     "ema200": 113.83,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 272.13,
+    "price": 272.44,
     "close": 272.44,
-    "change_pct": -0.11,
-    "return_1m": -3.67,
+    "change_pct": 0.0,
+    "return_1m": -3.56,
     "ema50": 276.32,
     "ema100": 279.24,
     "ema200": 275.38,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26954.25,
+    "price": 26559.75,
     "anchor_1600_et": 26885.5,
-    "change_pct": 0.26
+    "change_pct": -1.21
   },
   "us10y": {
     "yield_pct": 4.94,
     "change_bps": -6.7,
-    "zn_price": 106.22,
-    "zn_change_pct": 0.09,
+    "zn_price": 106.34,
+    "zn_change_pct": 0.21,
     "regime": "TAILWIND"
   },
   "usdjpy": {
-    "rate": 161.03,
-    "change_pct": 0.19,
+    "rate": 161.08,
+    "change_pct": 0.22,
     "regime": "CALM"
   },
   "vxn": {
@@ -175,8 +175,8 @@
     "hy_oas": 3.6,
     "hy_oas_z": 2.4,
     "ig_proxy_ratio": 0.8804,
-    "ig_proxy_z": 1.23,
-    "composite_z": 1.93,
+    "ig_proxy_z": 1.05,
+    "composite_z": 1.88,
     "regime": "WIDENING_CAUTION",
     "alert_2sigma": false
   },
@@ -185,35 +185,35 @@
     "hv30": 41.87,
     "iv_hv_spread": -13.0,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 1.93,
+    "credit_z": 1.88,
     "credit_ok": false,
     "breadth_ok": true,
     "hedge_status": "WATCHING"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury rally (ZN=F bid) is easing rate pressure across the Nasdaq-100.",
-      "zh": "長端利率降溫有利成長股估值擴張，支撐科技板塊表現。"
+      "en": "Rates are cooling off, creating a constructive backdrop for QQQ/TQQQ.",
+      "zh": "利率環境轉趨友善，有助於風險資產與槓桿科技部位延續動能。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Price and FRAMA slope are diverging; regime inflection is developing.",
-      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
+      "zh": "趨勢訊號尚未完全統一，建議控制部位規模靜待表態。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -498,18 +498,23 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "沃什：聯儲局並未落後於形勢 料其他央行同步收緊貨幣政策",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84QTZfRW9wSG01d3d2eHZ1V2xuaUZnMGFrbkxxamlIeFBpalowVXVCOEVxYmlrTVF1cUV4RmgtY21COTZGRzVJQXo0WndxNFhfUDVkVktqX1M2VUxSXzJKNEhSc0V5aVE4OVFfM2NrVQ?oc=5"
+        "title": "華許稱未收到川普降息郵件 強調聯準會獨立但不「孤立」",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNDQ4Z1NMYXNKZGZXVVFWRklqWTFYUEk0NkljS0l5Z1hFTi1DbDY2ZFZBOXdjY2JTQkxieXpkRnFzRVlLT1M1cWo3SndxYXF4UExFUWQ1b1FycFVxeTZXV09NTUMzZGNJUEpBWTc0U1JvN2FWZEpiWjFXNndXRDlLbFZzNlJGSFBMeVZIamlaZTEyOU8zakJqTzRTb2dTZWFiVmFTWkVkZ2ZjQ2RpUkEySVNJRXFEZ1ZsbEc3RFB0eGFFbmUydTBmQ2Y1dVpVd0RyMHk0OE4zU19rZFRDUG1TVVdVeFNBc0JuSzIwdGllNmlwNTF5NHRpYWNzVjBvX3NIYTNHLXRJcmp6aVI1MmFqRkxsU1pDZWhIbXZVYkEySnlncjZJc05ET0RJbnNnYS1SeU9aUFBnM2EtNklIU1lQanNiSER4alZDT3hVb05kTm5OYXMtLU9SZ0RUb3NWdXVDakJ2bWFyNmZvaTh2S1BiSXBab3k?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "分析師：美聯儲加息後，亞洲股市情緒樂觀美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHBKUi1NcTVTbG1KNi03VXRJalhHRklXYkYyT0lzNGtBOVpiaFZscEt0UHRkQXp4dTJDbHhNZW11M2xzc2ZLWXhyUXd1TVFldG44TEYzbW9NWC1mX1piUTJtZlFOdGcxQ212VVRSazNfQ2h6MFdGWHBhRW1kSjhVX3N6VUcxTHlDb3c?oc=5"
+        "tag": "FED/RATES",
+        "title": "余偉文：聯儲局加息符合預期 美息仍有頗大不確定性",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51bENiMWEtZFp4cXlwVzNlRllhcUtrZjZwSm1MWkZTbnFVMVlJd3plNlNzeTFiMVlmalZEeFN6bTVyY2RjSGVZMEhQX19nLWZHeG15dUNVQXRianlRUHA2cFljdzBnb2RlWWwxMHRwUQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "聯儲局加息四分一厘特朗普批評扼殺美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOERBcmdySHJkUEd1V1QtZXl2QjRKZUM3VWI2SEk3VDExUW1tSFg0Tk9QR0RWN1NQRzhWNm40bDJpblpHaUZMTUNfZnZiQ19jakhKVlJRajg5WlRzVmJpdkg3MjhHTW5Kbzd0YmlsOXVSaXZORzdfTENhZUEtb1lLLXUyTFgzVS1rdHdN?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
-        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
+        "title": "英偉達將黃仁勳年薪降至一美元 承認業務正受多個部門調查",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FcElUdUNEd3BqOWdaZ1BRcWJBbjhYal9RTVlUR2xOT05iejBoRUN6VlEyYWg2TmRrZ091cnczZFMwRDNGclozT3VVbWg3YXhrQnRxMWlGM195Ny1HU2F0cnRIbGtVSlE?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPN2lRVGMzR1ZfT1p5c2pCQndZQm5wZi1FTFp3djhPTWhsVWd2eW5ZUkJVUGdhdHRjMHBIOGFxY1NZb2lLVjl3ZUFyc1JjZU5yVEVFLWJ2V2pDVm1CNXJCbnF2VEZFQmRkSlI3VEhaZ3dhWTgzTHF0NjRkVWl1NzBqYmdXemJBYXVKUXlpcWRwRjBzTldZaUdhemVMenBHZnJEd2NXTWJlZkE2cUtLMVIzQ19tMzl1eHNXdWlHZzIzRVI4Y3BvNGZZMjhRdGZZbDJZNmpsMFdoODVMUW5ReUhFRWNjUEtkWmxBVktoUEVTbXo3OTFJZGp0REd1a2xqRzUzTV93cFVSdXczVmo1a3dpaWZESWVBS242RWI4ZFQ3SV9EYUtGaE1jbzhobGk3bllsT0xqVmRWQ0dSZF9IVUVtU1o3bkZMZHA3cVdyOUs0bjZSQ1pZVVIxV29SR1NaSlJPUWtLMEpkQzkwTUtUQ3FNc3c4b3dyRHBXdENGcUdwYkw3UXdhd0p2VmN3b1lobVExN1NoZjZTZHRSNUE?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美股收盤／華許說通膨未惡化 三大指數收斂跌幅 費半大漲3.3%",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JR1NWQU1XaDFYeWV3MDFXZkpxTXhNUDdRQUJGbmRSYnBOcVVLNXZ1Y1dkcFRmMEkxWTU5U0JkMkxZZU81OFpfdThUdUlVMzFu?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "聯儲局加息0.25厘 料明年至少加0.5厘 沃什稱通脹仍偏高",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wUVBUcW5jTkF6MHJJX0UzNTFXbkRCNmZIcEdmT3FacmVsVDdJRWwxM25zTEw4Q3cyeGV6ZlpfUWFOUWIybUFrNUNFclh4NnJLOVZZalhCNHlHYWZaUWxncXIyOHlwSnFwa3VjbUpFbw?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達補交季報 披露黃仁勳年薪砍至1美元 獎金股票停發至2028",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxPaWtON1U0S3ZVVXcyaWQ5d2J1RFZxN2dta29GUGEwR1VVaG13dHl3S2I0UFZyazZVcEdFNFloSW9lVk8wcnhmZW5OUGhUa1Z2MHdIakVqNVZBT0VlTVdTUlh4NUtmQ3FwaGNTbmYxWnhIaWdZLVJRd1c5OUpHVkU1QWU5TktySGR4MG5KTERHRnI1NjVwZ3ptaUd4Vmd1RC11dFBqT1NhSllIc0N1dG9KMExpYktseFlrSlpaQml2dHUxSWp6bnEzUlk1MDlJTlJITzF0cVJSeXk2SVcyM1RfcTU0RDh4SmZVZVA5cFRvVmc2MjlyTnN3S0hGZng1cjM2VVh1LTFXYVZLcEczRkNWbkc2b205b1JwYzBzQ0FZWllaYkhKN0JraTB6UDJyd3FvZUFXWGR2OGtTVHlKMW0tc1N5Nzhrc0JsWnZURnNJY1NqaXl5dTUtOFJSTDc1MkRpRlBKU0ZSQXV4RzdKR0xhZWpGcmxjQVNYYUJsVHEzY0hXUzlpRGJCZzZGMVRKMGZoYVEwS0dIUS1GN2E3RE9RR0JIRHZCdV8tY2FZ?oc=5"
       }
     ]
   }
