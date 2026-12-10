@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 10, 2026 · 04:58 PM ET",
-  "updated_hkt": "Dec 11, 2026 · 05:58 HKT",
+  "updated_et": "Dec 10, 2026 · 06:14 PM ET",
+  "updated_hkt": "Dec 11, 2026 · 07:14 HKT",
   "qqq": {
-    "price": 630.67,
+    "price": 632.53,
     "close": 632.6,
-    "change_pct": -0.31,
-    "return_1m": -6.53,
+    "change_pct": -0.01,
+    "return_1m": -6.26,
     "ema50": 678.45,
     "ema100": 689.34,
     "ema200": 678.29,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 43.93,
+    "price": 44.29,
     "close": 44.38,
-    "change_pct": -1.01,
-    "return_1m": -22.33,
+    "change_pct": -0.2,
+    "return_1m": -21.69,
     "ema50": 58.24,
     "ema100": 63.07,
     "ema200": 63.12,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 110.23,
+    "price": 109.36,
     "close": 110.23,
-    "change_pct": -0.0,
-    "return_1m": -4.25,
+    "change_pct": -0.79,
+    "return_1m": -5.0,
     "ema50": 115.07,
     "ema100": 115.96,
     "ema200": 113.8,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 263.54,
+    "price": 263.78,
     "close": 264.13,
-    "change_pct": -0.22,
-    "return_1m": -6.07,
+    "change_pct": -0.13,
+    "return_1m": -5.99,
     "ema50": 275.84,
     "ema100": 278.94,
     "ema200": 275.28,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 25924.75,
-    "anchor_1600_et": 26003.0,
-    "change_pct": -0.3
+    "price": 25994.5,
+    "anchor_1600_et": 26003.5,
+    "change_pct": -0.03
   },
   "us10y": {
     "yield_pct": 4.93,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -499,7 +499,12 @@
       {
         "tag": "AI/TECH",
         "title": "美股急挫近3%或以上 道指跌1586點 AI基建融資擔憂加劇",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYkQtZVBtTENzdkd2Y25TT0U1ZEh3Sl9lYkdQOHNNWkRNdnBmSGdRREJkRm94ZGQyQVdfR0xkMDRLbFFpOG9zeVY0ZUJVclNkelRXeFl4bGIyUkk1N0hOTU53NlVDWTFveVF0bmQyNERGWGgzcGRJTGdIVHdHRUQ1Q3dvWklYUWM?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZFliNGNHdzJzVFIzR2NrTWh4czRfdlM0NTA5QU5mdGdUNFVxc2cycUdvU1FhSWtYSGlLMHFzcDZqck1DR2NhN2NqRlFvU3ZtOVhvUDRkZExmYW1raTFoSlBEOVBONHJBZVdUcUhabw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "隔夜美股 | 道指、納指跌超3% 美國KBW銀行指數進入熊市 英偉達(NVDA.US)跌超5%",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcENyWVBxYmtQdkNvdk94RGhlT3FjWTZjNnpZVTMtRXRoeGV5OEhOaGlYVmxfUUFjOElFN3N2a1h2SHU4MmNOX0k3OE55NkZsblZ2VlRvU3h5dDY5ZVZDZEY5YTJzT29iTlhMSUFpRmFpSDFISlZQdmNNaHY2QXlNbjNoZDQ3aThCS3ZaYUN6XzlfbWYtVHl5WEE3Qzk5ZW14dmNv?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11Q2w1SG82dnRZQUxoam1CZmJ6dUdrRGJPRFpELUdyS0p3SEwxRnJxaUs5QWZMRWl5aWZoM09aTHpmdUVibVVua2FrekJmT3ZsRHlJaTlETVFocnhWZ3c3NWNrS2lHZVR4em5XZmxEWVlFbXdULVhF?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmRxXzFkNDRWRnJQNFh2MnNvR2lrbWFCSEQwWENBUXJhVERpbl9qWU9rZXFkLXNzTnVmR0piZGRjLXZNZHFxTGQtaWlyTEJrdEJKX1FfQU9KV1liWnhTUGowVzVfNHhtLUpCNk0wN3lLZlZvdF9XUktONENwWldKMlA5VVdUNTdr?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "美股｜道指收市瀉1586點失守5萬關 納指挫3.03% 英偉達跌逾半成",
         "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNQWNWQVlLWjRVLWhpNjVpZHRsNmxvTTBRWXlDekVFam81ZjBEejBtdUdKb0hvcnlMYWRhbVZzSS1XTzFyM1h2YVowM2lwRW5JUTNPeU1CbVJmXzlmSE1UN0hLVjJfRmdKdEY2OEo5cGp4U2x3OUJ4bTBON0ZxM2dXTVVqRXJhVjYySGpwWVdlb1k1MVQ4dGVRNDdsQnlqazdtb1pEbmNDRTR1cHZxR3NKM2xQeENrQS1fcFhWbGthNGRJMkZpLXhKRHBFQ2p0TlM4QlFnMFpwNXQzNFZfWnpWdEtfdkVmNFFqUVNlU0JKRE03eng1R05kZnNsX28tU2N0Y2IxU0RGR0JUdnBCVGV4bTNOenluR3kwZ1NLbTQyZG5IMjhaZy1pV3BCbDZYR3BLRmpVcHFibXoyZTJGSUptZU9pbEtzOGU5eC1saHVzaW9VMkNyaFJjRVJNeXF0VlZENFlyMTZiTGRwOGNraG5PSTRkQjE2dXhZcGY2WG9VQ215MGVYQjl4MkZVNlp0UQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "金針集/聯儲加息未止美股債震盪難休\\大衛- 經濟",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpeVVIdHkyQUxzOXBNVzRnbjdBUlk5enBwampYSXVsQzA2aVdQRjBDcVhFaWJVX0hEbHhwb3pxZUtzTjJ1aHYzQ2hkN1Z4ZFQtSWlKUXhnYkJMUkc0NTB5dlZaOGhKTDAzb29sM1dSTzBMdGR3?oc=5"
+        "tag": "FED/RATES",
+        "title": "美股重挫 川普指責聯準會瘋了、升息害的",
+        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUFJJbW55TVhQZk5DRXRZbjhXTllpeGpXSG5oa1RYT2ZQOHVCcUh6X1ZIcVp1RDBXQ3MzRVJ5QzV0V0UzSDNuMDFhYUR1dkhJWjZrVm9SUndkT21pZkoxNXVkaHZiMEdPdU1sNWVmZnVXMUVoc0tCV3hnb1Q0d2MyS0ZXNDl6UUNJODg0eFJDVFEtNS1BVlR2ald1Uy1QdWxfazQtYWVvUHFlTnNNSy0yQXkwMWZBNk91a2JYNHlWQUhUbmp6azBXVjV3QnhhUUlfdXQ2TTR4dGRKRnh1OHBMbUQ3WU5DanBKTl9FbHM4RHByZDVoU09vTzlNQmlzV2dlSkxlVllCSUJrcVMwcG01TG9HMVNSUXBUUzJvTXRkZkxtdw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股｜英偉達10-Q揭內控缺失 花旗維持買入聚焦台灣客戶出口審查",
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxPbEhqN3NYSUhJaWV5RVlJMVIzb0hIenNZbVdwZndKdmgzV3AtTVNQSDJjcjNjNG9vUk9TNU5zWjhBaWpiMmM3UEh1NXRlZHFiSS1aVzRvRnlqcGpTVHlmNjN2SW80SEw1a2plZXdKQzlfM0ppV0I5cVRHNWE2QloydDdJZU5aZjYxU1dscEJCUEY0ZjRtUW9BUWhtaUdmNjFMbHhFajY5d2dveGFLckt5bmFHekhOSWdLMFBYcDFLODVJU01xYXpiZzZOUzQ0eFY2djZUTGg1bWR5YXhmS3NKYnAwemNYRWIzc3BVWlExWmhvYWdzZjh2LTJKYlkxdFljU21pTFVkUEFnaWhYYk9QVFhCcXMwbVlkeU04MXhJWjl2LXdXUElfYktYaE1lOFJyRXlCWHlYenF0NmpnM19MQ09VR2x3NnNSMGZkOTA5ZmwzYjBXSWU4MDFvTVBSblNxRkZWWm15NURaZjdEeW80eGt6TEdWclU1MTNweEFtaC1mMzc0TkZQRl9wQko3bVVkSFVyczlrZGpuV1pnZFE?oc=5"
+        "title": "美股日誌｜3大指數齊挫3% 道指狂瀉1600點 Nvidia跌至「黃仁勳醜聞底」",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxObWRrSUlvWFFqblRSTXQ2MGlYZVc3ZFJtTklUeUVyY0Zycnk4dnphVTVVbEpKcDd0OFJMT2xnbjF2cDFwbjZRTDVwejdtd2NnVUotUG9xTnJvUkdfWHUwZXVkb2JPT0JDR0ZXS3BiYnBXUWhDNVd0RmZET2hIN1dENWdXYlp0Qk10eHVFSEJhYUpzQk94MzJ5RlUwbWFuZGtEZFhVN1plQ2pMSUVwSXZKMUJ6Q1NhQk83T2Y0RzBQQUpxaXRvNjBlLURwZFU1NWt3bnZ1bXZhaUQtckpoVGwtQlk4QXlQaXpISm9yVHgtZGpXQUpzU0UzR3RCUll3MGQzRWlSTFFBU0FIcjZCREZDV2gwbXpGWFRLUVNHTkpUR1AzZllENkl3ZHBqaFJwZ1lyMnVIN0xMMzJPM2N1NVY1VXowWGhpXzNJVXVJd0wxM2ZpNE5KMGF3eURDbVpHS2doanUtTDZ0R25SV0ZodUpxZzVWVFVZczQ?oc=5"
       }
     ]
   }
