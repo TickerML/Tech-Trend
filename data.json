@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 11, 2026 · 07:16 AM ET",
-  "updated_hkt": "Dec 11, 2026 · 20:16 HKT",
+  "updated_et": "Dec 11, 2026 · 09:10 AM ET",
+  "updated_hkt": "Dec 11, 2026 · 22:10 HKT",
   "qqq": {
-    "price": 635.75,
+    "price": 633.56,
     "close": 632.6,
-    "change_pct": 0.5,
-    "return_1m": -5.78,
+    "change_pct": 0.15,
+    "return_1m": -6.11,
     "ema50": 678.45,
     "ema100": 689.34,
     "ema200": 678.29,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.94,
+    "price": 44.49,
     "close": 44.38,
-    "change_pct": 1.26,
-    "return_1m": -20.54,
+    "change_pct": 0.25,
+    "return_1m": -21.34,
     "ema50": 58.24,
     "ema100": 63.07,
     "ema200": 63.12,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.72,
+    "price": 263.85,
     "close": 264.13,
-    "change_pct": 0.22,
-    "return_1m": -5.65,
+    "change_pct": -0.11,
+    "return_1m": -5.96,
     "ema50": 275.84,
     "ema100": 278.94,
     "ema200": 275.28,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26130.75,
-    "anchor_1600_et": 26003.5,
-    "change_pct": 0.49
+    "price": 26035.75,
+    "anchor_1600_et": 26003.0,
+    "change_pct": 0.13
   },
   "us10y": {
-    "yield_pct": 4.93,
-    "change_bps": -0.8,
-    "zn_price": 106.66,
-    "zn_change_pct": 0.07,
+    "yield_pct": 4.89,
+    "change_bps": -3.4,
+    "zn_price": 106.72,
+    "zn_change_pct": 0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.2,
-    "change_pct": 0.07,
+    "rate": 161.15,
+    "change_pct": 0.04,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 18.25
   },
   "vix": {
-    "value": 25.01,
-    "change_pct": -4.65
+    "value": 26.12,
+    "change_pct": -0.42
   },
   "breadth": {
     "ema50": 37.8,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 24,
+    "score": 25,
     "rating": "extreme fear"
   },
   "credit_stress": {
@@ -193,15 +193,15 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -209,7 +209,7 @@
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -465,6 +465,16 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
+      },
+      {
+        "tag": "MACRO",
+        "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
+        "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
+      },
+      {
         "tag": "FED/RATES",
         "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
@@ -483,33 +493,13 @@
         "tag": "FED/RATES",
         "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
         "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-        "url": "https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-        "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
       }
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "美股前瞻 | 三大股指期貨齊漲 國際油價跳水 美聯儲官員講話密集來襲",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYkhYTnZxX1JQcElLYjZXSEhZaUFab1lvN3RMYWQ5a0V3SkhHRHNSZVl6QkxRd2ViWWtXZmJDUkFxM0JVcVRnS29XZEs4VzNPX1BPc19LZ19LQVJTYkpFdTJ5UVItWGdGQUEtSWYtZUoxX3E3WTVQV01Kd1gtd2x4RHNGNnNzcDFqNHlhVg?oc=5"
-      },
-      {
         "tag": "FED/RATES",
-        "title": "國際｜特朗普斥聯儲局利率政策瘋狂 道指急瀉逾1500點",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNbFU4ejFLcUdpTFZpM2g0V3VXRUtKYWpHYkpDWEpNWjFLM1EzNHlkZklmNTBqWXdJSElfMkQzOFFacHB5MEZ3SGluU3BZdEM2Rm9oTWtRUERZZGlSaW5aa09GMVpneXpiYW1sNi1vM2ZRRHZBUWxQMW9iQ2U0SlFyY2xHODZfdVJOaUFRZ29CTG5fNDZrNUpjNV95T1B3MjFaQzlhRGdHYXVJX196cGRMTTRQQkhmVnkyWmhVSG1HTWVsQnYtYUNqdFdudWdmUzB0ekd6ZTktS3NZRXJrYVNveVFqc29Ec0VCRDd6aHhtTXVoS0g5c3ZjMjY4MEwyeFptdkVBR1FQenBSTGZrM2F4a19iVDhOOV9XNU8wQmRldWpscFhZQzBqUXpzR1hrVmt4Y1VMYWFhMXpiZjl4V3NkVEg1R3dNQWw5Yl9QQmF6QXl3b1k5bW93OHRjTlo3QkFITGc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "富途擬明年初推美股24/7交易 周末可交易指定美股及ETF",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPODZfamYwbjA1UXpYRFZvSVo2WUlNTXdzTkRxV09hTXdZdFl0dHBaUDQzTlJ4LXhvVS1oc1dsLWRCZkF0TXNWa2tqdjg3bElfeGZ4M1lNb29nTjZFbGFGaS1wdnVzSVI3cXZwSUNIMzYtMzMtTTZYU3ZTU0wtTi1raXJhN2hhV1lOVV9WZkpvLXFIWVVfYUxIVmNxelRzaFZnMWh5UEJiWGVtSElUa3plRW5jT0F5YnN2bHpkeDNPSUsxQ1pidFlXZjZyTEdBcXdzS1RoZExJNVE5WmtVd2V6VW1fYTBfREVGaEZxSDY1V2x2V0NzajdkLTUtZVNTZW1icHAzVFpzQ3hpbmNPYmc0akI4dHYtT1lTWFNrd2dYbmpGM0Z3eEZaR3N0dVVtWlYwR0RVU0Z5SUNYMGU4SUwwVXdvcmVSeFpTdExYR042d2tRU29xZEllQ2xOcHd3Q0ZuMEptTUFWZw?oc=5"
+        "title": "美元周五早段下跌市場關注聯儲局官員發言及輕量數據日美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUxoekRSTkFOQjlKcldhT2ttWDd3Q2VScVBMcEFGNTQ1MXZBTWt1cWl3WjNPdGkxQ3dDOUxrQWVNemthMmI5XzFUai1hLVFtb2dRYTFOWTdYckl4N2J4NU01azNoQmtfWVJveE01bXN6cm5DdmJjNERoTVBVOUJyQTY4TjVPRmVZZEFJ?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +507,24 @@
         "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUHVJLUpLWG1xclFtSXd3V0otLTZ0V0ZwX0lMZ0pUWndGOHl5aDg4Y2gyWFM2WV9NbEdGbGxsaHVfOVdIVTcxaWxTWDlxSnpmTlRjTEpXR01DdEdrcUxJcWZ1dk9maTZ6SVV6YVFSOEtVc1NJUUtuSEdLaktlRzVUcDFDOG1sdGE1aE1IZTVGNnRMQlN4ek5iWlYzR05lRTNCMUtZblJ0VFh4d1ZDMzg1LVRXbVh2dEwyVl9RUHNJRWxNZ0VBV1VHaEEyYWdmdFZlY1F6bFdBZG94TlA3RkF0WVFHeHE0X2VyRjhHTXZQbDJtYmdVc25LUnM0NXpnVkdYVXhPcGdab1JqaWtYcEpvRi1HdXlvMl9sLUliMDIwUjR2X2JEWjdJTjJJMFVmR0tyNS1heFU1UG5pT0NBcVVFLTc4bXZpNkRuTUlRcF9BeHhNNGc0bWU0NGNBWURfZDBZcGRmU3R2Yw?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "國際｜特朗普斥聯儲局利率政策瘋狂 道指急瀉逾1500點",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNbFU4ejFLcUdpTFZpM2g0V3VXRUtKYWpHYkpDWEpNWjFLM1EzNHlkZklmNTBqWXdJSElfMkQzOFFacHB5MEZ3SGluU3BZdEM2Rm9oTWtRUERZZGlSaW5aa09GMVpneXpiYW1sNi1vM2ZRRHZBUWxQMW9iQ2U0SlFyY2xHODZfdVJOaUFRZ29CTG5fNDZrNUpjNV95T1B3MjFaQzlhRGdHYXVJX196cGRMTTRQQkhmVnkyWmhVSG1HTWVsQnYtYUNqdFdudWdmUzB0ekd6ZTktS3NZRXJrYVNveVFqc29Ec0VCRDd6aHhtTXVoS0g5c3ZjMjY4MEwyeFptdkVBR1FQenBSTGZrM2F4a19iVDhOOV9XNU8wQmRldWpscFhZQzBqUXpzR1hrVmt4Y1VMYWFhMXpiZjl4V3NkVEg1R3dNQWw5Yl9QQmF6QXl3b1k5bW93OHRjTlo3QkFITGc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "台灣要求英偉達就其涉台客戶或違反芯片出口規定作出說明",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNbEpsNURxSTRaMGdYYmNtb0EyVlI1RGdESlNIaHcwRzRqOUxNVEQ4d3A0NTFUWFZIdVFBUE9xdmR2NTVFbmhIUDl2c2luMTAwc0J6bVBhUlk2Y21KSThELXh0RktCN0FXYng0VnRKNHlJTTN1NG9odkJQek9RMGpHQ2RqSDA3VU5MUjdLQTFzbTc1V1lqRDBndTMzRnhzNDhnZjFNTU1jQ3FWNE9XX3FyUjlRZnMwT0xGU09Nc0Y0d1pzQ05XZkd3QnZfb3dwY0lPQjhON3hyUW1jdVdETEVRMHJUOEJhdjljb0ZXdGsxVDk4RUdvbUtaS3hpSG1lQlB0OFNuWl91Umt4MDVVdWRxWHN3WWUwR2FsTVdKdUdNUWtfdWs1VnJ0cmdtMTBGS2VWSjJWZmo1U3RyMnAyUGpLLW1MTXhhWnNCRXRvOGxQN1pUTFZfX05MN2dfZGFPSU1vdDVJRjBlQ1FmQkV3allzdzZ4MHJEazREcnVOSzZLR2IzQjFsMHBCY1YzOWxwQ3BBbDhNelRwZEMzeDVHM29zbERibw?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "黃仁勳再受國會質詢 宣佈英偉達推出計畫 防範晶片流向中國",
         "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPbklUSkdMWWNNTkx3aE15RFhRcHllN3VncV9hbjE5V1U1S1hBM2EwT0p2N3BQNVZ2UUxmbS1jSURHQkdvZnJZNlNqM3NKSmhrUVkwSXotYThsWG1mZWxDb29VVnhPc3JBSmtWYmJuZVhYVm80TzNFTmw3cWNHZ25RWHp4dm5JSVA1amhXcFFHQVJBREVHc1ZSZkZ6TXl4S3lPRDhWYkdHVzVtbnkwOW5LVFFFb2lfWmRpSHA1eFZMSHFodVlPejhWRVhWcFdiam5VWnVUZnotM1BDUU5TZXluRV8yaGJMY2FEalVXTFBnTUpFcWp1cFh5MmFyWWU3NXRDSGh2V0lqdVdxU2RBRC1PMVV1UjhPRk9Dbng5cDdKcHQyRlhOTldFTHA5N29sYktKQ205bTN1WkZmQ1B1Wm1yem05YVVQWGUxOEhrTWI0dlRDWUluUDJXTNIB2AJBVV95cUxOdkhsR3hFaGY0aHVGNHdnZUpGU0F2TldtTE5yLWExdm9pU3RucXlOeTc5b3lmRUdKSzJYMlN6bTNmYUZudVU2aVdIVnh4YkQ5MTMyRWM5eVlsa3lSZTRWcWlRMkhoczgwNkNXSzZGV1lHdFNvTVFFbGJQdUlwRlhfSEZJQ2o0NGp1NEZfNTlzWVRJeDFJazgwMGJKR0VLRGFBZXdTdDEyUFRDQjBfUl93Y2NQbW9oQ3BOT3ZXZ1FySFVWeHNtQU01MVplVkQ3RVloMS1MTnJDUURYYlAwVVFqZFU1ZlN1LW5KaU9BLXFxdU8tOVhQVTZOMGViVUtQZHJIVU5WT3B4VnpmMm83elhROGkyY3pSQWM1X0RvYmJzN3JuSnR0R1NCU1BuTnZ0THJRNUVSai1FRU1TaGhVeS1ZQWRiZDdyRzVEN2g4cnExSDlhM2VsUGFGWA?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "從算力建設受阻到經濟硬着陸憂慮美股面臨多重風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWc5WXd0a2xwcE8yZ1EwWXh6SGZCRzN3SUJBa0lic3BFQW9rMkhtekV0Yk0tZ3Z3S3pFU0pES0pBLTZoRXhmZWtxZi1NeVY0Ym10cENVckFmRHF4SHBJZ2JKTm5WOXotQlNBOGFjUHdnYzRQOTh5ZlQ2RlZ1eUpYOWtycVVBQnJoamc?oc=5"
+        "tag": "RISK",
+        "title": "從板塊輪動到全面拋售美股避險邏輯正在失效美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdjM4V3VWZ0d1MndDMEJFNDlhSzRSNm5FbndfaFNWcU9sWFo0dnRHSENpTmRBWTc2WlJwQVZEa3FqVFVEdF9ZTFVYLXh2QWdNVHRVc3BLcFFqVnhOU3RLRDdLQk1HWkdlTllyQlNxRkZUOE1hMkJVN195bVNiUTY0N3RPTzZJdmNyRWc?oc=5"
       }
     ]
   }
