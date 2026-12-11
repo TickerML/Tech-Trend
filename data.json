@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 11, 2026 · 05:35 PM ET",
-  "updated_hkt": "Dec 12, 2026 · 06:35 HKT",
+  "updated_et": "Dec 11, 2026 · 06:42 PM ET",
+  "updated_hkt": "Dec 12, 2026 · 07:42 HKT",
   "qqq": {
-    "price": 640.76,
+    "price": 641.63,
     "close": 640.57,
-    "change_pct": 0.03,
-    "return_1m": -7.19,
+    "change_pct": 0.17,
+    "return_1m": -7.06,
     "ema50": 676.96,
     "ema100": 688.38,
     "ema200": 677.89,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 46.06,
+    "price": 46.16,
     "close": 45.92,
-    "change_pct": 0.3,
-    "return_1m": -23.79,
+    "change_pct": 0.52,
+    "return_1m": -23.63,
     "ema50": 57.76,
     "ema100": 62.73,
     "ema200": 62.94,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.02,
+    "price": 264.1,
     "close": 263.25,
-    "change_pct": 0.29,
-    "return_1m": -6.74,
+    "change_pct": 0.32,
+    "return_1m": -6.71,
     "ema50": 275.35,
     "ema100": 278.63,
     "ema200": 275.14,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
         "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html"
@@ -488,19 +493,9 @@
         "tag": "FED/RATES",
         "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
         "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-        "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html"
       }
     ],
     "zh": [
-      {
-        "tag": "AI/TECH",
-        "title": "更新：納指及標普500指數反彈 惟華爾街錄得周跌幅",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsb2ZwUXV5bF9zcjJlbm5HNUxyUGhsaGJOTTB2azk4MUowU05wVlJZVlNkV0s1TWJuS1dFbC1JTlBldW1Ca0RxamoyaC1GQXJicFI4dnREZGlJX05xbGFuNjl2Q1hlOTNOZ2Vic2VQRGc?oc=5"
-      },
       {
         "tag": "AI/TECH",
         "title": "道指低收154點 標普500指數及納指反彈",
@@ -508,8 +503,18 @@
       },
       {
         "tag": "MACRO",
-        "title": "油價瀉逾7% 美股喘穩道指倒升",
+        "title": "隔夜美股 | 美聯儲時隔四個月重啟儲備管理購債 三大指數本週收跌 美元創特朗普2024年勝選來最長連週上漲紀錄",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGw5R2lvV3h2bWltMnJ2VzVXWmREbE11dHNZVVFRSzZPblJJbklaczZueEpMcURTV01URFFoRDl0Vk4xcWsxSGF5UWVCQ01vekhWeVVNRG8yTEphaFFCNHN0Q01tRXVmREt1NTB6bUFtMVZSR0F2WEJ0YjJkRlVIci1ZUVh3MUtLQllscA?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "油價曾瀉逾7% 納指反彈道指跌",
         "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOM3BUUWxhWHlvVUdPYjlIbjQxNUsxZDM3TDdpQzhveFRhSWViQWRUeWg0V1g1ZVZlMDJnTjMyVWpDMEZLWEhJeXZKSnRPMlZRdTNJMG55ZHY2NWctQndMTmZqTHJHM2lab0JTZXp5b2RiRmFHVDhiM1R2UXRjQ1h1TVF1al9MSzRKaTBaSTRvcGpCT3M2Rm55M2FfdHNfbUFYTURoZVVsZUNtMDA3RXVZZzFtRlVpV05RTkRxblYwUDFtTl9OSWg4Ym4tRWhud1JGNTBCdFZVenFNT1YyXzlYc2dKY2ZSMmU4NWdLOVRNUVVyMDBic3U5LTZOLUNKdw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
+        "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股重挫不是恐慌？貝萊德：只是買盤罷工、仍看好美股",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQ3JYemJsZ0VwRHk2YWZWc0VINi1NM3RHTjQxX0RsU09WTXlhNGVpdU9Ka1NLY2h4QjNDY0Rfa0V4TUFyRFprdWt6bjBRTm1OeDNBX1JJWVFMQlI0Q193ZDRNU2N4S056TmJfMW9lNmd0b19hMkY2OXBYLTVXY19kOG55ZkhVQzFIVHJ0V2FZWWxXVEJpbWtacHEzZmU4bHFfTDRXdEVoV3pwVURWY2t5TG1wZk4xdXZjSUlFUy1pZ1h6M2o5aUdCRms4a21IZzNPMFptQVhNeG1IUzdaNG10b3VzODVsemdiVzZzUERKclo2cUstOFM0eEdMYXBheEc3NFFmejRkd2RBVlpsRy1halJFTU9zZFl1czQ0VEJqb25xUXUwMjBhOU5OaTJ4QnFzcF9PZ1I3dy1NR2l3TExIUkNuY1MyNDhjMTdkUVQtc2RTd3NDSHpPaEpSWUNxU3QtdVREbVRhTQ?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股日誌｜科技股反彈 道指失守四萬九 紐約期油急挫航空股起飛",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQVnBBUXJCdkZQYUpYdXczRl9MaHJFYm1WNkt5THJHRXB3dmJoM0xpQmE3TE5CbjZCNG82RG05VXlyb25NSHJJdzZDNXdxZTFyUlVKSk5lLUhzSGJTZTNEX2JaQnVWZVdNUlVEQV9waUpMdDk2YUd0MkJZN3ZUeDRJNjVNWmRtQ0l6LXRHMlBvV3B6LWYwNEw1aTRUVnQyZDQ2OER2RDB2RkN1LWxRdC1jd0RidDRtNUZYalBBMlViWW1EZlVpeC1jRUNfbXFUa0NtYTktT0Vfd0p0eGRPRmtkdm9tdTk3TlJ6ekRyNXpJZWwyRE9UTFJWYkY0M09WYzFGT2R1QzBoZ3U1ZmxfeGdBbHhmb1ptaUpjSEZIRFQyUk1uM0poYm1RV2JpRDc1OC02a2RiVkpmNHdPMGJjX1FhZVNJeTNnMmxtS3J2S3FfdGxGM0twTDRpV2dPcXRnU0VlZVBUOFZ3UklzWkpIUFduSVJ5R1ZPcUkyWFQzU01hcEFoVDRjZGZnSkxYcnBTMng4dnNWX2p6ZDhfQkFvU0JMcnc5MA?oc=5"
+        "title": "美股大跌市未完 料重演2022年熊市模式 分注吸納3大龍頭股｜余偉龍",
+        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNT0d0MzZfd0dreTd6NVNSTTQxUmhmVENKSmx5d1ZqWHEybmJIZWVScnl0R1IzRXhIR1k3TTBsd19wODdPTEJuaVBCQ1JMTzlscXktMzc5RXgwNDAwRDRHODdTZm1nVkFNdDNrR2FETlRUSnp5aGpQdG5XX3c2bmZaYktDeG5Qbmd4MHBOdE5tV3dWakp6Z1dYR1M1RWpyelBaVGQxc0tPSGVRNUFRREpiRHNNMkNoUi1pb1p3dVk3YlBwUUgwTGc2QlhsbUdMWEQ2Y2tVeGhibjVQRmZHUFVSR2xnMW1DMkU1MmdvNkFYTUtfVGhjaXplME4taE9pM3FlWXQ0Mm50WW55NDNtNTNZV0lwemM3dlRpN1E2OWRrbE8wczNGcjlXZmFFYXZBZFJqSXJITVF6RUZvb3Z2TWZ4XzNBNGJSbWlKUXl4ckM4OHN2dkZpbzM1YnVycWVQc1BIQXZ0MERMTUdlN2dYZzZkSktBNVhTcnM0eFcwMHVZWlRGTGFmblB1V05oSzNmNVh1YnVQUDAxSnVveTUzZkE?oc=5"
       }
     ]
   }
