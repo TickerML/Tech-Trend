@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 10, 2026 · 06:14 PM ET",
-  "updated_hkt": "Dec 11, 2026 · 07:14 HKT",
+  "updated_et": "Dec 10, 2026 · 07:23 PM ET",
+  "updated_hkt": "Dec 11, 2026 · 08:23 HKT",
   "qqq": {
-    "price": 632.53,
+    "price": 628.23,
     "close": 632.6,
-    "change_pct": -0.01,
-    "return_1m": -6.26,
+    "change_pct": -0.69,
+    "return_1m": -6.9,
     "ema50": 678.45,
     "ema100": 689.34,
     "ema200": 678.29,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.29,
+    "price": 43.41,
     "close": 44.38,
-    "change_pct": -0.2,
-    "return_1m": -21.69,
+    "change_pct": -2.19,
+    "return_1m": -23.25,
     "ema50": 58.24,
     "ema100": 63.07,
     "ema200": 63.12,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 263.78,
+    "price": 263.56,
     "close": 264.13,
-    "change_pct": -0.13,
-    "return_1m": -5.99,
+    "change_pct": -0.22,
+    "return_1m": -6.07,
     "ema50": 275.84,
     "ema100": 278.94,
     "ema200": 275.28,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 25994.5,
-    "anchor_1600_et": 26003.5,
-    "change_pct": -0.03
+    "price": 25837.5,
+    "anchor_1600_et": 26003.0,
+    "change_pct": -0.64
   },
   "us10y": {
     "yield_pct": 4.93,
     "change_bps": -0.8,
-    "zn_price": 106.55,
-    "zn_change_pct": 0.0,
+    "zn_price": 106.64,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.63,
-    "change_pct": 0.56,
+    "rate": 161.41,
+    "change_pct": 0.2,
     "regime": "CALM"
   },
   "vxn": {
@@ -196,24 +196,24 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+        "url": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html"
+      },
+      {
         "tag": "FED/RATES",
         "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
         "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html"
@@ -488,43 +493,38 @@
         "tag": "SEMI",
         "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
         "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "The Fed hiked — now all eyes are on CPI",
-        "url": "https://www.cnbc.com/2026/12/10/briefing-room-fed-rate-hike-cpi-nvidia.html"
       }
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "美股急挫近3%或以上 道指跌1586點 AI基建融資擔憂加劇",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlZFliNGNHdzJzVFIzR2NrTWh4czRfdlM0NTA5QU5mdGdUNFVxc2cycUdvU1FhSWtYSGlLMHFzcDZqck1DR2NhN2NqRlFvU3ZtOVhvUDRkZExmYW1raTFoSlBEOVBONHJBZVdUcUhabw?oc=5"
+        "tag": "FED/RATES",
+        "title": "特朗普稱聯儲局利率政策導致美股大跌",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UREZKNG9HU0piTmQ3RGJOZTQ5dXI2aWJ3RXNqTzBSOFZCNWl1enJsT1RHUE9NUVJPRy02NTVPXzFPcjlGdW5GaG1COG1YXzBYc2pqcm52QzJZMThOU2Nmanc3S1ZqZkRodXdHbmU0RQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股期指延續跌勢美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3FwYW9hVkJmZ1dtMlYwWnlWS01FUXVRNUhmcWdkVWdlRnp5WTRwYk4weENpamRWWVNsMlRwcEx0Tm9JYW5oT2NraVVzQm94Qm5lRkswLWJBd1FCdW4tVGh2d0RWWC1mRWxaUTJkaVlvMFptUnprMGJ5LUt0Vnd3SjNXM3hqU0tEV3c?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "隔夜美股 | 道指、納指跌超3% 美國KBW銀行指數進入熊市 英偉達(NVDA.US)跌超5%",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcENyWVBxYmtQdkNvdk94RGhlT3FjWTZjNnpZVTMtRXRoeGV5OEhOaGlYVmxfUUFjOElFN3N2a1h2SHU4MmNOX0k3OE55NkZsblZ2VlRvU3h5dDY5ZVZDZEY5YTJzT29iTlhMSUFpRmFpSDFISlZQdmNNaHY2QXlNbjNoZDQ3aThCS3ZaYUN6XzlfbWYtVHl5WEE3Qzk5ZW14dmNv?oc=5"
+        "title": "美股走勢丨道指收市瀉1586點 輝達挫5.5%",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMW9ZMVFrTUZwMGdFd0lTUTlHVnprbFZkWUwwTldVck1JTzdKVUxrV3licDNydG1jcVFnMTRTZE03UDNld0JtQmhtZkluaGlWbVgxRGNjcFRQRzBGVjRlVHJlZ2MtMmV3b2VhWW9uQURqOUp3MDQybm1tbDBzQndGdDZtWnF3cGNNdXFYX1FUS1hiODdZNzFWbDVKbHFQYmdmYXhsZlRNTDdJSnNvWUlxYkpDSGR1Sl9fbGQ5UVBmVkctUldOQTE3SmE3WmNZa2NoYjdDMjlBclpJQVVCSEFxeDVHcEZMVXZqbUFBYkVxaWNXRDVQczJUZTlXblMzZkZ6UnVMeTd5NlBPMXk3SmVsbjYzVlRjZnRrdXJQWHAyOG54WS1yWUVJ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "特朗普稱聯儲局令美股大跌 批評利率政策瘋狂",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUHVJLUpLWG1xclFtSXd3V0otLTZ0V0ZwX0lMZ0pUWndGOHl5aDg4Y2gyWFM2WV9NbEdGbGxsaHVfOVdIVTcxaWxTWDlxSnpmTlRjTEpXR01DdEdrcUxJcWZ1dk9maTZ6SVV6YVFSOEtVc1NJUUtuSEdLaktlRzVUcDFDOG1sdGE1aE1IZTVGNnRMQlN4ek5iWlYzR05lRTNCMUtZblJ0VFh4d1ZDMzg1LVRXbVh2dEwyVl9RUHNJRWxNZ0VBV1VHaEEyYWdmdFZlY1F6bFdBZG94TlA3RkF0WVFHeHE0X2VyRjhHTXZQbDJtYmdVc25LUnM0NXpnVkdYVXhPcGdab1JqaWtYcEpvRi1HdXlvMl9sLUliMDIwUjR2X2JEWjdJTjJJMFVmR0tyNS1heFU1UG5pT0NBcVVFLTc4bXZpNkRuTUlRcF9BeHhNNGc0bWU0NGNBWURfZDBZcGRmU3R2Yw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股收盤／AI資金警報響！道瓊重挫1,586點 費半大跌4.7%",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUVJSM2s0UGJsS0lmamNDVTU0eEN1aHc2amZzMkxucUtPbnlhOHo0LW5nVG9yNUkwUm5lV3ctNEl6MGRUalB4RVdIZ096bzVZ?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "特朗普批聯儲局加息愚蠢：阻美國富強- 國際",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11Q2w1SG82dnRZQUxoam1CZmJ6dUdrRGJPRFpELUdyS0p3SEwxRnJxaUs5QWZMRWl5aWZoM09aTHpmdUVibVVua2FrekJmT3ZsRHlJaTlETVFocnhWZ3c3NWNrS2lHZVR4em5XZmxEWVlFbXdULVhF?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股｜道指收市瀉1586點失守5萬關 納指挫3.03% 英偉達跌逾半成",
-        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxNQWNWQVlLWjRVLWhpNjVpZHRsNmxvTTBRWXlDekVFam81ZjBEejBtdUdKb0hvcnlMYWRhbVZzSS1XTzFyM1h2YVowM2lwRW5JUTNPeU1CbVJmXzlmSE1UN0hLVjJfRmdKdEY2OEo5cGp4U2x3OUJ4bTBON0ZxM2dXTVVqRXJhVjYySGpwWVdlb1k1MVQ4dGVRNDdsQnlqazdtb1pEbmNDRTR1cHZxR3NKM2xQeENrQS1fcFhWbGthNGRJMkZpLXhKRHBFQ2p0TlM4QlFnMFpwNXQzNFZfWnpWdEtfdkVmNFFqUVNlU0JKRE03eng1R05kZnNsX28tU2N0Y2IxU0RGR0JUdnBCVGV4bTNOenluR3kwZ1NLbTQyZG5IMjhaZy1pV3BCbDZYR3BLRmpVcHFibXoyZTJGSUptZU9pbEtzOGU5eC1saHVzaW9VMkNyaFJjRVJNeXF0VlZENFlyMTZiTGRwOGNraG5PSTRkQjE2dXhZcGY2WG9VQ215MGVYQjl4MkZVNlp0UQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美股重挫 川普指責聯準會瘋了、升息害的",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUFJJbW55TVhQZk5DRXRZbjhXTllpeGpXSG5oa1RYT2ZQOHVCcUh6X1ZIcVp1RDBXQ3MzRVJ5QzV0V0UzSDNuMDFhYUR1dkhJWjZrVm9SUndkT21pZkoxNXVkaHZiMEdPdU1sNWVmZnVXMUVoc0tCV3hnb1Q0d2MyS0ZXNDl6UUNJODg0eFJDVFEtNS1BVlR2ald1Uy1QdWxfazQtYWVvUHFlTnNNSy0yQXkwMWZBNk91a2JYNHlWQUhUbmp6azBXVjV3QnhhUUlfdXQ2TTR4dGRKRnh1OHBMbUQ3WU5DanBKTl9FbHM4RHByZDVoU09vTzlNQmlzV2dlSkxlVllCSUJrcVMwcG01TG9HMVNSUXBUUzJvTXRkZkxtdw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股日誌｜3大指數齊挫3% 道指狂瀉1600點 Nvidia跌至「黃仁勳醜聞底」",
-        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxObWRrSUlvWFFqblRSTXQ2MGlYZVc3ZFJtTklUeUVyY0Zycnk4dnphVTVVbEpKcDd0OFJMT2xnbjF2cDFwbjZRTDVwejdtd2NnVUotUG9xTnJvUkdfWHUwZXVkb2JPT0JDR0ZXS3BiYnBXUWhDNVd0RmZET2hIN1dENWdXYlp0Qk10eHVFSEJhYUpzQk94MzJ5RlUwbWFuZGtEZFhVN1plQ2pMSUVwSXZKMUJ6Q1NhQk83T2Y0RzBQQUpxaXRvNjBlLURwZFU1NWt3bnZ1bXZhaUQtckpoVGwtQlk4QXlQaXpISm9yVHgtZGpXQUpzU0UzR3RCUll3MGQzRWlSTFFBU0FIcjZCREZDV2gwbXpGWFRLUVNHTkpUR1AzZllENkl3ZHBqaFJwZ1lyMnVIN0xMMzJPM2N1NVY1VXowWGhpXzNJVXVJd0wxM2ZpNE5KMGF3eURDbVpHS2doanUtTDZ0R25SV0ZodUpxZzVWVFVZczQ?oc=5"
       }
     ]
   }
