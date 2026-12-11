@@ -1,21 +1,21 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Dec 10, 2026 · 07:23 PM ET",
-  "updated_hkt": "Dec 11, 2026 · 08:23 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 10, 2026 · 09:13 PM ET",
+  "updated_hkt": "Dec 11, 2026 · 10:13 HKT",
   "qqq": {
-    "price": 628.23,
-    "close": 632.6,
-    "change_pct": -0.69,
-    "return_1m": -6.9,
-    "ema50": 678.45,
-    "ema100": 689.34,
-    "ema200": 678.29,
-    "rsi14": 40.1,
-    "hv30": 42.62,
+    "price": 653.69,
+    "close": 653.69,
+    "change_pct": 0.0,
+    "return_1m": -3.78,
+    "ema50": 680.32,
+    "ema100": 690.49,
+    "ema200": 678.75,
+    "rsi14": 45.87,
+    "hv30": 41.87,
     "macd_daily": {
-      "macd": -10.76,
-      "signal": -11.82,
-      "hist": 1.06,
+      "macd": -9.67,
+      "signal": -12.08,
+      "hist": 2.42,
       "bullish": true
     },
     "macd_monthly": {
@@ -26,29 +26,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 651.86,
-      "upper_band": 677.04,
-      "lower_band": 626.68,
-      "dist_pct": -2.95,
-      "fractal_dim": 1.78,
+      "value": 652.07,
+      "upper_band": 676.71,
+      "lower_band": 627.43,
+      "dist_pct": 0.25,
+      "fractal_dim": 1.41,
       "band_pos": "INSIDE",
-      "trend": "CHOP"
+      "trend": "TRANSITION"
     }
   },
   "tqqq": {
-    "price": 43.41,
-    "close": 44.38,
-    "change_pct": -2.19,
-    "return_1m": -23.25,
-    "ema50": 58.24,
-    "ema100": 63.07,
-    "ema200": 63.12,
-    "rsi14": 37.96,
-    "hv30": 124.47,
+    "price": 49.12,
+    "close": 49.12,
+    "change_pct": 0.0,
+    "return_1m": -14.69,
+    "ema50": 58.81,
+    "ema100": 63.45,
+    "ema200": 63.31,
+    "rsi14": 43.23,
+    "hv30": 122.16,
     "macd_daily": {
-      "macd": -3.65,
-      "signal": -4.03,
-      "hist": 0.38,
+      "macd": -3.46,
+      "signal": -4.12,
+      "hist": 0.66,
       "bullish": true
     },
     "macd_monthly": {
@@ -59,29 +59,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 48.88,
+      "value": 48.98,
       "upper_band": 55.12,
-      "lower_band": 42.65,
-      "dist_pct": -9.21,
-      "fractal_dim": 1.65,
+      "lower_band": 42.84,
+      "dist_pct": 0.28,
+      "fractal_dim": 1.29,
       "band_pos": "INSIDE",
-      "trend": "BEAR"
+      "trend": "TRANSITION"
     }
   },
   "qqqe": {
-    "price": 109.36,
-    "close": 110.23,
-    "change_pct": -0.79,
-    "return_1m": -5.0,
-    "ema50": 115.07,
-    "ema100": 115.96,
-    "ema200": 113.8,
-    "rsi14": 41.87,
-    "hv30": 32.92,
+    "price": 113.96,
+    "close": 113.96,
+    "change_pct": 0.0,
+    "return_1m": -1.37,
+    "ema50": 115.26,
+    "ema100": 116.07,
+    "ema200": 113.84,
+    "rsi14": 50.2,
+    "hv30": 31.68,
     "macd_daily": {
-      "macd": -0.81,
-      "signal": -1.01,
-      "hist": 0.21,
+      "macd": -0.62,
+      "signal": -1.07,
+      "hist": 0.45,
       "bullish": true
     },
     "macd_monthly": {
@@ -92,30 +92,30 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 112.6,
-      "upper_band": 115.84,
-      "lower_band": 109.36,
-      "dist_pct": -2.1,
-      "fractal_dim": 1.81,
+      "value": 112.62,
+      "upper_band": 115.75,
+      "lower_band": 109.48,
+      "dist_pct": 1.19,
+      "fractal_dim": 1.54,
       "band_pos": "INSIDE",
-      "trend": "CHOP"
+      "trend": "BULL"
     }
   },
   "iwm": {
-    "price": 263.56,
-    "close": 264.13,
-    "change_pct": -0.22,
-    "return_1m": -6.07,
-    "ema50": 275.84,
-    "ema100": 278.94,
-    "ema200": 275.28,
-    "rsi14": 39.19,
-    "hv30": 28.0,
+    "price": 272.44,
+    "close": 272.44,
+    "change_pct": 0.0,
+    "return_1m": -3.56,
+    "ema50": 276.32,
+    "ema100": 279.24,
+    "ema200": 275.39,
+    "rsi14": 48.2,
+    "hv30": 26.67,
     "macd_daily": {
-      "macd": -1.55,
-      "signal": -1.42,
-      "hist": -0.12,
-      "bullish": false
+      "macd": -0.93,
+      "signal": -1.39,
+      "hist": 0.46,
+      "bullish": true
     },
     "macd_monthly": {
       "macd": 18.27,
@@ -123,32 +123,32 @@
       "hist": -1.41,
       "bullish": false
     },
-    "macd_regime": "ALIGNED_BEAR",
+    "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 273.49,
-      "upper_band": 280.87,
-      "lower_band": 266.12,
-      "dist_pct": -3.42,
-      "fractal_dim": 1.66,
-      "band_pos": "BELOW_LOWER",
-      "trend": "CHOP"
+      "value": 273.81,
+      "upper_band": 280.96,
+      "lower_band": 266.65,
+      "dist_pct": -0.5,
+      "fractal_dim": 1.57,
+      "band_pos": "INSIDE",
+      "trend": "BEAR"
     }
   },
   "nq_futures": {
-    "price": 25837.5,
+    "price": 25793.25,
     "anchor_1600_et": 26003.0,
-    "change_pct": -0.64
+    "change_pct": -0.81
   },
   "us10y": {
     "yield_pct": 4.93,
     "change_bps": -0.8,
-    "zn_price": 106.64,
-    "zn_change_pct": 0.09,
+    "zn_price": 106.69,
+    "zn_change_pct": 0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.41,
-    "change_pct": 0.2,
+    "rate": 161.56,
+    "change_pct": 0.29,
     "regime": "CALM"
   },
   "vxn": {
@@ -160,9 +160,9 @@
     "change_pct": 26.53
   },
   "breadth": {
-    "ema50": 37.8,
-    "ema100": 45.9,
-    "ema200": 46.9,
+    "ema50": 52.0,
+    "ema100": 54.1,
+    "ema200": 52.0,
     "sample_size": 98
   },
   "fear_greed": {
@@ -174,46 +174,46 @@
     "ig_oas_z": 2.13,
     "hy_oas": 3.65,
     "hy_oas_z": 2.54,
-    "ig_proxy_ratio": 0.8821,
-    "ig_proxy_z": 1.46,
-    "composite_z": 2.01,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "ig_proxy_ratio": 0.8804,
+    "ig_proxy_z": 1.05,
+    "composite_z": 1.89,
+    "regime": "WIDENING_CAUTION",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 34.14,
-    "hv30": 42.62,
-    "iv_hv_spread": -8.48,
+    "hv30": 41.87,
+    "iv_hv_spread": -7.73,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.01,
+    "credit_z": 1.89,
     "credit_ok": false,
-    "breadth_ok": false,
-    "hedge_status": "HEDGE_ACTIVE"
+    "breadth_ok": true,
+    "hedge_status": "WATCHING"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is in a transition phase—wait for clear directional confirmation.",
+      "zh": "價格與 FRAMA 斜率出現分歧，市場正醞釀體制轉折。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,29 +502,29 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UREZKNG9HU0piTmQ3RGJOZTQ5dXI2aWJ3RXNqTzBSOFZCNWl1enJsT1RHUE9NUVJPRy02NTVPXzFPcjlGdW5GaG1COG1YXzBYc2pqcm52QzJZMThOU2Nmanc3S1ZqZkRodXdHbmU0RQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股期指延續跌勢美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNb3FwYW9hVkJmZ1dtMlYwWnlWS01FUXVRNUhmcWdkVWdlRnp5WTRwYk4weENpamRWWVNsMlRwcEx0Tm9JYW5oT2NraVVzQm94Qm5lRkswLWJBd1FCdW4tVGh2d0RWWC1mRWxaUTJkaVlvMFptUnprMGJ5LUt0Vnd3SjNXM3hqU0tEV3c?oc=5"
+        "tag": "SEMI",
+        "title": "黃仁勳再次出席國會聽證會 概述防止輝達(NVDA.US)晶片走私新計劃",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOGp2THExcmt1UjJOT2pmYlExOXRvcm94WU9wLWlXN3BxVVRZb0dUZ1pOaE9IVG4wZEpZaHRiREVKX2FFaVNKZWtvYmtJckFjNDc1bXV4eE1pM2hadDQtQUU0YUVRZy0wQkxLTjlmOFd0bG5HeWpGcWN4UHAyYWtKb3l2cVF1d2FkQVpj?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股走勢丨道指收市瀉1586點 輝達挫5.5%",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPMW9ZMVFrTUZwMGdFd0lTUTlHVnprbFZkWUwwTldVck1JTzdKVUxrV3licDNydG1jcVFnMTRTZE03UDNld0JtQmhtZkluaGlWbVgxRGNjcFRQRzBGVjRlVHJlZ2MtMmV3b2VhWW9uQURqOUp3MDQybm1tbDBzQndGdDZtWnF3cGNNdXFYX1FUS1hiODdZNzFWbDVKbHFQYmdmYXhsZlRNTDdJSnNvWUlxYkpDSGR1Sl9fbGQ5UVBmVkctUldOQTE3SmE3WmNZa2NoYjdDMjlBclpJQVVCSEFxeDVHcEZMVXZqbUFBYkVxaWNXRDVQczJUZTlXblMzZkZ6UnVMeTd5NlBPMXk3SmVsbjYzVlRjZnRrdXJQWHAyOG54WS1yWUVJ?oc=5"
+        "title": "輝達財報過關 循環融資暗湧再起",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcG5WR3dncDN5N3NyRWZsZ19YTmZrYzJXLWVkUGNWQm5kYkl0VW9WeXJEOFlSWjVoS3lyS3Q1YnJqVmEzY004RTVCcE5xVndpTkhKMVNVU2gwc3ZCTC1ndERyUnZSMVBfV1JhUFRnVDNIbEVFU0Z4X0dOQ3l1M3dYNFpqem5TWUhIOGxyZE9RSDV1blYxbUl1NEF4VTVKU2MwVVY2bFVkejZQZEFfS0FDNUllYW9oQVNCRXJxSkJUbHllYTc4SHNpU3pad2dMQmtBRHRKOTdoeGx4Q2NSd05NamhkeWFuWURfNFlCdUU1WGw2QVcwVjJJWmp0RTd1WXBOOWlGTkpDdGEyWVlac2V3QVRTTQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "（有片）美股下跌！特朗普怒批美聯儲加息- 國際",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wVEtaUHgwQUtyUzRPbFdMakZ0b1RERXIzMlphMVhKZFRWY1NfTzJCNElnUEJvU2E3bUtrUXlLUnlvT19ZbDc0djFiQUV3V3hDMElMOTdhRVNaZ0txb1ZUWUhTdzRDTGxNazJLV0NfeEY?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "特朗普：沃什沒有勇氣與聯儲局理事會抗衡 帶領同僚減息",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBTOC1CUHNOZHFzY3V6aDNwTWZwYnRVc0hjUWxPZU1TSkpEN3hZQ01tUHBSVHhWYVZ4V01XYVN3MDBIekhXTGozYjAyU0xpcTJTNHZRM3hUekstOG5mUF9xalBFdWNia1U?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "特朗普稱聯儲局令美股大跌 批評利率政策瘋狂",
         "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOUHVJLUpLWG1xclFtSXd3V0otLTZ0V0ZwX0lMZ0pUWndGOHl5aDg4Y2gyWFM2WV9NbEdGbGxsaHVfOVdIVTcxaWxTWDlxSnpmTlRjTEpXR01DdEdrcUxJcWZ1dk9maTZ6SVV6YVFSOEtVc1NJUUtuSEdLaktlRzVUcDFDOG1sdGE1aE1IZTVGNnRMQlN4ek5iWlYzR05lRTNCMUtZblJ0VFh4d1ZDMzg1LVRXbVh2dEwyVl9RUHNJRWxNZ0VBV1VHaEEyYWdmdFZlY1F6bFdBZG94TlA3RkF0WVFHeHE0X2VyRjhHTXZQbDJtYmdVc25LUnM0NXpnVkdYVXhPcGdab1JqaWtYcEpvRi1HdXlvMl9sLUliMDIwUjR2X2JEWjdJTjJJMFVmR0tyNS1heFU1UG5pT0NBcVVFLTc4bXZpNkRuTUlRcF9BeHhNNGc0bWU0NGNBWURfZDBZcGRmU3R2Yw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股收盤／AI資金警報響！道瓊重挫1,586點 費半大跌4.7%",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jUVJSM2s0UGJsS0lmamNDVTU0eEN1aHc2amZzMkxucUtPbnlhOHo0LW5nVG9yNUkwUm5lV3ctNEl6MGRUalB4RVdIZ096bzVZ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "特朗普批聯儲局加息愚蠢：阻美國富強- 國際",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11Q2w1SG82dnRZQUxoam1CZmJ6dUdrRGJPRFpELUdyS0p3SEwxRnJxaUs5QWZMRWl5aWZoM09aTHpmdUVibVVua2FrekJmT3ZsRHlJaTlETVFocnhWZ3c3NWNrS2lHZVR4em5XZmxEWVlFbXdULVhF?oc=5"
       }
     ]
   }
