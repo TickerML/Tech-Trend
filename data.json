@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 11, 2026 · 02:10 AM ET",
-  "updated_hkt": "Dec 11, 2026 · 15:10 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 11, 2026 · 04:02 AM ET",
+  "updated_hkt": "Dec 11, 2026 · 17:02 HKT",
   "qqq": {
-    "price": 632.6,
+    "price": 625.52,
     "close": 632.6,
-    "change_pct": 0.0,
-    "return_1m": -6.25,
+    "change_pct": -1.12,
+    "return_1m": -7.3,
     "ema50": 678.45,
     "ema100": 689.34,
     "ema200": 678.29,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.38,
+    "price": 42.81,
     "close": 44.38,
-    "change_pct": 0.0,
-    "return_1m": -21.53,
+    "change_pct": -3.54,
+    "return_1m": -24.31,
     "ema50": 58.24,
     "ema100": 63.07,
     "ema200": 63.12,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 110.23,
+    "price": 109.36,
     "close": 110.23,
-    "change_pct": 0.0,
-    "return_1m": -4.25,
+    "change_pct": -0.79,
+    "return_1m": -5.0,
     "ema50": 115.07,
     "ema100": 115.96,
     "ema200": 113.8,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.13,
+    "price": 263.89,
     "close": 264.13,
-    "change_pct": 0.0,
-    "return_1m": -5.86,
+    "change_pct": -0.09,
+    "return_1m": -5.95,
     "ema50": 275.84,
     "ema100": 278.94,
     "ema200": 275.28,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 25827.5,
+    "price": 25728.75,
     "anchor_1600_et": 26003.0,
-    "change_pct": -0.67
+    "change_pct": -1.05
   },
   "us10y": {
     "yield_pct": 4.93,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.37,
-    "change_pct": 0.17,
+    "rate": 161.05,
+    "change_pct": -0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 18.25
   },
   "vix": {
-    "value": 26.23,
-    "change_pct": 26.53
+    "value": 27.1,
+    "change_pct": 3.32
   },
   "breadth": {
     "ema50": 37.8,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -503,13 +503,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "市場快訊｜升息還沒完？美股在跌甚麼？",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGpINUhYXy0yUU1PdXZHOVNBc0lmVVNLcXpvQ1BEOV9fNHhwRlhqUUdEV0tsQXA2QVdkUXFPN01TblVHMUx5azZwUndoSG1MLWlXTGIzVnRKWkhjWkZMZDdqNzByVTRmWGstWUk2ZHBwZTk1OHU5NXRWZlVrNzlwV2dTMEN2LUVlaUUtcWhONG1sdUZmM2xQQzZB?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "滙豐資產料聯儲局明年3月加息重申對美股偏高配置美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVFJVcFF0dnB5N2s2NFM5MGhNZjNFeXI2UkRXS0xzT216ZGk0UjNGaWJOb0VQSDdpbV9qc3p2bjJxckN0VF9wdl9wTUI5NGYwSXJMcjEwTmxVVmRyMVdTRmtlaVRjSmE0VFZ4QkdBT3I0UVdoRHR2OWJLUFcyMFBVeDBrcFlzZ2ZOUHhj?oc=5"
+        "title": "中美舉行第20次國防部工作會晤美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWW90WW1wei1XcFU5NHBrLUEzdk5VQW10MThIbkVRREJkd0EtOFpGNEVoMU9Lby1CN0V5ajJOd1R6WXlFa3dDZHhJTkZHNDREamhza3lOYnpkYjYyYTk5S1F3S0FQeFdDNmt1NzlPbWkwVklXQ3pyM2FHbXZCT2xJRHJOaThSWFo4VUpv?oc=5"
       },
       {
         "tag": "SEMI",
@@ -525,6 +520,11 @@
         "tag": "SEMI",
         "title": "美股日誌｜3大指數齊挫3% 道指狂瀉1600點 Nvidia跌至「黃仁勳醜聞底」",
         "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxObWRrSUlvWFFqblRSTXQ2MGlYZVc3ZFJtTklUeUVyY0Zycnk4dnphVTVVbEpKcDd0OFJMT2xnbjF2cDFwbjZRTDVwejdtd2NnVUotUG9xTnJvUkdfWHUwZXVkb2JPT0JDR0ZXS3BiYnBXUWhDNVd0RmZET2hIN1dENWdXYlp0Qk10eHVFSEJhYUpzQk94MzJ5RlUwbWFuZGtEZFhVN1plQ2pMSUVwSXZKMUJ6Q1NhQk83T2Y0RzBQQUpxaXRvNjBlLURwZFU1NWt3bnZ1bXZhaUQtckpoVGwtQlk4QXlQaXpISm9yVHgtZGpXQUpzU0UzR3RCUll3MGQzRWlSTFFBU0FIcjZCREZDV2gwbXpGWFRLUVNHTkpUR1AzZllENkl3ZHBqaFJwZ1lyMnVIN0xMMzJPM2N1NVY1VXowWGhpXzNJVXVJd0wxM2ZpNE5KMGF3eURDbVpHS2doanUtTDZ0R25SV0ZodUpxZzVWVFVZczQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美元：聯準會決策放大貨幣走勢- BNY",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmRFRUR3NENpcUFqOF8xRDJIY29WXzUteHowQlgzY3lUZFBuVko2ZWphM3lONjN3TTNKOTRZWGFDWjlBbjktc2VQWTlnWVhkN1FjWjYwb0JoUWh1ZGlZYkg3bTZJQU1HUlNIQXUwZXNXYmhIbjdBaVZtLWdEUGdPTVc4R2ZLNUxPeE1Fd2JGdXNyeUk0WEdWR2NwQml3WW8?oc=5"
       }
     ]
   }
