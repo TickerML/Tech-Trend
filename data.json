@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 11, 2026 · 04:02 AM ET",
-  "updated_hkt": "Dec 11, 2026 · 17:02 HKT",
+  "updated_et": "Dec 11, 2026 · 05:51 AM ET",
+  "updated_hkt": "Dec 11, 2026 · 18:51 HKT",
   "qqq": {
-    "price": 625.52,
+    "price": 634.31,
     "close": 632.6,
-    "change_pct": -1.12,
-    "return_1m": -7.3,
+    "change_pct": 0.27,
+    "return_1m": -5.99,
     "ema50": 678.45,
     "ema100": 689.34,
     "ema200": 678.29,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 42.81,
+    "price": 44.63,
     "close": 44.38,
-    "change_pct": -3.54,
-    "return_1m": -24.31,
+    "change_pct": 0.56,
+    "return_1m": -21.09,
     "ema50": 58.24,
     "ema100": 63.07,
     "ema200": 63.12,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 263.89,
+    "price": 264.08,
     "close": 264.13,
-    "change_pct": -0.09,
-    "return_1m": -5.95,
+    "change_pct": -0.02,
+    "return_1m": -5.88,
     "ema50": 275.84,
     "ema100": 278.94,
     "ema200": 275.28,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 25728.75,
+    "price": 26020.5,
     "anchor_1600_et": 26003.0,
-    "change_pct": -1.05
+    "change_pct": 0.07
   },
   "us10y": {
     "yield_pct": 4.93,
     "change_bps": -0.8,
-    "zn_price": 106.77,
-    "zn_change_pct": 0.18,
+    "zn_price": 106.64,
+    "zn_change_pct": 0.06,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.05,
-    "change_pct": -0.02,
+    "rate": 161.19,
+    "change_pct": 0.06,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 18.25
   },
   "vix": {
-    "value": 27.1,
-    "change_pct": 3.32
+    "value": 26.03,
+    "change_pct": -0.76
   },
   "breadth": {
     "ema50": 37.8,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,34 +497,34 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "從算力建設受阻到經濟硬着陸憂慮美股面臨多重風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWc5WXd0a2xwcE8yZ1EwWXh6SGZCRzN3SUJBa0lic3BFQW9rMkhtekV0Yk0tZ3Z3S3pFU0pES0pBLTZoRXhmZWtxZi1NeVY0Ym10cENVckFmRHF4SHBJZ2JKTm5WOXotQlNBOGFjUHdnYzRQOTh5ZlQ2RlZ1eUpYOWtycVVBQnJoamc?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "國際｜特朗普斥聯儲局利率政策瘋狂 道指急瀉逾1500點",
         "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNbFU4ejFLcUdpTFZpM2g0V3VXRUtKYWpHYkpDWEpNWjFLM1EzNHlkZklmNTBqWXdJSElfMkQzOFFacHB5MEZ3SGluU3BZdEM2Rm9oTWtRUERZZGlSaW5aa09GMVpneXpiYW1sNi1vM2ZRRHZBUWxQMW9iQ2U0SlFyY2xHODZfdVJOaUFRZ29CTG5fNDZrNUpjNV95T1B3MjFaQzlhRGdHYXVJX196cGRMTTRQQkhmVnkyWmhVSG1HTWVsQnYtYUNqdFdudWdmUzB0ekd6ZTktS3NZRXJrYVNveVFqc29Ec0VCRDd6aHhtTXVoS0g5c3ZjMjY4MEwyeFptdkVBR1FQenBSTGZrM2F4a19iVDhOOV9XNU8wQmRldWpscFhZQzBqUXpzR1hrVmt4Y1VMYWFhMXpiZjl4V3NkVEg1R3dNQWw5Yl9QQmF6QXl3b1k5bW93OHRjTlo3QkFITGc?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "中美舉行第20次國防部工作會晤美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWW90WW1wei1XcFU5NHBrLUEzdk5VQW10MThIbkVRREJkd0EtOFpGNEVoMU9Lby1CN0V5ajJOd1R6WXlFa3dDZHhJTkZHNDREamhza3lOYnpkYjYyYTk5S1F3S0FQeFdDNmt1NzlPbWkwVklXQ3pyM2FHbXZCT2xJRHJOaThSWFo4VUpv?oc=5"
+        "title": "富途擬明年初推美股24/7交易 周末可交易指定美股及ETF",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPODZfamYwbjA1UXpYRFZvSVo2WUlNTXdzTkRxV09hTXdZdFl0dHBaUDQzTlJ4LXhvVS1oc1dsLWRCZkF0TXNWa2tqdjg3bElfeGZ4M1lNb29nTjZFbGFGaS1wdnVzSVI3cXZwSUNIMzYtMzMtTTZYU3ZTU0wtTi1raXJhN2hhV1lOVV9WZkpvLXFIWVVfYUxIVmNxelRzaFZnMWh5UEJiWGVtSElUa3plRW5jT0F5YnN2bHpkeDNPSUsxQ1pidFlXZjZyTEdBcXdzS1RoZExJNVE5WmtVd2V6VW1fYTBfREVGaEZxSDY1V2x2V0NzajdkLTUtZVNTZW1icHAzVFpzQ3hpbmNPYmc0akI4dHYtT1lTWFNrd2dYbmpGM0Z3eEZaR3N0dVVtWlYwR0RVU0Z5SUNYMGU4SUwwVXdvcmVSeFpTdExYR042d2tRU29xZEllQ2xOcHd3Q0ZuMEptTUFWZw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達醜聞攪動國際局勢，歐洲重新調整與中美關係- 紐約時報中文網",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBiMVk1aE5hOGZqVWlKcF9jRHdqNnQ2bmZVcUFsNVNpcUNpUlJBTnhtYjR0Y0toZHlNR3FGRmd5eHZQUmFmNWRQamFXX2VDM2lXaWJKcktCMm52UElmUlpVdWE0U18xbnZUY3V4T1pCMTNiMGxSTWp5ZTdBRQ?oc=5"
+        "title": "英偉達涉25億美元走私案擴大 黃仁勳信譽陷危機",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPcmJSSVUzaDJTUVlTalBSQmlpdDlvb24tcFBXdFQ3TUtGUFNTOFFCX1FYSll4X29xVWo3ZjBPaDVpai1lZV9TUjNCN01ETmFReEp6TllUaGhjMVQwV2F0SjBmUkNhbnJuM1RsQjcyV3pUUngzVVFIS1hsRUFZZWc2UmVJbFhvanhqMExtQWJtZTVUNFJ4dUpEcmVzSnlWZ3l1Yk01b0Z5VnVzaXY0bkxnbkxTVWtMbkNNSlc0RURWcDBMUk9vcWdFVGxfOGxxTG1acG5yZ3NSNTVRdG8tVnp1eW5oUHp5cnoteC0xcEg3TEdJMVRmWEE0WkdyTDRtUi0xdm54UUM1cy1LMzVkTlpZSW42S1NhRzJtNTUwdm5tLUIyWjBCUjhUZXkzY21hLTdYN0xfMlVHUUtiaHlaM2w4U242WlVfU2lwenR5SnpYSlBBRjVrMFZzcXVrMmR4ZWZiRUEzWjJPcTF5QQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "特朗普稱聯儲局利率政策導致美股大跌",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UREZKNG9HU0piTmQ3RGJOZTQ5dXI2aWJ3RXNqTzBSOFZCNWl1enJsT1RHUE9NUVJPRy02NTVPXzFPcjlGdW5GaG1COG1YXzBYc2pqcm52QzJZMThOU2Nmanc3S1ZqZkRodXdHbmU0RQ?oc=5"
+        "tag": "MACRO",
+        "title": "富途擬明年初推美股24/7交易服務美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVWlvYllDMkRKOFZuUFpXNGJzX2kwWjF2aEtWMTYzSERTMFVJemhzYVhLN0FzUk1EZWtYanViNjBWTGVRdDdwb1lHaTJPSXllWU8wM3FoTHZHU25KMm5WczNobjhyRmFORzF6aTlvUjlRUkc3ZkRUVm53SWloT0taTVBaZG9FVEVMbFE?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股日誌｜3大指數齊挫3% 道指狂瀉1600點 Nvidia跌至「黃仁勳醜聞底」",
-        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxObWRrSUlvWFFqblRSTXQ2MGlYZVc3ZFJtTklUeUVyY0Zycnk4dnphVTVVbEpKcDd0OFJMT2xnbjF2cDFwbjZRTDVwejdtd2NnVUotUG9xTnJvUkdfWHUwZXVkb2JPT0JDR0ZXS3BiYnBXUWhDNVd0RmZET2hIN1dENWdXYlp0Qk10eHVFSEJhYUpzQk94MzJ5RlUwbWFuZGtEZFhVN1plQ2pMSUVwSXZKMUJ6Q1NhQk83T2Y0RzBQQUpxaXRvNjBlLURwZFU1NWt3bnZ1bXZhaUQtckpoVGwtQlk4QXlQaXpISm9yVHgtZGpXQUpzU0UzR3RCUll3MGQzRWlSTFFBU0FIcjZCREZDV2gwbXpGWFRLUVNHTkpUR1AzZllENkl3ZHBqaFJwZ1lyMnVIN0xMMzJPM2N1NVY1VXowWGhpXzNJVXVJd0wxM2ZpNE5KMGF3eURDbVpHS2doanUtTDZ0R25SV0ZodUpxZzVWVFVZczQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美元：聯準會決策放大貨幣走勢- BNY",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmRFRUR3NENpcUFqOF8xRDJIY29WXzUteHowQlgzY3lUZFBuVko2ZWphM3lONjN3TTNKOTRZWGFDWjlBbjktc2VQWTlnWVhkN1FjWjYwb0JoUWh1ZGlZYkg3bTZJQU1HUlNIQXUwZXNXYmhIbjdBaVZtLWdEUGdPTVc4R2ZLNUxPeE1Fd2JGdXNyeUk0WEdWR2NwQml3WW8?oc=5"
+        "title": "一周市場回顧：聯儲會加息；輝達風波難平；中國定調明年經濟工作",
+        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOXzdXcHlrV3lCejdxOHl4dk1DOThQa1FucFRXRkN0cl9RRFowOEFQNzZqWjQxSU9yM2hzRWNwUnlPNVF2UWRCckxUWGxScjBVLW9NNmI1LVhIN213N1Q3T1hIN01JWUt2RmRTT0dMbVVBZXJqR01LbDdVU3N4cURnQTE0YmJlZVhhWGlWbGR3VktreVVUdmtSQWZsTl9rRzdDZDItNVpETzJ1ZXcwal9xS1dUNWl6RXUyaW1jTlBDVndyRHdSNHRmNVZET0pfMnFzR0VDVkpNZnZ5UzhDTVJvekxJRUw5U2FleFBiZlNJMHRIUlVPZ2V1OVBHcTZlaGgwR0pKQXVLUlc4TFpNQzZuUTVpaVpaZHBVWFFVUF92bHpjS1gyZDA0SmxwWjVPckhjUFVyaE9iUTdGQXR5MkpxdFpoT1dIRHc5MHBpRkRJeEMzU0ktd00tRWdZeDBrVHNWbTdvYjN4SFN1X0x0R3BDYkRxcG9pNE8zRHpHbEtaTTYxNVlfT3hSSVJCZk1oc2sxanB6bF9CUTZBQQ?oc=5"
       }
     ]
   }
