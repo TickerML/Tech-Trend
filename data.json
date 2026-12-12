@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 12:46 AM ET",
-  "updated_hkt": "Dec 12, 2026 · 13:46 HKT",
+  "updated_et": "Dec 12, 2026 · 02:13 AM ET",
+  "updated_hkt": "Dec 12, 2026 · 15:13 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
         "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
@@ -488,23 +493,23 @@
         "tag": "MACRO",
         "title": "Tech sell-off hits global stocks and oil plunges to multi-month lows",
         "url": "https://www.cnbc.com/2026/12/11/briefing-room-tech-selloff-stocks.html"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-        "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html"
       }
     ],
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "Fed再升息為何美股牛市仍可望延續？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGlRQWhJdEhmYnplNjBTMnVNcjkzVEVueURncUxtRzdBd0ZVc1JQMnFReHdPSHRNOGZsRHRoQnB6c1FHMHlYOENRRVZiVWhjLVpRNnRCRjlQWDJ0Z3IxS3VJNDRyU0NxaV9QUjlvSHB3S2FlcWVSb2lzeWpzelFWSGIweGJ1QXJs?oc=5"
+        "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
+        "title": "Fed再升息為何美股牛市仍可望延續？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemJXZjZvZVBVYjJtQWUwS1BhRHRITVhrUmJrSWFDbk8tektoU3lsN3lWUC1Vc3dQR3JpTmRDb0Jjc09MeTVfaVBvNXpUUWE0S1c4UF9GYnlBTXhUNENRRlh5czQyUTlTcGdWeURLaG9Cck41d1dmY1hXVHdic09Fd1FjX2xXNUpL?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
+        "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQZk0xbFpjTlgyblpRUFloNTR1MTZEWFJPaE1HN19jcERzTkd1WjNmd2hMZTZwMUpBRXNvRllpV1I0RzVqanNYRTI3TEcwdk5VZDYwc3VQeXRkQTg3ejhsYVFKQ0ZOU21vQWxFcURiWTJRSnJHd25zVUFkeHpseEtwY2M4UElJTVhORlh5MTNOb0xSOGw3TUJwZGRtQW9mZTRzYTVGT2lUeDhWeXhER3RoU1J2MDFjYjg3c1FuNEExdzgycmlxdnlwWWJmRjlPaEpPNW9MeHVvbnFicDVmME1nbHJ4MlBEel9BaXZ5azluYllSc0dJdDk4NTA3WENQY1BJcXVTNXJVUTlQLW9ocmxnWTRqQWxxN29ZWGVnYm1LdF9LLXk5M196SGVJQ1ZZTk9DU2NlTVp5SkZsaWsxZnZKV19ZM3RkYW50RnlwaHFHOGxRd1YwX0tSRmpXalIxZkNLNXZ2LUI3ZXR4VWxhS2V5SUpfVzdBdjRhamlGNWtad2RBUUc1NVEtZm9DV1BvSUc5N2c?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJeTVWOUZLR0lEZXdzNzROMkh2alFfaFJyWWVGRk9jNHNTQmhMRVdLT0lBSHlnRmV3VE9nWXBQTUUwZzBfdkk0M1prb1B6V3BxdmZULUZlRjQ5TF8xS3hv?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "國際｜古爾斯比巴爾金料通脹未受控 聯儲局須再加息",
-        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNRUs4bldZamJfMlZ0OV9RTUU3bndEakRFOG9LSWc4c2ZBTzkzYUdmNXFwRzJDT0doQjVoeE1JWU9ZQy1tWDJGOXBuVGU3NHc1aU85d3BudmprRThEY3lqUEsxYUpYSTJ3STB2RlV4VTlNQktPeFJOelFXOTlWaFdBU3RqT1hBdEw2U3UxN3d4U1JNQXVFdUdrWG5VWHpWaDB4NDA2YjZYWjk4blkydzFKX2I4QWw1MzF5MUpOeFZ1MVRkVDVCWHRDcUhVNTdsNmMwcVRFSkZCSnZMQ0N3WUdSMjF1T3pvNHRnX0NURHJiZlNCaEhoQ0xvbE1GYkZjWFJNbExIOV9uOGxjcXQ3emtHRktmRnV5V19GVTd4VWJrQnpWdjItMjJMRlBYMFNBREZOZzEweDhYVGdnTkJUeUIyay1MT1NCQ1R1SklVaXpUUXhsZ1pKcEh6MVJOWW5POEswOVJ0dURCTWc?oc=5"
-      },
-      {
         "tag": "AI/TECH",
         "title": "【美股收市】納指反彈1% 美光升7%、Meta升6% 三大指數全周仍跌逾2%（不斷更新）",
         "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股異動 | 樂信 (LX.US) 收漲超 13%，Q3 完成動能轉換、AI 商業化提速 作者 智通財經 - Investing.com 香港",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQmpubUI2XzNqNHJlam1oQjFndlRmRVR4QV80WE9KbUFjN0ctN1ZUTHo4RHBFNTlMbUlsXzJQUXdkU0QxY29FdmI3dDZZZVNjNEkwVkg2X1c1WVFFMTEtME5oVVd0M3hBeUl2TTR6QVk?oc=5"
+        "tag": "SEMI",
+        "title": "防芯片流入中國 英偉達海外AI設備改只租不賣",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aZ2NBNWlLckQybGJITmhobUxPZldCdGtWdll1QXNyaVJMcUh1VzF0YzRQck1zSEtIMmdRMlBMMU55b3hOSDZESEQtZTZYOTNMOFlacXZneG0wcTF3V013UU1B0gFnQVVfeXFMTlM1alRSTnVPUllDRUdQVHU4UGQ2VE5ZNDltc212cl80dnhlY2s5OUctOG82blZCdFhFdUtmTG1QeGxWbG95alNJb3dkVE12bUxWd3B5WnhDYWpYY1pMNkd3SlluaGg1TQ?oc=5"
       }
     ]
   }
