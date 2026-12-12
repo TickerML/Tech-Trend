@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 05:40 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 06:40 HKT",
+  "updated_et": "Dec 12, 2026 · 06:40 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 07:40 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -503,13 +503,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "機構：美股銀行股跌入熊市，市場和經濟面臨新的風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczZnY21kSmtXRTRHXzk0dS1pVzFBUWg3RHhnempLZ2hXQW0zeF9fVHdXWHNQanRtcGdRM2w1SW1kSHE3aFYyYzdwOFFzWnVCM3AyQ3phaDh2eS1wMERPMm9lYjJVVmZ5Y0FJQ1FCb3o2SEptQWZJYW1zQlplM3p3d0lxN29uYWFDRFE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "據報黃樂辭職後續參與Megaspeed業務 本人控制公司疑轉運出售輝達晶片",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYnkwUnlGWm0zc3ZLMlFVd2VURWRfX0gxTW1LbUNKYWpacUN0cS1ZVVg2dy1RYlBSYWxDZVB6SU5OemNqSTVhMy1JZGZZVTlLYVRjcG04OXhvbWpyNklpeU0xTGxkM3ZscUVDUEVZeWtDX0xCdFZnUmVPX28zMkJfeU9WWm03ZEV6bU53Vm9jUzE4Z3RGZFgxNDBmTGlCUHhiVnFjeERtUGRhWFFna3ZLYnpqN2JyTnh3QkF6RTlCZUY1a1RlUlNWb3dXRlFGRGp5WnRSX0szSmpOUU1yOHdlUmEzazNsZWIwSUZ0SWRaM0tKbHRLOU5fMGpiLVBjMHk5ZTNLaGlFb2pDamJ5aWhpTjViRzBNdW43X2dudkJJN0t4QlhPUmg4Nk5kS0tJdVQwTmxMdUZmbTlqdjlWN2pXb1hwNWI2VVJFd0JPTWJ1TWo0N2RPWGRzVk1FSV9Md0pockR6c05XYnZQbzdiVEVXa3FIQ1FTdFRkRW9mT0RLQ3BsNTFpdUUxUlA1THlSeTRKeU40b0hUWQ?oc=5"
+        "title": "美國的銀行股重挫並跌入熊市美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWJubTZtTXp1RFZPRWdXRk5fc3EwN0hhYWV1WVpyNEotQ3lrbmRYaW5TcThmaDdidFk2S3Z5ejdPUEtqaXljS2JSaF92Z1NYMVpFb05Ia200MVIxNHgtSV9JVUdvTW9tUnAyX1NWTTV1TkNNR2o0LThQbUl3Zm9yUmFidVVYR1lQM1E?oc=5"
       },
       {
         "tag": "SEMI",
@@ -517,14 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNWFJ1VE9PYVRjWlNPYmp6WWZ4d1hUVDBsTklnZ3VDUDA4SnR0VnA0M1VoTTNUQ1FDSlFXZllrX1RoeUNWYjdyNVdmX25uNnJzX3hnRmJtNVBubFpVaVNCVVhsQVFZdXRJeEZybEVCd1dsX3VfX2pTMmxoSFgyTEg2V21kYUpBUzQzOW8xdEVuWXB6c2gwWGQxN2p2N2ZwM0VVVkpLQ1FfZF9OUXpSUFd0RGdrYmtqZEZ2Nk1EOEpiRUV1RVNGM1VKMU1BSjNIaW0wOEtUX3ZlZWstNkRCNTR6MlkwbWo1bTFMRm1PZUtRWFRSLTVkeC1qdzZ0Z3d5em1PUnRkcmZ5RU5mUl9GX0Z1WHpjQmRYeTdaSTQ1UTYwekxXUm1aR0tWOGFuQ3lvbnBLcU5CUDYtV01GRXVFUnQ5di1FUWEtR29RTXFyWXh0RkJ3LVBJ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股回檔引發散戶焦慮 定期定額比預測高低點更有效",
-        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNcUNITGU0dmQySm02S2RWSHlKNzFDdVRYTjdPSlhWcDEyb2RYNV9RMk9wUzQ0aHgxd3gwQUZPU2NSN1hVMXpab090UlNsWUtJYkdkVm5Vbnk5UmJBYUpfMWI3U0x6UHJFemVIQU93QzNhZl9MYy1YYmRJd2JIaGhDMjhUdmdwU1JRV004eU5PLVREcHNqeV9hZkduQkV0aEdlcmR4eDFINGwxd1AySjh1YV9uUkx3NFk3Tm51eEFSQ2dSbzh4T1dSeGxZbERDME10SlJRSTd1RXRvaFJsVENOekpxeVVVV25DT3hqajNJbmxBRHdTeVJvQlF5dVgzRUNXdnpGZ2dZNTZBZHJHazRnQXBZUDZ3ZHVsWjB2MXlocFNBbXJJWHNUc05aNUNLM0NOQVBSTVcwTjNOdkVWTVdONTA3RzRqeTFPVFlHLUpMdzlZNE5qdTg0SGZLYUVFSDFfRjZrenpJQ21xLTB2MmwxaA?oc=5"
+        "tag": "SEMI",
+        "title": "據報黃樂辭職後續參與Megaspeed業務 本人控制公司疑轉運出售輝達晶片",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYnkwUnlGWm0zc3ZLMlFVd2VURWRfX0gxTW1LbUNKYWpacUN0cS1ZVVg2dy1RYlBSYWxDZVB6SU5OemNqSTVhMy1JZGZZVTlLYVRjcG04OXhvbWpyNklpeU0xTGxkM3ZscUVDUEVZeWtDX0xCdFZnUmVPX28zMkJfeU9WWm03ZEV6bU53Vm9jUzE4Z3RGZFgxNDBmTGlCUHhiVnFjeERtUGRhWFFna3ZLYnpqN2JyTnh3QkF6RTlCZUY1a1RlUlNWb3dXRlFGRGp5WnRSX0szSmpOUU1yOHdlUmEzazNsZWIwSUZ0SWRaM0tKbHRLOU5fMGpiLVBjMHk5ZTNLaGlFb2pDamJ5aWhpTjViRzBNdW43X2dudkJJN0t4QlhPUmg4Nk5kS0tJdVQwTmxMdUZmbTlqdjlWN2pXb1hwNWI2VVJFd0JPTWJ1TWo0N2RPWGRzVk1FSV9Md0pockR6c05XYnZQbzdiVEVXa3FIQ1FTdFRkRW9mT0RLQ3BsNTFpdUUxUlA1THlSeTRKeU40b0hUWQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
+        "tag": "MACRO",
+        "title": "美股年底行情告急？下週迎3大關鍵考驗",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNby05X0RwNzVmcHIyRjg4Um5pdTNtNGFjZ2MtU1I4SUhBTEptNHdGU0Y2Vlc1X2lvX1BYdmppamVkQThMUkQzRnBJb3hUSEpIc3dLZi1iTjRJTHdZZHFmaUJUZHJFUmZaQlFBZS1aTWNJMXpWOHFtOEc4bS1Wa0V4Skc0SXFhOExBbEtZYThQLVBQTUdxdU16NUtOOVRTejFvZnZUYjg1VVJVMGctQ1NZSkQycTc5bU5XaWN1azJob2NKbTBXV1pITUdKY0FLUmlpY0ZNYWNObWl0Q0c4X2lFSnd4aGtZRmpTeGxZMHdRN2pzUlk0dF9Da3FsWGNDa2U5NVZzM2R1c29tdWxuNW1CUV96NV9zUQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "各界對美股後市看法- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qLWVHalR1Q1Q5c215U1ExdnYzVHhTT0dnMXhvNHZHcmlLblVsRVl0T0pIWXNESmdGZWFsVGx4ZFA3eE9KMXJiR21DUUJmaVpycnNYd3NFMXNWdnR0LW5XVVVuV3VvYkpwQzVFVzBybHZObHAxMW9R?oc=5"
       }
     ]
   }
