@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 03:54 AM ET",
-  "updated_hkt": "Dec 12, 2026 · 16:54 HKT",
+  "updated_et": "Dec 12, 2026 · 05:10 AM ET",
+  "updated_hkt": "Dec 12, 2026 · 18:10 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26316.5,
+    "anchor_1600_et": 26317.0,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,6 +502,11 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "美股23小時交易首周平穩落地 英偉達夜盤成交22億美元",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjhfcnNNLWFHSEttUVg4VFlXNE9nbnpBd0VJVDh1LVQ0Y3VMWnhnbmJLdEMwOGpLa2c1NEtjYUJEWXNSNkUyOUl2RTI4bGJqbDJJWHYxWTBJVUZZU3ZRZVdORzU?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "Anthropic、通用汽車等獲納入納斯達克100指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hyamRZVkMwZEgwZGd5RGxZQ2pTWHNkcTFaSzdsbm1ydGQtRmJlT2toMWRCay0wUTRwVmpxZmd6ZWFCeUFjVDdOOG9LeHJRZWF1OEpuYkZQdjlzVnB4S296a0NVQkF1TkdLRVJQNEl6QmZFYS1qdWpXQWNMa0FiTXcxemVuNU9COGc?oc=5"
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPQV95V2p6LVdNNldOOHRveHVuaWNYb19NaGNGMzZPVVlkMkNON29DbFM2MnlVbjcxN2JQSl91T1lrZlZnZE50b0xhcHdyZFh1UGVFRllla2VZcjhPRFk3Z0U1cEhKV3VzUF9uT09UM21KQjYyX212aVBYVUk3eW5OS2R4ME92LUtDVFpxY1hMTzZNN2toOEt3cjJCVDBtMmxHVmFielRvMUdrRFQ4TDhkcF84MkI2dEZOZER6Mmd5dEcxOEdCMlVCd2ZVbmJuVHZqZkVEakNSOTZ5NDl4NjZ6VlBiMzVyUXNlcElIZl84WjZOM3MyTjRHRTJPR3NBNFNYWlpYUFR3NUdZY2wyQlpHZ3RQeTJlM3lYcHZJYTBJTkk0QWRoZzQxQzl3TmxPS0ZCWjJCSWhYRWV2clEwMmFLZTl5OVNyalA5bEFWQmN2bkl6T0xTQ1k5Nlp2VGNPcXMxNTRUWFNVRFBLT0hGV0c2bVB1WW8zZ0pacGZVTGdjbmk?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股｜PBAM獲納入羅素2000及羅素3000指數",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS29haElidUpOcU0yWGNlLWxPb00tUkI5cURkN2Y0NWlGRmg2MGdUSGE4a2dNUVNLME1GSVFtQWcyazRCODZsSXBKVUQtZ2ttZTNMS0tBRW1uY0dZTFQ0UWMtS2lmMkhTUDV4SWE5eFZmMjl5SkJ3VlI1b1E3QV9mVVM2ZHJCcURhNFVkX0FfSHNhUXVHaHo3TVBoT180c0d1RFRsZ1JiYkF1aW5uN1BBRmE1YXdWM2hyV2lBemlnWUF5TEtKbWRqZ0hULUdBMjlEZjNlZzBkQU9xbmZjcDRtYWxJbWlFQ1RUTDdxT1NmVkxuaDRzR3lsMVhUOG9qM28?oc=5"
-      },
-      {
         "tag": "FED/RATES",
-        "title": "聯儲局丨沃勒:若通脹居高不下 將進一步加息",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3QUlObXJBclJ5VnRuQlhRZmtIYUJXR1plR1ZmdVVQWmNwNjFqNVFON3BOUkw3OVZrQ1p1VDlPVU0xaWcwVkw1dFljbTRnVDBBRldFQkd4X1M0eF9BSE9J?oc=5"
+        "title": "國際｜古爾斯比巴爾金料通脹未受控 聯儲局須再加息",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNRUs4bldZamJfMlZ0OV9RTUU3bndEakRFOG9LSWc4c2ZBTzkzYUdmNXFwRzJDT0doQjVoeE1JWU9ZQy1tWDJGOXBuVGU3NHc1aU85d3BudmprRThEY3lqUEsxYUpYSTJ3STB2RlV4VTlNQktPeFJOelFXOTlWaFdBU3RqT1hBdEw2U3UxN3d4U1JNQXVFdUdrWG5VWHpWaDB4NDA2YjZYWjk4blkydzFKX2I4QWw1MzF5MUpOeFZ1MVRkVDVCWHRDcUhVNTdsNmMwcVRFSkZCSnZMQ0N3WUdSMjF1T3pvNHRnX0NURHJiZlNCaEhoQ0xvbE1GYkZjWFJNbExIOV9uOGxjcXQ3emtHRktmRnV5V19GVTd4VWJrQnpWdjItMjJMRlBYMFNBREZOZzEweDhYVGdnTkJUeUIyay1MT1NCQ1R1SklVaXpUUXhsZ1pKcEh6MVJOWW5POEswOVJ0dURCTWc?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "AI相關個股回升 標指納指微向上 全周仍報跌 (15:44) - 20261212 - 即時財經新聞",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQd05ZbFkzYzdLbldaamJ6NVVTQXo5dl8yclJ5WFFYVDY3NU5Rdnh6STIwMTVVWE1vQl9RUXc3N2NUOUpTMmZYeDB1WVRXek1aUm5SXzdReE92YXptNTYzd0hrY3VNbFB4WF8xRDB4RV9waDByQWR6aTk2QVE2d1VCOXVDakNOb0tvVzRodTU1b1N2d3VfWW1odXpxNEE4VjJROXJtYThBeEg4YVphSVk2bENVa2RpbDZrTmtwaWVfcVdXZmxTUGJGWWtya090cFpkTTZRNFVINVdXV1FLWV9rcTlKaWJTdGxtMVRvUDNXS210Qlloekt5WkFtbHg5Wk9CcjVLME1XQU1UZzUwVUFYbEY2Z1hnRHUxM0p1bG1DSDk4enY2OUJsbU9nbWhRUGJuUlVZMmJuX2V1WndXYVFnVUJZQ05XTlRxSWFnTHBoYw?oc=5"
+        "tag": "MACRO",
+        "title": "美股止跌反彈了嗎？美銀揭觸底時機密切關注這3個徵兆| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtZWVvRlFzbjhEX2JaUlpVUVo4Tk1icVNKMzVWUzFDZS02bUNBVDBxU1BqUnJCdGp4b2RLdXNyeW5EaHZka3dDRmxqQTVPcV9q?oc=5"
       }
     ]
   }
