@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 11, 2026 · 11:13 PM ET",
-  "updated_hkt": "Dec 12, 2026 · 12:13 HKT",
+  "updated_et": "Dec 12, 2026 · 12:46 AM ET",
+  "updated_hkt": "Dec 12, 2026 · 13:46 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -142,8 +142,8 @@
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.66,
-    "zn_change_pct": 0.07,
+    "zn_price": 106.84,
+    "zn_change_pct": 0.25,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -498,13 +498,18 @@
     "zh": [
       {
         "tag": "FED/RATES",
+        "title": "Fed再升息為何美股牛市仍可望延續？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGlRQWhJdEhmYnplNjBTMnVNcjkzVEVueURncUxtRzdBd0ZVc1JQMnFReHdPSHRNOGZsRHRoQnB6c1FHMHlYOENRRVZiVWhjLVpRNnRCRjlQWDJ0Z3IxS3VJNDRyU0NxaV9QUjlvSHB3S2FlcWVSb2lzeWpzelFWSGIweGJ1QXJs?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
         "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "Anthropic、通用汽車等獲納入納斯達克100指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hyamRZVkMwZEgwZGd5RGxZQ2pTWHNkcTFaSzdsbm1ydGQtRmJlT2toMWRCay0wUTRwVmpxZmd6ZWFCeUFjVDdOOG9LeHJRZWF1OEpuYkZQdjlzVnB4S296a0NVQkF1TkdLRVJQNEl6QmZFYS1qdWpXQWNMa0FiTXcxemVuNU9COGc?oc=5"
+        "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJeTVWOUZLR0lEZXdzNzROMkh2alFfaFJyWWVGRk9jNHNTQmhMRVdLT0lBSHlnRmV3VE9nWXBQTUUwZzBfdkk0M1prb1B6V3BxdmZULUZlRjQ5TF8xS3hv?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局理事沃勒:加密幣倡議者已背離「無需信任」體系目標",
-        "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOVFVVTFhVNHhYYjlDcmxHaEhXQ2l2am1acXlNVmsyWGU0Y3Bibk42QXhDN1kzRDJuUHkwaDhaVUgwLWpGNzBQNWZibW9tR1lKZTVzZkNEOVdMWkpXVHI0clpYQ25wRmNTRW54VkhrUk91a1BMdDhMd1lnYWtFQnM5MFEtX0p1RkJKV2pCMW9QYjFhcGgxMFc3ekV3ODc5bFotQXMzUzZQYWNCRVRUb0NrOWpNc3FBeDM5UUwxYUk4MTV0T1VqVXJsVFRZaVdGUXN2RS0ydncycWxZc2tQQmxvWkZZSG5lQUlPX2RxZTZtS1RaQXlVdGJRZ01GV09xVURVbGx2N3Z1YXdLNWRQQVlZdy0xdVhobEw2YWdWNXZuVVQxMWtsVWVFVHVxUUJpVmxvQXl2Y2xLOE5TQmM0TXZLRS1Ed1hlU2Jab0lYYXZDS3BYNEpSbzVOQWo4a2dzWm5JWWRXVkt3NE9Vby1XWkUxeUlzdWN4S19OWmM3VXh1RTZRMzN2TUFKT21QRndUeGtKamdXdzBKeVptRm4tcUhFS2w1N05BaVhnd2hVcA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "科技股反彈納指漲超1% 費城半導體指數漲超4%",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WbzRGYktaaXk3RGZ0ZU5ROVQxR3Q0UTdMemVjT2FSel9zdzdON2lzc0hVVHRiME9NZmxfWThCNkZpQWdVSTQtT0dMYXVpQVRLRTJPLU9xNWNDc1B5TVB3Z0sxdHQ?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股異動 | 樂信 (LX.US) 收漲超 13%，Q3 完成動能轉換、AI 商業化提速 作者 智通財經 - Investing.com 香港",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQmpubUI2XzNqNHJlam1oQjFndlRmRVR4QV80WE9KbUFjN0ctN1ZUTHo4RHBFNTlMbUlsXzJQUXdkU0QxY29FdmI3dDZZZVNjNEkwVkg2X1c1WVFFMTEtME5oVVd0M3hBeUl2TTR6QVk?oc=5"
       }
     ]
   }
