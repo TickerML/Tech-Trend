@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 08:54 AM ET",
-  "updated_hkt": "Dec 12, 2026 · 21:54 HKT",
+  "updated_et": "Dec 12, 2026 · 09:57 AM ET",
+  "updated_hkt": "Dec 12, 2026 · 22:57 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,14 +497,14 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "全球資管巨頭看淡歐洲股市明年更看好美股和新興市場美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOakRJaF9PQXBvb0FBT3BsUXdXSkdFSGd1NkVLeFZwdHM1LU8xYmlsd0dGSEhBOUI3V0FxY0hPLThjNjg4TXFQUy1vcUNLMF9CZ08ycjFxcWRWTFlERDF6WFhGYjV3MGJzb0tFeWtqeXh3aHhQMkVtbG4tS1RneVN5YjhvLVNJc2ZZZ0E?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
         "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOX2p0b01fNE1aQWdQQ0tYVG9xeHpicjZ5TzcxbndMQTJWejMwOVlqbXZoQ3RWbDZ6dXNCcEFoZk1XemFLd3g4ZzBTNmw0OGFKR2ZJR2V2dDRSMm5NUmFxZFg1ODJoRlVGaDVPZHZyaHMwNFRyY29IeWdXZW5MWU96RkhfOHAtWkNvMFNBeFhNMHdORzJwRk8zVXh1bXVjNHB2a3B0SkJBNWtDblhoT2Y4NEpnY0tKakZxT0NKYzN2TWFZXzV5YjZ4SF9HTFZmVWZwVmpKQXZlQUlLVmZ2SEN1WmZVZzhQRVREeVJBNzNnNDBQeDdxMmM3YVNDNS1feWw2Y3hSUl9CMnRkWmV3UTl3MWJNdFhvckVIVG9WQjRQWHE5T2VRNVBaaVU3UHdXaHJyV0l0Y3hJUFlMZnNKOV84ZEh3NVd3QlJLdXNOakt6VVhGVzhXa3BpMkxTSXRyS2RYU1dpQThES01idzBvQlp5aUp2M2x6MU5yQlE1V2NyQkw1WjlZN052TEpGY0kzZGl3Y0l5ZEJYUXBha1lnSFZPNXpxUHpkZU8t?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "全球資管巨頭看淡歐洲股市明年更看好美股和新興市場美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVhnYzVfTlNFN2FodmZqMXVqTUN5MEVlaE1KN0d5V3B6NlF5enk2NWxuZXZMUGp2MW4wQUVxcllkS3VIcnBkanBmTUNPS3Bmb2VnN1hlaXl5ZVZjUENZRG4tbkE4Q3JZbnZoSXg3WTFpTmdseVZ2VFRRejRKRkVfWWM0WFdScHJlaHc?oc=5"
       },
       {
         "tag": "FED/RATES",
