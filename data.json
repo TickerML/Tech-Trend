@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 10:55 AM ET",
-  "updated_hkt": "Dec 12, 2026 · 23:55 HKT",
+  "updated_et": "Dec 12, 2026 · 11:57 AM ET",
+  "updated_hkt": "Dec 13, 2026 · 00:57 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -497,19 +497,14 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
-        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOX2p0b01fNE1aQWdQQ0tYVG9xeHpicjZ5TzcxbndMQTJWejMwOVlqbXZoQ3RWbDZ6dXNCcEFoZk1XemFLd3g4ZzBTNmw0OGFKR2ZJR2V2dDRSMm5NUmFxZFg1ODJoRlVGaDVPZHZyaHMwNFRyY29IeWdXZW5MWU96RkhfOHAtWkNvMFNBeFhNMHdORzJwRk8zVXh1bXVjNHB2a3B0SkJBNWtDblhoT2Y4NEpnY0tKakZxT0NKYzN2TWFZXzV5YjZ4SF9HTFZmVWZwVmpKQXZlQUlLVmZ2SEN1WmZVZzhQRVREeVJBNzNnNDBQeDdxMmM3YVNDNS1feWw2Y3hSUl9CMnRkWmV3UTl3MWJNdFhvckVIVG9WQjRQWHE5T2VRNVBaaVU3UHdXaHJyV0l0Y3hJUFlMZnNKOV84ZEh3NVd3QlJLdXNOakt6VVhGVzhXa3BpMkxTSXRyS2RYU1dpQThES01idzBvQlp5aUp2M2x6MU5yQlE1V2NyQkw1WjlZN052TEpGY0kzZGl3Y0l5ZEJYUXBha1lnSFZPNXpxUHpkZU8t?oc=5"
-      },
-      {
         "tag": "MACRO",
         "title": "機構：美股銀行股跌入熊市，市場和經濟面臨新的風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczZnY21kSmtXRTRHXzk0dS1pVzFBUWg3RHhnempLZ2hXQW0zeF9fVHdXWHNQanRtcGdRM2w1SW1kSHE3aFYyYzdwOFFzWnVCM3AyQ3phaDh2eS1wMERPMm9lYjJVVmZ5Y0FJQ1FCb3o2SEptQWZJYW1zQlplM3p3d0lxN29uYWFDRFE?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
+        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOX2p0b01fNE1aQWdQQ0tYVG9xeHpicjZ5TzcxbndMQTJWejMwOVlqbXZoQ3RWbDZ6dXNCcEFoZk1XemFLd3g4ZzBTNmw0OGFKR2ZJR2V2dDRSMm5NUmFxZFg1ODJoRlVGaDVPZHZyaHMwNFRyY29IeWdXZW5MWU96RkhfOHAtWkNvMFNBeFhNMHdORzJwRk8zVXh1bXVjNHB2a3B0SkJBNWtDblhoT2Y4NEpnY0tKakZxT0NKYzN2TWFZXzV5YjZ4SF9HTFZmVWZwVmpKQXZlQUlLVmZ2SEN1WmZVZzhQRVREeVJBNzNnNDBQeDdxMmM3YVNDNS1feWw2Y3hSUl9CMnRkWmV3UTl3MWJNdFhvckVIVG9WQjRQWHE5T2VRNVBaaVU3UHdXaHJyV0l0Y3hJUFlMZnNKOV84ZEh3NVd3QlJLdXNOakt6VVhGVzhXa3BpMkxTSXRyS2RYU1dpQThES01idzBvQlp5aUp2M2x6MU5yQlE1V2NyQkw1WjlZN052TEpGY0kzZGl3Y0l5ZEJYUXBha1lnSFZPNXpxUHpkZU8t?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -517,14 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQT3BieHhiRVFTcG1kd2hvZFBUaW85Z29YSkE5aUNLN2Z6VGN4Vk9LV2ZMR1lYYTJkUDlaUjhMRkwtT0FHYXF3cnN5MzMzXzZHQUExX05vSGpjN1FiODZ6VG1uTnRJai03SFFlcG9oZGlSbFpEZHhyMl82SXBQUnRrWl9Qd01XRkZQMnNncTVIZGF3eGhVOFEwdHNZcjNDUlh5bm03OGJOY24yMlJMU0JNQ3ZPNGpCS0F6MlBzbDVvVW5mcjhCQzVYb3hjY212TFAzNWVLX1VLOWJCaWhOa1c0d1FiTGlROUozLUtxSnltNllDNy0zOTFNd0pCa0YtYlVkc3BlR01GNG5qSFI0QWUwN05JZ1FqeDlrZmp1X180X203VmlMOExid0FDX0tqYWVfeXAzLUJjRFh4eDhHVTkwN09xX0ZRLXNxcTJYTURBNzNfQUhQMmJHQV92YjZRNlpDUXBTQ2FDTXhHN0FRd1hiZk5TSFBES2FHVUxLN3dzWkRmTldiTFhXVVFYT2l2N0xYNXF4U3Vn?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "兩名明年新票委憂通脹續升 支持聯儲局進一步加息",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股23小時交易首周平穩落地 英偉達夜盤成交22億美元",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjhfcnNNLWFHSEttUVg4VFlXNE9nbnpBd0VJVDh1LVQ0Y3VMWnhnbmJLdEMwOGpLa2c1NEtjYUJEWXNSNkUyOUl2RTI4bGJqbDJJWHYxWTBJVUZZU3ZRZVdORzU?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "美國商務部長盧特尼克備戰國會聽證會 將英偉達晶片流入中國責任歸咎貝森特(郭慧怡報道)",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBacGpaNDlUNTVZd2ZnM1lDcUtwdUM1eUJKa014WUprMUU5OUFjR1FTbG9HZjlBMmJ5RmQ4RG1SbXdyXzY5MG1NMThRVWdfVWJKZzl4LXpGTFFoTjYzS0p5a1dDekc4Ui1VYjNqLV83MA?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "AI相關個股回升 標指納指微向上 全周仍報跌 (15:44) - 20261212 - 即時財經新聞",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQd05ZbFkzYzdLbldaamJ6NVVTQXo5dl8yclJ5WFFYVDY3NU5Rdnh6STIwMTVVWE1vQl9RUXc3N2NUOUpTMmZYeDB1WVRXek1aUm5SXzdReE92YXptNTYzd0hrY3VNbFB4WF8xRDB4RV9waDByQWR6aTk2QVE2d1VCOXVDakNOb0tvVzRodTU1b1N2d3VfWW1odXpxNEE4VjJROXJtYThBeEg4YVphSVk2bENVa2RpbDZrTmtwaWVfcVdXZmxTUGJGWWtya090cFpkTTZRNFVINVdXV1FLWV9rcTlKaWJTdGxtMVRvUDNXS210Qlloekt5WkFtbHg5Wk9CcjVLME1XQU1UZzUwVUFYbEY2Z1hnRHUxM0p1bG1DSDk4enY2OUJsbU9nbWhRUGJuUlVZMmJuX2V1WndXYVFnVUJZQ05XTlRxSWFnTHBoYw?oc=5"
       }
     ]
   }
