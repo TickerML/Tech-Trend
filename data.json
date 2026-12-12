@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 02:13 AM ET",
-  "updated_hkt": "Dec 12, 2026 · 15:13 HKT",
+  "updated_et": "Dec 12, 2026 · 03:54 AM ET",
+  "updated_hkt": "Dec 12, 2026 · 16:54 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26317.0,
+    "anchor_1600_et": 26316.5,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -208,12 +208,12 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,29 +502,29 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "Anthropic、通用汽車等獲納入納斯達克100指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hyamRZVkMwZEgwZGd5RGxZQ2pTWHNkcTFaSzdsbm1ydGQtRmJlT2toMWRCay0wUTRwVmpxZmd6ZWFCeUFjVDdOOG9LeHJRZWF1OEpuYkZQdjlzVnB4S296a0NVQkF1TkdLRVJQNEl6QmZFYS1qdWpXQWNMa0FiTXcxemVuNU9COGc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Bill Gates稱黃仁勳非不可或缺 批特朗普干預英偉達董事會",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPQV95V2p6LVdNNldOOHRveHVuaWNYb19NaGNGMzZPVVlkMkNON29DbFM2MnlVbjcxN2JQSl91T1lrZlZnZE50b0xhcHdyZFh1UGVFRllla2VZcjhPRFk3Z0U1cEhKV3VzUF9uT09UM21KQjYyX212aVBYVUk3eW5OS2R4ME92LUtDVFpxY1hMTzZNN2toOEt3cjJCVDBtMmxHVmFielRvMUdrRFQ4TDhkcF84MkI2dEZOZER6Mmd5dEcxOEdCMlVCd2ZVbmJuVHZqZkVEakNSOTZ5NDl4NjZ6VlBiMzVyUXNlcElIZl84WjZOM3MyTjRHRTJPR3NBNFNYWlpYUFR3NUdZY2wyQlpHZ3RQeTJlM3lYcHZJYTBJTkk0QWRoZzQxQzl3TmxPS0ZCWjJCSWhYRWV2clEwMmFLZTl5OVNyalA5bEFWQmN2bkl6T0xTQ1k5Nlp2VGNPcXMxNTRUWFNVRFBLT0hGV0c2bVB1WW8zZ0pacGZVTGdjbmk?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股｜PBAM獲納入羅素2000及羅素3000指數",
+        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS29haElidUpOcU0yWGNlLWxPb00tUkI5cURkN2Y0NWlGRmg2MGdUSGE4a2dNUVNLME1GSVFtQWcyazRCODZsSXBKVUQtZ2ttZTNMS0tBRW1uY0dZTFQ0UWMtS2lmMkhTUDV4SWE5eFZmMjl5SkJ3VlI1b1E3QV9mVVM2ZHJCcURhNFVkX0FfSHNhUXVHaHo3TVBoT180c0d1RFRsZ1JiYkF1aW5uN1BBRmE1YXdWM2hyV2lBemlnWUF5TEtKbWRqZ0hULUdBMjlEZjNlZzBkQU9xbmZjcDRtYWxJbWlFQ1RUTDdxT1NmVkxuaDRzR3lsMVhUOG9qM28?oc=5"
+      },
+      {
         "tag": "FED/RATES",
-        "title": "Fed再升息為何美股牛市仍可望延續？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQemJXZjZvZVBVYjJtQWUwS1BhRHRITVhrUmJrSWFDbk8tektoU3lsN3lWUC1Vc3dQR3JpTmRDb0Jjc09MeTVfaVBvNXpUUWE0S1c4UF9GYnlBTXhUNENRRlh5czQyUTlTcGdWeURLaG9Cck41d1dmY1hXVHdic09Fd1FjX2xXNUpL?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股「23小時交易」首周：輝達夜盤成交22億美元 亞洲投資人成主力",
-        "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQZk0xbFpjTlgyblpRUFloNTR1MTZEWFJPaE1HN19jcERzTkd1WjNmd2hMZTZwMUpBRXNvRllpV1I0RzVqanNYRTI3TEcwdk5VZDYwc3VQeXRkQTg3ejhsYVFKQ0ZOU21vQWxFcURiWTJRSnJHd25zVUFkeHpseEtwY2M4UElJTVhORlh5MTNOb0xSOGw3TUJwZGRtQW9mZTRzYTVGT2lUeDhWeXhER3RoU1J2MDFjYjg3c1FuNEExdzgycmlxdnlwWWJmRjlPaEpPNW9MeHVvbnFicDVmME1nbHJ4MlBEel9BaXZ5azluYllSc0dJdDk4NTA3WENQY1BJcXVTNXJVUTlQLW9ocmxnWTRqQWxxN29ZWGVnYm1LdF9LLXk5M196SGVJQ1ZZTk9DU2NlTVp5SkZsaWsxZnZKV19ZM3RkYW50RnlwaHFHOGxRd1YwX0tSRmpXalIxZkNLNXZ2LUI3ZXR4VWxhS2V5SUpfVzdBdjRhamlGNWtad2RBUUc1NVEtZm9DV1BvSUc5N2c?oc=5"
+        "title": "聯儲局丨沃勒:若通脹居高不下 將進一步加息",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3QUlObXJBclJ5VnRuQlhRZmtIYUJXR1plR1ZmdVVQWmNwNjFqNVFON3BOUkw3OVZrQ1p1VDlPVU0xaWcwVkw1dFljbTRnVDBBRldFQkd4X1M0eF9BSE9J?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJeTVWOUZLR0lEZXdzNzROMkh2alFfaFJyWWVGRk9jNHNTQmhMRVdLT0lBSHlnRmV3VE9nWXBQTUUwZzBfdkk0M1prb1B6V3BxdmZULUZlRjQ5TF8xS3hv?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "【美股收市】納指反彈1% 美光升7%、Meta升6% 三大指數全周仍跌逾2%（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "防芯片流入中國 英偉達海外AI設備改只租不賣",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aZ2NBNWlLckQybGJITmhobUxPZldCdGtWdll1QXNyaVJMcUh1VzF0YzRQck1zSEtIMmdRMlBMMU55b3hOSDZESEQtZTZYOTNMOFlacXZneG0wcTF3V013UU1B0gFnQVVfeXFMTlM1alRSTnVPUllDRUdQVHU4UGQ2VE5ZNDltc212cl80dnhlY2s5OUctOG82blZCdFhFdUtmTG1QeGxWbG95alNJb3dkVE12bUxWd3B5WnhDYWpYY1pMNkd3SlluaGg1TQ?oc=5"
+        "title": "AI相關個股回升 標指納指微向上 全周仍報跌 (15:44) - 20261212 - 即時財經新聞",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQd05ZbFkzYzdLbldaamJ6NVVTQXo5dl8yclJ5WFFYVDY3NU5Rdnh6STIwMTVVWE1vQl9RUXc3N2NUOUpTMmZYeDB1WVRXek1aUm5SXzdReE92YXptNTYzd0hrY3VNbFB4WF8xRDB4RV9waDByQWR6aTk2QVE2d1VCOXVDakNOb0tvVzRodTU1b1N2d3VfWW1odXpxNEE4VjJROXJtYThBeEg4YVphSVk2bENVa2RpbDZrTmtwaWVfcVdXZmxTUGJGWWtya090cFpkTTZRNFVINVdXV1FLWV9rcTlKaWJTdGxtMVRvUDNXS210Qlloekt5WkFtbHg5Wk9CcjVLME1XQU1UZzUwVUFYbEY2Z1hnRHUxM0p1bG1DSDk4enY2OUJsbU9nbWhRUGJuUlVZMmJuX2V1WndXYVFnVUJZQ05XTlRxSWFnTHBoYw?oc=5"
       }
     ]
   }
