@@ -1,12 +1,12 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Dec 11, 2026 · 07:41 PM ET",
-  "updated_hkt": "Dec 12, 2026 · 08:41 HKT",
+  "session_type": "closed",
+  "updated_et": "Dec 11, 2026 · 09:32 PM ET",
+  "updated_hkt": "Dec 12, 2026 · 10:32 HKT",
   "qqq": {
-    "price": 641.8,
+    "price": 640.57,
     "close": 640.57,
-    "change_pct": 0.19,
-    "return_1m": -7.04,
+    "change_pct": 0.0,
+    "return_1m": -7.21,
     "ema50": 676.96,
     "ema100": 688.38,
     "ema200": 677.89,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 46.16,
+    "price": 45.92,
     "close": 45.92,
-    "change_pct": 0.52,
-    "return_1m": -23.63,
+    "change_pct": 0.0,
+    "return_1m": -24.02,
     "ema50": 57.76,
     "ema100": 62.73,
     "ema200": 62.94,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 112.0,
+    "price": 110.95,
     "close": 110.95,
-    "change_pct": 0.95,
-    "return_1m": -4.84,
+    "change_pct": 0.0,
+    "return_1m": -5.73,
     "ema50": 114.9,
     "ema100": 115.86,
     "ema200": 113.77,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 263.83,
+    "price": 263.25,
     "close": 263.25,
-    "change_pct": 0.22,
-    "return_1m": -6.8,
+    "change_pct": 0.0,
+    "return_1m": -7.01,
     "ema50": 275.35,
     "ema100": 278.63,
     "ema200": 275.14,
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,14 +502,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "隔夜美股 | 美聯儲時隔四個月重啟儲備管理購債 三大指數本週收跌 美元創特朗普2024年勝選來最長連週上漲紀錄",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZGw5R2lvV3h2bWltMnJ2VzVXWmREbE11dHNZVVFRSzZPblJJbklaczZueEpMcURTV01URFFoRDl0Vk4xcWsxSGF5UWVCQ01vekhWeVVNRG8yTEphaFFCNHN0Q01tRXVmREt1NTB6bUFtMVZSR0F2WEJ0YjJkRlVIci1ZUVh3MUtLQllscA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "科技權值股回神！美光狂漲6%、美股四指數漲多跌少 台積電ADR上揚2.07%",
-        "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPZEZIRHpyTklmSTFwNW1PVEFuWGFtWlZ0eFlFNENOYmxPd2IzLVQwTDIzdjRXSDgzZ1lKQ1U2amVReTBWMkdCWU82QVhPNVNnNUk1RkhtMTIwRVNkcFcwVE1xSEpsbHgxTmlyakVNX0dGMm9fREhxS3dGazFFQzJQU01oYmJqV3B1MDQtVFBVRy1lQkM2bVZFQjdYT2x1Q2R6SmJsRFZNWGd0dk4zUlVSQjdDRV9Nei1DRzNnVmRhTnNwa002eFhCcmR0djNKZVh0WnhaSU9WN1R5Z0tsbHFtaGpPMzc2T3IxRUVsWmlZdHByMW4xZjhlXzVlQjRVNWhYZlNtamJESWxwdzFzZzFCOTF2T3ZBeEVCVzFyMzl2eTh3R2k5MEVnaVhUUnhCUXh2U2lGZ2hsZGx4cXpkMmtXN1MzTWktRkN3V3JqdUFHRlViUGFQTk42YTBSWmlsTE1YSjNpX2otbHRsZHdydzVXMEJQWTlhZDFLVkVha0UzdDNRcHpEUXdYS2JzV0VicDBIaExhRE1B?oc=5"
+        "tag": "AI/TECH",
+        "title": "Anthropic、通用汽車等獲納入納斯達克100指數美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hyamRZVkMwZEgwZGd5RGxZQ2pTWHNkcTFaSzdsbm1ydGQtRmJlT2toMWRCay0wUTRwVmpxZmd6ZWFCeUFjVDdOOG9LeHJRZWF1OEpuYkZQdjlzVnB4S296a0NVQkF1TkdLRVJQNEl6QmZFYS1qdWpXQWNMa0FiTXcxemVuNU9COGc?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -517,14 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "金價從一周低位回升 因美元及美債債息跌",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEeW85MEFmTDA2UUxaTjFmell6YnZ5eFctVzN1WURHdzRFaUNPRUM1UzNwUzd2MzRJVWdIbUgwVllQZ2w1Y1Nhdk9yWFUyb2JyeXBNOVZ0U3pOdndHZjFwSWFqazVwYW8?oc=5"
+        "tag": "AI/TECH",
+        "title": "科技股收復部分失地 美股費半漲幅逾4%",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOT01hYnh6a2Vham0yaFRfOGowZjZVNnBnMmtwVi02ckFPLWFZNl9MQlp1Z05pY1A5WnZJc1V4bjhiWUVYZWo3LU5Scm5aQktSLVRBUnF1UWQ5MkFzV3BhTVRlMFN6aURfZE9VTHRoOE1WVHJZZk1lMm05NjlscWRLSG1CUW9pQzllc01iTHhfYl92NGdtNEVIbTVUSEpxdlREY3VZaXNtekVzazVKaVFreXdiRG1GNUFubXpGa21kUnFpMHpxODc1Q1dJV2VlTmFMX1FfaE1xdld0aFAwT2JYTERxNHl5VUg5UnVHZE5MR25QaXpUWDNvT1lsSFNlZHF0d0o1aEFnVHNYckI0djJEOEEtUmlSQQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "【美股】美股是調整或是熊市開始",
-        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQdl85eFpXX1FxU25WOWhrNk56UHQyTTJWZWxMbVFVcGFRSWRpODVNTnFCYjJjTkRpYy1ac1ZCRFE3ajdFLVZWSUcyU2I4d01XODlQSVoxMXcxQUlSME5aTFpFZ1pGb3dtUWtTcUU1RzU1c1pWdnhWcFZBRGRLNEZDMHVPbFVqbmEyTWExTnJzTWhYUmlZQUIwRF96WG1EMVR5N1ZyU25vRVRWNTBOLWpySHpSWmJGOXhfNUItN3JlRUNuTUpHVVJDdm41QVZKdUZWRkdGWGI5cllLTk5zbG1wQ2hBVk9Bc2s2QVRIak1WaXRMSHBhdVVNbXE3cER3T0U2ZXpJNWdFMmhZb2JJRzd3cGhMNA?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局理事沃勒:加密幣倡議者已背離「無需信任」體系目標",
+        "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOVFVVTFhVNHhYYjlDcmxHaEhXQ2l2am1acXlNVmsyWGU0Y3Bibk42QXhDN1kzRDJuUHkwaDhaVUgwLWpGNzBQNWZibW9tR1lKZTVzZkNEOVdMWkpXVHI0clpYQ25wRmNTRW54VkhrUk91a1BMdDhMd1lnYWtFQnM5MFEtX0p1RkJKV2pCMW9QYjFhcGgxMFc3ekV3ODc5bFotQXMzUzZQYWNCRVRUb0NrOWpNc3FBeDM5UUwxYUk4MTV0T1VqVXJsVFRZaVdGUXN2RS0ydncycWxZc2tQQmxvWkZZSG5lQUlPX2RxZTZtS1RaQXlVdGJRZ01GV09xVURVbGx2N3Z1YXdLNWRQQVlZdy0xdVhobEw2YWdWNXZuVVQxMWtsVWVFVHVxUUJpVmxvQXl2Y2xLOE5TQmM0TXZLRS1Ed1hlU2Jab0lYYXZDS3BYNEpSbzVOQWo4a2dzWm5JWWRXVkt3NE9Vby1XWkUxeUlzdWN4S19OWmM3VXh1RTZRMzN2TUFKT21QRndUeGtKamdXdzBKeVptRm4tcUhFS2w1N05BaVhnd2hVcA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "科技股反彈納指漲超1% 費城半導體指數漲超4%",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WbzRGYktaaXk3RGZ0ZU5ROVQxR3Q0UTdMemVjT2FSel9zdzdON2lzc0hVVHRiME9NZmxfWThCNkZpQWdVSTQtT0dMYXVpQVRLRTJPLU9xNWNDc1B5TVB3Z0sxdHQ?oc=5"
       }
     ]
   }
