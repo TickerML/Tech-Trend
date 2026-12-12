@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 03:20 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 04:20 HKT",
+  "updated_et": "Dec 12, 2026 · 04:38 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 05:38 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26316.5,
+    "anchor_1600_et": 26317.0,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,12 +192,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -205,14 +205,14 @@
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -497,14 +497,14 @@
     ],
     "zh": [
       {
+        "tag": "AI/TECH",
+        "title": "趁低吸納買盤撐起科技股 美股短期震盪恐未止 美聯儲放「鷹」疊加AI融資憂慮 分析籲勿重注單一板塊",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "機構：美股銀行股跌入熊市，市場和經濟面臨新的風險美股US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNczZnY21kSmtXRTRHXzk0dS1pVzFBUWg3RHhnempLZ2hXQW0zeF9fVHdXWHNQanRtcGdRM2w1SW1kSHE3aFYyYzdwOFFzWnVCM3AyQ3phaDh2eS1wMERPMm9lYjJVVmZ5Y0FJQ1FCb3o2SEptQWZJYW1zQlplM3p3d0lxN29uYWFDRFE?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股走勢丨納指收市反彈1.09% 道指跌154點",
-        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOX2p0b01fNE1aQWdQQ0tYVG9xeHpicjZ5TzcxbndMQTJWejMwOVlqbXZoQ3RWbDZ6dXNCcEFoZk1XemFLd3g4ZzBTNmw0OGFKR2ZJR2V2dDRSMm5NUmFxZFg1ODJoRlVGaDVPZHZyaHMwNFRyY29IeWdXZW5MWU96RkhfOHAtWkNvMFNBeFhNMHdORzJwRk8zVXh1bXVjNHB2a3B0SkJBNWtDblhoT2Y4NEpnY0tKakZxT0NKYzN2TWFZXzV5YjZ4SF9HTFZmVWZwVmpKQXZlQUlLVmZ2SEN1WmZVZzhQRVREeVJBNzNnNDBQeDdxMmM3YVNDNS1feWw2Y3hSUl9CMnRkWmV3UTl3MWJNdFhvckVIVG9WQjRQWHE5T2VRNVBaaVU3UHdXaHJyV0l0Y3hJUFlMZnNKOV84ZEh3NVd3QlJLdXNOakt6VVhGVzhXa3BpMkxTSXRyS2RYU1dpQThES01idzBvQlp5aUp2M2x6MU5yQlE1V2NyQkw1WjlZN052TEpGY0kzZGl3Y0l5ZEJYUXBha1lnSFZPNXpxUHpkZU8t?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSTR4ZGx5XzVHSG03TXJaSmdPYTFBSXFpa3p2dldUVFdjckthLWc3RjBOMmRMWjRBMXQ5MzZ5SE1WQlAxVWNSQUNUbXdzWEZVU0t6T1hpLTl2bVh6RWtvLVZveWc2YW5mYWJwZ3BhQQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美商務部長指財長 應為輝達晶片外流負責",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODlFT29zaFRvamtpODdHNThwbVNKZkpSUlh1QjhGNUVHRlFSMlZabzY3RnFCMVdOYzBhTmx5dHdDVHJuckw0V1BYUEVyX3lOUUEyZmtsMmg0aVRxVXg5dDJSRTRtdktGM0lJX2VtUHFjZHBJdGtLYmY4Z1R2bEtzamVTa09FRklhQk81SUM4V3lWaVR0N1VHTWhCdFM5amppNFM5M2FacG9rRy1UbzZad213TEY1QVNLYTlMLXV0VDFQQXJxeTdGTzNhUG1RcHJ0dkhoN0JjcVd2ZHpDWlZqbjREbWJDUlJ2QWFWTGRnSmVBSVNxQnl3QTAzZ2J0MnNrR1pmNFhpTGpFZXRLRnF5NWZkYVlvREg5RENKSktFSkJEakxqV3JPYmk1cGRRQkhBLVBkXzlwUmYtazJiN3JZ?oc=5"
+        "tag": "MACRO",
+        "title": "各界對美股後市看法- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qLWVHalR1Q1Q5c215U1ExdnYzVHhTT0dnMXhvNHZHcmlLblVsRVl0T0pIWXNESmdGZWFsVGx4ZFA3eE9KMXJiR21DUUJmaVpycnNYd3NFMXNWdnR0LW5XVVVuV3VvYkpwQzVFVzBybHZObHAxMW9R?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "Bill Gates稱黃仁勳非不可或缺 批特朗普干預英偉達董事會",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPQV95V2p6LVdNNldOOHRveHVuaWNYb19NaGNGMzZPVVlkMkNON29DbFM2MnlVbjcxN2JQSl91T1lrZlZnZE50b0xhcHdyZFh1UGVFRllla2VZcjhPRFk3Z0U1cEhKV3VzUF9uT09UM21KQjYyX212aVBYVUk3eW5OS2R4ME92LUtDVFpxY1hMTzZNN2toOEt3cjJCVDBtMmxHVmFielRvMUdrRFQ4TDhkcF84MkI2dEZOZER6Mmd5dEcxOEdCMlVCd2ZVbmJuVHZqZkVEakNSOTZ5NDl4NjZ6VlBiMzVyUXNlcElIZl84WjZOM3MyTjRHRTJPR3NBNFNYWlpYUFR3NUdZY2wyQlpHZ3RQeTJlM3lYcHZJYTBJTkk0QWRoZzQxQzl3TmxPS0ZCWjJCSWhYRWV2clEwMmFLZTl5OVNyalA5bEFWQmN2bkl6T0xTQ1k5Nlp2VGNPcXMxNTRUWFNVRFBLT0hGV0c2bVB1WW8zZ0pacGZVTGdjbmk?oc=5"
+        "title": "美商務部長指財長 應為輝達晶片外流負責",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODlFT29zaFRvamtpODdHNThwbVNKZkpSUlh1QjhGNUVHRlFSMlZabzY3RnFCMVdOYzBhTmx5dHdDVHJuckw0V1BYUEVyX3lOUUEyZmtsMmg0aVRxVXg5dDJSRTRtdktGM0lJX2VtUHFjZHBJdGtLYmY4Z1R2bEtzamVTa09FRklhQk81SUM4V3lWaVR0N1VHTWhCdFM5amppNFM5M2FacG9rRy1UbzZad213TEY1QVNLYTlMLXV0VDFQQXJxeTdGTzNhUG1RcHJ0dkhoN0JjcVd2ZHpDWlZqbjREbWJDUlJ2QWFWTGRnSmVBSVNxQnl3QTAzZ2J0MnNrR1pmNFhpTGpFZXRLRnF5NWZkYVlvREg5RENKSktFSkJEakxqV3JPYmk1cGRRQkhBLVBkXzlwUmYtazJiN3JZ?oc=5"
       }
     ]
   }
