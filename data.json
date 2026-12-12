@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 11, 2026 · 09:32 PM ET",
-  "updated_hkt": "Dec 12, 2026 · 10:32 HKT",
+  "updated_et": "Dec 11, 2026 · 11:13 PM ET",
+  "updated_hkt": "Dec 12, 2026 · 12:13 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 26348.5,
-    "anchor_1600_et": 26316.5,
-    "change_pct": 0.12
+    "price": 26322.5,
+    "anchor_1600_et": 26317.0,
+    "change_pct": 0.02
   },
   "us10y": {
     "yield_pct": 4.88,
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -507,14 +507,14 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV1hyamRZVkMwZEgwZGd5RGxZQ2pTWHNkcTFaSzdsbm1ydGQtRmJlT2toMWRCay0wUTRwVmpxZmd6ZWFCeUFjVDdOOG9LeHJRZWF1OEpuYkZQdjlzVnB4S296a0NVQkF1TkdLRVJQNEl6QmZFYS1qdWpXQWNMa0FiTXcxemVuNU9COGc?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "【美股收市】納指反彈1% 美光升7%、Meta升6% 三大指數全周仍跌逾2%（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
+        "tag": "FED/RATES",
+        "title": "國際｜古爾斯比巴爾金料通脹未受控 聯儲局須再加息",
+        "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNRUs4bldZamJfMlZ0OV9RTUU3bndEakRFOG9LSWc4c2ZBTzkzYUdmNXFwRzJDT0doQjVoeE1JWU9ZQy1tWDJGOXBuVGU3NHc1aU85d3BudmprRThEY3lqUEsxYUpYSTJ3STB2RlV4VTlNQktPeFJOelFXOTlWaFdBU3RqT1hBdEw2U3UxN3d4U1JNQXVFdUdrWG5VWHpWaDB4NDA2YjZYWjk4blkydzFKX2I4QWw1MzF5MUpOeFZ1MVRkVDVCWHRDcUhVNTdsNmMwcVRFSkZCSnZMQ0N3WUdSMjF1T3pvNHRnX0NURHJiZlNCaEhoQ0xvbE1GYkZjWFJNbExIOV9uOGxjcXQ3emtHRktmRnV5V19GVTd4VWJrQnpWdjItMjJMRlBYMFNBREZOZzEweDhYVGdnTkJUeUIyay1MT1NCQ1R1SklVaXpUUXhsZ1pKcEh6MVJOWW5POEswOVJ0dURCTWc?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "科技股收復部分失地 美股費半漲幅逾4%",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOT01hYnh6a2Vham0yaFRfOGowZjZVNnBnMmtwVi02ckFPLWFZNl9MQlp1Z05pY1A5WnZJc1V4bjhiWUVYZWo3LU5Scm5aQktSLVRBUnF1UWQ5MkFzV3BhTVRlMFN6aURfZE9VTHRoOE1WVHJZZk1lMm05NjlscWRLSG1CUW9pQzllc01iTHhfYl92NGdtNEVIbTVUSEpxdlREY3VZaXNtekVzazVKaVFreXdiRG1GNUFubXpGa21kUnFpMHpxODc1Q1dJV2VlTmFMX1FfaE1xdld0aFAwT2JYTERxNHl5VUg5UnVHZE5MR25QaXpUWDNvT1lsSFNlZHF0d0o1aEFnVHNYckI0djJEOEEtUmlSQQ?oc=5"
+        "title": "【美股收市】納指反彈1% 美光升7%、Meta升6% 三大指數全周仍跌逾2%（不斷更新）",
+        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNclNFUFZ1QU9BWUNaUDF1Sjctdk41WjE4amFMOXUwWFdiNzdRM19nQ2RtRXlSMVJYN29kb2dBNjlZaWRhYlFrRG5YaERBQnYtSnJxeHU5aDZqcmEzbGZ5M2tFMlZiTHp0Q29ab002dTBEb0J2ZnVDaEJSSkRZbGcxMndCT1JWdUlfdzJDNFZiMkRlZGwyRzJEa0gxUWdzLVZiaXBNbGtmMlVfekF1S0c2bEZCSFJGNHlndVFOb19ZS21jUmEwQThMc0swUjl4alRuajZjanEwcU10RmU0Ry1QY2cwWXNpYzE2TzZta1Y0Mmd5WFJkellaX3hEUDZZT0lBQm1pSklHTTJxaUxCVGliQXU4eFdwNDdBOEJpd29ZQmxZeXozbmNjdmpEd0JmYVNWVlVqMHJxcTVOY2Jod1FxY1lEeFNQQklqZXhXUVMwenpibG5lY1dCcjJxTWJoT18xaDY1TnJGZ0tUelFZLVgzVk1rZXNscEVrX3BiV1FYNU5na0tZbENXa3NhX1JGaWxzaG9VeUJCdXloZHVlaU9uZ192ZFdxRlV3U3JpbkJoR1dkdGpPVnhtMUpTYTBObGRZS2R1QWxVallPUW40aUh5MQ?oc=5"
       },
       {
         "tag": "FED/RATES",
