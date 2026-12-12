@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 01:59 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 02:59 HKT",
+  "updated_et": "Dec 12, 2026 · 03:20 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 04:20 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26317.0,
+    "anchor_1600_et": 26316.5,
     "change_pct": 0.02
   },
   "us10y": {
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -518,8 +518,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股23小時交易首周平穩落地 英偉達夜盤成交22億美元",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvYjhfcnNNLWFHSEttUVg4VFlXNE9nbnpBd0VJVDh1LVQ0Y3VMWnhnbmJLdEMwOGpLa2c1NEtjYUJEWXNSNkUyOUl2RTI4bGJqbDJJWHYxWTBJVUZZU3ZRZVdORzU?oc=5"
+        "title": "美商務部長指財長 應為輝達晶片外流負責",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPODlFT29zaFRvamtpODdHNThwbVNKZkpSUlh1QjhGNUVHRlFSMlZabzY3RnFCMVdOYzBhTmx5dHdDVHJuckw0V1BYUEVyX3lOUUEyZmtsMmg0aVRxVXg5dDJSRTRtdktGM0lJX2VtUHFjZHBJdGtLYmY4Z1R2bEtzamVTa09FRklhQk81SUM4V3lWaVR0N1VHTWhCdFM5amppNFM5M2FacG9rRy1UbzZad213TEY1QVNLYTlMLXV0VDFQQXJxeTdGTzNhUG1RcHJ0dkhoN0JjcVd2ZHpDWlZqbjREbWJDUlJ2QWFWTGRnSmVBSVNxQnl3QTAzZ2J0MnNrR1pmNFhpTGpFZXRLRnF5NWZkYVlvREg5RENKSktFSkJEakxqV3JPYmk1cGRRQkhBLVBkXzlwUmYtazJiN3JZ?oc=5"
       },
       {
         "tag": "SEMI",
