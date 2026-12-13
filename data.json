@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 11:28 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 12:28 HKT",
+  "updated_et": "Dec 13, 2026 · 01:41 AM ET",
+  "updated_hkt": "Dec 13, 2026 · 14:41 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,14 +136,14 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26317.0,
+    "anchor_1600_et": 26316.5,
     "change_pct": 0.02
   },
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.84,
-    "zn_change_pct": 0.25,
+    "zn_price": 106.73,
+    "zn_change_pct": 0.15,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,12 +192,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
@@ -208,7 +208,7 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
@@ -513,18 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "據報黃樂辭職後續參與Megaspeed業務 本人控制公司疑轉運出售輝達晶片",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYnkwUnlGWm0zc3ZLMlFVd2VURWRfX0gxTW1LbUNKYWpacUN0cS1ZVVg2dy1RYlBSYWxDZVB6SU5OemNqSTVhMy1JZGZZVTlLYVRjcG04OXhvbWpyNklpeU0xTGxkM3ZscUVDUEVZeWtDX0xCdFZnUmVPX28zMkJfeU9WWm03ZEV6bU53Vm9jUzE4Z3RGZFgxNDBmTGlCUHhiVnFjeERtUGRhWFFna3ZLYnpqN2JyTnh3QkF6RTlCZUY1a1RlUlNWb3dXRlFGRGp5WnRSX0szSmpOUU1yOHdlUmEzazNsZWIwSUZ0SWRaM0tKbHRLOU5fMGpiLVBjMHk5ZTNLaGlFb2pDamJ5aWhpTjViRzBNdW43X2dudkJJN0t4QlhPUmg4Nk5kS0tJdVQwTmxMdUZmbTlqdjlWN2pXb1hwNWI2VVJFd0JPTWJ1TWo0N2RPWGRzVk1FSV9Md0pockR6c05XYnZQbzdiVEVXa3FIQ1FTdFRkRW9mT0RLQ3BsNTFpdUUxUlA1THlSeTRKeU40b0hUWQ?oc=5"
+        "title": "$英偉達 (NVDA.US)$$谷歌-A (GOOGL.US)$$閃迪(SNDK.US)$$Anthropic (AN...",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNm52QThkSHlrT1NhYmR6TFZ6NG1TZTZFWU5SX01nV1V2dGNsTWM1SDJqMURES0hkMjJLWjJFQWFTMURXeHVXaUxMckJVYjB1SXVJZVg5NVpvbktEMFZCeTBXaG1yT1hzOHRGM1JRZHFsbEs0cUgtNFRhTHZvOGcwelQ5aFRfRkJETThfY3dCVDd5Y0VhVU1hYXNGaTZTbThMc21iSVJ4NVJVbHlsQjdiWHJXYWtmRHMxck95QS1TYw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達晶片「只租不賣」防走私：鎖得了伺服器，為何仍鎖不住中國遠端算力？",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEUm9VNk9YcTBEaWR5bkttMC05UHl3eHpnbVNBZ3NVNEZVSzJTd1RMTHpIVjBrUUFaU1JJQmFtTWYzc0JLaWpuWEFINTZ3SmQyR1VkdA?oc=5"
+        "title": "美股“23*5”交易首週日均成交額達82億美元，英偉達、半導體ETF成交易主力",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUXZyX1dQanpLMWhXR21ydXIwLUpMbmtiTkJRT1ljVnpLV3Q4X2V4X0daS3d4UmtoajJ6Ny0xT3phV0hMM3BvRXl2NlFSMUJTYVFQRDdoaGVvTVZFREw5blJEajhyQWp2ZlNDYWxFSE12SGZzVHVtakVDNDRZUy1JX04ydWNuVTh0S0E?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "納斯達克100指數下周一起調整 納入Anthropic等5隻股份",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29tN1c1Mzhjd19icEhScWVDQURIMDVTd0dLLU5vNC1QcW43THdHS3JVWFBvZWJ6MVZua1VUeXRXblQ5cWNHaTRCU215MDBJeHlVWlY4em9oRUJSTl9aWlJxWW9hRlJMZXFJUlVXQjFTdzAyR1hKejQwY04ycmtUMVRDVGNwclhGVkw4RENYVQ?oc=5"
+        "tag": "MACRO",
+        "title": "各界對美股後市看法- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qLWVHalR1Q1Q5c215U1ExdnYzVHhTT0dnMXhvNHZHcmlLblVsRVl0T0pIWXNESmdGZWFsVGx4ZFA3eE9KMXJiR21DUUJmaVpycnNYd3NFMXNWdnR0LW5XVVVuV3VvYkpwQzVFVzBybHZObHAxMW9R?oc=5"
       }
     ]
   }
