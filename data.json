@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 06:40 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 07:40 HKT",
+  "updated_et": "Dec 12, 2026 · 07:50 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 08:50 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26316.5,
+    "anchor_1600_et": 26317.0,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -497,14 +497,19 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股“網安三巨頭”年內股價全部翻倍美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPazJNNDE0TnN6dUVyeXhZdDJNc2cwQy1hTWU0RVpHNVdHQ3g2cFBEaEdFcnZ4Y0ktcmFqRVZ3R212UXZXbVNqN0xVZkhQMUtmSExnLW5IdXRYc0pvWko1RzRFNTNqcXhycE9XeFd3Nm9JOTMwYm16NEFqMnBuMnQ0RUh0OUg0ekVENlE?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "趁低吸納買盤撐起科技股 美股短期震盪恐未止 美聯儲放「鷹」疊加AI融資憂慮 分析籲勿重注單一板塊",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美國的銀行股重挫並跌入熊市美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTWJubTZtTXp1RFZPRWdXRk5fc3EwN0hhYWV1WVpyNEotQ3lrbmRYaW5TcThmaDdidFk2S3Z5ejdPUEtqaXljS2JSaF92Z1NYMVpFb05Ia200MVIxNHgtSV9JVUdvTW9tUnAyX1NWTTV1TkNNR2o0LThQbUl3Zm9yUmFidVVYR1lQM1E?oc=5"
+        "tag": "SEMI",
+        "title": "輝達仍是市場寵兒！美股23/5交易首周成交22億美元 高波動吸引短線交易",
+        "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPS3VwWWtXUUF2TVpPTGx5S2c5d2hlbmIxVmEwdi04cHNrLW1EWUJkWXBCcm02bW5hWUdlemdoY1hKZmJTTjh6bzBqTzdKalFScEVmSUp3cU1PRHJNOEw3VmdWQXVyU1BkejBGenlWcEZ6ZV9qSWtOaXM0U1ZyaXM5dmdWck9DcVBNOXV6aDFiV2MycmVxMXk2aTJDU0dESU15TGdKU2RiTlloUC15MldjUTlkcXFVVEJtbzE2NXhFUFZuV083ZjdUSXg4ZU9kdzJiSjh0elVfT3lpaWpaWHJxaC13NEpRUzJHcDh6aWNVTDY2Y05rdHlmUHliRXU1aXl4SjY4Z2JSMDA2bDRtd1k2SWNNSFN2Ylc5eldqWV9Wc2UwWnV0cmdfVmNLVTZzVXY2TU0tNVEwemI0Q1hBRHBWb0FDeE53QUpqdVdSd0Y1a0RWem16cS13NDBnREpzNXRYUm9kZlYyaG5jNW5fSHJCQUJUbllaRkE1bEhuNjVNNW9mWVk3QUtiemRCWGVDR3otdlNzZ0JBT0V2alF6SzlSTHVVeFZpZm5BWXNhbkZpc1RMdkJiaWc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -517,14 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYnkwUnlGWm0zc3ZLMlFVd2VURWRfX0gxTW1LbUNKYWpacUN0cS1ZVVg2dy1RYlBSYWxDZVB6SU5OemNqSTVhMy1JZGZZVTlLYVRjcG04OXhvbWpyNklpeU0xTGxkM3ZscUVDUEVZeWtDX0xCdFZnUmVPX28zMkJfeU9WWm03ZEV6bU53Vm9jUzE4Z3RGZFgxNDBmTGlCUHhiVnFjeERtUGRhWFFna3ZLYnpqN2JyTnh3QkF6RTlCZUY1a1RlUlNWb3dXRlFGRGp5WnRSX0szSmpOUU1yOHdlUmEzazNsZWIwSUZ0SWRaM0tKbHRLOU5fMGpiLVBjMHk5ZTNLaGlFb2pDamJ5aWhpTjViRzBNdW43X2dudkJJN0t4QlhPUmg4Nk5kS0tJdVQwTmxMdUZmbTlqdjlWN2pXb1hwNWI2VVJFd0JPTWJ1TWo0N2RPWGRzVk1FSV9Md0pockR6c05XYnZQbzdiVEVXa3FIQ1FTdFRkRW9mT0RLQ3BsNTFpdUUxUlA1THlSeTRKeU40b0hUWQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股年底行情告急？下週迎3大關鍵考驗",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNby05X0RwNzVmcHIyRjg4Um5pdTNtNGFjZ2MtU1I4SUhBTEptNHdGU0Y2Vlc1X2lvX1BYdmppamVkQThMUkQzRnBJb3hUSEpIc3dLZi1iTjRJTHdZZHFmaUJUZHJFUmZaQlFBZS1aTWNJMXpWOHFtOEc4bS1Wa0V4Skc0SXFhOExBbEtZYThQLVBQTUdxdU16NUtOOVRTejFvZnZUYjg1VVJVMGctQ1NZSkQycTc5bU5XaWN1azJob2NKbTBXV1pITUdKY0FLUmlpY0ZNYWNObWl0Q0c4X2lFSnd4aGtZRmpTeGxZMHdRN2pzUlk0dF9Da3FsWGNDa2U5NVZzM2R1c29tdWxuNW1CUV96NV9zUQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "各界對美股後市看法- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qLWVHalR1Q1Q5c215U1ExdnYzVHhTT0dnMXhvNHZHcmlLblVsRVl0T0pIWXNESmdGZWFsVGx4ZFA3eE9KMXJiR21DUUJmaVpycnNYd3NFMXNWdnR0LW5XVVVuV3VvYkpwQzVFVzBybHZObHAxMW9R?oc=5"
+        "tag": "SEMI",
+        "title": "輝達晶片「只租不賣」防走私：鎖得了伺服器，為何仍鎖不住中國遠端算力？",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEUm9VNk9YcTBEaWR5bkttMC05UHl3eHpnbVNBZ3NVNEZVSzJTd1RMTHpIVjBrUUFaU1JJQmFtTWYzc0JLaWpuWEFINTZ3SmQyR1VkdA?oc=5"
       }
     ]
   }
