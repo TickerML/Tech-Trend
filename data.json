@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 13, 2026 · 11:32 AM ET",
-  "updated_hkt": "Dec 14, 2026 · 00:32 HKT",
+  "updated_et": "Dec 13, 2026 · 12:41 PM ET",
+  "updated_hkt": "Dec 14, 2026 · 01:41 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26317.0,
+    "anchor_1600_et": 26316.5,
     "change_pct": 0.02
   },
   "us10y": {
@@ -196,24 +196,24 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -507,9 +507,9 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXRCVk11a0VtZHlxcWNxb3hERDZEdW5TbHE5MDR0eXZxM0VjTmhKTGNNOHNMaDhOWEFlR0hrOExETDF5X29pdjdXLWlOd0hRT3AxbmFWSHdiazYySDYzbWdHSy1VcGw0YS1oQ2p4b0dZNEJfeG1IUUFaQm5rX0MyQXBJSmNFQVAx?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "中信證券國際等首批中資券商推出美股23小時交易服務",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMi0xRnZJRUJCa0FJdklENDdxU0N5TC1nYkI4akRnbVZwdzZlb2dWenhaa0xXc2pCMFMyT3h3dVlNZ1RtNXQxcFhLZHUwcTl0ZzhZczZQclNIcGNFd2hGZ044MzI?oc=5"
+        "tag": "FED/RATES",
+        "title": "近兩年首次，美債2年期和5年期收益率曲線重新倒掛！",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2RvZjRwcENtTmdwTE14RXE4c3BwSFVCa2N2amMzdklYWnU0Z2h4NXhScnNZRWFyTHRXR2U0QXp2ZWx1bEtTS0cyaDJQSElOcTZoSXBTUHhQNGxxNkRjYk9xU3pQZDRLby1WNDhQSWhidEppbTRQbm5mT20welVKLVdmY0ZYRElGZUVWcVNtZjhmM0pIazYwRFgzMjVmOW5wcnlIUk16LUZnaEk?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY2dpYUJscnM4TUJpQy03dnZWcjBjWFdrQlJkOFJrUHNfbG9rcDJEc0M0TXZPTEV5UE9LTnN1bWxCZVBtTGVNS25XZkpScXFja0REVkpVRjAycTlpTVdkUi1NVmpRR2dUMEZsQnpuZHJYbVM0SkRqUFpwX3ZMdWF4NDFlY0NPTFZ6cU9CenlQU3VBY3o2NFY4SGc4eFNDQmd2WVBQU2hpWjE4a0VfTlFNQ29ITDc4cnhJR19OZEhuZXdPQVU1RjRFT2FfMUhhNkZTUTl5QVVtb1ppTmFqLTVvbGpWOXVCQnhWM2x0UnVfVzlQZ2ZpZ1RvZk9hS2gwa2hNWnBrTDM4aGFlNXljNzhrc09reUVLdDdGcFNWZEhsTFpVRkI0WldHdXdob3BDTDA2N19HM2NnYklxaC03dFAwVm14VFRUSVo2UzFGUW0yUUZfWHJ5WkVKaXVJRk1mWjNT?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "美股｜甲骨文次季業績前夕 大行料盈利縮近兩成 大摩目標價降至180美元",
+        "url": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxQdzZMMndhU3NKTl9PeTV1aElnNVdUckNURHFjM1pnRm9zSDQxWEJDUkpDVG5qVUhaVTlJZm9ERnBabmNpVWF3c2JyT185dkFPeVRNc00zT0dLMktTdXVqVUQ1VGFjbmZYT2xlTy0tYmVNTjlsZTVWQ2l6ZUFhem9FUFI2MDdqUUJ1S3lVdW9ES0pCNWVuU1Fzd2dQZ3JNeDVadi11dml6ZG1MdjNEbTh1cGRHakttdE1DY3YwNE1yQTlBeHFTVUozbE1yeUEtaTYwbEtKdTdXeGl6azllZklCVlFNVUZWUkJKa0VqOGpiV2FfY25hcjc3am5TOWk0cXA4X3AwNDRiTXFlcG9aMm1qV1FqeEtHcUJneTRGeWUwVEFVRk44LU5jOGx2SXFqd2hWT3VjbzJtSGI2RG5qMDA2TEd5WE81VHgtX0U4dnprQUhrM2R1VlJ5bG9ob0xwdkxDSkJkeXRFN3p0dGdrRkg0T3o2ekRQV0NOcUVKNGdKZ1lIVmp6TS11ZlNfbW95dm0xMjEzeWk4cnVmdGh0cmh1bGw1VVFHR3k4eV9zUnprR1pZazFDRDhZVTV0NTY0SVlJTUZEazRRQ1NCeEZLQmZ0M2x3?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "CRWV｜納指剔除CoreWeave納入通用汽車Anthropic",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0ZuRXpSenQ5a2tfeXk4c09JcVVlLUZUakI4dHJ6RXlpeVV0RlllUnVJODlQUnd2bWpsRllVUWlCQzBoVk05UTVFR2ZLSU1Ldy1fek5IOFpBRXBfYng2UlBEb2VldHFaaGdNajdiYlJZY2ZRZTYzZjI4Yk1hWEhMcnNoeWhtSVctUzViNC1NWjJySHpxd1BacGdHaWZmbEJPemNTWjI5LV84UGZ4QWpHcmxGYmcxSGFzM1JPX0FHV1gtZG9sakFlbmVmQ3NydGxybW5WQlNRVjkwR1pLYmNBdVlVcnRfcnhsR2ZTY0xVRGp0UQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達風波引發政府內閧 盧特尼克與貝森特互相卸責",
-        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPbHZoQ002RGswRjJpTUFOM3hlMDI2MzJqUEk3dWxvUFVnLWg2VVRjeDNZam9hM3F0ajV5MDlaOHBUYmpsNmFIUFNMWnp0M0dDdm83Ull6cGhsVHB0NmVnZ0lKc25LNHN6cjFVa1REaWxUQi1aelY2ZTNEakN6MzRFWU5qN0xId3VwVmwxbmx0RTFocXdPNmQzWHpyNmZfQUt3UnRhU2NDZS12WEJlY2w2RlNoN3hVYUc0YkdhVGI5TzNlWE5SR3BIVW9uVkplLTVBbklZREtnbFRMM3RrRTJGZ2lfcHdzVlIyNTdCNmRlcm1GYi1rNkx6UmFjLVFnVWNVZ211WDNKNlVqRzhmc0hRck95MDE0cjJBTDJDMkpNNXZaN1IzVVdsR1lfR2xSdmxmVEVQeGtvbl9UN3ppVW16bTRlSFM3elFtQzY5T1R2aUVMZTF4eHNPZ2doUGVFWnQ0eDdjamdLUVJTdFhJZmI5bHpKd3RzTlE?oc=5"
       }
     ]
   }
