@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 13, 2026 · 03:43 AM ET",
-  "updated_hkt": "Dec 13, 2026 · 16:43 HKT",
+  "updated_et": "Dec 13, 2026 · 05:08 AM ET",
+  "updated_hkt": "Dec 13, 2026 · 18:08 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -142,8 +142,8 @@
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.84,
-    "zn_change_pct": 0.25,
+    "zn_price": 106.73,
+    "zn_change_pct": 0.15,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,12 +192,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
@@ -205,15 +205,15 @@
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,6 +502,11 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVNCVk44NXlqcXhDZm1uRWRjMlV3bng0R19oLUxpc3BJRHBQQlVtOG9XOVB5T1lJaFRLMXdyU2k1WGgtcDVhQzRYUHhIT3EtZlZ0cnRuQXFaT1Y5YjNpdFRBMHpGRDh6S3RWX05kWU5vZ0RzOUtBbEZJeDZJc0RhX1dfVjhnNThLUlE?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "CRWV｜納指剔除CoreWeave納入通用汽車Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0ZuRXpSenQ5a2tfeXk4c09JcVVlLUZUakI4dHJ6RXlpeVV0RlllUnVJODlQUnd2bWpsRllVUWlCQzBoVk05UTVFR2ZLSU1Ldy1fek5IOFpBRXBfYng2UlBEb2VldHFaaGdNajdiYlJZY2ZRZTYzZjI4Yk1hWEhMcnNoeWhtSVctUzViNC1NWjJySHpxd1BacGdHaWZmbEJPemNTWjI5LV84UGZ4QWpHcmxGYmcxSGFzM1JPX0FHV1gtZG9sakFlbmVmQ3NydGxybW5WQlNRVjkwR1pLYmNBdVlVcnRfcnhsR2ZTY0xVRGp0UQ?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdWpsZTlUcVlHQk5xRDRxTm1scWZEWk5rVmZPenpYMTRORDh3aE12dHB3YnFLOGQtVnBqN3N1WGVYQ3hjcURWUHlNVkRQckVXcVd0UFhnNktfTEluMGgzb0pJeUJCVDB3VmF6UVhkbUVCTEZZN3dKb1YwbDJYdDg4ampKekdyUmJtQ1FnbW9CWWhMQkFoWVlRWl9xM2tiVEV5aEdQak03VjdmYXJwS0ExWUluVHlKaWN1WWl3WnRWd292Y1RoOTd0Ml9sdFFWdnByaFQyTHhBbXJURXdVT0xNUG95ME03bnVROVBwVy0zNGJvaEM0czJibEpxa0dZV2RZLTRoUDJRdUgwVzBicC1qWU5xTzRfU01CVnhjeGtWZDJkV3JHVVczSXpJcDM?oc=5"
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "美股｜納指年度改組 通用汽車與Anthropic入圍 CoreWeave遭剔出",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcFdvaldzckZPbGV3Z2ctMkUtZzVIWV80RmEwbjJOeV95eFBzWHZqeTJuRGh1VDZhLXRKNWRqYkJiM3ZSdUgxdTExYWRZcWRFNWJiOUl2TlhKU3VQYXA3V1JHX0tvRVVYOEl6QnEySUNiUl90TWRvRGNvUHBZOGZQdXdIelVHbm5qblBTUHE2SS05d3hGRHM5T0laVF9SdmdnSWZyVU1SMVBZejljZWNKTm5aYk5pSEVwYzUwNHhPVWxKZXpVeVNmQkJTVWhET2MtQWxyZmVOUjBWeGVMOFpnbFp2d3lsYUZXYlBFQTVDUURNcUtGenE1VEdNRTFzWFQ2cDg5NVl0ckVKM0E2bWV5V0xsdFVOcUU0d01YTHZTVXc0RFNEM3dpbEIzamlxMnBGZDFQblNkTWtzMVdhQ0xsR0plSWppb056Ql9YQlVBNWd3aGtnRTlPenJsOWJGMUFZZmc?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "抓到了！中國疑藏4萬顆輝達管制晶片 百度意外洩密3分鐘急刪仍露餡",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05VjlKRzhsMnJyUnd1ZzJ6b2JRQ3pwNGt3RlRRYnA3RFdiUDFoaXdYaVRySGE3VGJYOEVVQ2xxZGtUeG9jbjVKcXJWS2Z4bmRUZmZ3VmhZdnE2MkYzRkJZ0gFkQVVfeXFMUHoxV2VoOHk5U3ZtRzlKZmkzNmE0NWlGaEhzcjNGQ3FkeWs0aFR3MldDeVdvU1YzMk5UNU9uOFZURGlhTGtHUW1jZDVTb2dSbWZ3aUx3QXFKVDJ0NmtUa0pnRnkyZQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達海外晶片只租不賣 防轉運亦要承擔折舊",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xZFN1MGVrUDZqamNRUmNhZS1NLUNNaW9zM1N3emZFb1ZpYm9wQ05wZk5rWS1Nbkpad0RmVV9ReWVqQ25SYi1SaUZJX2I4R2ZtRkJF?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "納斯達克100指數下周一起調整 納入Anthropic等5隻股份",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29tN1c1Mzhjd19icEhScWVDQURIMDVTd0dLLU5vNC1QcW43THdHS3JVWFBvZWJ6MVZua1VUeXRXblQ5cWNHaTRCU215MDBJeHlVWlY4em9oRUJSTl9aWlJxWW9hRlJMZXFJUlVXQjFTdzAyR1hKejQwY04ycmtUMVRDVGNwclhGVkw4RENYVQ?oc=5"
       }
     ]
   }
