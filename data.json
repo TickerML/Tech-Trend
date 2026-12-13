@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 13, 2026 · 10:19 AM ET",
-  "updated_hkt": "Dec 13, 2026 · 23:19 HKT",
+  "updated_et": "Dec 13, 2026 · 11:32 AM ET",
+  "updated_hkt": "Dec 14, 2026 · 00:32 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
         "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
       },
@@ -488,28 +493,18 @@
         "tag": "SEMI",
         "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
         "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
       }
     ],
     "zh": [
       {
         "tag": "MACRO",
-        "title": "美股前瞻：投資人依舊深陷悲觀情緒 美光財報、盧特尼克作證受矚目",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxNSmZ4V3lOdzNocE00UTBaS2xXTnhDRVZ1VmZtMjNIQnNlbmhCbXltcmtsYUhqQzVJZG5DWVNFdTZ2d3lnUHZybDg3U19yT19pc1Q5WHB2OWthOHhGcnBuOGlsR3VGT1c3d2R3azhSZHBOQWFfMm1aWmEwQkduNm1VRzEzb0RFWDBtU0t1ZVZDQmxXdW5HLU9VRTY1V19sVnMxNHdQcGZ0VWE0TWNjN2ttS0haa1NfOEFRU1BUdjg5NzJ0WGNQbDJTOW9XTG1rbFgxdmtaNDVWVU9NdUJROElNWmVud3VZQWdfOUd0ZDNwdUJLUFF1cEE0dXJfRk5aM01SdDRPOVdTOVdPT1EyQ1JoaFlUeTUxWDZkaTNWcEtmXzNKck5vaGlGU0VSTDBDM0tCTVE4NW16bEZTQ1dnWmFiVDdZbGRhR2U4SmIxVm1XVVVQT2VINW5wNWlyR0tXa09NZi1MSjRwNjZLNUozQnZSNFNmWFlBek9IZjlhV3BxR3g1YmwzUTlUdkJUdFVTcXpHWmQ1dVJzblJHOTFLSXdCVDZRRFRjOEU?oc=5"
+        "title": "美股｜美股觀望11月PPI 甲骨文美光本周接力放榜",
+        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQb214MFRtbVV6VjVzSVA0YjI3ZU1sbFlpQm5ycTJiNUQ0Z0dQS3pIU29sOHVWQTBkWEdRWnlQU2t4aUxyVDdvajVkV2diMDVNeDlPUlJWbmFWTjJXV1FldUZYc294eWZjenhuaW9Bd1JkZWVxaUdJNFlVYnVUVXNUa3pmZ1FLeWxIdktrYl80MWNYRU9EeVdRcXI5cktCN2ZmdnU2MFRIeUxnZDIyS1k2U0I2eFpzMjBNWUROOXlNT1FtUGp0em8yM3Z5SVFsNUd3ZjZFYlBSY1dhWEd5dE5yVlZVVWhmZEdrZFhvSkVtaFZOU04tX0s1SGZpcHJtTko5ZFd2cDVRamtvdVlxTmJlVWxDNHZ3bW1jUWdNVnZuUFdVb3REVzFZTEpaUkF4QUs5Y2VZQWo1X1NKYmVCLU5B?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美國開放401(k)投資比特幣！買盤何時到位？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXRCVk11a0VtZHlxcWNxb3hERDZEdW5TbHE5MDR0eXZxM0VjTmhKTGNNOHNMaDhOWEFlR0hrOExETDF5X29pdjdXLWlOd0hRT3AxbmFWSHdiazYySDYzbWdHSy1VcGw0YS1oQ2p4b0dZNEJfeG1IUUFaQm5rX0MyQXBJSmNFQVAx?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "近兩年首次，美債2年期和5年期收益率曲線重新倒掛！",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2RvZjRwcENtTmdwTE14RXE4c3BwSFVCa2N2amMzdklYWnU0Z2h4NXhScnNZRWFyTHRXR2U0QXp2ZWx1bEtTS0cyaDJQSElOcTZoSXBTUHhQNGxxNkRjYk9xU3pQZDRLby1WNDhQSWhidEppbTRQbm5mT20welVKLVdmY0ZYRElGZUVWcVNtZjhmM0pIazYwRFgzMjVmOW5wcnlIUk16LUZnaEk?oc=5"
       },
       {
         "tag": "MACRO",
@@ -525,6 +520,11 @@
         "tag": "AI/TECH",
         "title": "CRWV｜納指剔除CoreWeave納入通用汽車Anthropic",
         "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0ZuRXpSenQ5a2tfeXk4c09JcVVlLUZUakI4dHJ6RXlpeVV0RlllUnVJODlQUnd2bWpsRllVUWlCQzBoVk05UTVFR2ZLSU1Ldy1fek5IOFpBRXBfYng2UlBEb2VldHFaaGdNajdiYlJZY2ZRZTYzZjI4Yk1hWEhMcnNoeWhtSVctUzViNC1NWjJySHpxd1BacGdHaWZmbEJPemNTWjI5LV84UGZ4QWpHcmxGYmcxSGFzM1JPX0FHV1gtZG9sakFlbmVmQ3NydGxybW5WQlNRVjkwR1pLYmNBdVlVcnRfcnhsR2ZTY0xVRGp0UQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達風波引發政府內閧 盧特尼克與貝森特互相卸責",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPbHZoQ002RGswRjJpTUFOM3hlMDI2MzJqUEk3dWxvUFVnLWg2VVRjeDNZam9hM3F0ajV5MDlaOHBUYmpsNmFIUFNMWnp0M0dDdm83Ull6cGhsVHB0NmVnZ0lKc25LNHN6cjFVa1REaWxUQi1aelY2ZTNEakN6MzRFWU5qN0xId3VwVmwxbmx0RTFocXdPNmQzWHpyNmZfQUt3UnRhU2NDZS12WEJlY2w2RlNoN3hVYUc0YkdhVGI5TzNlWE5SR3BIVW9uVkplLTVBbklZREtnbFRMM3RrRTJGZ2lfcHdzVlIyNTdCNmRlcm1GYi1rNkx6UmFjLVFnVWNVZ211WDNKNlVqRzhmc0hRck95MDE0cjJBTDJDMkpNNXZaN1IzVVdsR1lfR2xSdmxmVEVQeGtvbl9UN3ppVW16bTRlSFM3elFtQzY5T1R2aUVMZTF4eHNPZ2doUGVFWnQ0eDdjamdLUVJTdFhJZmI5bHpKd3RzTlE?oc=5"
       }
     ]
   }
