@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 07:50 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 08:50 HKT",
+  "updated_et": "Dec 12, 2026 · 09:36 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 10:36 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26317.0,
+    "anchor_1600_et": 26316.5,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
@@ -499,7 +499,7 @@
       {
         "tag": "MACRO",
         "title": "美股“網安三巨頭”年內股價全部翻倍美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPazJNNDE0TnN6dUVyeXhZdDJNc2cwQy1hTWU0RVpHNVdHQ3g2cFBEaEdFcnZ4Y0ktcmFqRVZ3R212UXZXbVNqN0xVZkhQMUtmSExnLW5IdXRYc0pvWko1RzRFNTNqcXhycE9XeFd3Nm9JOTMwYm16NEFqMnBuMnQ0RUh0OUg0ekVENlE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeVZzbUZNc0NrT3RCWnBodjVfM1pBSnNsY3A2U1owc0M3SmQ3TmtOMjJySUpmNGU5bHo4X3VyWkdaYUp0alN0RmMtRWpZM2RqMXRQR3l1b2lUWHV6ZkpzVWNVazJOZWhzRjgzT0FURW10amxSdUpyT2tUM1NBZ0JEX2c5RG1MWlVjZXc?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNWFJ1VE9PYVRjWlNPYmp6WWZ4d1hUVDBsTklnZ3VDUDA4SnR0VnA0M1VoTTNUQ1FDSlFXZllrX1RoeUNWYjdyNVdmX25uNnJzX3hnRmJtNVBubFpVaVNCVVhsQVFZdXRJeEZybEVCd1dsX3VfX2pTMmxoSFgyTEg2V21kYUpBUzQzOW8xdEVuWXB6c2gwWGQxN2p2N2ZwM0VVVkpLQ1FfZF9OUXpSUFd0RGdrYmtqZEZ2Nk1EOEpiRUV1RVNGM1VKMU1BSjNIaW0wOEtUX3ZlZWstNkRCNTR6MlkwbWo1bTFMRm1PZUtRWFRSLTVkeC1qdzZ0Z3d5em1PUnRkcmZ5RU5mUl9GX0Z1WHpjQmRYeTdaSTQ1UTYwekxXUm1aR0tWOGFuQ3lvbnBLcU5CUDYtV01GRXVFUnQ5di1FUWEtR29RTXFyWXh0RkJ3LVBJ?oc=5"
-      },
-      {
-        "tag": "SEMI",
         "title": "據報黃樂辭職後續參與Megaspeed業務 本人控制公司疑轉運出售輝達晶片",
         "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOYnkwUnlGWm0zc3ZLMlFVd2VURWRfX0gxTW1LbUNKYWpacUN0cS1ZVVg2dy1RYlBSYWxDZVB6SU5OemNqSTVhMy1JZGZZVTlLYVRjcG04OXhvbWpyNklpeU0xTGxkM3ZscUVDUEVZeWtDX0xCdFZnUmVPX28zMkJfeU9WWm03ZEV6bU53Vm9jUzE4Z3RGZFgxNDBmTGlCUHhiVnFjeERtUGRhWFFna3ZLYnpqN2JyTnh3QkF6RTlCZUY1a1RlUlNWb3dXRlFGRGp5WnRSX0szSmpOUU1yOHdlUmEzazNsZWIwSUZ0SWRaM0tKbHRLOU5fMGpiLVBjMHk5ZTNLaGlFb2pDamJ5aWhpTjViRzBNdW43X2dudkJJN0t4QlhPUmg4Nk5kS0tJdVQwTmxMdUZmbTlqdjlWN2pXb1hwNWI2VVJFd0JPTWJ1TWo0N2RPWGRzVk1FSV9Md0pockR6c05XYnZQbzdiVEVXa3FIQ1FTdFRkRW9mT0RLQ3BsNTFpdUUxUlA1THlSeTRKeU40b0hUWQ?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達晶片「只租不賣」防走私：鎖得了伺服器，為何仍鎖不住中國遠端算力？",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEUm9VNk9YcTBEaWR5bkttMC05UHl3eHpnbVNBZ3NVNEZVSzJTd1RMTHpIVjBrUUFaU1JJQmFtTWYzc0JLaWpuWEFINTZ3SmQyR1VkdA?oc=5"
+        "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
+        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNWFJ1VE9PYVRjWlNPYmp6WWZ4d1hUVDBsTklnZ3VDUDA4SnR0VnA0M1VoTTNUQ1FDSlFXZllrX1RoeUNWYjdyNVdmX25uNnJzX3hnRmJtNVBubFpVaVNCVVhsQVFZdXRJeEZybEVCd1dsX3VfX2pTMmxoSFgyTEg2V21kYUpBUzQzOW8xdEVuWXB6c2gwWGQxN2p2N2ZwM0VVVkpLQ1FfZF9OUXpSUFd0RGdrYmtqZEZ2Nk1EOEpiRUV1RVNGM1VKMU1BSjNIaW0wOEtUX3ZlZWstNkRCNTR6MlkwbWo1bTFMRm1PZUtRWFRSLTVkeC1qdzZ0Z3d5em1PUnRkcmZ5RU5mUl9GX0Z1WHpjQmRYeTdaSTQ1UTYwekxXUm1aR0tWOGFuQ3lvbnBLcU5CUDYtV01GRXVFUnQ5di1FUWEtR29RTXFyWXh0RkJ3LVBJ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股“網安三巨頭”年內股價全部翻倍",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mbi10cjAzeWdsTlFxOFRPcU1TSWNtQkhFZElxNXRidjUxMlE1ckZnOHJwamJ3M2lMTjU2U0V4cmlYenVhNjhHVVc4UEQ1eG5MR2U3bVBtemZCaGxvRWNmbWJKbnpOeHNwYWtB?oc=5"
       }
     ]
   }
