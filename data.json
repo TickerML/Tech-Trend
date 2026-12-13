@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 13, 2026 · 05:08 AM ET",
-  "updated_hkt": "Dec 13, 2026 · 18:08 HKT",
+  "updated_et": "Dec 13, 2026 · 06:30 AM ET",
+  "updated_hkt": "Dec 13, 2026 · 19:30 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,19 +192,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -212,8 +212,8 @@
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -508,23 +508,23 @@
       },
       {
         "tag": "SEMI",
+        "title": "英偉達風波引發政府內閧 盧特尼克與貝森特互相卸責",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPbHZoQ002RGswRjJpTUFOM3hlMDI2MzJqUEk3dWxvUFVnLWg2VVRjeDNZam9hM3F0ajV5MDlaOHBUYmpsNmFIUFNMWnp0M0dDdm83Ull6cGhsVHB0NmVnZ0lKc25LNHN6cjFVa1REaWxUQi1aelY2ZTNEakN6MzRFWU5qN0xId3VwVmwxbmx0RTFocXdPNmQzWHpyNmZfQUt3UnRhU2NDZS12WEJlY2w2RlNoN3hVYUc0YkdhVGI5TzNlWE5SR3BIVW9uVkplLTVBbklZREtnbFRMM3RrRTJGZ2lfcHdzVlIyNTdCNmRlcm1GYi1rNkx6UmFjLVFnVWNVZ211WDNKNlVqRzhmc0hRck95MDE0cjJBTDJDMkpNNXZaN1IzVVdsR1lfR2xSdmxmVEVQeGtvbl9UN3ppVW16bTRlSFM3elFtQzY5T1R2aUVMZTF4eHNPZ2doUGVFWnQ0eDdjamdLUVJTdFhJZmI5bHpKd3RzTlE?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdWpsZTlUcVlHQk5xRDRxTm1scWZEWk5rVmZPenpYMTRORDh3aE12dHB3YnFLOGQtVnBqN3N1WGVYQ3hjcURWUHlNVkRQckVXcVd0UFhnNktfTEluMGgzb0pJeUJCVDB3VmF6UVhkbUVCTEZZN3dKb1YwbDJYdDg4ampKekdyUmJtQ1FnbW9CWWhMQkFoWVlRWl9xM2tiVEV5aEdQak03VjdmYXJwS0ExWUluVHlKaWN1WWl3WnRWd292Y1RoOTd0Ml9sdFFWdnByaFQyTHhBbXJURXdVT0xNUG95ME03bnVROVBwVy0zNGJvaEM0czJibEpxa0dZV2RZLTRoUDJRdUgwVzBicC1qWU5xTzRfU01CVnhjeGtWZDJkV3JHVVczSXpJcDM?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "【MM一週盤前】聯準會再度升息一碼、上調點陣圖，本週歐、日、台央行接力上場！",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPSnhBY0JfZVdFd0tuMUVJcWRlVGxjWnlDX2U2Z1Q3ZkxJbGRob2VLbXVGa2tYSFg5TGMzbGJ2WGVvcGV5WlFJNFBHWHRHcWxNaUQ2UnlXcGFzOENBZkhjZ2N6em1ZNjFlblFGak8zbk9HTW8tT2N0aHpCcHQwWWpyUkpOdEVVV2lORTZwQnN2WlhMQUJDMzI5bG9fdl8xblByTkpoMnF2R1R6dUNHc2hpZThzSHhvNFVMRVRhQkxGN3MtOXgydjB1eGVDQjhtMldTc3RmMEo5SkZkVzBCMTdCd21SM0RWc1FtWjlFbDZTY1V3NGNVclpMTllVMWl5MWlCZ1N6MzU3M0pOOVBNblB2RjFwRG5rd0hhUy1hbDFSZFNJUXg0X1Q2dg?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "趁低吸納買盤撐起科技股 美股短期震盪恐未止 美聯儲放「鷹」疊加AI融資憂慮 分析籲勿重注單一板塊",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xa081Snl6Z29NUy10b0R6WTBweW5UVS16TU90MkxudXR2b0JicXFTTWptVW8zTUZ6djZwU0o1UG1PYkdjUGVLb2NYbWlVMHl5Tk9rN01BbHBCRm93WXd5dy1NUTNlYXBuTkJCdk1kNldxaWlPLVFv?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股｜納指年度改組 通用汽車與Anthropic入圍 CoreWeave遭剔出",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOcFdvaldzckZPbGV3Z2ctMkUtZzVIWV80RmEwbjJOeV95eFBzWHZqeTJuRGh1VDZhLXRKNWRqYkJiM3ZSdUgxdTExYWRZcWRFNWJiOUl2TlhKU3VQYXA3V1JHX0tvRVVYOEl6QnEySUNiUl90TWRvRGNvUHBZOGZQdXdIelVHbm5qblBTUHE2SS05d3hGRHM5T0laVF9SdmdnSWZyVU1SMVBZejljZWNKTm5aYk5pSEVwYzUwNHhPVWxKZXpVeVNmQkJTVWhET2MtQWxyZmVOUjBWeGVMOFpnbFp2d3lsYUZXYlBFQTVDUURNcUtGenE1VEdNRTFzWFQ2cDg5NVl0ckVKM0E2bWV5V0xsdFVOcUU0d01YTHZTVXc0RFNEM3dpbEIzamlxMnBGZDFQblNkTWtzMVdhQ0xsR0plSWppb056Ql9YQlVBNWd3aGtnRTlPenJsOWJGMUFZZmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "抓到了！中國疑藏4萬顆輝達管制晶片 百度意外洩密3分鐘急刪仍露餡",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05VjlKRzhsMnJyUnd1ZzJ6b2JRQ3pwNGt3RlRRYnA3RFdiUDFoaXdYaVRySGE3VGJYOEVVQ2xxZGtUeG9jbjVKcXJWS2Z4bmRUZmZ3VmhZdnE2MkYzRkJZ0gFkQVVfeXFMUHoxV2VoOHk5U3ZtRzlKZmkzNmE0NWlGaEhzcjNGQ3FkeWs0aFR3MldDeVdvU1YzMk5UNU9uOFZURGlhTGtHUW1jZDVTb2dSbWZ3aUx3QXFKVDJ0NmtUa0pnRnkyZQ?oc=5"
       }
     ]
   }
