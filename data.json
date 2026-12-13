@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 12, 2026 · 09:36 PM ET",
-  "updated_hkt": "Dec 13, 2026 · 10:36 HKT",
+  "updated_et": "Dec 12, 2026 · 11:28 PM ET",
+  "updated_hkt": "Dec 13, 2026 · 12:28 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -136,7 +136,7 @@
   },
   "nq_futures": {
     "price": 26322.5,
-    "anchor_1600_et": 26316.5,
+    "anchor_1600_et": 26317.0,
     "change_pct": 0.02
   },
   "us10y": {
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
@@ -508,8 +508,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達仍是市場寵兒！美股23/5交易首周成交22億美元 高波動吸引短線交易",
-        "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxPS3VwWWtXUUF2TVpPTGx5S2c5d2hlbmIxVmEwdi04cHNrLW1EWUJkWXBCcm02bW5hWUdlemdoY1hKZmJTTjh6bzBqTzdKalFScEVmSUp3cU1PRHJNOEw3VmdWQXVyU1BkejBGenlWcEZ6ZV9qSWtOaXM0U1ZyaXM5dmdWck9DcVBNOXV6aDFiV2MycmVxMXk2aTJDU0dESU15TGdKU2RiTlloUC15MldjUTlkcXFVVEJtbzE2NXhFUFZuV083ZjdUSXg4ZU9kdzJiSjh0elVfT3lpaWpaWHJxaC13NEpRUzJHcDh6aWNVTDY2Y05rdHlmUHliRXU1aXl4SjY4Z2JSMDA2bDRtd1k2SWNNSFN2Ylc5eldqWV9Wc2UwWnV0cmdfVmNLVTZzVXY2TU0tNVEwemI0Q1hBRHBWb0FDeE53QUpqdVdSd0Y1a0RWem16cS13NDBnREpzNXRYUm9kZlYyaG5jNW5fSHJCQUJUbllaRkE1bEhuNjVNNW9mWVk3QUtiemRCWGVDR3otdlNzZ0JBT0V2alF6SzlSTHVVeFZpZm5BWXNhbkZpc1RMdkJiaWc?oc=5"
+        "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdWpsZTlUcVlHQk5xRDRxTm1scWZEWk5rVmZPenpYMTRORDh3aE12dHB3YnFLOGQtVnBqN3N1WGVYQ3hjcURWUHlNVkRQckVXcVd0UFhnNktfTEluMGgzb0pJeUJCVDB3VmF6UVhkbUVCTEZZN3dKb1YwbDJYdDg4ampKekdyUmJtQ1FnbW9CWWhMQkFoWVlRWl9xM2tiVEV5aEdQak03VjdmYXJwS0ExWUluVHlKaWN1WWl3WnRWd292Y1RoOTd0Ml9sdFFWdnByaFQyTHhBbXJURXdVT0xNUG95ME03bnVROVBwVy0zNGJvaEM0czJibEpxa0dZV2RZLTRoUDJRdUgwVzBicC1qWU5xTzRfU01CVnhjeGtWZDJkV3JHVVczSXpJcDM?oc=5"
       },
       {
         "tag": "SEMI",
@@ -518,13 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNWFJ1VE9PYVRjWlNPYmp6WWZ4d1hUVDBsTklnZ3VDUDA4SnR0VnA0M1VoTTNUQ1FDSlFXZllrX1RoeUNWYjdyNVdmX25uNnJzX3hnRmJtNVBubFpVaVNCVVhsQVFZdXRJeEZybEVCd1dsX3VfX2pTMmxoSFgyTEg2V21kYUpBUzQzOW8xdEVuWXB6c2gwWGQxN2p2N2ZwM0VVVkpLQ1FfZF9OUXpSUFd0RGdrYmtqZEZ2Nk1EOEpiRUV1RVNGM1VKMU1BSjNIaW0wOEtUX3ZlZWstNkRCNTR6MlkwbWo1bTFMRm1PZUtRWFRSLTVkeC1qdzZ0Z3d5em1PUnRkcmZ5RU5mUl9GX0Z1WHpjQmRYeTdaSTQ1UTYwekxXUm1aR0tWOGFuQ3lvbnBLcU5CUDYtV01GRXVFUnQ5di1FUWEtR29RTXFyWXh0RkJ3LVBJ?oc=5"
+        "title": "輝達晶片「只租不賣」防走私：鎖得了伺服器，為何仍鎖不住中國遠端算力？",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEUm9VNk9YcTBEaWR5bkttMC05UHl3eHpnbVNBZ3NVNEZVSzJTd1RMTHpIVjBrUUFaU1JJQmFtTWYzc0JLaWpuWEFINTZ3SmQyR1VkdA?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股“網安三巨頭”年內股價全部翻倍",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mbi10cjAzeWdsTlFxOFRPcU1TSWNtQkhFZElxNXRidjUxMlE1ckZnOHJwamJ3M2lMTjU2U0V4cmlYenVhNjhHVVc4UEQ1eG5MR2U3bVBtemZCaGxvRWNmbWJKbnpOeHNwYWtB?oc=5"
+        "tag": "AI/TECH",
+        "title": "納斯達克100指數下周一起調整 納入Anthropic等5隻股份",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQT29tN1c1Mzhjd19icEhScWVDQURIMDVTd0dLLU5vNC1QcW43THdHS3JVWFBvZWJ6MVZua1VUeXRXblQ5cWNHaTRCU215MDBJeHlVWlY4em9oRUJSTl9aWlJxWW9hRlJMZXFJUlVXQjFTdzAyR1hKejQwY04ycmtUMVRDVGNwclhGVkw4RENYVQ?oc=5"
       }
     ]
   }
