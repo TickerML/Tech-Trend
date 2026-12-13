@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 13, 2026 · 07:43 AM ET",
-  "updated_hkt": "Dec 13, 2026 · 20:43 HKT",
+  "updated_et": "Dec 13, 2026 · 09:08 AM ET",
+  "updated_hkt": "Dec 13, 2026 · 22:08 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,19 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2RvZjRwcENtTmdwTE14RXE4c3BwSFVCa2N2amMzdklYWnU0Z2h4NXhScnNZRWFyTHRXR2U0QXp2ZWx1bEtTS0cyaDJQSElOcTZoSXBTUHhQNGxxNkRjYk9xU3pQZDRLby1WNDhQSWhidEppbTRQbm5mT20welVKLVdmY0ZYRElGZUVWcVNtZjhmM0pIazYwRFgzMjVmOW5wcnlIUk16LUZnaEk?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "AI交易退潮資金重返“舊經濟”，美股價值股創2000年以來最大領先優勢",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVNCVk44NXlqcXhDZm1uRWRjMlV3bng0R19oLUxpc3BJRHBQQlVtOG9XOVB5T1lJaFRLMXdyU2k1WGgtcDVhQzRYUHhIT3EtZlZ0cnRuQXFaT1Y5YjNpdFRBMHpGRDh6S3RWX05kWU5vZ0RzOUtBbEZJeDZJc0RhX1dfVjhnNThLUlE?oc=5"
-      },
-      {
         "tag": "FED/RATES",
         "title": "【美股盤前1211】美股還會跌嗎？FOMC升息後該怎麼辦？｜豐雲學堂 2026 年 12 月",
         "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOY2dpYUJscnM4TUJpQy03dnZWcjBjWFdrQlJkOFJrUHNfbG9rcDJEc0M0TXZPTEV5UE9LTnN1bWxCZVBtTGVNS25XZkpScXFja0REVkpVRjAycTlpTVdkUi1NVmpRR2dUMEZsQnpuZHJYbVM0SkRqUFpwX3ZMdWF4NDFlY0NPTFZ6cU9CenlQU3VBY3o2NFY4SGc4eFNDQmd2WVBQU2hpWjE4a0VfTlFNQ29ITDc4cnhJR19OZEhuZXdPQVU1RjRFT2FfMUhhNkZTUTl5QVVtb1ppTmFqLTVvbGpWOXVCQnhWM2x0UnVfVzlQZ2ZpZ1RvZk9hS2gwa2hNWnBrTDM4aGFlNXljNzhrc09reUVLdDdGcFNWZEhsTFpVRkI0WldHdXdob3BDTDA2N19HM2NnYklxaC03dFAwVm14VFRUSVo2UzFGUW0yUUZfWHJ5WkVKaXVJRk1mWjNT?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "中信證券國際等首批中資券商推出美股23小時交易服務",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kMi0xRnZJRUJCa0FJdklENDdxU0N5TC1nYkI4akRnbVZwdzZlb2dWenhaa0xXc2pCMFMyT3h3dVlNZ1RtNXQxcFhLZHUwcTl0ZzhZczZQclNIcGNFd2hGZ044MzI?oc=5"
+      },
+      {
         "tag": "AI/TECH",
-        "title": "CRWV｜納指剔除CoreWeave納入通用汽車Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0ZuRXpSenQ5a2tfeXk4c09JcVVlLUZUakI4dHJ6RXlpeVV0RlllUnVJODlQUnd2bWpsRllVUWlCQzBoVk05UTVFR2ZLSU1Ldy1fek5IOFpBRXBfYng2UlBEb2VldHFaaGdNajdiYlJZY2ZRZTYzZjI4Yk1hWEhMcnNoeWhtSVctUzViNC1NWjJySHpxd1BacGdHaWZmbEJPemNTWjI5LV84UGZ4QWpHcmxGYmcxSGFzM1JPX0FHV1gtZG9sakFlbmVmQ3NydGxybW5WQlNRVjkwR1pLYmNBdVlVcnRfcnhsR2ZTY0xVRGp0UQ?oc=5"
+        "title": "AI交易退潮資金重返“舊經濟”，美股價值股創2000年以來最大領先優勢",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaVNCVk44NXlqcXhDZm1uRWRjMlV3bng0R19oLUxpc3BJRHBQQlVtOG9XOVB5T1lJaFRLMXdyU2k1WGgtcDVhQzRYUHhIT3EtZlZ0cnRuQXFaT1Y5YjNpdFRBMHpGRDh6S3RWX05kWU5vZ0RzOUtBbEZJeDZJc0RhX1dfVjhnNThLUlE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPbHZoQ002RGswRjJpTUFOM3hlMDI2MzJqUEk3dWxvUFVnLWg2VVRjeDNZam9hM3F0ajV5MDlaOHBUYmpsNmFIUFNMWnp0M0dDdm83Ull6cGhsVHB0NmVnZ0lKc25LNHN6cjFVa1REaWxUQi1aelY2ZTNEakN6MzRFWU5qN0xId3VwVmwxbmx0RTFocXdPNmQzWHpyNmZfQUt3UnRhU2NDZS12WEJlY2w2RlNoN3hVYUc0YkdhVGI5TzNlWE5SR3BIVW9uVkplLTVBbklZREtnbFRMM3RrRTJGZ2lfcHdzVlIyNTdCNmRlcm1GYi1rNkx6UmFjLVFnVWNVZ211WDNKNlVqRzhmc0hRck95MDE0cjJBTDJDMkpNNXZaN1IzVVdsR1lfR2xSdmxmVEVQeGtvbl9UN3ppVW16bTRlSFM3elFtQzY5T1R2aUVMZTF4eHNPZ2doUGVFWnQ0eDdjamdLUVJTdFhJZmI5bHpKd3RzTlE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美股｜富達13F披露2.3萬億美元持倉 英偉達佔9.2%居首",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPdWpsZTlUcVlHQk5xRDRxTm1scWZEWk5rVmZPenpYMTRORDh3aE12dHB3YnFLOGQtVnBqN3N1WGVYQ3hjcURWUHlNVkRQckVXcVd0UFhnNktfTEluMGgzb0pJeUJCVDB3VmF6UVhkbUVCTEZZN3dKb1YwbDJYdDg4ampKekdyUmJtQ1FnbW9CWWhMQkFoWVlRWl9xM2tiVEV5aEdQak03VjdmYXJwS0ExWUluVHlKaWN1WWl3WnRWd292Y1RoOTd0Ml9sdFFWdnByaFQyTHhBbXJURXdVT0xNUG95ME03bnVROVBwVy0zNGJvaEM0czJibEpxa0dZV2RZLTRoUDJRdUgwVzBicC1qWU5xTzRfU01CVnhjeGtWZDJkV3JHVVczSXpJcDM?oc=5"
+        "tag": "AI/TECH",
+        "title": "CRWV｜納指剔除CoreWeave納入通用汽車Anthropic",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV0ZuRXpSenQ5a2tfeXk4c09JcVVlLUZUakI4dHJ6RXlpeVV0RlllUnVJODlQUnd2bWpsRllVUWlCQzBoVk05UTVFR2ZLSU1Ldy1fek5IOFpBRXBfYng2UlBEb2VldHFaaGdNajdiYlJZY2ZRZTYzZjI4Yk1hWEhMcnNoeWhtSVctUzViNC1NWjJySHpxd1BacGdHaWZmbEJPemNTWjI5LV84UGZ4QWpHcmxGYmcxSGFzM1JPX0FHV1gtZG9sakFlbmVmQ3NydGxybW5WQlNRVjkwR1pLYmNBdVlVcnRfcnhsR2ZTY0xVRGp0UQ?oc=5"
       }
     ]
   }
