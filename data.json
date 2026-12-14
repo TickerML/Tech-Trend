@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 14, 2026 · 06:37 AM ET",
-  "updated_hkt": "Dec 14, 2026 · 19:37 HKT",
+  "updated_et": "Dec 14, 2026 · 08:22 AM ET",
+  "updated_hkt": "Dec 14, 2026 · 21:22 HKT",
   "qqq": {
-    "price": 641.75,
+    "price": 640.06,
     "close": 640.57,
-    "change_pct": 0.18,
-    "return_1m": -7.04,
+    "change_pct": -0.08,
+    "return_1m": -7.29,
     "ema50": 676.96,
     "ema100": 688.38,
     "ema200": 677.89,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 46.2,
+    "price": 45.83,
     "close": 45.92,
-    "change_pct": 0.61,
-    "return_1m": -23.56,
+    "change_pct": -0.2,
+    "return_1m": -24.17,
     "ema50": 57.76,
     "ema100": 62.73,
     "ema200": 62.94,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.51,
+    "price": 264.42,
     "close": 263.25,
-    "change_pct": 0.48,
-    "return_1m": -6.56,
+    "change_pct": 0.44,
+    "return_1m": -6.6,
     "ema50": 275.35,
     "ema100": 278.63,
     "ema200": 275.14,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26356.25,
+    "price": 26321.0,
     "anchor_1600_et": 26317.0,
-    "change_pct": 0.15
+    "change_pct": 0.02
   },
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.67,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.78,
+    "zn_change_pct": -0.06,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.95,
-    "change_pct": 0.24,
+    "rate": 161.85,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -9.14
   },
   "vix": {
-    "value": 23.54,
-    "change_pct": 1.25
+    "value": 23.64,
+    "change_pct": 1.68
   },
   "breadth": {
     "ema50": 37.8,
@@ -166,8 +166,8 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 24,
-    "rating": "extreme fear"
+    "score": 29,
+    "rating": "fear"
   },
   "credit_stress": {
     "ig_oas": 0.97,
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -208,8 +208,8 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Oracle and Anthropic divide the tech trade",
+        "url": "https://www.cnbc.com/2026/12/14/oracle-anthropic-divide-tech-trade.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
         "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
@@ -488,18 +493,18 @@
         "tag": "AI/TECH",
         "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
         "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
       }
     ],
     "zh": [
       {
+        "tag": "AI/TECH",
+        "title": "美股期貨周一盤前上升AI股回穩投資者關注央行議息決定美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN28wSEg2RlZTSmFLUGJpLTFmTHVpZXFrQVJCaWU3cFlPOC1YUmJWV0s1cmtFb3Via250cm5mMUFXRkhFeXpBLWRsVXRpc3JESHRWQTNyRWFxaGtITmVYc29hZmI4aC1rdWw1VFkwbzI0Rm4zS0lZbkpRdkNISG5NRHdaRlV1SkpWNHpF?oc=5"
+      },
+      {
         "tag": "MACRO",
-        "title": "美股異動丨甲骨文盤前漲近3% 即將發佈財報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGh3bVcycmM2blRvRnZtUGhOY0ZSbWVKVGhjTklhaW8wV3FBbzJJUzFJb2JjenZHSDBGZlh3MHp3LVJoOFJHLUZQLTJtUTZkNXBmMUtJdHhUaUFKNVFfblNVT1dvMERlcnU5UjFxLUZOU3RNMnVtdDgyZ0hMZ0hjMk4zOU5pTmltLVE?oc=5"
+        "title": "華爾街擔憂美股要想真正反彈 還需經歷更多痛苦 | 美股動態 | 國際",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUSnV3MFlfQjFzdXdQOGxNVU5US0RkblhsUUpMc3U2eHpyM1VObGg4NnlQQ0xyZ1FxR2VaT0ZTeGxoMXZ2b1RZR04xSng3TjVZX1BoLUdfckREcHVi?oc=5"
       },
       {
         "tag": "MACRO",
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOYTRyZzNud1hCQndzdE1IbG1ldXl2YU5hZ1NjaTR5eEtKckdVZTdPemdNSWU4Rm5sQ3hSWWd3Si1Hdk5nbEhPQzh0NE02TGtEVkp4UHp4ZXdFSDFOVGVmSUtDbFVPN2tVN0FwVk5idmt5blR5R3lqX1J1dHJ5anM5Nlk1LW5NWnNRb2RNcTRabWhQcTZJT19fRm9SRUxUUWZndGl3Z09iS3Awa01JLW4xbWJoQjl3OWxiQ1VvWFRESEtiN3M4OWlob1Q3OUxkSjJyU1hNdnNzYy1IRnZaOFdKMlBRMGJDUzYxNWZEN3U2c1p6VWdRUkFYaXFMS21JSzlWUjAyX0pkcVoxWmUwSC1CSUk2VklOcmNMTTR5VHUwSktGNTRaQkZwaEJEd1cyVFhIdm5UNnA3VkRHM2ljM2J5eXdRcU5MQW51Q21vczNacGVsa1FXcUFzVXdpYlZ6Z2dKTmlSQzVvNjJvVFg1ZGU5V0g3OG1XcWh4cFE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達合作夥伴H3C Group將供應商信貸擔保削減至10億美元",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaE1OVHNodmlzTmxXcEdPT3doeUZVNERvNmhFeE1tM1NwZ2h1SVg1RnVneGw4TW9ERnVQdE5zNE1WQXlqaE5UUlZMbUZIWlR5UklCeVA4LXV5d1RiUmFWS2RuQllNN2JHTzJueEpqOHI1MHdtdi1BOUVwMzd1V2RsdnVWVzNjd0g0TjN3Zm5kVXFHNDVDcGljUHJHdGhXb2R3SWc?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股異動丨通用汽車盤前漲2.5%，納入納斯達克100指數，小摩估算百億美金買盤支撐",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnlkRW51NXp5ME9zSjBrTmZMWXljVm15bi1kRGRxMnN4c2ZvanotZzBRUF9hZVBLMFpxbkdKR2p6SWNWQVRyZmhPZERoTThSNURaUTBVTUEtTmcxekZCaWZDX28zNlg4ZnFMdkpFb3g2aEw4emhmY3NLaTJrbXI2UGI3UEQ2NnVHUmc?oc=5"
+        "tag": "FED/RATES",
+        "title": "美元：儘管聯準會偏鷹派，上行空間有限- 華僑銀行",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbE1VR1RFREE3TFhPdlVGa2x2cXhlR3c0TzlPdWNnTV9GUGFPVXRSbEdsckFjMkotRmNpSFMwV3dsZE9fT3d3UHNnaGI4X0lJM3hmWTU0dElhS1NaYTdnVkZqUHpFU2FLdmdCQlloUVJZc29laS0wQm1PeTJjRjNwMUozZENaSkszcmpiWkdtWEtvQ3FsSTVOMHhVMFdkenpmRTZCQXJjN1Y1YkZBRmtkWHVZZG1lZG9xeUk2a2NXNzNKZ0Nad1JCMEhnejMwaUE4UnRTaHRYREg?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "《大行》大摩：英偉達(NVDA.US)整體風險未擴大評級「增持」美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQlFaRm50TTEtSW1PRHc4OUFfblRHM2xQNGw1U2h5TWowdUxXU3VqUVVxeE92YnlqQWZod2hsX2FSdE9SU3lHeVBoZHh6UHRZSWpaaXBNaHBEazViYmFoaTRKS1NJaWxUdUNncmJqYjFGdU50UktxYkt2NElldzlMSy1lc2tvb2hHaWxZ?oc=5"
+        "title": "多家機構下調英偉達、阿斯麥及美光目標價美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORUdBWk5NdFU5ODdmTVRBZjJiS3Rra3Fna2VQTFAtLTVPUF9hZFptTzB6dllhakZuTzJmZHFxQXZFcDB0OGVxekRtdnZmZHdDbkJ2eE5kVmtUcDVsXzRBS3Qwc1IydHhESXVuTXB6aXJ5RzA5WjFTZDRkemRyVE1haFRCbGhpYU52YVE?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "亞馬遜將擴大在新加坡的數據中心容量美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNT2NoTDh3ZnpRTFBEbVVrTEVWcTFvWDFGbGE5aF8wQ0JRSjZjbDVVNnQwWmxBVXdHLVRTYWh0T2I5bnBzUUJFSlpEU0VwZTRIWXJqZTVFYTJZR1QwQ0tXWHlaQ0xVZDdPRWdaRkE1UEpxdExZU0pxWGxzMERfNEJhV0hMVkUxMndxd3c?oc=5"
+        "tag": "SEMI",
+        "title": "美股前瞻 | 三大股指期貨齊漲 英偉達海外GPU改“只租不賣”，Anthropic 3.03億股限售股解禁在即",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEEwNzV0SVgzcGxULUlJY1QzYS1vcy1POUtXakVqQ0pEZktRaXZ3MWRSaVNxMUt5ZzhxZEc5LVFaVlB4UWxqWm4wWDMtNHpRYVN6UkpkQ0E3RUd2MGJLZkU2RG1WTjdzbDhpNTRNN1dTMmpTNzlMU1kyczVYYWw2MEFyeXF0dWJaRUl1UQ?oc=5"
       }
     ]
   }
