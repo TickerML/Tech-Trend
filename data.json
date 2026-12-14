@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 13, 2026 · 11:51 PM ET",
-  "updated_hkt": "Dec 14, 2026 · 12:51 HKT",
+  "updated_et": "Dec 14, 2026 · 01:58 AM ET",
+  "updated_hkt": "Dec 14, 2026 · 14:58 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26392.75,
+    "price": 26471.0,
     "anchor_1600_et": 26317.0,
-    "change_pct": 0.29
+    "change_pct": 0.59
   },
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.62,
-    "zn_change_pct": -0.2,
+    "zn_price": 106.61,
+    "zn_change_pct": -0.22,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.41,
-    "change_pct": -0.09,
+    "rate": 161.58,
+    "change_pct": 0.01,
     "regime": "CALM"
   },
   "vxn": {
@@ -196,23 +196,23 @@
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -466,65 +466,65 @@
     "en": [
       {
         "tag": "SEMI",
-        "title": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
-        "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss"
+        "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+        "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
       },
       {
         "tag": "AI/TECH",
-        "title": "No AI Disruption: This Moat Stock Is Up 23% During the Nasdaq Correction",
-        "url": "https://www.fool.com/investing/2026/12/13/no-ai-disruption-this-moat-stock-is-up-23-during-the-nasdaq-correction/?.tsrc=rss"
+        "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+        "url": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html"
       },
       {
-        "tag": "FED/RATES",
-        "title": "Amazon Just Reiterated Its Plan to Deploy 2 Million More Nvidia GPUs. Here's What I Think of Nvidia Stock Now.",
-        "url": "https://www.fool.com/investing/2026/12/13/amazon-just-reiterated-its-plan-to-deploy-2-million-more-nvidia-gpus-here-s-what-i-think-of-nvidia-stock-now/?.tsrc=rss"
+        "tag": "AI/TECH",
+        "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+        "url": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+        "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+        "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html"
       },
       {
         "tag": "SEMI",
-        "title": "CoreWeave, IREN and Nebius Slump After Nvidia Flags Neocloud Funding Delays. Time to Buy?",
-        "url": "https://www.tikr.com/blog/coreweave-iren-and-nebius-slump-after-nvidia-flags-neocloud-funding-delays-time-to-buy?ref=yahoofinance&tlnk=yf-261213-chm4fj3p&.tsrc=rss"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-watchlist-ai-infrastructure-031032592.html?.tsrc=rss"
+        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
       }
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "美債與美股反向聯動再現 AI成為關注焦點",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWUE5aXhNc1E5NFZlbTd5ckVwOWF5d25HYjN0ODRseWpnR0I5bkhLV1ktQWxwQV9rYU9oWnYxV21uZWdtdDhYeWdBYkd2M2pTeHNoN2FDNGlrekEybDdNRUpEeE93ZFR3U211RExEcExER0t1ZzhtT3BpZ1RpeXcwRVNBNnl6cFczQkl2bVRDVnVxb1c0Wm1pT0U1OUl2am1PVzZXeHNrMXd6VlB2WFdPVUphVUd3aDFJRllZNHNXcUJnT2x3NFBOTV82QUlaRDVMbkNOVEtWTmRhRG41R1NManBZRjdsMEprVzRtQ191OFJqdTFvUmNfZFZqOVVnRE5JUDdTd0dyUnRiUmVZcGpHNDU4RER1LUd0OGhKNGw3VU0yeUZNZTAzbXVqQ0hHdw?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "美股本週迎多重考驗：美聯儲鷹派信號、甲骨文與美光財報、英偉達出口管制聽證會成焦點",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHIxMGltbUE5eU1WYklPLTFQNzIyNERJTG1QMHdEeTBtQTFNbFZXcXhNNXhJYjJLVVJsNC1jNmc2T2twb3ZCUnEtQlFBSW1CVjRoQ2FWNnNiUEFQWC1JMVY5QU1ZdlBOMVpmLW5iVnk4WFY2TUJLQk9ncXNmWjl3bENrYjlzcng0UlJiUE54enB5WjFXYUJ1MUN2b2x4Qms3?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股等不到年底轉機AI個股先掀巨浪| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyYi01QUJOLV9MRl9pUFlKS1UweEVQMDRvNkRMVk05eHpMT2JGdHllSDNNejZnOE1pLUp3VXJsZjB4V2R0VS1TYWRXX2FjMVlR?oc=5"
+        "title": "《大行》美銀證券：英偉達(NVDA.US)10-Q申報應對短期陰霾 估值偏低重申「買入」",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXFKWUFrWUNQYnR5TkVzbXhhN0VNNGE2bEZDUm9yYUJzWXp5SGFoUHZBeEpCcTNDWW9wN2NwR2VVMXI5bnBTdHh0SWE5S21yeU5QS2Mya3llb1MwTTZoOTRWQmlRLVYwQkNVMy1ycWxuc3FXU3E2VkxaVTJnNnlJbGFYT0JwZVZUdFhzVWIzeTl3djhTXzBUWm9TQ0YwUmtnWkE?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股本周關注PPI數據 美光及甲骨文公布業績 歐日英料齊加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wanBnU3pnRzFESk1aNkczTmd3WVNYRlBLd0k0UGpTZS16X1lZV1ltRTBFQlRSSjZhc2dfcDMwM3VnZzZ5X3RXRG5zWFpxTmV1bTdOWDZPeS1RNWdJVllLcGVlQXhWaHQ0VGpBOVJaOA?oc=5"
+        "title": "華爾街擔憂美股要想真正反彈 還需經歷更多痛苦",
+        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUUNWWDhyVVJISi15TXBFYkRTVlFrSi1CZWpkR0lVbU1aMWRIdU5HSTFuLXc3VDFkdTJvYmVsOU1ITi1qZDV0U1poN09udGtUdkdKSUozTEpaNmc1VUhLSHRhYnpQMWtUNng3WDBhMVZwYWNNM2NSN3R6SGEtczV2bVo2VUQzRXd1bmJlbElzUy04c1JJWmdBR2FpQWRQM3RwQWpNQXF1ME5fMHNkd0tZcVpaaTlkNTRTaS0wd1lBUEJ4dnhxdThONEZ5RE1xNlpsWkRXa292RmJSVTVESnJENlpqc3M3ZGlrcWtIcEFaRklLUUk0LTNuMlRkODJFbmk2ZTgtLXlsbEF3VTJjeDZCbmhoSW5BRzhkc1hvY1l6cndMSFBYWEtnZUNkc2RQOGdtU05SYnVEemJTcXZJN2xYOUFteHNaemJ3czNwUnU4VzA3ZGRaaHg2ZHNtRQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "財金戰報｜輝達只出租晶片恐淪「收租股」？ 溫鋼城：料股價再尋底",
+        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPc245bGRUVmhTcGZaMEZfMWpzV2V2UDAxN1FFRGpWc3VFQ1pmdEVGbkI0VWdHN0NWbFRDdjZ5d0VKbWZHS3NITzNDMFdTMTJoNlhUMGs0S2VLSEdHY3cxc3FIZ1ZNcHByMnQ4SnlCbC1uNmhTWWVwOV9lWmhQLUVxUHVHbHp6LTdCSEFPRTM0aWV2ZktScXBJNmFlR0dYZXdfY3BlWm5sS2VraDEwZXpMd2diN3U5Q3g1cHNrZ0wxX3VWdkdJOWtYaUVKQXl3ZmRJSk5fNFJsZ1V3NHhNYkdZM3V1c0pENVluWGhWS0ZsTko3U1VvWW5HVWlSRmVlLXg2Z1Nka2VrQlkxdk1iR2FJTHd2M2wyX2NfZGxRaFpsaThvWVJXQVBOcHdwcGhYZjh3OGxzcENKMXd5LW53SDdxX0ZIeVBJekZfSTBVZUdpNm5tZTltblNVRjdTMTUxQ1VWT2N2REJJcXlxU2NPQWp1aHhVOA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "吹風機緣何成為輝達晶片走私網的關鍵一環",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekV4QS1odmRWa2NiTG8yYkZFWlBzeFZxMkUtNUg4V014UGhPallzZ2xOamNnLUd4eGd0ckVFZURYLTdwRVFHTmNoa2NIMmRBUDhiU05OTV80cFgtZ0NFWEhNOFhmaEc3T0dFeFpUZUxENll0LUI0VWNWQktaYjNSUTdR?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "鷹派聯準會升息押注提振美元，印尼盾走弱",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbHhDbllUYU1wOG9kcms3TTFjdDRlYS1pZlRxdEFoaUVnUzdCLTJJVXNtVHNmUkR5eFFEakFDNkdzSkFwSklmTFVZT24yTE03ZlBiTzU0bWFMWDZ1RlllNlhkbXBxMVM1VDlpbUVGaVp4T2V1WVRTSW1vREM1cURfRFhlTzhzX0RQNzY3dUxoZ3pVLTBlZnNKWC1rWUtxVE5oY3ZzQlNMa0I4aV9RZUZGdXBKeFgtem9aei1fOGdzZlp3SGZza2R5N0xmS09saThC?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "PPI與零售銷售數據考驗聯儲局鷹派立場",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFoxWlh6Y3pCRFY5WEdORXlPNWdSOGF3anZHNGVHY0ozaDkyZVRZeVZBN1c1ZjBILXNQXzRhcjBFZmtrMGdQWEE4QnBFaTYxTENuRFp0Y3BwZGtrekNsU3RKVGc3YmpadUtaRDJNQTItS0lDWFVJSV9Ccm9icUowbnJBa2xtYnd6Xzhud19qeWVsN1dPTU5B?oc=5"
-      },
-      {
-        "tag": "RISK",
-        "title": "德銀：美股拋售或未結束，市場見底尚需數週，需高度警惕衰退風險",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUVNYWGQyeVVqUUdRYWY3TUR1OUpreEpWMi16REpQZnAxeTY0azhVQWFaZE1CZ19zem5kRkpuVDAzdDhQWjRHMXREbTZCNVpfREgtR3NSVkFhUzctT054Z2ZHbDBwb3VqT0M1cnBKa3R3RWNRempVUW5XTlluaWJVSkxNMGVvN2hvOUE?oc=5"
       }
     ]
   }
