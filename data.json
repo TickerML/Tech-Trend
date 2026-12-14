@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 14, 2026 · 04:12 PM ET",
-  "updated_hkt": "Dec 15, 2026 · 05:12 HKT",
+  "updated_et": "Dec 14, 2026 · 05:24 PM ET",
+  "updated_hkt": "Dec 15, 2026 · 06:24 HKT",
   "qqq": {
-    "price": 634.05,
+    "price": 634.84,
     "close": 631.8,
-    "change_pct": 0.36,
-    "return_1m": -7.86,
+    "change_pct": 0.48,
+    "return_1m": -7.75,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.53,
+    "price": 44.72,
     "close": 44.06,
-    "change_pct": 1.07,
-    "return_1m": -25.63,
+    "change_pct": 1.5,
+    "return_1m": -25.32,
     "ema50": 57.22,
     "ema100": 62.36,
     "ema200": 62.77,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 109.74,
+    "price": 109.61,
     "close": 109.61,
-    "change_pct": 0.12,
-    "return_1m": -5.87,
+    "change_pct": -0.0,
+    "return_1m": -5.98,
     "ema50": 114.7,
     "ema100": 115.73,
     "ema200": 113.73,
@@ -102,17 +102,17 @@
     }
   },
   "iwm": {
-    "price": 261.8,
-    "close": 260.87,
-    "change_pct": 0.36,
-    "return_1m": -5.98,
+    "price": 261.74,
+    "close": 260.92,
+    "change_pct": 0.31,
+    "return_1m": -6.0,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
-    "rsi14": 36.17,
-    "hv30": 27.54,
+    "rsi14": 36.21,
+    "hv30": 27.53,
     "macd_daily": {
-      "macd": -2.67,
+      "macd": -2.66,
       "signal": -1.78,
       "hist": -0.89,
       "bullish": false
@@ -128,36 +128,36 @@
       "value": 272.74,
       "upper_band": 280.08,
       "lower_band": 265.4,
-      "dist_pct": -4.35,
+      "dist_pct": -4.33,
       "fractal_dim": 1.71,
       "band_pos": "BELOW_LOWER",
       "trend": "CHOP"
     }
   },
   "nq_futures": {
-    "price": 26227.75,
+    "price": 26367.25,
     "anchor_1600_et": 26237.25,
-    "change_pct": -0.04
+    "change_pct": 0.5
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 107.0,
-    "zn_change_pct": 0.15,
+    "zn_price": 107.03,
+    "zn_change_pct": 0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.77,
-    "change_pct": 0.13,
+    "rate": 161.72,
+    "change_pct": 0.1,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 31.98,
-    "change_pct": 3.09
+    "value": 31.72,
+    "change_pct": 2.26
   },
   "vix": {
-    "value": 24.54,
-    "change_pct": 5.55
+    "value": 24.61,
+    "change_pct": 5.85
   },
   "breadth": {
     "ema50": 32.7,
@@ -181,9 +181,9 @@
     "alert_2sigma": true
   },
   "strategy_signals": {
-    "iv_val": 31.98,
+    "iv_val": 31.72,
     "hv30": 41.86,
-    "iv_hv_spread": -9.88,
+    "iv_hv_spread": -10.14,
     "vol_regime": "CHEAP_IV",
     "credit_z": 2.54,
     "credit_ok": false,
@@ -196,24 +196,24 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,29 +502,29 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkR6MDFZTWRXT0E2cEhpYzRyOXA5Vnl2VFl4NWoyTk1TM2s1dXdfQVI0c0h0UkRrOTN6SEZzcG1nUkFUaC1abWVzei1URjRTXy1NSEVyN0hPSWlDZG16TFVNUnB6bUVna2tucVhxVEJITGNBbVhteVBlVGJobDg5S2Z4b0ZiRlpZcE0w?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "美股收盘Neocloud、半导体与存储普跌，C3.ai跌超7%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTV2hJRTBmbm5TSFBMZjdBaXNTZy1DTnpQeGtvTnNzUTQwS2RKLUlDYWN2V2p3LThTRGtYYnFZOVItWXppbkF3VVJ4ZzlCYTlGY0RsM2ZsbUE5Z2MwbTVPUDl0aTVRZw?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股尾市跌幅擴大 3大指數跌逾1%收市",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2dJSTg5UjkxZHNWZnJzVExlOTQ0bExhOXN2S2lwWHhfSHU5d3NGbHFoZm1KNzJZaXQxWVJySW1ZbURDX0lJeVgzQ2ZqemhTMlptdVVhUkJhN2ZiYWxMRU5IcE1CMTlmbWFvUmFCQ2RCN0Vac1RjV3dHdW5vYU9yVGNtVUJlRlk?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股2026年歷經跌宕起伏 哪些華爾街預測高手憑靈活應變脫穎而出",
         "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOajdkdEpEc0t6dlZleHdMUU1mbWxHb2RiSVJCZVhMOVRkUjNudGxiSnRkS1NhZkNxT014YXhGNVF3aTF0cGpCdVFJR1g4S1dYUDl1eVFuOERpMWpPYldSZWdybnl6ZmZYdE5sdGdSS0pWUXhiR29OQ25qNjY5bnl6bDNZOVd2Ykw4TUVuZDVjTTJlUzdYTFM1Y2NYOWFiZXZUeGNwendtckdkZTlvQUR6WXNkUm12RHh4bHUxT2ktQ0NOMjRac1ZpOWViQk5GMWxCWWlnZVh3VFNlYUIwbEdnaktZOVRKaXY3bG93NUh6TTUySW5XTUx2RXlqcktSQ1VMN2ozbUVPcjJYQTh1bkJWdXpIUktfWlp3R09XSlJXRFI5TWRKeVRLZDRhM2U1QU5fSi1YbTFjdmphNk1sT0dTR21Fa2JTVzlqM0ZrVndzXzBqd1Vra0lySmttbURoS1BncW1Ea0tZZW9ud1liVnQyZ0NfN2ZnZGRqSlR3VWkwWVJYS0p5Z2xPUVk5TjNtMUFiLWtHR2Fhb3hXRmVhcDEtb1NGT01oTHhE?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "2027年第一季美股股市摘要",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUklxY1c0QlVVM05QZTN2Y0FsUUhPdkdkUS1BMVpqdEpHM2JDSFl0OG1QLXZjVC12SnRxODQ0ZllJTFd0cW11NG1WZW0xa0Q4MkdiUldOSjRlSG04WFM5ZVhUWDhSa1NtcHFfcy0wY0s5MzNhU0gtN09TOW9DTkJyWHY3UVlXSU9udEN2aG5pNjQxYk1BSjdWYlNuRmNfMDNKWm5OaFkzel9XbEI0VDB2Vlc0ejM3ZHEteWdwSHp5WjRrbXdkSmVub3hONnAyT3pUUC1Z?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股走勢丨金融科技股拖累 道指轉跌500點",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNRU5zbnVhMU05M0VNaHo2WFdsMzlhd2JlOWxHdEJ0MlU0YzJINzlhcmc2TUkyVzJhbFFuYk5RWGFHSUVmelF3VXZwU19wc0JtUWtqUXkwbzl6dENFWEZpN0V1X3pkcXRvSXJUU0haZ28tTng4U1M2TlZ2QVpJQzFqTXFlY1NSYzFVcFZSeExrcE1GWU00SDYtTUxaVVZKWS1iSTlaRWlMeFhSNW5ZSjZWanZoX3VraUhDVUFOVDFGVUVvUTRxcmxEdm84amJVOERhZ3Utc1Y4Q3lqQ05GUDFWczdJZzlaLWZLSUV4NFNDV3ZEbGRhYk1hRzRadF9lcUZabGFPR3JsYjg5M3dVMDF5UEtMSUQzWldZRi1CdXd3Uzc1UVZaeXVXNUxWdjVNbjhtS0xKZUpKYkpZYXhrbnNvSDRB?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局官員：當前美國經濟足夠強勁 未來或需進一步加息數次",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iUl81V1RBTFJBTDUtY3d2RThWRTBvY2cwT2lYam5sdFBSbGFBdnM5MVdxODRibTBHNUJHWnMzcUxkR0xOZVpfSmt4ejRwWDZFYkJPemdBb1FoMldDaU42SWVEX2FBQV9PcTFEMHM2OA?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "聯儲局加息傾向速戰速決|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNGJCNU96X21hWFBVeDUxSklISnJHa2VoLW82V3U1VDhxOXFTYm5vZGZUUDhVNGx1dVZxbWlqVFd4RUxSOUxwRmgzcHQ5bGZqdXdXZUZ5VVJNZC01SEFXbHRmSWFGSzl6YkUyWm5tRDRhTDRwa2ExRGd5NktfSGlfV2hVNUJaaU9HeGtwb25IZHFTTDRzYkx3dzNqUDcwNk00N2V5a3BwR2xvb19WSktRenNldnhDTjY1LWozNzdwM19YTFlIb050ZExrRWJWOXhIU3R3X2tn?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "聯儲局非要把通脹目標訂在2%嗎？",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMno4cVpidnFuaGRUMkEwcjczN3JkTFFtZzlnSGVtRFZIOEVUYlluOEJucTZXSUlNV3F1emt5MFdPNXZGeGwwSzhIQzJUQ0NpdHp2U1lucnNtel9wbTNxbmlwT1ZIR3J6aG0xRFM2eUNEdGNzaWxsZFNrd0xJd0RkdVpFSlhDOTdVZnZiZDBqdHhVeU5hc1lTRXZvMG8xNTNYcnB5TjVFcHN1V2I4RXhLcHlKdnA5eEQxc2o4ZDRobHZOOWdmbFR6eHhUdUQ2U2VhNFhBbUVnYlg4OFAzZFlPTXhIclNmSDB1SEl2M1NPZ1U1a09BOV84YnJlRU9Oc21yQW9VUFlHZXdyaWM?oc=5"
+        "tag": "SEMI",
+        "title": "美股日誌｜3大指數齊跌1% 標普失守7000點 Nvidia被大行削目標價",
+        "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQZXpiX3p0a1pGbGk4YkRGQ055UjZGT0tPTW93MF9GMG51Qjc2cmVqZUZMQWNYOVkzYW5XTEQtcTFiYUdibFBqcnlMalZodnB1X2dtOWtIMmI1R0JJeWFsbWRCa0R3Rm5jWk55dm9ieDN2VmVkR0s1WVFkMjVNSzZxZ1RFUlhsWXhzZzd5VFBZYkVZVlcyemNzZFlMYWhQdFR5bHRGMm1TcEVTMldWMGYwM3hHZEItWFVvbG5uUEZ0NW52Yk9qTzh6d25qdW5ickdCVFdQbm82bnBzU1NPd2picUhjcGlTUHhmMkhwRVdHVnRZUlIwODgyclFybmlVQVBIY280WXpNeVNXZlVHM0g3SHh3aW93SUh6blItLVdGOTJhbmdSYXZ6RDJXcTZ6RU4xbFVreXVjWlR4WE9Bd0ZpM2lKZ29pQU5OYnpPSjhiU3AtNGVQZVVSQkp0SnNJOXZYOHpkamQ2YVNhZzA?oc=5"
       }
     ]
   }
