@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 13, 2026 · 08:12 PM ET",
-  "updated_hkt": "Dec 14, 2026 · 09:12 HKT",
+  "updated_et": "Dec 13, 2026 · 10:00 PM ET",
+  "updated_hkt": "Dec 14, 2026 · 11:00 HKT",
   "qqq": {
     "price": 640.57,
     "close": 640.57,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26466.5,
-    "anchor_1600_et": 26317.0,
-    "change_pct": 0.57
+    "price": 26458.0,
+    "anchor_1600_et": 26316.5,
+    "change_pct": 0.54
   },
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.53,
-    "zn_change_pct": -0.29,
+    "zn_price": 106.61,
+    "zn_change_pct": -0.22,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.44,
-    "change_pct": -0.08,
+    "rate": 161.4,
+    "change_pct": -0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -495,6 +495,37 @@
         "url": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "FED/RATES",
+        "title": "美債與美股反向聯動再現 AI成為關注焦點",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWUE5aXhNc1E5NFZlbTd5ckVwOWF5d25HYjN0ODRseWpnR0I5bkhLV1ktQWxwQV9rYU9oWnYxV21uZWdtdDhYeWdBYkd2M2pTeHNoN2FDNGlrekEybDdNRUpEeE93ZFR3U211RExEcExER0t1ZzhtT3BpZ1RpeXcwRVNBNnl6cFczQkl2bVRDVnVxb1c0Wm1pT0U1OUl2am1PVzZXeHNrMXd6VlB2WFdPVUphVUd3aDFJRllZNHNXcUJnT2x3NFBOTV82QUlaRDVMbkNOVEtWTmRhRG41R1NManBZRjdsMEprVzRtQ191OFJqdTFvUmNfZFZqOVVnRE5JUDdTd0dyUnRiUmVZcGpHNDU4RER1LUd0OGhKNGw3VU0yeUZNZTAzbXVqQ0hHdw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股本週迎多重考驗：美聯儲鷹派信號、甲骨文與美光財報、英偉達出口管制聽證會成焦點",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcHIxMGltbUE5eU1WYklPLTFQNzIyNERJTG1QMHdEeTBtQTFNbFZXcXhNNXhJYjJLVVJsNC1jNmc2T2twb3ZCUnEtQlFBSW1CVjRoQ2FWNnNiUEFQWC1JMVY5QU1ZdlBOMVpmLW5iVnk4WFY2TUJLQk9ncXNmWjl3bENrYjlzcng0UlJiUE54enB5WjFXYUJ1MUN2b2x4Qms3?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股等不到年底轉機AI個股先掀巨浪| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAyYi01QUJOLV9MRl9pUFlKS1UweEVQMDRvNkRMVk05eHpMT2JGdHllSDNNejZnOE1pLUp3VXJsZjB4V2R0VS1TYWRXX2FjMVlR?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股本周關注PPI數據 美光及甲骨文公布業績 歐日英料齊加息",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wanBnU3pnRzFESk1aNkczTmd3WVNYRlBLd0k0UGpTZS16X1lZV1ltRTBFQlRSSjZhc2dfcDMwM3VnZzZ5X3RXRG5zWFpxTmV1bTdOWDZPeS1RNWdJVllLcGVlQXhWaHQ0VGpBOVJaOA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股走勢將持續反覆受壓： 恒生指數 本月餘下交易日該有更大波幅",
+        "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPOE9lY19GNkR4eHIwdDlPSDhtYkF0VmxzVTdNUHJ0QUdramNXQlp3dUo3RU1ON3dSZ2puVG9PYXpESFJMeHZTMVNrZloybmZickF4cl9US0RsSU9Gd2NiT0VzWnFycnozMzBTRHpqWDRGX1hTc0o5MDRueUs0Q2xXZGQyOUktcG9qUzJDeEh3aGRGbHItNTE1Qkk1N2VZTmRzSnl3RGY0UHBVNm8wU3hZbEpmMW1PeXZsWWxrc0ZodVVVRG11WFRLVFYzVnF5eDJ0QXppeHI5WXVZWE41dzdRdHVKY0ZoeUpKeHlna3Q1aGtnTGltRWZIWHFwaUFoT3hON1pHX3BRbUhkSmFEMmdVdk9PaGxSMFY1TEh3ZmJOSzNKU1FkbkNCa2hIa0pPb3pCZ2Y0aWtWbW8wSGw1ZzFsS1ZmQWNlbVZDcV81Y1FNeGhPbFlzRkhrTFhzcS1EZw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "納斯達克100指數剔除CoreWeave(CRWV.US)納入Anthropic(ANT.US)",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRFF5UnZMbFlob1lseElNcGJQLUNvT0tEOVlTcjNDbTB6Y1hPekRMWWoyekkxSERQVVFON0NXczhDbWRuZVNScjNZNTdVSktyVndTWlZGT0x2VnFvNVgwSGxBQWdHMUVHaE9rQUROVjJJLWtZYWp3Ymw3QWI1Z09la0gxdjdmWkNPWlRF?oc=5"
+      }
+    ]
   }
 }
