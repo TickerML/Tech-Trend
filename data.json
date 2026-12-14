@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 14, 2026 · 01:58 AM ET",
-  "updated_hkt": "Dec 14, 2026 · 14:58 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 14, 2026 · 04:35 AM ET",
+  "updated_hkt": "Dec 14, 2026 · 17:35 HKT",
   "qqq": {
-    "price": 640.57,
+    "price": 643.05,
     "close": 640.57,
-    "change_pct": 0.0,
-    "return_1m": -7.21,
+    "change_pct": 0.39,
+    "return_1m": -6.86,
     "ema50": 676.96,
     "ema100": 688.38,
     "ema200": 677.89,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 45.92,
+    "price": 46.48,
     "close": 45.92,
-    "change_pct": 0.0,
-    "return_1m": -24.02,
+    "change_pct": 1.22,
+    "return_1m": -23.1,
     "ema50": 57.76,
     "ema100": 62.73,
     "ema200": 62.94,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 110.95,
+    "price": 112.0,
     "close": 110.95,
-    "change_pct": 0.0,
-    "return_1m": -5.73,
+    "change_pct": 0.95,
+    "return_1m": -4.84,
     "ema50": 114.9,
     "ema100": 115.86,
     "ema200": 113.77,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 263.25,
+    "price": 265.01,
     "close": 263.25,
-    "change_pct": 0.0,
-    "return_1m": -7.01,
+    "change_pct": 0.67,
+    "return_1m": -6.39,
     "ema50": 275.35,
     "ema100": 278.63,
     "ema200": 275.14,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26471.0,
+    "price": 26451.5,
     "anchor_1600_et": 26317.0,
-    "change_pct": 0.59
+    "change_pct": 0.51
   },
   "us10y": {
     "yield_pct": 4.88,
     "change_bps": -4.6,
-    "zn_price": 106.61,
-    "zn_change_pct": -0.22,
+    "zn_price": 106.58,
+    "zn_change_pct": -0.25,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.58,
-    "change_pct": 0.01,
+    "rate": 161.85,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -9.14
   },
   "vix": {
-    "value": 23.25,
-    "change_pct": -11.36
+    "value": 22.74,
+    "change_pct": -2.19
   },
   "breadth": {
     "ema50": 37.8,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,9 +497,14 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "《大行》美銀證券：英偉達(NVDA.US)10-Q申報應對短期陰霾 估值偏低重申「買入」",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMXFKWUFrWUNQYnR5TkVzbXhhN0VNNGE2bEZDUm9yYUJzWXp5SGFoUHZBeEpCcTNDWW9wN2NwR2VVMXI5bnBTdHh0SWE5S21yeU5QS2Mya3llb1MwTTZoOTRWQmlRLVYwQkNVMy1ycWxuc3FXU3E2VkxaVTJnNnlJbGFYT0JwZVZUdFhzVWIzeTl3djhTXzBUWm9TQ0YwUmtnWkE?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股異動丨通用汽車盤前漲2.5%，納入納斯達克100指數，小摩估算百億美金買盤支撐",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcnlkRW51NXp5ME9zSjBrTmZMWXljVm15bi1kRGRxMnN4c2ZvanotZzBRUF9hZVBLMFpxbkdKR2p6SWNWQVRyZmhPZERoTThSNURaUTBVTUEtTmcxekZCaWZDX28zNlg4ZnFMdkpFb3g2aEw4emhmY3NLaTJrbXI2UGI3UEQ2NnVHUmc?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股走勢丨大摩料未來數月迎來復甦 建議逢低承接",
+        "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxOYTRyZzNud1hCQndzdE1IbG1ldXl2YU5hZ1NjaTR5eEtKckdVZTdPemdNSWU4Rm5sQ3hSWWd3Si1Hdk5nbEhPQzh0NE02TGtEVkp4UHp4ZXdFSDFOVGVmSUtDbFVPN2tVN0FwVk5idmt5blR5R3lqX1J1dHJ5anM5Nlk1LW5NWnNRb2RNcTRabWhQcTZJT19fRm9SRUxUUWZndGl3Z09iS3Awa01JLW4xbWJoQjl3OWxiQ1VvWFRESEtiN3M4OWlob1Q3OUxkSjJyU1hNdnNzYy1IRnZaOFdKMlBRMGJDUzYxNWZEN3U2c1p6VWdRUkFYaXFMS21JSzlWUjAyX0pkcVoxWmUwSC1CSUk2VklOcmNMTTR5VHUwSktGNTRaQkZwaEJEd1cyVFhIdm5UNnA3VkRHM2ljM2J5eXdRcU5MQW51Q21vczNacGVsa1FXcUFzVXdpYlZ6Z2dKTmlSQzVvNjJvVFg1ZGU5V0g3OG1XcWh4cFE?oc=5"
       },
       {
         "tag": "MACRO",
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUUNWWDhyVVJISi15TXBFYkRTVlFrSi1CZWpkR0lVbU1aMWRIdU5HSTFuLXc3VDFkdTJvYmVsOU1ITi1qZDV0U1poN09udGtUdkdKSUozTEpaNmc1VUhLSHRhYnpQMWtUNng3WDBhMVZwYWNNM2NSN3R6SGEtczV2bVo2VUQzRXd1bmJlbElzUy04c1JJWmdBR2FpQWRQM3RwQWpNQXF1ME5fMHNkd0tZcVpaaTlkNTRTaS0wd1lBUEJ4dnhxdThONEZ5RE1xNlpsWkRXa292RmJSVTVESnJENlpqc3M3ZGlrcWtIcEFaRklLUUk0LTNuMlRkODJFbmk2ZTgtLXlsbEF3VTJjeDZCbmhoSW5BRzhkc1hvY1l6cndMSFBYWEtnZUNkc2RQOGdtU05SYnVEemJTcXZJN2xYOUFteHNaemJ3czNwUnU4VzA3ZGRaaHg2ZHNtRQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "財金戰報｜輝達只出租晶片恐淪「收租股」？ 溫鋼城：料股價再尋底",
-        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPc245bGRUVmhTcGZaMEZfMWpzV2V2UDAxN1FFRGpWc3VFQ1pmdEVGbkI0VWdHN0NWbFRDdjZ5d0VKbWZHS3NITzNDMFdTMTJoNlhUMGs0S2VLSEdHY3cxc3FIZ1ZNcHByMnQ4SnlCbC1uNmhTWWVwOV9lWmhQLUVxUHVHbHp6LTdCSEFPRTM0aWV2ZktScXBJNmFlR0dYZXdfY3BlWm5sS2VraDEwZXpMd2diN3U5Q3g1cHNrZ0wxX3VWdkdJOWtYaUVKQXl3ZmRJSk5fNFJsZ1V3NHhNYkdZM3V1c0pENVluWGhWS0ZsTko3U1VvWW5HVWlSRmVlLXg2Z1Nka2VrQlkxdk1iR2FJTHd2M2wyX2NfZGxRaFpsaThvWVJXQVBOcHdwcGhYZjh3OGxzcENKMXd5LW53SDdxX0ZIeVBJekZfSTBVZUdpNm5tZTltblNVRjdTMTUxQ1VWT2N2REJJcXlxU2NPQWp1aHhVOA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "吹風機緣何成為輝達晶片走私網的關鍵一環",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekV4QS1odmRWa2NiTG8yYkZFWlBzeFZxMkUtNUg4V014UGhPallzZ2xOamNnLUd4eGd0ckVFZURYLTdwRVFHTmNoa2NIMmRBUDhiU05OTV80cFgtZ0NFWEhNOFhmaEc3T0dFeFpUZUxENll0LUI0VWNWQktaYjNSUTdR?oc=5"
+        "tag": "MACRO",
+        "title": "美股反彈前可能先「大洗盤」 華爾街警告：需要更多痛苦",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KTU9Nc09MMU8zWTNZX0pNY2Y3QUdaRVJiTEl6eU0xLU9SU0VJMG8tU0hiU0ZQeU1VbmxrNU9uMFpQMXRPTV96VU1aUy12dw?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "鷹派聯準會升息押注提振美元，印尼盾走弱",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbHhDbllUYU1wOG9kcms3TTFjdDRlYS1pZlRxdEFoaUVnUzdCLTJJVXNtVHNmUkR5eFFEakFDNkdzSkFwSklmTFVZT24yTE03ZlBiTzU0bWFMWDZ1RlllNlhkbXBxMVM1VDlpbUVGaVp4T2V1WVRTSW1vREM1cURfRFhlTzhzX0RQNzY3dUxoZ3pVLTBlZnNKWC1rWUtxVE5oY3ZzQlNMa0I4aV9RZUZGdXBKeFgtem9aei1fOGdzZlp3SGZza2R5N0xmS09saThC?oc=5"
+        "title": "股票：偏鷹派的聯準會和對人工智慧的擔憂推動股票普遍拋售——德意志銀行",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYzRMWnVzRl9rTDhIZjBDT1BKRURndXpTNGoxbTUzNVhmXzVOZEZuRkJmVEIzNDRGNUU2NXZFbFYtaXNnV2VTOXByU21HeFNQYmZYSkhKVnNpZ0xIdWFTVUFRQjEtSURyV0Zha3RKcWRsV1NmUmNIdmYtdDAxdU43V0VWVXpuV0tZSl9JVTk3OFRqbDEybkRmeTRsbU1tOVJabUgyUENyWjJKTGJ0STFwWHdsLTB6UjU2Zm44TXdWaWMzbjQ5ZzllcXpKSHA5eWVoWERpSWxrX0NEemZzVnhtdzNIeFEwa1FYc2c?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "PPI與零售銷售數據考驗聯儲局鷹派立場",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZFoxWlh6Y3pCRFY5WEdORXlPNWdSOGF3anZHNGVHY0ozaDkyZVRZeVZBN1c1ZjBILXNQXzRhcjBFZmtrMGdQWEE4QnBFaTYxTENuRFp0Y3BwZGtrekNsU3RKVGc3YmpadUtaRDJNQTItS0lDWFVJSV9Ccm9icUowbnJBa2xtYnd6Xzhud19qeWVsN1dPTU5B?oc=5"
+        "tag": "MACRO",
+        "title": "美股異動丨甲骨文盤前漲近3% 即將發佈財報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOGh3bVcycmM2blRvRnZtUGhOY0ZSbWVKVGhjTklhaW8wV3FBbzJJUzFJb2JjenZHSDBGZlh3MHp3LVJoOFJHLUZQLTJtUTZkNXBmMUtJdHhUaUFKNVFfblNVT1dvMERlcnU5UjFxLUZOU3RNMnVtdDgyZ0hMZ0hjMk4zOU5pTmltLVE?oc=5"
       }
     ]
   }
