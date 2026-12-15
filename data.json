@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 15, 2026 · 06:49 AM ET",
-  "updated_hkt": "Dec 15, 2026 · 19:49 HKT",
+  "updated_et": "Dec 15, 2026 · 08:20 AM ET",
+  "updated_hkt": "Dec 15, 2026 · 21:20 HKT",
   "qqq": {
-    "price": 635.75,
+    "price": 639.07,
     "close": 631.8,
-    "change_pct": 0.63,
-    "return_1m": -7.62,
+    "change_pct": 1.15,
+    "return_1m": -7.13,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.87,
+    "price": 45.54,
     "close": 44.06,
-    "change_pct": 1.84,
-    "return_1m": -25.07,
+    "change_pct": 3.36,
+    "return_1m": -23.95,
     "ema50": 57.22,
     "ema100": 62.36,
     "ema200": 62.77,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 261.0,
+    "price": 261.69,
     "close": 260.92,
-    "change_pct": 0.03,
-    "return_1m": -6.26,
+    "change_pct": 0.3,
+    "return_1m": -6.02,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26409.5,
+    "price": 26540.75,
     "anchor_1600_et": 26238.5,
-    "change_pct": 0.65
+    "change_pct": 1.15
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 106.89,
-    "zn_change_pct": -0.12,
+    "zn_price": 106.84,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.93,
-    "change_pct": 0.32,
+    "rate": 162.04,
+    "change_pct": 0.39,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 2.26
   },
   "vix": {
-    "value": 23.9,
-    "change_pct": -2.89
+    "value": 23.33,
+    "change_pct": -5.2
   },
   "breadth": {
     "ema50": 32.7,
@@ -166,8 +166,8 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 24,
-    "rating": "extreme fear"
+    "score": 26,
+    "rating": "fear"
   },
   "credit_stress": {
     "ig_oas": 0.99,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Trade tensions and the tech trade keep investors on the sidelines",
+        "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
         "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
@@ -488,23 +493,18 @@
         "tag": "AI/TECH",
         "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
         "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-        "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
       }
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "黃仁勛持續面臨審查英偉達股價劇烈震盪美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWHlRb002QlVmZnFnX05hRVJmblZNUlhqdU85UFZIbENBMkZnRHBWSzhsaUtEZkN1aF9KUURVTUViaXJkWXUwMHppZk56V1VBR19YNHIzOXhDMHZlRzktQy1ET1VmOFIyVWE1ZmFiWjZvczhLTU5GdGxSOFFFdktsT2Q4OTlBRklhS1E?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "聯儲局鷹派加息：重點解讀及對亞洲投資者的啟示 - 個人投資者 | 景順",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYnNCVWxROWN6SDF1V1RhNlR2cENaX0FZVWhfRDJIQ2pCcFRSTERoUGU4b0Q1b0ZIM2VIUnd2bjFPY3FjcDB2Uno5WU9VdXlEZkhwemFHdV9nbGdaR0pFOFNBcmNmNzZhNGRFdnNEdTNDMHdNSUNMakhnSEFLQXFuY0I3YllycWtuOW9jNWl2N01zT1Z2MmFMNllSN052b3p6amNlMS1CaklyOVJQUDZjU1lvbkg4ZEhySU03OS1ZRHpqRVRkRGc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股存儲與光通信板塊盤前普漲美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHZ0NlhBNkxPSmtLdklEdy0tb0ZRWl8xQVEyYl8yY09ETXNPcS1ad0tLeGpzdzB5UldvWUhrR2g3UzdyVmhsY19KNTFVZHBlXzZ0d1ZVVDk4dTVSZ1NGdUNnYlVXOV96OU93ZjAwbXpJN0RRQWdXU1BZNDgybGhndERsVTZyR0xXd2c?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,14 +512,14 @@
         "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOS2d4cXBzQlB1SDd3WGUwQVllWWt4YmlYY0FfMi14dVFRMGREbTBZTFpUdkJBZ1dteVdjX0hNbDZxN3ZKa0YtSXRwTjJueUZkZGM4cXVLY3B3c01IQWFXdU9FTUY3UUxXc0IyYWJ3VGRwcVA1RWZWSi1QamtqV28xU1Z4SDYyVDFvN09PQlNxYUhtUENTMU9pZzBEMUs2ajlNdWxTX3NLTU9zTl85Z0VfM0pmN0V6NEhnYnpzV1FNdklrY1ZnaENoS0hRTG4tbHJSekpfM1pEdmdKSG4wb3YzT3lDR1ZsMnY3VDBfUi1JUzBrUGZSenowT3ZoYjdRc1ZRM0FNMG5MMi1LaW02S05ZQWtYSlhxd3lrN3hVMlY2cWpBeU1NcUNWUW80QXJIZ3NwNWxUclFLTVAwenhVTERoUlpCbnJnZzRXUnNkWVp5TkQtdF9HWWhaQVhFRmRzYkZEWFZkSW03eUZ0NjVxeFVCc2RZX0p6dk5rblZLejFiRi0xdkFselhYNzZOeXJBajZJRnBjSU15eTd0LUs3QWR4VkxMVlQybnM3?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "【英偉達】路透:突暫停向中國付運4款合規AI晶片",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxN2hvbk96QXlnNzFHVHZPRXU2eTlURG5HcU1oMjdxUUVWSjlsUGtvbkI3c01LXzBhTFk3TlpDQUZ1U2FEejk2ZWRNanRRV0x4Q3VjVldQMmRIZ1JfSXdrMTFsMEE5OWJZZExjQlJB?oc=5"
+        "tag": "AI/TECH",
+        "title": "納斯達克2026年新上市企業融資額創紀錄達2640億美元美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXRLNm5kd29LcmQ0Mjh6WlB3MXhPWU1uRzVqVEc1ekJmR2pfOU5XZC1IbUNMWUhzSFc4VThNQ3hhNjlxY19aVHB5blJiUEhPOUx1WG1mN1ZhcTllb3JrdHYzNUY2ZlYwMW9kTkI1bnVDRHZqd3JPWWs2VDh6SXROVkItSWpKcXc1SUE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "彭博：阿里高層旗下公司 曾是涉走私英偉達晶片公司客戶",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOOVRUeks1S2ZBR1ozM3RDdElhYU1zZVpjTE9leHBmN2RSRG43b3A5MnFoNDRXOEJHZ1RvY0NEdnV1TnQwYlE5TzVrN2FxM3JpQ1FlQ0tZeGtSNGRiR2pjaEEwYVotek9ncDNCNk9Mc3d5QkNIdzhwT1FNZnJ2RDdLYkFBU1lfLWJlN2VpY3R6R1l3dkk4NG9GbjBlbW9IMzA1MmZMY3VvMDFiTUVfS1JrU3UzSzlacWdnaGZzblR4RkcwTHdjbHVJQ2p6ZDlJeDA3WE9FNXBPZWZnWl96XzI1RTE5Y0FlRTF2UVlyUFFTdGgzLUJWOFBuc0lvdWZTdG5udmV5aEF1T2l1ZjRsbUZoZG4wbkNqMTJhMzRWb3NYRXVYX0M2UnpCWjVRYUdxRm5ZdWk0RWQ0V2Z3R0VwWnpicS1TNlZYZDc0Z3RJRjJpUFBQSUxJamQzZkJDc0pYOUM2X3N5SUtlYTkzQQ?oc=5"
+        "tag": "MACRO",
+        "title": "美股前瞻 | 三大股指期貨齊漲 美元站上106關口創21個月新高 今晚美國11月PPI揭曉",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGdhUS10WW9qYUtQdm1ibjdDU0hVTGdLSlFoZ25zbFNFLUhRd0NSNGpUTzZ4SmgxcW95b05NMGhueU9kWFp0Q0lRVWZLeTRQR0s2RTM2NmY1T3l4cDk4YnlBX3p6a0NmR2lMUVFIR2RYejUzampGM2RkazJveEY0TEpwS0ZNcXJhVkJMMg?oc=5"
       },
       {
         "tag": "MACRO",
