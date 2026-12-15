@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 15, 2026 · 05:09 AM ET",
-  "updated_hkt": "Dec 15, 2026 · 18:09 HKT",
+  "updated_et": "Dec 15, 2026 · 06:49 AM ET",
+  "updated_hkt": "Dec 15, 2026 · 19:49 HKT",
   "qqq": {
-    "price": 635.79,
+    "price": 635.75,
     "close": 631.8,
     "change_pct": 0.63,
-    "return_1m": -7.61,
+    "return_1m": -7.62,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.86,
+    "price": 44.87,
     "close": 44.06,
-    "change_pct": 1.82,
-    "return_1m": -25.08,
+    "change_pct": 1.84,
+    "return_1m": -25.07,
     "ema50": 57.22,
     "ema100": 62.36,
     "ema200": 62.77,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 261.22,
+    "price": 261.0,
     "close": 260.92,
-    "change_pct": 0.11,
-    "return_1m": -6.18,
+    "change_pct": 0.03,
+    "return_1m": -6.26,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26427.0,
+    "price": 26409.5,
     "anchor_1600_et": 26238.5,
-    "change_pct": 0.72
+    "change_pct": 0.65
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 106.94,
-    "zn_change_pct": -0.07,
+    "zn_price": 106.89,
+    "zn_change_pct": -0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.89,
-    "change_pct": 0.29,
+    "rate": 161.93,
+    "change_pct": 0.32,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 2.26
   },
   "vix": {
-    "value": 23.62,
-    "change_pct": -4.02
+    "value": 23.9,
+    "change_pct": -2.89
   },
   "breadth": {
     "ema50": 32.7,
@@ -193,19 +193,19 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
         "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
@@ -488,11 +493,6 @@
         "tag": "AI/TECH",
         "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
         "url": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-        "url": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html"
       }
     ],
     "zh": [
@@ -503,13 +503,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "機構：美聯儲需謹慎推加息避免引發經濟衰退美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1ZEU0c4bnJLZFlhTGZXb2V0ejVMVVN1Z2p5LUhLRVlrTDlFT1BwVjBVUTlubUxRdDFxT01ET1JidTFNbzJHNm9NX3pXUUhBQ1VhZ3RucUgta2kwdVE1TnZzZE82M0lDNXNHVkdnZmJtTDRtWHVtWHdJQ0s1ZmtCVzIyVWtlbmJBenc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "亞馬遜購輝達AI晶片賬期傳最長可達1年",
-        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPQVJLQkJtc3o5eTZ2eTBNc0RqaTJtNUNBeS1yQ0ZXWTFxUzg0SG9WTjZyMldGdkI2RVJ5MEhCdmpzSGtPR1hrN2dld09ZMkhmaFFZc2lrNVBUcmZUZ3ZOUzkzaEhLMWdzWTZOTFFsXzJKZmZOamFISXdLcHI3cFdoQmRSQWZJdW54bURzRXlHOFVxUldnd0cwODRkZ21adEJiaDJkanlucW1fREhWRWZuc0VaZVQ5eE5XUVBDN2Y0OWJFeGg0aFQ3b2s2SjFvcWdqZFpydWFoVUlqOVJzaHY4cEVKX04xRjZDSjc1TkhWR09INHF6TTZqUW1yVlBUNzRpM1pLa2ZVNUVrcXllUDhxR1BmSV9aYjQ2VXpLRTd4ZkxKNTBhQjdsLVNjZko4TU5XeVQtYg?oc=5"
+        "title": "美股存儲與光通信板塊盤前普漲美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbHZ0NlhBNkxPSmtLdklEdy0tb0ZRWl8xQVEyYl8yY09ETXNPcS1ad0tLeGpzdzB5UldvWUhrR2g3UzdyVmhsY19KNTFVZHBlXzZ0d1ZVVDk4dTVSZ1NGdUNnYlVXOV96OU93ZjAwbXpJN0RRQWdXU1BZNDgybGhndERsVTZyR0xXd2c?oc=5"
       },
       {
         "tag": "SEMI",
@@ -518,13 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達罕見拉長亞馬遜芯片賬期；Apple 智能入華牽手阿里千問｜今日重要消息回顧｜長橋證券",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tX2tBTTFhZWo1N2xpWUgwbUhxRnN1dFJKcFZtNFY0dHU1QmhFSy1hYXhlYWVWU3dBU2xvWm9NYlh1dW91cFR3T1NFZnhsNFpLeVE2VEhVNEM1MzFadzhZ?oc=5"
+        "title": "【英偉達】路透:突暫停向中國付運4款合規AI晶片",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxN2hvbk96QXlnNzFHVHZPRXU2eTlURG5HcU1oMjdxUUVWSjlsUGtvbkI3c01LXzBhTFk3TlpDQUZ1U2FEejk2ZWRNanRRV0x4Q3VjVldQMmRIZ1JfSXdrMTFsMEE5OWJZZExjQlJB?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "財經花生丨英偉達發文教正確發音 議員在黃仁勳聽證會讀錯名",
-        "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPeHQ3YW82dndCNDdHeG5wRjdSWVBhX0tIVnlsSWNLZzU5VENIX2s1ZS14Skd3WlA3cTU0YVpZZ0RHc1gwVHpqc2YzaXY3VHFERm1rYUlMTWFXdEpfcE5MM1hFTXZVd1I0WC1LeGxKYm12NGFnWS01N0xUbTZvNWhVNDRwY2M1TElxRXhkZFJBYkU4aVFBY21IU1hRdnM3WGJvU3R5UjM3dk5IZ25ReXUza0owNFdoLWV2cWtIajhZUEphTUxhbmhfeEMxMUVtZ3RxbHB3WG1ScE9xdm9ibTBicENWX3FxMmc2VDFCVVJ5d2gxSC1IZU13Sml3Uy1nRGNfbmVZYlhoVHhWU0pkcXNmX3E2OGxqR04wZzd4NlV3dlJ4QXlRcVJpcWRSY0NPdnNkN095Y2J0U3d6MFlobzYzUTVEM2dGdzlBN29ZbkIxLWtvR3lEOS1SMHN3NGxYTG5INXh0d1dCNjhkRDBaY296aDdTQXhtbmZtUGZWSDUxMDdZaUlsYjhtR1BQd25lZE1ScVE?oc=5"
+        "title": "彭博：阿里高層旗下公司 曾是涉走私英偉達晶片公司客戶",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOOVRUeks1S2ZBR1ozM3RDdElhYU1zZVpjTE9leHBmN2RSRG43b3A5MnFoNDRXOEJHZ1RvY0NEdnV1TnQwYlE5TzVrN2FxM3JpQ1FlQ0tZeGtSNGRiR2pjaEEwYVotek9ncDNCNk9Mc3d5QkNIdzhwT1FNZnJ2RDdLYkFBU1lfLWJlN2VpY3R6R1l3dkk4NG9GbjBlbW9IMzA1MmZMY3VvMDFiTUVfS1JrU3UzSzlacWdnaGZzblR4RkcwTHdjbHVJQ2p6ZDlJeDA3WE9FNXBPZWZnWl96XzI1RTE5Y0FlRTF2UVlyUFFTdGgzLUJWOFBuc0lvdWZTdG5udmV5aEF1T2l1ZjRsbUZoZG4wbkNqMTJhMzRWb3NYRXVYX0M2UnpCWjVRYUdxRm5ZdWk0RWQ0V2Z3R0VwWnpicS1TNlZYZDc0Z3RJRjJpUFBQSUxJamQzZkJDc0pYOUM2X3N5SUtlYTkzQQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "機構：美聯儲需謹慎推加息避免引發經濟衰退美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1ZEU0c4bnJLZFlhTGZXb2V0ejVMVVN1Z2p5LUhLRVlrTDlFT1BwVjBVUTlubUxRdDFxT01ET1JidTFNbzJHNm9NX3pXUUhBQ1VhZ3RucUgta2kwdVE1TnZzZE82M0lDNXNHVkdnZmJtTDRtWHVtWHdJQ0s1ZmtCVzIyVWtlbmJBenc?oc=5"
       }
     ]
   }
