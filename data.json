@@ -1,11 +1,11 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 15, 2026 · 04:59 PM ET",
-  "updated_hkt": "Dec 16, 2026 · 05:59 HKT",
+  "updated_et": "Dec 15, 2026 · 06:15 PM ET",
+  "updated_hkt": "Dec 16, 2026 · 07:15 HKT",
   "qqq": {
-    "price": 627.59,
+    "price": 627.63,
     "close": 626.53,
-    "change_pct": 0.17,
+    "change_pct": 0.18,
     "return_1m": -7.69,
     "ema50": 673.28,
     "ema100": 686.05,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 43.17,
+    "price": 43.15,
     "close": 42.94,
-    "change_pct": 0.54,
-    "return_1m": -25.16,
+    "change_pct": 0.49,
+    "return_1m": -25.19,
     "ema50": 56.66,
     "ema100": 61.98,
     "ema200": 62.57,
@@ -102,9 +102,9 @@
     }
   },
   "iwm": {
-    "price": 256.64,
+    "price": 256.63,
     "close": 256.57,
-    "change_pct": 0.03,
+    "change_pct": 0.02,
     "return_1m": -7.53,
     "ema50": 274.07,
     "ema100": 277.85,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26071.5,
-    "anchor_1600_et": 26002.75,
-    "change_pct": 0.26
+    "price": 26125.0,
+    "anchor_1600_et": 26003.5,
+    "change_pct": 0.47
   },
   "us10y": {
     "yield_pct": 4.84,
     "change_bps": -2.0,
-    "zn_price": 107.09,
-    "zn_change_pct": 0.07,
+    "zn_price": 107.11,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.81,
-    "change_pct": 0.25,
+    "rate": 161.79,
+    "change_pct": 0.24,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
       "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
@@ -208,11 +208,11 @@
       "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -498,8 +498,8 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "大摩喊美股第2次上車機會來了！Fed最鷹時刻已過 兩大族群有望回穩",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUHdzT1Z2M05mWE1NZFRkelV5ZlV2LTBaS0hfOEROZDNMQlI2aEJsX0VHSEFMUjJTcks2SWpvRnFTYUV3bEhXMkVjaUJXN1haQzFnNXNtRVpNNTNjbVdNUU83QWctdmd6VElxQzVNdUt6UXBzanlHMzRVcU9QandSRlk2YlpRRVJM?oc=5"
+        "title": "聯儲局不太可能大幅「轉鷹」｜梁偉民",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcnF6ZDdOZ1VFS041Ukl5eTV1QmlYQkhHbVpXWVhIQUpydGxQVGZkMjVVY1BfU19OSW1odlE3eWZ2clA0RDdGYWI3UmFkc2NqcnZuMURheTZnYkpRNExITDd0NDFtU01DQ0xucU41N3pEeDUza1VoWG01RHpHM0xKaU1zcy1HUC1WRVZpOWlhX1VSdDljb2FFOVJGZmVyd0x5Yjd5Q001UU1YVEZ4Um5VMU95NmNMdDdiSnpFemkxbVlvbWNjaUdYamdlNWNqQ0VFUDd1UEZ6WE1GdUFreEN0bjhyTU1lWjVhaHlhcHlWSHRKeEdFVnI1RlF4OGprUlRqSlE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -507,24 +507,24 @@
         "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQUdPUTF2VUhycTNHSU1xRVc1alM0bEg4MjJtQ1Q1cXdudTMyQUswN0tmX3ZXSF9BNkRjWDlhdV9oal9sZTBuN2ZObTlXcWwzUGwwVjZxQXQweVJEaTJocUxmOUU5LW5JVWxZMHg3V0wzNzhhX202M2Qya3g4VElsZGptbXlaTzNCam9oS0E3UkFVNXdBYVh1YmRrZ1NFanRDU29EUlpYYm02dmlVeDJFTTNITFlPZk52WVMyY1BZdUdlNjdhMldxT3ZxaFEzdmxQX1NvQUdGT01wbG9zWEQwSmhqM2R1T3p4ZWtUNk51S0l4cTQ3Z2lzd0lvYTdxLTlmc2tzUWlrbUstTC05bjlYRjBTemJoY19RbWJRQU1jdTdMakFtdXEzN25Sc2ZnQy1MdjcxTG9leXRyZVVadWp2M1F3ODI?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股轉勢向下 道指跌近1% 標指跌穿7000點",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vOTI0M0hicTVRd25nZGlNSXNHd2czUWtFWDVuYjlseXlUZDN2S0tCSUNhTHczeEFJQ3BiT0Fod19HZTdDa094YzdGU3FIWFY2M1BFcE05Zkc5b3cwWlpWOW5DTW9RNDhZalN0SVBQTQ?oc=5"
+        "tag": "AI/TECH",
+        "title": "隔夜美股 | 道指、納指抹去全年漲幅轉跌 Anthropic(ANT.US)漲4.8%創收盤新高",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRFBMZXZVWU5GLXAtbEtib01hdjkxZ0VxZzVoY1hXVjNxNk5LMmhLYjZHeU8yN2lmVDVNdXkza0JYSGZSM3pHSU1kSXJfZ1NYd0pDaTMzRDFmamJ3WGZKbjBNR0hjNFkybzh5RmRpUEpkejV2d3B0TVhneTNsbDlKUWZnR3p4Z1hFWHVhdw?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股三大指数集体下跌，道指日内跌幅达1.05%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HN0hwd0FIckQxeUpCZF9UcVFHZlpQdXNKcXFhTWpWWC04a3VHcFY0SU1sUDUyM3E0SjVSUDdxaG1VWE55N1pJOGJuaS1Zam1VejdPTWVuRWxDbFdJdUV3cV90UE9UUQ?oc=5"
+        "title": "道指大跌786點！美股三大股指15日顯著下挫- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVF9XXy1zc09ReC1hRGt0d0JMcVhueUpIb0MyQ01DSG8tOFFsem1JOXAyRkFva0pIS0RPT2NWcFZtMFdGb1M3UlZ6YlprVFlzLVR1WmgycXBLazJYMUZVSnl5Wkh5TGppNHFnQVp5TVpTUlUxaHBF?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局丨威廉斯:需進一步收緊政策以遏制通脹",
-        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOLXNrRV9UMnpLVzZTQV93VWZZMzYwb3lVMkxNZXVjZ0ZiU3BkUi1TQ1VlUF9WbnZ4d2lrNm05Ry11eXU4aDJ0TGlSUmp3YmZ5SGw0ZXdfa0NHVS1VN2ZiQkRLZUJNYXRDODFQVVAtSk43TnppMXBxWGQ2QkVkNjk2bTk0c1J2ODhZaWpFdjlxZUJQWldjRjdEZnFqd2VPOUI3cjUzUDdIdXdjUGpvZWhjanlBT0FnN1F0NjlHYXlxM3Z1S3FQZ2t0RXBzQzFXLXBnT2gxcm82aE5TbjN3T2dJTnZGQmpURldhSE5sTzUxS3M0UHJaZ3ZVQmdqVmw3Y3VIaElFdFNCQjU3VkpiRldGdWZrcXhoenNjT2RfNG5sYi1RVk1Tc2pZdy1RSkh4SWtoMGJwNXk2TWFtZGNoaGFXZzY5dG1aZ0NIdUFRV00tSUM2Mkp5cUtnSEVma0hKWHBQUS1iRA?oc=5"
+        "tag": "MACRO",
+        "title": "美股風向翻轉 價值股與小型股 2026 年績效超車大型成長股",
+        "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNai0xdjVQRzlaM0xXSEQ2UmlQckJOWllfeHRobXhhTGZWd2UzN3NuUE9qeU1MVmZySmU4Q3ZjeGo3ODV1MWozQmhNX0tfenh1WS1wMkRreTJocFlqTHJOSFoyT19rSXB1SXk5SlktdTRreEh5d0NHVWIwUDlGZlNudE9vV1Ntc3VObVlNOG5ZU2tiRWsxWFltWnZ4d00zVTJDbjNhb1J2Q0dGNVdISFZWUVNpaWNfQno3YTVSLXJ4SWhlT3Q0VlhWU2R0WG5YSTl3a3V0dEFoTENvTlU1emVOSU00aWJ3SXpzNHZKRFNKeE1USC1La3FyTmpBZjVfZWNsVFRfUEhtYkJaZG01bXI0a1dYQ3ZodWpxQmgyQW5SQW5KaW45NEpMWV9uY2J1UlVrcjZyNzlHLTZ3Sk16Qno2NmlLelRoZjVGeUVUZUZnZzlZQzBaQUpSYThVMmNqRHRGMjdwclpSWENlSUU4dEVfVlRWNkd6RmRC?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達拖累道瓊斯工業平均指數，2026年錄得下跌",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ25IQW5JbEZmVkJ3Y09rajliZTlQaTRaUVBmckZVd2dQLVZjR2VvdFlYM0FQM2pocXlkWldGalk5VUJxaWJvWjZXampmLW9hM01KTTRLLWduODJ1QVU3MDhQak52NnFnb3huWkdUM0RXdi1udTZnNEt4blJ6Y2FaZFR6a1lkbDZqSkpVS3JDS3J5X3gxYkFzUTlxeXl5T3pwUnF6QmFQaEpjdi1UQV80Sm82bnVWWkVJN3BFdA?oc=5"
+        "title": "美股走勢丨道指收市瀉786點 輝達市值較歷史高位蒸發2.9萬億美元",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQaTFmRnUyX21jemdWbGFVNElsOHZlcVFiQkdKeGIteThIS0cxUUtXTHdhWkE1Q0d0VGdVVXBtR2hZaVFaSzhRaUluMDBPMzdySjhlbUFIZzljaDRkc09kdFNjY0tESTQ3N3cxS0JzZUItVk1XcVFnaUhJSnU5V0o1ZGlfN2VIenZ4LWlXMTl1Rm9iTHgzdXplS2IzYTZkMDVFS3VwaTdNOHFKNE5FaEJqYTVyMXlqWmh4SHpydl9WdHVyWDExeGNvZlpleDNBemFvc3BHSlkwSVdibFFmLWw2ZklCYmFFLTllUlo2UTgwbkU3b2UzZGhpWDRIUHVlSDd5c3JUdm1tcjNaV3ljVHlZQkcwcVBvTklVVkwxY2ozLXF4T1pHQnV0SGpnYm1zWndqMGRrYjU5ZzNqNTlaLTk1ZXNpYkd1anNWMVduT2Vib3dlZTdTVVhiRFc5eUZFUURxYllTWG5JdHZHWk93VlhjR1c1cy1uMllQZW9jYUR4YzRZTDNZLW9kOUhKNEZNOWtxMDQwRGpweXJBTGpaSWpTaVBmaXN5VXVPbXdvdUpTVXltZw?oc=5"
       }
     ]
   }
