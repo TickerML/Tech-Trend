@@ -1,126 +1,126 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 15, 2026 · 01:11 PM ET",
-  "updated_hkt": "Dec 16, 2026 · 02:11 HKT",
+  "updated_et": "Dec 15, 2026 · 02:38 PM ET",
+  "updated_hkt": "Dec 16, 2026 · 03:38 HKT",
   "qqq": {
-    "price": 634.38,
-    "close": 634.38,
-    "change_pct": 0.41,
-    "return_1m": -6.69,
-    "ema50": 673.59,
-    "ema100": 686.21,
-    "ema200": 677.08,
-    "rsi14": 41.68,
-    "hv30": 41.78,
+    "price": 633.03,
+    "close": 633.03,
+    "change_pct": 0.19,
+    "return_1m": -6.89,
+    "ema50": 673.54,
+    "ema100": 686.18,
+    "ema200": 677.07,
+    "rsi14": 41.15,
+    "hv30": 41.76,
     "macd_daily": {
-      "macd": -11.69,
-      "signal": -11.62,
-      "hist": -0.07,
+      "macd": -11.8,
+      "signal": -11.65,
+      "hist": -0.16,
       "bullish": false
     },
     "macd_monthly": {
-      "macd": 54.48,
-      "signal": 61.91,
-      "hist": -7.43,
+      "macd": 54.38,
+      "signal": 61.89,
+      "hist": -7.51,
       "bullish": false
     },
     "macd_regime": "ALIGNED_BEAR",
     "frama": {
-      "value": 650.19,
-      "upper_band": 674.82,
-      "lower_band": 625.57,
-      "dist_pct": -2.43,
-      "fractal_dim": 1.59,
+      "value": 650.21,
+      "upper_band": 674.89,
+      "lower_band": 625.53,
+      "dist_pct": -2.64,
+      "fractal_dim": 1.6,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "tqqq": {
-    "price": 44.57,
-    "close": 44.57,
-    "change_pct": 1.16,
-    "return_1m": -22.73,
-    "ema50": 56.73,
-    "ema100": 62.01,
+    "price": 44.25,
+    "close": 44.28,
+    "change_pct": 0.43,
+    "return_1m": -23.28,
+    "ema50": 56.72,
+    "ema100": 62.0,
     "ema200": 62.59,
-    "rsi14": 39.36,
-    "hv30": 121.75,
+    "rsi14": 38.85,
+    "hv30": 121.66,
     "macd_daily": {
-      "macd": -3.73,
-      "signal": -3.87,
-      "hist": 0.14,
+      "macd": -3.75,
+      "signal": -3.88,
+      "hist": 0.12,
       "bullish": true
     },
     "macd_monthly": {
-      "macd": 6.48,
+      "macd": 6.46,
       "signal": 8.7,
-      "hist": -2.22,
+      "hist": -2.24,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 48.36,
-      "upper_band": 54.39,
+      "value": 48.37,
+      "upper_band": 54.4,
       "lower_band": 42.34,
-      "dist_pct": -7.85,
+      "dist_pct": -8.45,
       "fractal_dim": 1.57,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "qqqe": {
-    "price": 110.02,
-    "close": 110.02,
-    "change_pct": 0.37,
-    "return_1m": -5.02,
-    "ema50": 114.51,
-    "ema100": 115.62,
+    "price": 109.59,
+    "close": 109.59,
+    "change_pct": -0.02,
+    "return_1m": -5.4,
+    "ema50": 114.5,
+    "ema100": 115.61,
     "ema200": 113.69,
-    "rsi14": 42.25,
-    "hv30": 32.51,
+    "rsi14": 41.02,
+    "hv30": 32.47,
     "macd_daily": {
-      "macd": -1.14,
-      "signal": -1.03,
-      "hist": -0.11,
+      "macd": -1.17,
+      "signal": -1.04,
+      "hist": -0.13,
       "bullish": false
     },
     "macd_monthly": {
-      "macd": 7.34,
-      "signal": 7.76,
-      "hist": -0.41,
+      "macd": 7.31,
+      "signal": 7.75,
+      "hist": -0.44,
       "bullish": false
     },
     "macd_regime": "ALIGNED_BEAR",
     "frama": {
-      "value": 112.33,
-      "upper_band": 115.52,
-      "lower_band": 109.15,
-      "dist_pct": -2.06,
-      "fractal_dim": 1.57,
+      "value": 112.34,
+      "upper_band": 115.53,
+      "lower_band": 109.14,
+      "dist_pct": -2.45,
+      "fractal_dim": 1.58,
       "band_pos": "INSIDE",
       "trend": "BEAR"
     }
   },
   "iwm": {
-    "price": 259.47,
-    "close": 259.47,
-    "change_pct": -0.56,
-    "return_1m": -6.51,
-    "ema50": 274.18,
-    "ema100": 277.91,
-    "ema200": 274.84,
-    "rsi14": 34.9,
-    "hv30": 27.55,
+    "price": 258.61,
+    "close": 258.56,
+    "change_pct": -0.89,
+    "return_1m": -6.82,
+    "ema50": 274.15,
+    "ema100": 277.89,
+    "ema200": 274.83,
+    "rsi14": 34.12,
+    "hv30": 27.6,
     "macd_daily": {
-      "macd": -3.2,
-      "signal": -2.06,
-      "hist": -1.14,
+      "macd": -3.28,
+      "signal": -2.08,
+      "hist": -1.2,
       "bullish": false
     },
     "macd_monthly": {
-      "macd": 17.89,
-      "signal": 19.6,
-      "hist": -1.71,
+      "macd": 17.82,
+      "signal": 19.59,
+      "hist": -1.77,
       "bullish": false
     },
     "macd_regime": "ALIGNED_BEAR",
@@ -128,22 +128,22 @@
       "value": 272.4,
       "upper_band": 279.65,
       "lower_band": 265.15,
-      "dist_pct": -4.75,
+      "dist_pct": -5.08,
       "fractal_dim": 1.79,
       "band_pos": "BELOW_LOWER",
       "trend": "CHOP"
     }
   },
   "nq_futures": {
-    "price": 26305.0,
-    "anchor_1600_et": 26305.0,
+    "price": 26275.25,
+    "anchor_1600_et": 26275.25,
     "change_pct": 0.0
   },
   "us10y": {
-    "yield_pct": 4.83,
-    "change_bps": -2.8,
-    "zn_price": 107.12,
-    "zn_change_pct": 0.1,
+    "yield_pct": 4.84,
+    "change_bps": -2.0,
+    "zn_price": 107.08,
+    "zn_change_pct": 0.06,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -152,15 +152,15 @@
     "regime": "CALM"
   },
   "vxn": {
-    "value": 32.09,
-    "change_pct": 1.17
+    "value": 31.6,
+    "change_pct": -0.38
   },
   "vix": {
-    "value": 25.36,
-    "change_pct": 3.05
+    "value": 24.43,
+    "change_pct": -0.73
   },
   "breadth": {
-    "ema50": 26.5,
+    "ema50": 27.6,
     "ema100": 35.7,
     "ema200": 43.9,
     "sample_size": 98
@@ -174,18 +174,18 @@
     "ig_oas_z": 2.91,
     "hy_oas": 3.85,
     "hy_oas_z": 3.05,
-    "ig_proxy_ratio": 0.8863,
-    "ig_proxy_z": 2.38,
-    "composite_z": 2.78,
+    "ig_proxy_ratio": 0.8855,
+    "ig_proxy_z": 2.19,
+    "composite_z": 2.72,
     "regime": "STRESS_2SIGMA",
     "alert_2sigma": true
   },
   "strategy_signals": {
-    "iv_val": 32.09,
-    "hv30": 41.78,
-    "iv_hv_spread": -9.69,
+    "iv_val": 31.6,
+    "hv30": 41.76,
+    "iv_hv_spread": -10.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.78,
+    "credit_z": 2.72,
     "credit_ok": false,
     "breadth_ok": false,
     "hedge_status": "HEDGE_ACTIVE"
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
-      "en": "Dual-timeframe downside alignment argues against aggressive dip-buying.",
+      "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
       "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Oracle pops 10% as analysts applaud earnings momentum",
+        "url": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
         "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
@@ -488,11 +493,6 @@
         "tag": "SEMI",
         "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
         "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-        "url": "https://www.cnbc.com/2026/12/14/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first.html"
       }
     ],
     "zh": [
@@ -502,24 +502,24 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0UxR1N5R0ducEo0ZGFEdW9WcDNrTFgyaVJwSTBnOVlueWNMaTlEdmh6QmVUZmQ2UWl3SnNURjMtVEx5YkZwNmJDdmlDWE1YcjhsenNJQWdtQnJWTVhicDZZM0RxMm5JMHY5VHlpTWx1ajYzZmJHYy01YTlPM2l2MlRqSXJvZkU4NU1V?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "英偉達據報突叫停對華交付合規AI晶片 涉騰訊阿里350億美元訂單",
+        "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQZHZscE1oYWV6SE51b2VDekJDaURJbWdtSVU1Y19KYXplRWVXTF9mZVJ0QkR5WXR5WXk4SXVNWkQ1RUM4M1lTTEVycTBiUm5aQTFXQXpnS0N5MTdER25DNjUxZVM2dThhNWpCb3VBOUJGbnB6UUtmbzJidXI3eVJWZlc5WWJHRTE5U2N1YV9hVkE4Wkp6TUR5bDBkQmFCekI1LXFKM19xVVgxZXlGbm5PZmNQNjl0VUVuMFpjTGNROUlmaHg5cVhGaWFXZVFoaUpJY01rT0F2eV9wVGdvUHpUSWpxOGphcXQ5b2ZpM0o1eW9SdFhmM25CcEx6clVZdVdVd3VmdXB1dEZSYTN6N0Qyd0cwbjJoVV9iYWNOMkVJOU9RVnVYYlV1MkpHWno0WUUtcW85M1N2ZS1tRVJCUEVoMGtiSjhHZTVYeHg5ck1xNFBDNHpyRGVjODJtTGQ0akJIOVNGLWVYVVRYZmt5bEl3Mm02eDZUcnZPUDdyckwyVENtSjl0QXFlWVlqbm80Q0hKcUhnZFk1SmhBcG9HeEVMUzFhTEkyUFh4N0pRZTZNa3hMVGlZbHc?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股三大指数集体下跌，道指日内跌幅达1.05%",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HN0hwd0FIckQxeUpCZF9UcVFHZlpQdXNKcXFhTWpWWC04a3VHcFY0SU1sUDUyM3E0SjVSUDdxaG1VWE55N1pJOGJuaS1Zam1VejdPTWVuRWxDbFdJdUV3cV90UE9UUQ?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股｜道指最新跌逾600點 Nvidia一度創今年新低",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNQUdPUTF2VUhycTNHSU1xRVc1alM0bEg4MjJtQ1Q1cXdudTMyQUswN0tmX3ZXSF9BNkRjWDlhdV9oal9sZTBuN2ZObTlXcWwzUGwwVjZxQXQweVJEaTJocUxmOUU5LW5JVWxZMHg3V0wzNzhhX202M2Qya3g4VElsZGptbXlaTzNCam9oS0E3UkFVNXdBYVh1YmRrZ1NFanRDU29EUlpYYm02dmlVeDJFTTNITFlPZk52WVMyY1BZdUdlNjdhMldxT3ZxaFEzdmxQX1NvQUdGT01wbG9zWEQwSmhqM2R1T3p4ZWtUNk51S0l4cTQ3Z2lzd0lvYTdxLTlmc2tzUWlrbUstTC05bjlYRjBTemJoY19RbWJRQU1jdTdMakFtdXEzN25Sc2ZnQy1MdjcxTG9leXRyZVVadWp2M1F3ODI?oc=5"
+        "title": "對中先進晶片禁令拚入法 輝達短期扛得住？分析師：明年恐更嚴",
+        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPam4xQjRBdXFUM00waVRkQnJqaENYcGJoY1Rya1pobFY4M2U4dVVsVUdpU1oyQ3RqRkJYTjZUR0FuUUxmbnFlRzdPNU9ZendzZFMxUEE3NmJ4MG93WV95cDBUMGJ2cjFucFA4WVdkR19QWHB3M2hzWjRMM21COFdoMC1qMDZvSElmSUpwUWxfczl6cTAxbXdJTjVPc2xCZXp1enE0eF9mZ1FaeUFWa2ZhM25tcWVCbGxNQlBMdmVqcDJ6Yjg3bVRGcHJDMFZFdHl4eERCRXdnTWQ2Z2kzb25ac2VtSFlmTlpuMmg0c19zejJVSVM4WUlPeEZkSlBrbVBZVnUySG1SclBJUDgyemZJTVJHX2twdWtNdW1UanRZLXJaVFZtZHVkRW9qekdNVGN5d2NDeHlqMENtLTNRM0hZUnZ0UDlNOTBneXpob2dTXzQ5eExFTVotcVFVdkVORTY1OEhjUXdEekE1ZmUyUVBtR3R2bE5yakE1MHBQVlV0TXRlNW5obGxfT2dQLThMSndzd292akZKd3poZw?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "輝達據報暫停把四款符合美國出口管制、較低端晶片輸往中國",
         "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQamI5d0JGajZRVUZLX29yWDNibnhaVS0xVjdvSE9KUGdwbDNxOXlvelk3bzJTNjBaTXoxME82MHdhaHMxWW14eWctRGI1UmRTUVpLYnZ1bk44WF9qVURPNkFNOXBtUjBnV3lncXpJSzZRYWhhRzIyckFDWTFFTV9pUkkwam1XX1NDNTFkVFBFbnBwYmVZOXhFLWR3YUd2cUVGekVsbFZIMkkzN3ExM09ab0RVaWZDemRyek03Q1NtX0dkRFpva3ZzOTd5eTBRREdka3RHUHNxdkZNMEloZ3o1eTgyX1VFUEt5QUd0WXczVlVIb3ZUVzVrVGJWN0c2U1JhQUJfdlJkcHRldHZ5RWQ4aGFtWWRTRnctT00zT0lXRExTYkVPNWM2bVEtQURnUWkyOEdFamFQTjVSWEt3Wi1kNnJkTmtPOG1zUnk0aXF5Z1pEbFpwcnVnZENSMHpZb3hwRlREVFJLZEJYRFgxZXZyemltRlUwWE84VnZBVW9aOA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "對中先進晶片禁令拚入法 輝達短期扛得住？分析師：明年恐更嚴",
-        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPam4xQjRBdXFUM00waVRkQnJqaENYcGJoY1Rya1pobFY4M2U4dVVsVUdpU1oyQ3RqRkJYTjZUR0FuUUxmbnFlRzdPNU9ZendzZFMxUEE3NmJ4MG93WV95cDBUMGJ2cjFucFA4WVdkR19QWHB3M2hzWjRMM21COFdoMC1qMDZvSElmSUpwUWxfczl6cTAxbXdJTjVPc2xCZXp1enE0eF9mZ1FaeUFWa2ZhM25tcWVCbGxNQlBMdmVqcDJ6Yjg3bVRGcHJDMFZFdHl4eERCRXdnTWQ2Z2kzb25ac2VtSFlmTlpuMmg0c19zejJVSVM4WUlPeEZkSlBrbVBZVnUySG1SclBJUDgyemZJTVJHX2twdWtNdW1UanRZLXJaVFZtZHVkRW9qekdNVGN5d2NDeHlqMENtLTNRM0hZUnZ0UDlNOTBneXpob2dTXzQ5eExFTVotcVFVdkVORTY1OEhjUXdEekE1ZmUyUVBtR3R2bE5yakE1MHBQVlV0TXRlNW5obGxfT2dQLThMSndzd292akZKd3poZw?oc=5"
       },
       {
         "tag": "MACRO",
