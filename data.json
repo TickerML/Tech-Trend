@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 15, 2026 · 03:08 AM ET",
-  "updated_hkt": "Dec 15, 2026 · 16:08 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 15, 2026 · 05:09 AM ET",
+  "updated_hkt": "Dec 15, 2026 · 18:09 HKT",
   "qqq": {
-    "price": 631.8,
+    "price": 635.79,
     "close": 631.8,
-    "change_pct": 0.0,
-    "return_1m": -8.19,
+    "change_pct": 0.63,
+    "return_1m": -7.61,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.06,
+    "price": 44.86,
     "close": 44.06,
-    "change_pct": 0.0,
-    "return_1m": -26.42,
+    "change_pct": 1.82,
+    "return_1m": -25.08,
     "ema50": 57.22,
     "ema100": 62.36,
     "ema200": 62.77,
@@ -71,7 +71,7 @@
   "qqqe": {
     "price": 109.61,
     "close": 109.61,
-    "change_pct": 0.0,
+    "change_pct": -0.0,
     "return_1m": -5.98,
     "ema50": 114.7,
     "ema100": 115.73,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 260.92,
+    "price": 261.22,
     "close": 260.92,
-    "change_pct": 0.0,
-    "return_1m": -6.29,
+    "change_pct": 0.11,
+    "return_1m": -6.18,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26475.0,
+    "price": 26427.0,
     "anchor_1600_et": 26238.5,
-    "change_pct": 0.9
+    "change_pct": 0.72
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 106.88,
-    "zn_change_pct": -0.13,
+    "zn_price": 106.94,
+    "zn_change_pct": -0.07,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.8,
-    "change_pct": 0.24,
+    "rate": 161.89,
+    "change_pct": 0.29,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 2.26
   },
   "vix": {
-    "value": 24.61,
-    "change_pct": 5.85
+    "value": 23.62,
+    "change_pct": -4.02
   },
   "breadth": {
     "ema50": 32.7,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -509,22 +509,22 @@
       {
         "tag": "SEMI",
         "title": "亞馬遜購輝達AI晶片賬期傳最長可達1年",
-        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOZE9IYXRzdEFveXlObVpjQ2w2OG9CR0FMTHh4LVYtVVpLZC1DaUp2RG4zTjZmQ3VjQ3J5MGx2eWpxNkZ1WWRvV2g0dHVvX2VaZEYzLUZOTHpTbXFMc2FsYVBxNDU0UXl1czFZM2dEVkVFdVZqeDJQTy1tMVBVTnpZNUNvbjgxSzJfbkhtbjFyZExKaDBfend3eHUtbHo1YzhyX3VFMG83djhITG1uSE5XNFZqVjFUNUEwa3oxcENkalZHeEVscmM1WWJzR0QwaF9nRk9wLVJ2Mno3ZUtKOS1qXzh1TUVmVk40UlhnY3FaMmJEN0JoWDdLaGZpdHdnbTJMZ1pnMnJCUHFhRHRNSTZrLWloallzQmwxdExFZ0FjdlY4SFQ5MURxRDIxVDVUNDY4TThvZg?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPQVJLQkJtc3o5eTZ2eTBNc0RqaTJtNUNBeS1yQ0ZXWTFxUzg0SG9WTjZyMldGdkI2RVJ5MEhCdmpzSGtPR1hrN2dld09ZMkhmaFFZc2lrNVBUcmZUZ3ZOUzkzaEhLMWdzWTZOTFFsXzJKZmZOamFISXdLcHI3cFdoQmRSQWZJdW54bURzRXlHOFVxUldnd0cwODRkZ21adEJiaDJkanlucW1fREhWRWZuc0VaZVQ5eE5XUVBDN2Y0OWJFeGg0aFQ3b2s2SjFvcWdqZFpydWFoVUlqOVJzaHY4cEVKX04xRjZDSjc1TkhWR09INHF6TTZqUW1yVlBUNzRpM1pLa2ZVNUVrcXllUDhxR1BmSV9aYjQ2VXpLRTd4ZkxKNTBhQjdsLVNjZko4TU5XeVQtYg?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "安經緯｜前腳嚴查英偉達、後腳偷涉華機密——華府輸打贏要自毀規則",
+        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxOS2d4cXBzQlB1SDd3WGUwQVllWWt4YmlYY0FfMi14dVFRMGREbTBZTFpUdkJBZ1dteVdjX0hNbDZxN3ZKa0YtSXRwTjJueUZkZGM4cXVLY3B3c01IQWFXdU9FTUY3UUxXc0IyYWJ3VGRwcVA1RWZWSi1QamtqV28xU1Z4SDYyVDFvN09PQlNxYUhtUENTMU9pZzBEMUs2ajlNdWxTX3NLTU9zTl85Z0VfM0pmN0V6NEhnYnpzV1FNdklrY1ZnaENoS0hRTG4tbHJSekpfM1pEdmdKSG4wb3YzT3lDR1ZsMnY3VDBfUi1JUzBrUGZSenowT3ZoYjdRc1ZRM0FNMG5MMi1LaW02S05ZQWtYSlhxd3lrN3hVMlY2cWpBeU1NcUNWUW80QXJIZ3NwNWxUclFLTVAwenhVTERoUlpCbnJnZzRXUnNkWVp5TkQtdF9HWWhaQVhFRmRzYkZEWFZkSW03eUZ0NjVxeFVCc2RZX0p6dk5rblZLejFiRi0xdkFselhYNzZOeXJBajZJRnBjSU15eTd0LUs3QWR4VkxMVlQybnM3?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達罕見拉長亞馬遜芯片賬期；Apple 智能入華牽手阿里千問｜今日重要消息回顧｜長橋證券",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tX2tBTTFhZWo1N2xpWUgwbUhxRnN1dFJKcFZtNFY0dHU1QmhFSy1hYXhlYWVWU3dBU2xvWm9NYlh1dW91cFR3T1NFZnhsNFpLeVE2VEhVNEM1MzFadzhZ?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "財經花生丨英偉達發文教正確發音 議員在黃仁勳聽證會讀錯名",
         "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxPeHQ3YW82dndCNDdHeG5wRjdSWVBhX0tIVnlsSWNLZzU5VENIX2s1ZS14Skd3WlA3cTU0YVpZZ0RHc1gwVHpqc2YzaXY3VHFERm1rYUlMTWFXdEpfcE5MM1hFTXZVd1I0WC1LeGxKYm12NGFnWS01N0xUbTZvNWhVNDRwY2M1TElxRXhkZFJBYkU4aVFBY21IU1hRdnM3WGJvU3R5UjM3dk5IZ25ReXUza0owNFdoLWV2cWtIajhZUEphTUxhbmhfeEMxMUVtZ3RxbHB3WG1ScE9xdm9ibTBicENWX3FxMmc2VDFCVVJ5d2gxSC1IZU13Sml3Uy1nRGNfbmVZYlhoVHhWU0pkcXNmX3E2OGxqR04wZzd4NlV3dlJ4QXlRcVJpcWRSY0NPdnNkN095Y2J0U3d6MFlobzYzUTVEM2dGdzlBN29ZbkIxLWtvR3lEOS1SMHN3NGxYTG5INXh0d1dCNjhkRDBaY296aDdTQXhtbmZtUGZWSDUxMDdZaUlsYjhtR1BQd25lZE1ScVE?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "國際｜聯儲局穆薩萊姆料續加息 指現行利率仍屬刺激水平",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxNZXotMTlrbUZKSnFxajVwYVl1azd1Q0k3MmI4R1hEZnRLSTMxeTNzb0hyMkFaUnpCd0o0dVF1VzZQMHZOMU5VOWVFUFdRZ09KSUpEMWk5LWdSVUZEZDVGVzAyc3ZxcW9aSlNTcVhTcEZvOF83d0UyWFlKWlBXbnY3Mk5SczdEd0ZRay04aU5MSHZ5cTZhSFJQYWRid3JIamtFX2lGVTZVa1lpY2o3d0pDcjFTc3Z3VDAwcklVOUNVYjFWYURMLVNhSTNSR3BmbFhYRlZyQ2N2Mm9YR2pfU2J4cEg4akV2cWFQZkdBbjZiOVpHUlhEU3V2cmp4eWxWQlQyZG5KM0ZvTllLNExXc0lwMmtWUUltaUQ0bk1MVXZBRlc5RmFLS0VTcWk2QUEwb3VnNnhlZ2piN1VteDduVGlVYkd4cVRXX3JZb295RUpyMDhGQWdxRGtxOWF1OHF5OE5yMHd3aWQzTWlkdUxSekgxT2Zmd0owbC1VSVQ0YXBLNUY?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達(NVDA.US)股價抹去黃仁勳回任行政總裁以來全部升幅美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFZ0bWlZV3N1VWh6VEVfbDNHTm51SWNobHpsVVBGd2d3VjRJSHBCS2hnc1dxZEtjSmFqaXlJQUc4VGR2OU1iUkxEOVdlYmppNzU5d3pseEhDMGtxbktVeEVLMDFtUkQ4MnBPS2pSZzFtQ3p2VERSREdxVy1pdlBOTU5paE5nZW0yZXIw?oc=5"
       }
     ]
   }
