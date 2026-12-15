@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 14, 2026 · 09:34 PM ET",
-  "updated_hkt": "Dec 15, 2026 · 10:34 HKT",
+  "updated_et": "Dec 14, 2026 · 11:15 PM ET",
+  "updated_hkt": "Dec 15, 2026 · 12:15 HKT",
   "qqq": {
     "price": 631.8,
     "close": 631.8,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26311.25,
-    "anchor_1600_et": 26237.25,
-    "change_pct": 0.28
+    "price": 26382.25,
+    "anchor_1600_et": 26238.5,
+    "change_pct": 0.55
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 106.98,
-    "zn_change_pct": 0.13,
+    "zn_price": 106.95,
+    "zn_change_pct": 0.1,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.8,
-    "change_pct": 0.24,
+    "rate": 161.75,
+    "change_pct": 0.21,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -212,7 +212,7 @@
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -497,6 +497,16 @@
     ],
     "zh": [
       {
+        "tag": "FED/RATES",
+        "title": "聯儲局鷹派加息：重點解讀及對亞洲投資者的啟示 - 個人投資者 | 景順",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYnNCVWxROWN6SDF1V1RhNlR2cENaX0FZVWhfRDJIQ2pCcFRSTERoUGU4b0Q1b0ZIM2VIUnd2bjFPY3FjcDB2Uno5WU9VdXlEZkhwemFHdV9nbGdaR0pFOFNBcmNmNzZhNGRFdnNEdTNDMHdNSUNMakhnSEFLQXFuY0I3YllycWtuOW9jNWl2N01zT1Z2MmFMNllSN052b3p6amNlMS1CaklyOVJQUDZjU1lvbkg4ZEhySU03OS1ZRHpqRVRkRGc?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "AI熱潮恐抽乾市場資金、動搖美股牛市根基！股票供給增幅百年罕見| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HQ0pFM29nWm80cG1VZ1AzQm81eXhzZmxEWWlhN1dvWXlNSFBkblBZTnpKTmk5djFQamlod1ptQmRWbEVwbWJ1RW5aNjRrRk5B?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "大摩：美股迎來第二次難得的買入機會，債市對美聯儲鷹派預期已見頂",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZVJWQlMtQW5JZVZpYVRqT29yb05rVTEzM29UOEVCWGpuWVFKS3hST1hENm9wRTZERDRIS1BRSHhXQ2laNzc4NXBPbF9VSm5HcGk1ZHBMNjRnLVYxSHdlVDBmQTJ1Tzl1d1BUYWlBb2ZVTzNzMmsycHNRdGlUenZrRUZ0RjFvSUdzMGc?oc=5"
@@ -512,19 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdUQyT01ZelJiNG9VaXlrT3FxN3k2aGJhWkc2MmlqUG1fdlBlMVZrcEE1ZjJNUW5oandwcEp3MWJUcTZ5ZXh6ZUlaNVBURmtCaEZVNmpsdWhuckVHUDM4V1U4em1aTlRKV0liZDNVcw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股走勢丨金融科技股拖累 道指收市轉跌494點",
-        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNRU5zbnVhMU05M0VNaHo2WFdsMzlhd2JlOWxHdEJ0MlU0YzJINzlhcmc2TUkyVzJhbFFuYk5RWGFHSUVmelF3VXZwU19wc0JtUWtqUXkwbzl6dENFWEZpN0V1X3pkcXRvSXJUU0haZ28tTng4U1M2TlZ2QVpJQzFqTXFlY1NSYzFVcFZSeExrcE1GWU00SDYtTUxaVVZKWS1iSTlaRWlMeFhSNW5ZSjZWanZoX3VraUhDVUFOVDFGVUVvUTRxcmxEdm84amJVOERhZ3Utc1Y4Q3lqQ05GUDFWczdJZzlaLWZLSUV4NFNDV3ZEbGRhYk1hRzRadF9lcUZabGFPR3JsYjg5M3dVMDF5UEtMSUQzWldZRi1CdXd3Uzc1UVZaeXVXNUxWdjVNbjhtS0xKZUpKYkpZYXhrbnNvSDRB?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股再跌 港股22000成關鍵｜古天后",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVE9LLWJleWNMNE42cFhWblVnYjh4eWdteHNtUVE2Y2ozZG1xdXk3UEFlU3c0ZTBWbU8tZXM5RG5sSzI5VUdDOGhqZ3ZNWVBaY1U3Vm5JVUhyMUs1SWxWRHRQbUhxNjhBRlFnYk1SUFJHUjV1RWJHaXI4ZGo1QVVXOEwtallLeEFxQS0wYkhEczBnSUNEWXRxeEFUaWdkSUcxZmM1ZGFRaFpXcVJMX3pWWHROYkkwSmwzTWZJbVlmcUwwbGZQMXBHd2NVZmhwRG9LUUNSNkpUcmZnN2IwN2dsWXQzVmh5MGF5Q0J1SkVEcURUcjds?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股收盘Neocloud、半导体与存储普跌，C3.ai跌超7%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBTV2hJRTBmbm5TSFBMZjdBaXNTZy1DTnpQeGtvTnNzUTQwS2RKLUlDYWN2V2p3LThTRGtYYnFZOVItWXppbkF3VVJ4ZzlCYTlGY0RsM2ZsbUE5Z2MwbTVPUDl0aTVRZw?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局非要把通脹目標訂在2%嗎？｜C觀點",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTDJxcHN5S2c4bTh3alZVVnhzTXFpYmEyS05GZ2lGVVhuSUhTc3p3Snh3NzdHZXBsbkJ2ZENtU1p3b193YlB2WE03RGF6aUFEZXpJMUV1ZjFaaHFFOE9YQWUwVUpyNk1WZnNpNkVrRk93YXBqTmFtcUFqcjY2TlRRRkhTMHNVczVBRWlqRGlONV90azZncmFmRkY5QlJDdlFTMWF4eHdnVURXZk9iU3k4RVkyMU55S2NDUThkZ3NNd1hxSEh4c0sySVV1OHJlQ1k5OFZqcDhlNXlTOEY2NWRuSUlkWHJyQ1pfOVloekhPWXJZSXk5cTlXQnpfX3BQUQ?oc=5"
       }
     ]
   }
