@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 14, 2026 · 06:43 PM ET",
-  "updated_hkt": "Dec 15, 2026 · 07:43 HKT",
+  "updated_et": "Dec 14, 2026 · 07:52 PM ET",
+  "updated_hkt": "Dec 15, 2026 · 08:52 HKT",
   "qqq": {
-    "price": 635.06,
+    "price": 634.95,
     "close": 631.8,
-    "change_pct": 0.52,
-    "return_1m": -7.72,
+    "change_pct": 0.5,
+    "return_1m": -7.73,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 261.69,
+    "price": 261.62,
     "close": 260.92,
-    "change_pct": 0.3,
-    "return_1m": -6.02,
+    "change_pct": 0.27,
+    "return_1m": -6.04,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26358.75,
+    "price": 26403.25,
     "anchor_1600_et": 26238.5,
-    "change_pct": 0.46
+    "change_pct": 0.63
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 107.03,
-    "zn_change_pct": 0.18,
+    "zn_price": 106.94,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.81,
-    "change_pct": 0.15,
+    "rate": 161.93,
+    "change_pct": 0.32,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,10 +193,10 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
@@ -204,16 +204,16 @@
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+        "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
         "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
@@ -488,18 +493,28 @@
         "tag": "AI/TECH",
         "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
         "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Jim Cramer says these are two stocks to buy for your kids",
-        "url": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html"
       }
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股尾市跌幅擴大 3大指數跌逾1%收市",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdUQyT01ZelJiNG9VaXlrT3FxN3k2aGJhWkc2MmlqUG1fdlBlMVZrcEE1ZjJNUW5oandwcEp3MWJUcTZ5ZXh6ZUlaNVBURmtCaEZVNmpsdWhuckVHUDM4V1U4em1aTlRKV0liZDNVcw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股走勢丨金融科技股拖累 道指收市轉跌494點",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNRU5zbnVhMU05M0VNaHo2WFdsMzlhd2JlOWxHdEJ0MlU0YzJINzlhcmc2TUkyVzJhbFFuYk5RWGFHSUVmelF3VXZwU19wc0JtUWtqUXkwbzl6dENFWEZpN0V1X3pkcXRvSXJUU0haZ28tTng4U1M2TlZ2QVpJQzFqTXFlY1NSYzFVcFZSeExrcE1GWU00SDYtTUxaVVZKWS1iSTlaRWlMeFhSNW5ZSjZWanZoX3VraUhDVUFOVDFGVUVvUTRxcmxEdm84amJVOERhZ3Utc1Y4Q3lqQ05GUDFWczdJZzlaLWZLSUV4NFNDV3ZEbGRhYk1hRzRadF9lcUZabGFPR3JsYjg5M3dVMDF5UEtMSUQzWldZRi1CdXd3Uzc1UVZaeXVXNUxWdjVNbjhtS0xKZUpKYkpZYXhrbnNvSDRB?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "AI熱潮動搖美股牛市根基股票供給壓力為1920年代末以來罕見美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc3d5eHZEZGZRazFKdmF0UkV1N0d5ZENsMHZEd2tBeDk0Um0tMnNfZmp5YlVlWUhGUWZra3VPemhVY0x6UlA4VUczVklaMHVZZHBKcEN0TU1Ka1F5UU1wdzhPNV9mVzdfYy1oNmdTUFZwYXhYdm1kY2dpYW9IZDI1REh4Ym4wbldTdGc?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "Wedbush稱美光科技面臨記憶體晶片價格下跌美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRkR6MDFZTWRXT0E2cEhpYzRyOXA5Vnl2VFl4NWoyTk1TM2s1dXdfQVI0c0h0UkRrOTN6SEZzcG1nUkFUaC1abWVzei1URjRTXy1NSEVyN0hPSWlDZG16TFVNUnB6bUVna2tucVhxVEJITGNBbVhteVBlVGJobDg5S2Z4b0ZiRlpZcE0w?oc=5"
+        "title": "美股收盤／三大指數跌1% 費半重挫3% 輝達與AI相關類股領跌大盤| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYRDN5YUpTeEZ1Zy1KSk8wYTcxZEU3eWJDb2t0QTZ5YnJBd3dVcUxfUlBmY29Odm9DNEJBbmZrOHlyQVhIbkh3WW9YdmVZaHhx?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -508,23 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股尾市跌幅擴大 3大指數跌逾1%收市",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wdUQyT01ZelJiNG9VaXlrT3FxN3k2aGJhWkc2MmlqUG1fdlBlMVZrcEE1ZjJNUW5oandwcEp3MWJUcTZ5ZXh6ZUlaNVBURmtCaEZVNmpsdWhuckVHUDM4V1U4em1aTlRKV0liZDNVcw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "科技、金融板塊表現不佳 美股主要指數收黑",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQZ3RjOURad1MtQjNOYV9BZjBSeWVLeFBWS0J0SlBVdUFYU3UtY0NrV1dKSW9LSXdGVklWRFFYekg0Ymp1NTRia2N6eDh4Y2o0UHFaWkhSdU9qMlQ1c0Z4c1NTZHhpZUJKaEhkSEF3SmsyU21kMkVsMVY4a20yMjk3NWpnN3hCdDFRQlJJdXJFdjMwQmpsT3FlNmUyMnZVaWdoMk9GdVBWellRb1BYWUZlNjRDZ28wZjl6QjdTYjdEb3JiUmpLOExWUHFqb295OVBubHh6NlVSaU5oWXlra3R0UUVuUTRnMGE3YjBFajNvRjczM2x3YXBGWUFQajFXM1VOVkx1V3pFeHlHZnZadEx0SDBpNUVxU3FudHJkM1F5dlQxUGkyRTRBMnQ4Qi1Mdw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股｜道指早段靠穩 納指升逾1% Tesla飆半成",
-        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQZUFULUpmS2FNdENNWUQ4aHFkc2Jrei1nTGQ1cHBsNlJPMDJXLUtmWnA2VTBVUTYzd0pQa2JHdHNkWFo3X09iYWVzNE9NMjdUazgyNmdWZXVlX3lPd1g3enRMOVh6cjAwc1pSbzhUSmE4aUF2RFE3SGVlNlBOOHVfWmZ4ckJ2WFlqb2ViczdvdHhyT2ppUFdmR2VBSEViTHlJLXpweWhOQkh1Y19tdmRkeWxBemMwaVp1SGhkWk9iWDBVZlg4Z0E3dTN6RXAzT3Eyc3NVMlBpQjUydl9DbFJfbUpiekt1WDVuNGJIYVVXRWdWQXg5WEJFUnNubmF0YXYzeDFsYy1fQWNXSDAxQXliaHplSlFIWVlxYnY3Z2wzZE1ER2tra3ROb3ZlZ0EzcEdHZEE1ZkJR?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股走勢丨金融科技股拖累 道指轉跌500點",
-        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPSVpab055TV9OZ1k4czRGSWVIMWU5WFRIWDRsMkVPSmJwenExTWFfN1gyUHNWTzNUVEpycU1Td005UWt4UTdFMUxHOFB6VE9OX0pOcW9QcFVmXzJuc2xjVVloT1dkV2pyTjdldDhtOWVSX3BGOHpRVFcyTXhRZTZyYjN4VGVUT2RZeGxLT1pjNzlrbWpDQlBMREpLbXYxYl9BeWUwSGlEU2FCZ1YwVVpHeWZPY1NmQnFuTjdhaTBJSF92UnhEeTBLR05tdWt4b0gwWk42XzRldlJTc2MxeDR6MHhJQ2NNSENYbGQ2UVlUcFdXZWRwbEVTWFY0ZVltemdTMG10dkVjUXBVbWFiOXVwcTRBeDFTVHZNaUd1a3VBb0pQQ2hOV1RZYjNxdDNOLTVFR1h1MDJZYUZ4cFdPM25oaWtn?oc=5"
+        "title": "美股「聖誕行情」能否如期而至？美光可博業績？中央撐腰 車股、消費股唔怕買？",
+        "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxNQkgxOGtzTmM1SHhWZDJmYWQzNk9SYzNiZ2RoTHYxQWJ5TTBQRlE4U3V1TWlkNWFBcWtfaTlJa2NuYTRjSlZPTGJlNGRISzNndkJnRUU3bndXS1VGMWp6dFBtb1RrOXV0M21PWlloM2RwNkY5cXN0aThOWVhrVUhRR2hBNXVZVzZzUTFJTVdCV0dwWjBUWDhaYThlU2JUSFg5UGRLUC1MaEFzQUpNMzBldHRvVmoyc3ZHVFFIZWFRYWZ2cWF6QmgyZzNUenJMTTBicmNYTEJTX1JNc05KVG1vdFBRSy00NXpBXzJnNWJwb2V2Q09kUjNDLU50WXRzNjQwbGYtRTFhYVN6d2VvWHBTUHBETXM0dzJGSnRldEQzbzF3b1BldGoxM3hIeXNsbFIzRkt2Rlh6VUtIcFd4ZDFRMjdFUWFBaGFvRHVkVTlPNTlYX0lleHhFYnRDNkVuMXp4UlhJS1BwWnlENlkxVlpVdENrMHRfbzlQaVBGQVhWVktmTzBuNjBKandHbS1kTXRKUHZFTzRkM2FwSV9pOEJXaUc3VU1DX2R0Uk1SWHl2cHpZT0hBUk42SkJrZ3doQXZvbDlmSElnOGhnTEp2eXZ6RnVCYWIzT0ZyTWFRV2RZcC1uWEpBRndhRkFLMTBjMDdXd3BRclBnRXdvX0dHaXd6WTUtdTJTYVRFT2VmSzVSNFp4OEZKaEhxRmVB?oc=5"
       }
     ]
   }
