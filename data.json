@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 15, 2026 · 10:04 PM ET",
-  "updated_hkt": "Dec 16, 2026 · 11:04 HKT",
+  "updated_et": "Dec 15, 2026 · 10:51 PM ET",
+  "updated_hkt": "Dec 16, 2026 · 11:51 HKT",
   "qqq": {
     "price": 631.8,
     "close": 631.8,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26138.25,
+    "price": 26286.0,
     "anchor_1600_et": 26003.5,
-    "change_pct": 0.52
+    "change_pct": 1.09
   },
   "us10y": {
     "yield_pct": 4.84,
     "change_bps": -2.0,
-    "zn_price": 107.02,
-    "zn_change_pct": 0.0,
+    "zn_price": 106.98,
+    "zn_change_pct": -0.03,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.91,
-    "change_pct": 0.09,
+    "rate": 161.92,
+    "change_pct": 0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -508,13 +508,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達(NVDA.US)股價不足50個交易日正式蒸發50% 市值蒸發2.9萬億美元財經新聞Financial News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbkZheE9zcXlER3VwRUhjTEhQaTNnakt3Zm9DSDhnbThZLUNBWXIyU0M0Rks0QzROSHQtb3RTR05NNG5PN1RLZ19QcU1hMkhqbExYTkJVQ21peDNNcmhHbE1LelJxM1M4c3Axd1lpVk0za0YySHFTZ05qUmpDdF9SbFdNdVdMQQ?oc=5"
+        "title": "買進好訊號！輝達崩跌至19個月低點 名投資人看見機會美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2l0SDlNODhoWDhLcTEwd1h2WUhlODJwd09nbks2UmJJQVpKbm1JNW5zaXZXbEV1aUlKR2JDekZrYWdhVVZQWk1fQy1aUXpBSkZSUFdQYkVMR3NYRGFQQ09sa25FS1FNb3JrRW1SSjNuR0tvb2lDbHMyc1JCZ3o5V3g1UV9FSFBL?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "道指大跌786點！美股三大股指15日顯著下挫- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCVF9XXy1zc09ReC1hRGt0d0JMcVhueUpIb0MyQ01DSG8tOFFsem1JOXAyRkFva0pIS0RPT2NWcFZtMFdGb1M3UlZ6YlprVFlzLVR1WmgycXBLazJYMUZVSnl5Wkh5TGppNHFnQVp5TVpTUlUxaHBF?oc=5"
+        "tag": "FED/RATES",
+        "title": "中國10月續減持美債57億美元 所持規模創逾18年低 (10:34) - 20261216 - 即時財經新聞",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMVNDMXdWU2wwb0dTYURQWHZ5T2s2ZmxOcGJJYl9VRGtpVWk5QVJPT0dLbndXN1BLNjc2QjF1UzhtaXpFNXhkUGVHbGRtU2drVFlFWE55LVhONHpCNlI4YkI0RFRFVnFSYmt6WlEzcjBIb19IbnB4ZnVwNkQ1ZkpvSzNzWmhxa2RGelF5c2wyLXZqS1pMTkxLTnNyX1FkMzlPeWE0UkNzU01IVmNPMG5Ga2pRa1RDZ21BQkJ3Y3RzY0pydk0zaGVsSHFieGpUVWpCVUE5bXc0SmQ4cHRXZXl3QkRPV2drV2NMMzlySnZhMHlVcTF3MllXT1dweGZEYjNZZm5VU2RJUnR1TjZFLW91WmdrVDB3bldvSHluT3Exa1JoY011R0ZTeS1kYXNTTEU1aXQyN3FIdUJNTjlNQ1htemMzb0pDZFRRd2o4dVdwQUhDdHlyUEVreFpHOVdEMmM?oc=5"
       },
       {
         "tag": "SEMI",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "中國連續5個月減持美債 持倉創逾18年最低 英國也持續減倉",
-        "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQV2VKV3piTnRUVmhMOWRmOUw4OFBjSlpfODNiZEU5cDU1aXdJUnVKekQyYmVCb1Q0QWNObmJsWWlsbTZTS3RxSHY3MUZTZlYzTjYtY1pMbzdBcGxWcmVZWDl5N0E2dUxlcWVlRkhXbWQ5Y01wSVJ5V2xBdF9SeF9SWEEwMUpBMWVxQ094a08zWEFQSm81M053ajZOT1RYa0JMcHhDNmtDZGxfWjJJRVcwd2VIajB6U1JXNzJjUkRNVkZRLXR5SkdpVWZNbzA3NXF5UGFiZy1iQzdFTG81ODZxcDc3QmdKSjlUaFh2S2FCME1pZUlzYXJIdkRydkt1UTZHOUtmYmJSMGpVdHpNVktfTkdaMnN2a3NudUF3bF9vYXdxd0QyUk0wLUNaUE9Fd2p5bzZQS2pHWElBOC1IbEwzZnZuT21udjNrZWRTZDNTNWNTSTVhWnd5aHUyVEJpRkxoalVCdHBGUFpybzJReTVNeEhLUmQ4ckVSX3VRVDQ3ejRvLVdHVFE?oc=5"
+        "title": "【聯儲局】威廉斯:需再加息遏通脹 料2029年前難達標",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IaF8zM2w3SktOdkNWRWw2eWZaczVTNVVreGZUZ1hmNEh3akEwdFpZeUJxYnNvWHRsY0FpbzN3dl8wNkZHWHRteFNsWWthSktoSGVaSlFvVlljbVpCci0wOVg5SGF6TEpLZnhRRmx4d0EzSmZZeWlGamhB?oc=5"
       }
     ]
   }
