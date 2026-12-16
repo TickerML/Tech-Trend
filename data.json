@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 16, 2026 · 04:58 AM ET",
-  "updated_hkt": "Dec 16, 2026 · 17:58 HKT",
+  "updated_et": "Dec 16, 2026 · 05:46 AM ET",
+  "updated_hkt": "Dec 16, 2026 · 18:46 HKT",
   "qqq": {
-    "price": 633.24,
+    "price": 631.67,
     "close": 631.8,
-    "change_pct": 0.23,
-    "return_1m": -7.98,
+    "change_pct": -0.02,
+    "return_1m": -8.21,
     "ema50": 675.19,
     "ema100": 687.26,
     "ema200": 677.51,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 44.28,
+    "price": 43.96,
     "close": 44.06,
-    "change_pct": 0.5,
-    "return_1m": -26.05,
+    "change_pct": -0.23,
+    "return_1m": -26.59,
     "ema50": 57.22,
     "ema100": 62.36,
     "ema200": 62.77,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 257.64,
+    "price": 256.97,
     "close": 260.92,
-    "change_pct": -1.26,
-    "return_1m": -7.47,
+    "change_pct": -1.51,
+    "return_1m": -7.71,
     "ema50": 274.78,
     "ema100": 278.28,
     "ema200": 275.0,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26311.5,
+    "price": 26225.25,
     "anchor_1600_et": 26003.5,
-    "change_pct": 1.18
+    "change_pct": 0.85
   },
   "us10y": {
     "yield_pct": 4.86,
     "change_bps": -2.4,
-    "zn_price": 107.06,
-    "zn_change_pct": -0.12,
+    "zn_price": 107.09,
+    "zn_change_pct": -0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.06,
-    "change_pct": 0.18,
+    "rate": 162.11,
+    "change_pct": 0.21,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": 2.26
   },
   "vix": {
-    "value": 24.24,
-    "change_pct": -1.5
+    "value": 24.59,
+    "change_pct": -0.08
   },
   "breadth": {
     "ema50": 32.7,
@@ -196,24 +196,24 @@
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+        "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
         "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
@@ -488,23 +493,18 @@
         "tag": "AI/TECH",
         "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
         "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-        "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
       }
     ],
     "zh": [
       {
         "tag": "SEMI",
-        "title": "Anthropic在美股夜盤交易中領漲AI股票 晶片需求擔憂有所緩解",
-        "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcFZRRlVtQUpqbVM3YVlXWW9fMEVwNDZxNm53U0xPQUJ2NWhrcm8yWmg0MWlKN3NMVEJEWnJUMmllNHZmTC1BQnJxYTM2THBLZDY3Nlc5VWM3VGgxT2FreUtlcWdoZDBLT05SQ09LRGVubFFpQnY4SERsUVlibzBIdVd0WDdodnZ1VEhUNEpyM1QxY21EbnRXX0xZYVk1VE4yclF3MXhLSWFVVHdRZHdHX0FaekVLcmxRcXJtV0dBR2Z4RTNxTzFreExkdWtBTFc3SGx5aUNXcDAxTkJIY3VCd0VKOVhLZGNROXpWWllqWnJKZFVSZHUwTnVHcTZTR0pleHMwekFuU3Zkb01kWTllYVJMUTFMSm9zOFp1aURrU1pwUzhhYmRjcm1Rc280WFQ1UzdxdkpJakJ4aHczVzU3aTRiSWpMVUFRSDh1WUpRRUhyMmZVZmJQN204RTFHLTVxbU9zVnVMUDQ5dzk0RDZ6aFhUdUFmQQ?oc=5"
+        "title": "道指期貨反彈逾200點 英偉達盤前升1.7% 歐股早段全面下滑 台股盤中曾瀉千二點後收市倒升764點",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX1R5RnFMQWxYdjNsMXhpMFM1QTl2ZVM5aXZsNjl6NEZXdGx5YkQtakR5RmJSd3ZIcHlHS1M1ckpIU21hdXZ0bGdJOF9SbjNpRWpqYzRKYm9NVm05dTRmaTN4clVPNGkwd2tqcXFWeVJhclVYZThCS1BKU0JXWjd2X0YtV0N5SndKWmIw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "併購審查程序出現失誤，英偉達與歐盟均在訴訟中取得部分勝利美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRko1ZUlRbERSakdRcGE4MGpTS2lXVnkyU1JreXdKRU5Pd3d1T3FvNTU4eVJYUElHV1JOamFTSE5FZ1RCa1FtbjFocGZ5TFg5OTNLcVd1WjVCQXFaNVRUV2ZVTGxKNE5BS1g2Xy0wTUVzaUNNem16TmF4S0dkYjVtRDlJWXZ4MmM5b2c?oc=5"
+        "title": "紐約時報稱輝達CEO黃仁勳承認曾與更多外國女性發生性關係",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOLW0zUF9WQS12SGdBRUZEaUpIWG9UXzQwREd5bTVXTlVBTjRMMHNZTFBnTERZUFpKUGVZVFNnaXFxMVQxUkFWOGRHem15UjNJSWRhMlpyWnl0ZVRydnFVYUxDbm9FWmNycVB6d3AxOEtNYmhTQTVtZGNrYjc3b3RxTVh2bllaLWJkeVRnZWhiSElKQWVvUWlTUWpsbTYxbTRvWGRodTdHR01PWXN6eEk1NDcxSEt0S1lZdy1najJCb2xlVFhwUkN5enNNWW51UExnTllfWWQzaDVudzU3TDY4M0JVNDhacjNnV1pDTG16NmpWUHJ3RTVXYmZNZFdZeFFKMFk4Yl9nc1NIeHpNeS1YclIxM1lDb2JXYkZBZjRES0lnT3hKOVBvTzRWYU85dDFJUUZzUVVVazFzbHVlTHlVZF82ckU3NjdjMEVCZjEyUFZ4Sy1NejdSdlNBSWV0b1lzWjhzUVR5TjZTbVdsWEJ6aks2eFRZdGI4V1ZkaU00dFNwQUt0TzdHYnFHak91UQ?oc=5"
       },
       {
         "tag": "SEMI",
