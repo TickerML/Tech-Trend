@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 16, 2026 · 05:43 PM ET",
-  "updated_hkt": "Dec 17, 2026 · 06:43 HKT",
+  "updated_et": "Dec 16, 2026 · 06:14 PM ET",
+  "updated_hkt": "Dec 17, 2026 · 07:14 HKT",
   "qqq": {
-    "price": 640.2,
+    "price": 641.91,
     "close": 638.94,
-    "change_pct": 0.2,
-    "return_1m": -3.26,
+    "change_pct": 0.46,
+    "return_1m": -3.0,
     "ema50": 671.93,
     "ema100": 685.12,
     "ema200": 676.61,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 45.77,
+    "price": 46.09,
     "close": 45.45,
-    "change_pct": 0.7,
-    "return_1m": -13.69,
+    "change_pct": 1.41,
+    "return_1m": -13.09,
     "ema50": 56.22,
     "ema100": 61.65,
     "ema200": 62.4,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 110.41,
+    "price": 110.43,
     "close": 110.41,
-    "change_pct": -0.0,
-    "return_1m": -2.65,
+    "change_pct": 0.02,
+    "return_1m": -2.64,
     "ema50": 114.3,
     "ema100": 115.49,
     "ema200": 113.64,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 258.76,
+    "price": 258.93,
     "close": 258.54,
-    "change_pct": 0.09,
-    "return_1m": -4.81,
+    "change_pct": 0.15,
+    "return_1m": -4.75,
     "ema50": 272.44,
     "ema100": 276.39,
     "ema200": 273.55,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 26564.0,
-    "anchor_1600_et": 26513.5,
-    "change_pct": 0.19
+    "price": 26603.0,
+    "anchor_1600_et": 26512.75,
+    "change_pct": 0.34
   },
   "us10y": {
     "yield_pct": 4.89,
@@ -147,8 +147,8 @@
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.15,
-    "change_pct": 0.24,
+    "rate": 162.21,
+    "change_pct": 0.27,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
-      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
-      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
+      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
       "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
       "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,14 +497,19 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "美參議員追查輝達AI晶片是否流入中國軍方！台灣等10國列入調查",
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxQZkpfUl9DUDUxMzRVN0xWTmhoa3AxdkVEZlpTa09LeTRyMlFXZExRckc4bmo0cy1ZMXlqc0pZd0NGcGZBMlRzWXdiQ2JLSnFGbW8yaWJlM0IycTM3TF9FUnI1LUtjRDNXZmF5eG5KQ0JWS2UxM3VpYml4OUtaeGhaZ25TbXRkeGpQb2RuVDlrb0QzaXhPbnVjMFV1TEdDb2NMNUp3YjgyRThtZFVyR3o5cjA3am9uUGpBM0lIV1RCUVpCRE11dmhkQkMxY0tqWDdtZXliNElhSDJuQnYzbDU2RV9RNnpfcUxOWE1lRXFtTU5WWW9JOXpRM005X1Y2NGk2YlRaRU41Yml5bkFkVV9HZURWV29hSmFpQUNlUHFfVVpjb0UxSGxDVTk1cS01OVBHdGI5R0JKTExjaFlPQ0xJVDUycEJyRDhhT0NwelU1Y2U4alFvWXJHRE9UMjJ4QzZpZGJJYkZmU0tkdTg5VnFHelBFUzdYbzVZcXBBOXVRdWxSVWRYVzV1aklPNkw1MkxQLWtmZmpaUXdLcUhj?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "道指升202點 納指高收近1.5% 美光升近8%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tN0oza2VkM2xoU3hVQ0QxZ2xXOW5CT3RKYjVocWdCeUQwSmhFWlN5c3c4SEdTTDVMdUpmcHV2ZnR2cnJ2S1RxUU5FeDUyVXE5elBEOXp4QnUxNkdRQ2tlU0hweE1UTldMTnliajF2MA?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "中國連續五個月減持美債",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGNkZlRuMktYV0d4M2ViOW10cE44am1GTlVKRzBELUtoTHd4cWRhamNxUWtHM2l3aE83ZU1ObVJHRjBTSXZGci1ndHY4V3M5OThmeUFIQTVfMVh3Slo1UDQyM1JHOThhZXVvWU1rbGYtNlNQb01YV0M5ZTc3T2M5UlRNMmQwNExFaUtZcmFObktRODB2UEw0YXgwbUpOQ19tdDN2VF9fWENMaUhfVXZrVXFDa3hyN2hocTV6UjlVX0pjbnpnazRoTGN3NXJLRVFnc2pQTFgzMDRnZHZwQXk3UTVPVXJNbXY3Qmhv?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "外媒：紐約州向英偉達發傳票 徹查公司對黃仁勳黃樂婚外情知情度",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNU1pwdXNreF9IYXo4WEVGMlNYNGhsTDZKNGhoYWFHWWxEUjFFcHhkTkF6NksyNG9tWXV6RGpsOFk4UkdONDg5Nmwxcjd2QVRGRmstLXJ0STdsNFZ0SEk4cEhCS0Nza3htZFg5NXBMM3B6bzVydFE1MnJ0MnlVS3NhTTA4MVZfUlRrT0xXTkFBSXl2M1c5X1RNcUVFUDNkLVBfSmx0V2FGUHJ6WEdPdEcwX0U5dy1Sc2dXd3dyS1dIckZpbFNlUXcyZU9lclVlMkJVQkxaSDdsa0FIc1prN2VVVEgtbFlHcHpBcWhKREJKcTY3a2ZJM3czUWprdllhRnJoVEFrYlV4eEVFajh1UTEzMzlWcGIyd2tjY2Jtb2paRXFrdE5jNmhfcTF4cmVnWEZ0WkQ1bmNwcmNodjFUdGoyVFpqODFWZUhncDU5a2hqaUlVcXBfOHRfUHlHWFkzejl4cXFXaVYtWDQ5d1poRDhRaExDTUw1UHloaUJ3b0lIbDdGa0dOeWFEdXo5QjhQal9RWjFaMjNxZnJSWEx4eGZlMWx1NkU3QWRIWXprcENDWGlHTkdfVUlheEphWkQ2RXJiS1ZZTGU1TzM?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaVp2VkxXQ1dvMXV5ZDY0OVVNMGtfWno0S2o3bVN3d29fMjJfU2ZkWEIyYjlNUDRSdVJocEFqaTFTZE5JbzBMelZhWWg4MUN5SlNldWJ0cWNHdjllODJOUW5XTE5DMUhMcFByT0VDM294WUI2d0hQajg3czc3bmFkeWdfREVRYjEtcm5ZT2hmR3dWOTcyc1g5TU9KUzJfaUZEdE5j?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "美股｜晶片股造好 道指收市升202點 納指標指漲逾1%",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNUkhsT0Y5Nm84dWRTQ0U2SXFuUUJ4MkQzaVRTQlZHUEViWW0yMk13SkdGLUd0UXBRNFV2aVZ6aFByS1JSWEZWaUdDQS1nZF9rMkZ6N2dzQUNBQnoxemc2V0lXRjZuZ2lSdTlYc3lrVW5jbmJDdmstd21MWGVqNmwzakxPN0JpTUo2NXVkRFVOZGZzTmNwZDJfc0FjZEY3OFllSDhXTzZRLTdNeW0zanBDeS1EaTB1ZjhqYks3U09ZS1F3LTNIZ1ZGNzgxMDl0TGt2alBKR0xDZzQ0cENXa3VDOUlFSVN0YXo3bEl3bVpqLWh0Vm5EbEY1emJfSlFod2NtdDJTYU9pM0NESGFTRVpYQVo3ODg3TThaZWd0M2ZocUluR2w3c0VtLUpsRS15czI4aTRBcHJKRmV0aGVaMEZqWDlOY0NBUHd5cGV0MDJBSmkwYXJaVEk2V1l6Z3RrYzVUR1RV?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "科技股領軍 美股反彈收紅",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85a2JaLS03RmpMUHNUWGdGd01lV3NSTlFVdkZINTdlTUE3NlhVeHBzREl3ekNLSzVQdXpIMmpnLTBiZ19sUjZKbjR2SFo0cnNkLVZteVNCWlY?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股初段個別發展 道指跌約百點 納指升近1%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1faTY0Y2lKV0JWZ0RQaHIxWmhjOTh5dXpkWE5rNDN3aUc3Q1lwc3did0tmYmxTM1FkbE80OHBvXzhkbmUtWUJ2cy1XbTljUlpCVFFjMkxuZTlWOXZGRmdLeVZ3aVp2NGZiUVJ4ZERObw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "渣打予美股「超配」 續看好科技股 - 20261217 - 經濟",
-        "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxObVl1RE9KN3ppcUtoSHR4TmNyRnZ3Rk9BTmQtb2VxdS1GdksxZE5td0lBdmp3c29ENVkwZWtkeE54NlMyRVN1NkNLcnpybWt6RmhvdjUzT01fSjM2bVBCdFdOZ3huTUo5TUhET3JHbk1oLWZqaWtYRjN0MmpRYWtETmhQanNYb0k5SjlUbWVCMHZrNlNWWld5MDd6VzhGOU4xLWdXVlBzT1ctU2ZfYVg2elBHWG1fdkc2ckg2djBhcE1ya1F6RktCSThCRVlGS0tsekZqYWIxMU81S3lKc2txSVBRVjZUd0pOWTd0dU9hLXdFVXkxQTk2Z2lVbDRIWF9SNUlvWmhGamxaZFRDRF9YaEh4R2UyZ0E0c2RJT2tjbUdlU243bmJsejRwRVRTY2tieVZEUkZNM2JpaGZRak16b2FwbUo?oc=5"
       }
     ]
   }
