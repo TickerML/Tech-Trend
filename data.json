@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 15, 2026 · 11:36 PM ET",
-  "updated_hkt": "Dec 16, 2026 · 12:36 HKT",
+  "updated_et": "Dec 16, 2026 · 12:23 AM ET",
+  "updated_hkt": "Dec 16, 2026 · 13:23 HKT",
   "qqq": {
     "price": 631.8,
     "close": 631.8,
@@ -135,25 +135,25 @@
     }
   },
   "nq_futures": {
-    "price": 26259.75,
-    "anchor_1600_et": 26003.5,
-    "change_pct": 0.99
+    "price": 26322.5,
+    "anchor_1600_et": 26002.75,
+    "change_pct": 1.23
   },
   "us10y": {
     "yield_pct": 4.84,
     "change_bps": -2.0,
     "zn_price": 107.0,
-    "zn_change_pct": -0.01,
+    "zn_change_pct": -0.17,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.98,
-    "change_pct": 0.14,
+    "rate": 162.02,
+    "change_pct": 0.16,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 32.04,
-    "change_pct": 1.01
+    "value": 31.72,
+    "change_pct": 2.26
   },
   "vix": {
     "value": 25.4,
@@ -181,9 +181,9 @@
     "alert_2sigma": true
   },
   "strategy_signals": {
-    "iv_val": 32.04,
+    "iv_val": 31.72,
     "hv30": 41.86,
-    "iv_hv_spread": -9.82,
+    "iv_hv_spread": -10.14,
     "vol_regime": "CHEAP_IV",
     "credit_z": 2.69,
     "credit_ok": false,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -212,7 +212,7 @@
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -503,13 +503,18 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "美債殖利率曲線接近亮起衰退警燈 華爾街分析師這次解讀卻與以往不同",
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQWnhCc3VwMVhBNzI1ZUtJX3NNSU1sazJkMWdFQm5xb0xuR3N3TGxzTHVhS0oxRlBoVjB6cGtrQkttRndybTR4S3ZIMW5nS2liV1FyMmFCVkNlcVlTNVd1T3RzNXg4VV82ZE5YODc2VENRVzJ2RGc4ZmprY1BxczB1VVRzLTYwSzMzc0JKZEJyalFvUXJCNFpOeTR3V016bUg1RGpVVHRNX2ZJcjRzNkljWTlnOGZMS2RidWNDa1lJRHNzMTA4SmJKQ2ZMNDVqeEY0VFdOMWhSUWVaeFAyV3FyRGdWUjNhRkZKWEtkNFJzeUlpZDZ0S29wVHZOMEI3dGplOURoQ2RwS1d4amc0YUM3MUR6VU91bzJhRzhVaXNxd3hsem1tWE5qaTNma280bENZUDd2NkFTYjdoWnpiSVcycXhXanU5WFFqU3MtRUZfMzRwaHZsdGkwU3gxSGw4SHo0RnJKUGw2dkwzakxDZWJOUXRyZ2hRLWlaU19RdlpmdHY2NjR4VFBLeEwyLWRDOEVjbm56eUdib2tyZjZwYzE3andKcEdPcjRBbDlUbVprNEtYZWMwenRQRXhFNllZOW1HQWVwQVR6dmgzVG83SV9vRjFvbw?oc=5"
+        "title": "高盛：若未來兩個月美國通脹未見改善聯儲局或提前1月加息美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNm9lN2hmYU1CRkhuSmdrSW1Udms1dWNXZzFCLUZKNmx2ei1rdmVNVHhaUklUU2hPZkpQSmlRMVFzd0hxQnNxSDFqOHVQLUw3VkRrNlY0M3BRRjBOWnFjZHJwYWJ5RlI3c2M5bE8yVVpDOEM3NkVqd256MElNQndXZWVmSVBnQlhsUm9n?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美媒：加州之後紐約再出手，英偉達面臨第二起重大州級調查美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXlWOF9BRk9fbkc1M1RFQzhfZlVXb25OTWFJTTRzWmZRcTA1WjRFWWNmX0o1dFl5MTlzQXBpVldkN1ZUSXdBS1pDMnduNzF4d3l4TUg0azNPTXB0TnBlWXZ2MWduRHRFY2swTzlrUVdRWWtyNE1STUNZeWJCTVdzZEliMXM0dl9GNlE?oc=5"
+        "tag": "FED/RATES",
+        "title": "美債市場出現1,600萬美元期權買盤 押注10年期殖利率將下探4.7%",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxOTURxUklrYXk2eDBORUNUbDFCUXhLazFGTlZTWko5MFlQUG5aMm0yRWR3MGo0YWpqaXFKeXRSVVRBako4R0lKdUVuZ0JWY09hcGtGd2JwRHJkOHp3TlhYck5FUm5ROGQ1bE1ocWdOdU1QR256ektzY1JwZ0dZYmQwM3JNOTdLQ3YzSi1SNmlwN3dTTU5PTS1zdjlyVXdNYndEcEV2eUpoZjRqS1VmMGhraXNHSy11RU1oMjFPOVVsZmNNUTJyRm4xRUtCQS1FM19CTW04WEZjNjhYN1plcm1EOFlMVUwwdkRVNUxKU3pyRDd2bThRVlVuT3hwam9xWVlrOWktYldOSGN4WGYxbG9XckU5djJmZVUzVlZMNERIZy1kX0FCUk1aZThHZU82M3d6emZVSHhvRmN2Y0dxM0wwSVZHNXlBU0ZxbFFpS0hwVUtwNWhRMTlTSW1yemxuZ005TWcyNERHT0gzX0ZJRENXSjJpY2J5a3ROeFBxX2g0N3o?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "道指大跌786點！美股三大股指15日顯著下挫- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42SkNkdjBCUThBSnhQUHRIZVdEQmtJZGJBSnBUN3YzZDJnN1g2MUlsTDdVbEF0czRtYTNlQVdYMm1XbHRCNHFxZU1SalpBc3d6bDlPbG9RVlV6Q2hpeXh3YzNlTS1KeGE4aVZySC1lT2x2emg1aGZz?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -520,11 +525,6 @@
         "tag": "FED/RATES",
         "title": "【聯儲局】威廉斯:需再加息遏通脹 料2029年前難達標",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IaF8zM2w3SktOdkNWRWw2eWZaczVTNVVreGZUZ1hmNEh3akEwdFpZeUJxYnNvWHRsY0FpbzN3dl8wNkZHWHRteFNsWWthSktoSGVaSlFvVlljbVpCci0wOVg5SGF6TEpLZnhRRmx4d0EzSmZZeWlGamhB?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股走勢丨道指收市瀉786點 輝達市值較歷史高位蒸發2.9萬億美元",
-        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQaTFmRnUyX21jemdWbGFVNElsOHZlcVFiQkdKeGIteThIS0cxUUtXTHdhWkE1Q0d0VGdVVXBtR2hZaVFaSzhRaUluMDBPMzdySjhlbUFIZzljaDRkc09kdFNjY0tESTQ3N3cxS0JzZUItVk1XcVFnaUhJSnU5V0o1ZGlfN2VIenZ4LWlXMTl1Rm9iTHgzdXplS2IzYTZkMDVFS3VwaTdNOHFKNE5FaEJqYTVyMXlqWmh4SHpydl9WdHVyWDExeGNvZlpleDNBemFvc3BHSlkwSVdibFFmLWw2ZklCYmFFLTllUlo2UTgwbkU3b2UzZGhpWDRIUHVlSDd5c3JUdm1tcjNaV3ljVHlZQkcwcVBvTklVVkwxY2ozLXF4T1pHQnV0SGpnYm1zWndqMGRrYjU5ZzNqNTlaLTk1ZXNpYkd1anNWMVduT2Vib3dlZTdTVVhiRFc5eUZFUURxYllTWG5JdHZHWk93VlhjR1c1cy1uMllQZW9jYUR4YzRZTDNZLW9kOUhKNEZNOWtxMDQwRGpweXJBTGpaSWpTaVBmaXN5VXVPbXdvdUpTVXltZw?oc=5"
       }
     ]
   }
