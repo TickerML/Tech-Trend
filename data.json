@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 15, 2026 · 10:51 PM ET",
-  "updated_hkt": "Dec 16, 2026 · 11:51 HKT",
+  "updated_et": "Dec 15, 2026 · 11:36 PM ET",
+  "updated_hkt": "Dec 16, 2026 · 12:36 HKT",
   "qqq": {
     "price": 631.8,
     "close": 631.8,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26286.0,
+    "price": 26259.75,
     "anchor_1600_et": 26003.5,
-    "change_pct": 1.09
+    "change_pct": 0.99
   },
   "us10y": {
     "yield_pct": 4.84,
     "change_bps": -2.0,
-    "zn_price": 106.98,
-    "zn_change_pct": -0.03,
+    "zn_price": 107.0,
+    "zn_change_pct": -0.01,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.92,
-    "change_pct": 0.1,
+    "rate": 161.98,
+    "change_pct": 0.14,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -466,6 +466,11 @@
     "en": [
       {
         "tag": "SEMI",
+        "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+      },
+      {
+        "tag": "SEMI",
         "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
         "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html"
       },
@@ -488,28 +493,23 @@
         "tag": "AI/TECH",
         "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
         "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Trade tensions and the tech trade keep investors on the sidelines",
-        "url": "https://www.cnbc.com/2026/12/15/trade-tensions-and-the-tech-trade-keep-investors-on-the-sidelines.html"
       }
     ],
     "zh": [
-      {
-        "tag": "FED/RATES",
-        "title": "美債殖利率曲線接近亮起衰退警燈 華爾街分析師這次解讀卻與以往不同",
-        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQWnhCc3VwMVhBNzI1ZUtJX3NNSU1sazJkMWdFQm5xb0xuR3N3TGxzTHVhS0oxRlBoVjB6cGtrQkttRndybTR4S3ZIMW5nS2liV1FyMmFCVkNlcVlTNVd1T3RzNXg4VV82ZE5YODc2VENRVzJ2RGc4ZmprY1BxczB1VVRzLTYwSzMzc0JKZEJyalFvUXJCNFpOeTR3V016bUg1RGpVVHRNX2ZJcjRzNkljWTlnOGZMS2RidWNDa1lJRHNzMTA4SmJKQ2ZMNDVqeEY0VFdOMWhSUWVaeFAyV3FyRGdWUjNhRkZKWEtkNFJzeUlpZDZ0S29wVHZOMEI3dGplOURoQ2RwS1d4amc0YUM3MUR6VU91bzJhRzhVaXNxd3hsem1tWE5qaTNma280bENZUDd2NkFTYjdoWnpiSVcycXhXanU5WFFqU3MtRUZfMzRwaHZsdGkwU3gxSGw4SHo0RnJKUGw2dkwzakxDZWJOUXRyZ2hRLWlaU19RdlpmdHY2NjR4VFBLeEwyLWRDOEVjbm56eUdib2tyZjZwYzE3andKcEdPcjRBbDlUbVprNEtYZWMwenRQRXhFNllZOW1HQWVwQVR6dmgzVG83SV9vRjFvbw?oc=5"
-      },
       {
         "tag": "FED/RATES",
         "title": "10月外國投資者持有美債規模回升",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85VTdTY0UtdlNqMjQyNnk1cnNGTkV2eWVHeGlzZTdiUzAwTnpfQ212VFJmeUJiSV9yQXhpYUJhOWZzemVYcGNhbnIybHA5SVQ0dUxMcFBxUm9RblhLeWVBYkFvdHc3OEhFNFlNNTBZbw?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "美債殖利率曲線接近亮起衰退警燈 華爾街分析師這次解讀卻與以往不同",
+        "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQWnhCc3VwMVhBNzI1ZUtJX3NNSU1sazJkMWdFQm5xb0xuR3N3TGxzTHVhS0oxRlBoVjB6cGtrQkttRndybTR4S3ZIMW5nS2liV1FyMmFCVkNlcVlTNVd1T3RzNXg4VV82ZE5YODc2VENRVzJ2RGc4ZmprY1BxczB1VVRzLTYwSzMzc0JKZEJyalFvUXJCNFpOeTR3V016bUg1RGpVVHRNX2ZJcjRzNkljWTlnOGZMS2RidWNDa1lJRHNzMTA4SmJKQ2ZMNDVqeEY0VFdOMWhSUWVaeFAyV3FyRGdWUjNhRkZKWEtkNFJzeUlpZDZ0S29wVHZOMEI3dGplOURoQ2RwS1d4amc0YUM3MUR6VU91bzJhRzhVaXNxd3hsem1tWE5qaTNma280bENZUDd2NkFTYjdoWnpiSVcycXhXanU5WFFqU3MtRUZfMzRwaHZsdGkwU3gxSGw4SHo0RnJKUGw2dkwzakxDZWJOUXRyZ2hRLWlaU19RdlpmdHY2NjR4VFBLeEwyLWRDOEVjbm56eUdib2tyZjZwYzE3andKcEdPcjRBbDlUbVprNEtYZWMwenRQRXhFNllZOW1HQWVwQVR6dmgzVG83SV9vRjFvbw?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "買進好訊號！輝達崩跌至19個月低點 名投資人看見機會美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2l0SDlNODhoWDhLcTEwd1h2WUhlODJwd09nbks2UmJJQVpKbm1JNW5zaXZXbEV1aUlKR2JDekZrYWdhVVZQWk1fQy1aUXpBSkZSUFdQYkVMR3NYRGFQQ09sa25FS1FNb3JrRW1SSjNuR0tvb2lDbHMyc1JCZ3o5V3g1UV9FSFBL?oc=5"
+        "title": "美媒：加州之後紐約再出手，英偉達面臨第二起重大州級調查美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaXlWOF9BRk9fbkc1M1RFQzhfZlVXb25OTWFJTTRzWmZRcTA1WjRFWWNmX0o1dFl5MTlzQXBpVldkN1ZUSXdBS1pDMnduNzF4d3l4TUg0azNPTXB0TnBlWXZ2MWduRHRFY2swTzlrUVdRWWtyNE1STUNZeWJCTVdzZEliMXM0dl9GNlE?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQMVNDMXdWU2wwb0dTYURQWHZ5T2s2ZmxOcGJJYl9VRGtpVWk5QVJPT0dLbndXN1BLNjc2QjF1UzhtaXpFNXhkUGVHbGRtU2drVFlFWE55LVhONHpCNlI4YkI0RFRFVnFSYmt6WlEzcjBIb19IbnB4ZnVwNkQ1ZkpvSzNzWmhxa2RGelF5c2wyLXZqS1pMTkxLTnNyX1FkMzlPeWE0UkNzU01IVmNPMG5Ga2pRa1RDZ21BQkJ3Y3RzY0pydk0zaGVsSHFieGpUVWpCVUE5bXc0SmQ4cHRXZXl3QkRPV2drV2NMMzlySnZhMHlVcTF3MllXT1dweGZEYjNZZm5VU2RJUnR1TjZFLW91WmdrVDB3bldvSHluT3Exa1JoY011R0ZTeS1kYXNTTEU1aXQyN3FIdUJNTjlNQ1htemMzb0pDZFRRd2o4dVdwQUhDdHlyUEVreFpHOVdEMmM?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "特朗普:輝達對美國經濟造成損害",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYVU2bV85TG5acmU0d3pyQW9PRjdoOE50aGxhOXR0R3NzM3JlTkhVUF81d09wT3VrWm1FYzBBcWlyZnAyWFdRQUMycG9yVU9MQVhTRzdLZ2xJcExIc3ZOb1VhQTFKQmxNbGg4SExsam5yZHFzMVBHOVg2OFJRd0lxV2hSQjhxV01oSnNYaTR1TE11Y1hpcElBR0JTN04wbWRkM3VxNjA2OHNWQTA1MjlKN05iMi1oQmxvVTAxcmRQUkJDcW9TWkJ5WjRUQ2JWaXAyMmc3SzlpUk5PN3lPTEJnX1dGLTR2ZVh5bEpQRFJfalZYM1hycVZzQUdRRzQyU0FpdldWVG85YmdlZm4zWlA1ck5vdS1WRW9EeTZNaw?oc=5"
-      },
-      {
         "tag": "FED/RATES",
         "title": "【聯儲局】威廉斯:需再加息遏通脹 料2029年前難達標",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IaF8zM2w3SktOdkNWRWw2eWZaczVTNVVreGZUZ1hmNEh3akEwdFpZeUJxYnNvWHRsY0FpbzN3dl8wNkZHWHRteFNsWWthSktoSGVaSlFvVlljbVpCci0wOVg5SGF6TEpLZnhRRmx4d0EzSmZZeWlGamhB?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股走勢丨道指收市瀉786點 輝達市值較歷史高位蒸發2.9萬億美元",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxQaTFmRnUyX21jemdWbGFVNElsOHZlcVFiQkdKeGIteThIS0cxUUtXTHdhWkE1Q0d0VGdVVXBtR2hZaVFaSzhRaUluMDBPMzdySjhlbUFIZzljaDRkc09kdFNjY0tESTQ3N3cxS0JzZUItVk1XcVFnaUhJSnU5V0o1ZGlfN2VIenZ4LWlXMTl1Rm9iTHgzdXplS2IzYTZkMDVFS3VwaTdNOHFKNE5FaEJqYTVyMXlqWmh4SHpydl9WdHVyWDExeGNvZlpleDNBemFvc3BHSlkwSVdibFFmLWw2ZklCYmFFLTllUlo2UTgwbkU3b2UzZGhpWDRIUHVlSDd5c3JUdm1tcjNaV3ljVHlZQkcwcVBvTklVVkwxY2ozLXF4T1pHQnV0SGpnYm1zWndqMGRrYjU5ZzNqNTlaLTk1ZXNpYkd1anNWMVduT2Vib3dlZTdTVVhiRFc5eUZFUURxYllTWG5JdHZHWk93VlhjR1c1cy1uMllQZW9jYUR4YzRZTDNZLW9kOUhKNEZNOWtxMDQwRGpweXJBTGpaSWpTaVBmaXN5VXVPbXdvdUpTVXltZw?oc=5"
       }
     ]
   }
