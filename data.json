@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 16, 2026 · 10:10 PM ET",
-  "updated_hkt": "Dec 17, 2026 · 11:10 HKT",
+  "updated_et": "Dec 16, 2026 · 10:50 PM ET",
+  "updated_hkt": "Dec 17, 2026 · 11:50 HKT",
   "qqq": {
     "price": 638.94,
     "close": 638.94,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26796.25,
-    "anchor_1600_et": 26512.75,
-    "change_pct": 1.07
+    "price": 26723.5,
+    "anchor_1600_et": 26513.5,
+    "change_pct": 0.79
   },
   "us10y": {
     "yield_pct": 4.89,
     "change_bps": 5.6,
-    "zn_price": 106.56,
-    "zn_change_pct": -0.26,
-    "regime": "CALM"
+    "zn_price": 106.53,
+    "zn_change_pct": -0.61,
+    "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.12,
-    "change_pct": 0.2,
+    "rate": 162.15,
+    "change_pct": 0.22,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
+      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
       "en": "Dual-timeframe downside alignment argues against aggressive dip-buying.",
       "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -497,19 +497,14 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "分析指聯儲局加息未必能迅速壓低通脹反而可能損害美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzM4T3dLZC1uTWh2aWtpZnlUbXpwNGxyOTRzZjNNWFR2SzBOalpDTGFNX0c2a3FOYmNlYUV3SVFjTkNlcjR4WnRZSVo1T2R6SkxJa3hfMDY3UWY3blRiWThKYWRTNF93dlg2S29sRlJwNDAwbkVGMEpyMGlZekNsN2l0ZUcwVUpNMXRn?oc=5"
+        "tag": "SEMI",
+        "title": "盧特尼克今面對輝達晶片質詢！去職機率達62% 調查恐波及其他AI業者",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUcwdmxkeWpaMUFPNVZ0ZENKam80Y3ppQ1pSaFEyTHVJeFM2eXFvUVVjOHE5M2NMSlBDUElFOTNsUGcyelpOVHJnR1lqR1d2bnQ2MjhqX2lEMHpMbko5SENmX2ozZ05UcG4wYWJOTWFrM1A4VFRwZWNOT0RYd3B2STNQWDhvMmNQ?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "聯儲局鮑曼：降通脹仍是重中之重 關注政策收緊對科技業投資影響",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5neGZwUWYtSXRra1NNcG1BLS1xWVN0dTlFOGFqR2NYd2lKQkotZWtVdDNlSXM0VE9JMVBiendLZUtvdXNCT3lNTDdVeWZLLTZZWVd1MHFJbFZ4LURxM1FMZmhSVWFCYWRtc1gyUS1yTQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "拋售加劇！華爾街老將清倉英偉達 現在想法是「低買高賣」",
-        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzZON1VlWFYyTlZBTExVYm11R1ZNQ0stWVp1OGpYaTlvSlZEaHJteDhYVGRlR3M5WDFSUk9pUmFaZTgzYVpKdk5hOWFSOEFrUXNCaGppNHpTX2hwMWQ4NGlRbS1SeS1ralhwcVJvQ2FxSXA5d1M2M0RzbG50RE1EY1poc1FXVGk4U2RUekJ4S0tJekVrWjhYM0JaRGFjTUJJejcxQnkxa0RkSFgzb25BMmE2aXlwWVRCOW1lRHhhYzdESktkaGFhZFNyMzVOYmwzVlNCamVHaEJYeWQ1RmFQSUJOeDFOU0o2NTNadDNlaXE3aDl5dVZOcmF6QlVYVV9CejlwSG1QMzE0N0ZGV1Y1Y1kzTTdZbzR4Y05meFFfUzcycDN4R2tMX3p3RDhXeGpZb3M0ZG5TUHdueXJrMEdUSWpLQUpsX0xVa3dvNEZRaEw1WWxEOExITVBRNi1OOVFReW1qR1E0bmVta1U5MnlWM1RMMmtuUlR6Qm5OMmtIT2hjdE0waG9Jai1XMGtZZw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -518,13 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達(NVDA.US)股價反彈惟公司面臨的挑戰正不斷增加財經新聞Financial News",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSmlaTlNxcnFiUERJbXlNOG1mSjM4dTluSS04akViNmp0ZjJkdS0wTmxyRWdfRXViX3l1TnM0WWtJRmVRR1psNUdrVnNqVmQwM0UtaHZ4WV94ejNpdUlWay1jX0g1by1aU09xUnFndVZoTGZEZ2tvYzAycEExZFdha0RPWVlZUQ?oc=5"
+        "title": "美媒：紐約州向英偉達發傳票 追查旗下晶片是否走私到中國",
+        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOaWxaWGpoRmN5elNUVnpZbldFcmpRX1lDbGhLdzFOd21YMFFIeTdfc1hqU3JuV3hPUUtJT1N3UnJWeHc5aUs4UG5rSDA1T3cydVR4WDVCMTdhc0JZejBDZUIzQ2NIT05scDMwQ0RnRnZaWFFqTlhhNWlNZTMxSFlldWZtUF9KWmphREZ0ak1fbnlFOWVjN3phUHBUSndMX0hKeUdsOU5YZmhIMEdKcF9hU0tpSUFLa1owZkpQbmRKUm9GSGdFTWVwY0hwOWNidW1DTk1jWjV0eGIxLVktbnJJUG9rZmI2OVZzUUxDTHNtWE5QZ0NINUhKOG9GczdMenJwaV9FbkpKbGlNd2h3ZHZfZmNnLTE5QU5YS29jX1BZUm9qYnl5cTlwbzlha1pzVEdlRktyZF80TFl6SmQ5SFBRVVZOR2ZSUUN3ZzNidGd4YkR1MGZlNEtZZzFCcFBMbWViRG5KSW1Xek51ZEtOTHBHLUVEWGJfUGs1R2hvbUhPUGhpaTY5bkZmbVhOMmQ0Z0xFN2VPWU9YU3dNaWhMWkNxenhYeHA?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "貝森特：聯儲局不要過度收緊貨幣政策 鮑曼：通脹降至2%目標仍是重中之重",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQY0V2aXJYQnpxOFhHa3QxNU5fVXM5aHNKUnJJVzRMWDdUYl9fUVI5aXYzWGw2bGVybEJyRU9nQl83NU5xblRyNXlWRlZvWWJRR3ExcHRGaVU2ZGtBWmpWSUwwd2RoODJ1VndzYmVXWmpzLW5mbUM5TzcyM0d0ZW5LRndqRUc2Z2hZV21BazVIU09TbGMxdDhOWnV4Y2pUWHNxeXBycm0taVJiQzctbEtaVzQ2SEp4Ty1lbi1ucGFsTW1RZS1LYWx1ejNBc3NidWFaZms2dDRYa0RTLXc2c2NJc18ySm5mZ3dJdXdFT2szUHNJc1BldzVOcmh0X09wdThHNnBoUVBnUmFOQ1hfRlZRcnFid2Uwa1dNLXZPb3lRX1JqTWhEMWpoLUw1cXcxVnJkc1VOcWFmSmEwUmNiTUZCWTcxanpOTWJnTmdBM25adTltbktDaFlnSGdCbExMNDQ?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "傳籌1300億掃英偉達晶片！Anthropic再谷AI算力 惹循環融資憂慮",
-        "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxOZm9UM0g2Z0l5Zzc1NFVMZUVVTHJxS0stbDRYLW5oeC11Z25XMjhqQ2ZGZEhkeUhDMHlzX01GMHZBd3hhbHRUUnZ3d2J5eWlHVklSZVViMnIweFVjMWtiN0diMUVlMy15VTFxNEhoSmVVUEg1LWdRWk5YeHdQQU1WNWYxSS1ueDJWV2V6UDU0LUZ2TjZ2Zk1PeWVWRGV1ZmpJVk5xOHh1WUJhekRhVjlFMTFMdUNaVTd1QXdiUW54MVRVV1poQl9SZjE0MmItdmcyUkRKU0pablNiem56NmRpYWxoUUJ1azZncDAtS3pLbGZOX216Z0pmcEdrYmZRdnBvV1JZUWo4WEE4YmN4N0VNaFJTenlxOXd1ak5Xa21KaU9yZko4YzNSbzdZZlhPZ2dSZEx1ajh5MzBuUWdoTi1aQTJ4OEpNYmpzajhSNFdwNEwyWWhzNFQtRE40MkF6VzRHaDY1TEwtRWFhSDJiTVVXMklObFhZcFBhTUhsVQ?oc=5"
+        "title": "加州警方檢獲約值兩億美元失竊輝達晶片 據報FBI以國安方向調查",
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOMDJBTnF3eExWT1V5LWM4ZGV1OXBlM251VDctbzByU19LczcwYWFxOFJ3T05yMV9oaFAycTlHYnExV1oyT08teVVVRE9EYmpQbURWQlZFWTFNWU9VMEZ1T01nSDM2ZGtiZUhONWtGMExCRjVkWW1SdEhNc0QtY3VLeW9GcUVtdU9lM0VvWnBHS2N2WlVQd2dHV3JPcDEyWGdVVFhzZXFNSkNSYUg0dXlnZl8wSUVzU0pCV19GcnI3ay1IRDZxV3M1UTdnR2J2eXZLWHRPR0dCYWc4OFRDTmxQLXp1SHVxTkpoZ0s5ampyc0N3U3JpVHRDeElRUHRSOE1EQ2o1eXk1OFlmYjhxa2lMU2ZXT0pPWFVXM0lJSHozUUg0WGdra2hmNDRlb1FqclYwbk9ncjh5T3dhLWZxZzIwOXJMejlmR0tYRy0wdTYtODJnNGNWVll0OGdGa0xUUWRYU1h3VHNoS1M5QWhyaTFZZXdzZWVONV9tN0loX3d4S1R3SWd5Z3pWNUx0Qm5YQmM?oc=5"
       }
     ]
   }
