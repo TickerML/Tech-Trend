@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 17, 2026 · 04:43 AM ET",
-  "updated_hkt": "Dec 17, 2026 · 17:43 HKT",
+  "updated_et": "Dec 17, 2026 · 05:26 AM ET",
+  "updated_hkt": "Dec 17, 2026 · 18:26 HKT",
   "qqq": {
-    "price": 651.15,
+    "price": 650.78,
     "close": 638.94,
-    "change_pct": 1.91,
-    "return_1m": -1.6,
+    "change_pct": 1.85,
+    "return_1m": -1.66,
     "ema50": 671.93,
     "ema100": 685.12,
     "ema200": 676.61,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 48.07,
+    "price": 47.98,
     "close": 45.45,
-    "change_pct": 5.76,
-    "return_1m": -9.35,
+    "change_pct": 5.57,
+    "return_1m": -9.52,
     "ema50": 56.22,
     "ema100": 61.65,
     "ema200": 62.4,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 259.96,
+    "price": 259.84,
     "close": 258.54,
-    "change_pct": 0.55,
-    "return_1m": -4.37,
+    "change_pct": 0.5,
+    "return_1m": -4.41,
     "ema50": 272.44,
     "ema100": 276.39,
     "ema200": 273.55,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27003.75,
+    "price": 26997.5,
     "anchor_1600_et": 26513.5,
-    "change_pct": 1.85
+    "change_pct": 1.83
   },
   "us10y": {
     "yield_pct": 4.89,
     "change_bps": 5.6,
-    "zn_price": 106.44,
-    "zn_change_pct": -0.38,
+    "zn_price": 106.45,
+    "zn_change_pct": -0.37,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.93,
-    "change_pct": 0.09,
+    "rate": 161.92,
+    "change_pct": 0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -4.81
   },
   "vix": {
-    "value": 22.16,
-    "change_pct": -6.77
+    "value": 21.88,
+    "change_pct": -7.95
   },
   "breadth": {
     "ema50": 27.6,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
-      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+      "en": "Clean bearish fractal alignment favors defensive positioning and hedges.",
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
       "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+        "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
         "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html"
@@ -488,18 +493,13 @@
         "tag": "MACRO",
         "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
         "url": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-        "url": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html"
       }
     ],
     "zh": [
       {
         "tag": "SEMI",
         "title": "美股異動｜Anthropic擬籌資170億美元買芯片？英偉達盤前漲超4%，Anthropic漲超3%",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTNJcDlzdXpzWE0xb3kzTmpHSS1FSEEzRGtSWVd4TTZPdmhtVjk2dG96RzdWblRabUxrX3pHcnhMQjU1S3plVWU1Y0JWZVZITEhreDZTNUVSSFNtZUhMZzkzR1BNaWtTQ2NMd0ZBYV9hcVJ0ZWp1YkRQUWg3TjI4RE96dThNWWc1RWc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYkozaklqYkZ5cXFoQU5vNjZpTnN5NDhCMkdkV2lSNlA5MUp6R3czY1A0S1c0TlQzTEFpaU9WVkd0eGRDVElCT01nRllqOTFQaWE2RkVvTUtkV2p1Um9BVjVlRmY3LXFIMUtKYmxfSE4wY3RPMWZvRGpZX25PQU13UVRwaHRwZUd6dnc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "紐約州總檢察長對英偉達展開調查- 紐約時報中文網",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRnZZVVRrU0JYbFVaa3V0Y1NMaWpPYzYxRGVFQ3NaQWRqbmxhY1RkTndHWktxLXVnaW50WGxzQ2hJemY3elNZTVBOOVhWcnJqSkVydjVoX3BMZDNaNE8zZk1lY1M0cnFQMzVmYl9UWEJ3YlRpdTVCUTRKSUhfOHJVLWZPcHIzOEx1eGRMbHZjWDlQazNWd3N1Q2pKZ1VLZmM?oc=5"
+        "title": "道指期貨續升逾200點英偉達(NVDA.US)盤前急升5% 靜候英歐央行議息歐股早段向上台股續漲3.8%日經升3%",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNDEwZG1qRFBDQVhSbjhoNWlmTE1ndGFxcW1Cbmt0cl9KZ1I1dm9xbDRWVUl3Y1ZsMDZjeEw2SEY3QXdSSWlrZDk5ekZnWDY4VGNHU2VCSDFxZzJqWkJ0NDAwbFF6OVRKX0JGRzRxUU4wLXZXbktXUlFXYTJXd2VIcDNCRGNBdnFEOUF1QU9adzN6d2NHc1JMcHRUV2pXN3h1?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "盧特尼克今赴聽證會 家族企業曾投資英偉達 是否影響判斷成焦點",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPUjZ3MHJlWndjNkdvUkdqWkdXQWY4UHY0TUppdUtiXzZyNjMzckRKTUhsUVNCV3lDVXlISkVXQkxfcEpydVhvZm9uNlZldVJtci1xR2t1aF9DSWxEcy1WMnVZUEh1QW9PQjlxRnJZbjh2U3BGV2dwM191MjZIOTZMNnJqY3RmVldXZXhxY09iSlQ4cmlhNEM4RGJxelhUeHVJTlBpWU1lcnEtM09tRTFnOFdIekgwNm5UQzVDZklPWDhySGliVTMtVHRpcDQ0VTZOXzlqY3E2eE5LSDU0QkRrZDFiNFJFM1AxTnVNVm9qQW5RR3RVU3RjSUZFUzctNGNDR1ZNMmhIUGxZUnhnZ3NEdlkzam01emJ2QzNzTFJudUE0blpBUGhUUjlyVzNMejRoUFVicWd4N3N5SXF4QTdVVE1zcjY3Q25pYkNxemhxOVI4czlTdVVXQzN3aVp0Y3I0Qm5qc1ktVmR6VzI3YXdjSlAwZ3RfNm5ZbVFkTFB5UXVfX2FvVUNnWnh6aTRNQUpzckhqajJXTERrMnVWd2VYSGtWS3VkUGhiYnpVTnFkN3Rpamw4d1R6OXZOTEJUaU9GXzlyMU9RMms?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "美股異動丨英偉達盤前漲超4%！Anthropic據報正洽談籌資170億美元買英偉達芯片",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWWxaT21oVEprbmt2YXRJNlRPVmZCUXJQdElveEU3ZVd6U2ZQMDhQMWxQb0tvbVZQdG40Vk4xYUR4UHkweHVzNlpwMnJpakpKby1TMkp3WVpzX2hPZXVWOVZkSG1ISEtNcmhlaVlRRmM3WWZnSUhacWFRcGZnQm9FcXlfUDJsNUhVNmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "盧特尼克今赴聽證會 家族企業曾投英偉達 是否影響其判斷成焦點",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQWkdBNC1hSHRySkljVTJYY3dodDhkVEczZzhEZVdZVzBlVkUyZWwweEVFWUl4ZVVGTWtxRVlFQWF6Y3dxRklZTTE2TFYydXVzbVFya3NzS2tUT3lZcGFiVEZxUkFYVi1KdFBGR1VpMDlQeEhWSklCcElBNWJreFZyVG1nWUl3UXhSRmVIZTJENGRWVHNQR3F2djFwODNseVdmWjlLZ3pmMmpiRm1ENll5SDJKZkVlaVVEUlhxb0xlQmdaTGNhLXNmTmlualpicHhaYTcwbHc3eElmN2NMNWwtcDQzV29rZFNtNUVlaHJQR3Q2MnIzOVhOMUhPdUstbFhQRzFUQzY5d0RiOFdET2ZzSDdkeks2Tmhub2x3czlVUEdmTzB5eXdCWlpCNll1SDhjX3hzNnhLaC1GTUJvUlFmNlNUeXdVWGZMLWlSTXRXWWw5QWZkdTQ0ZnNYc3RzVk1JOGZXSW5SUGtzaFNNb3N3QXEyeldUbFdxRWtPS2FNR3pxdlhieXhtN3NJclhuOWJYREFLQTdIenoyOXFoSFphMkNDbEk0WV82czh5WW1ncUt0dTJ0X2lyQU5lRzkxYVNQYUg2dWtRaG4?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRWFSQ3VKSkFlODdNUERuWmIxcHpGckhoWkxJN0NaQjU4eTNiN1FiemdFV0NkMkdUeGhVaHlyc3JMckRNanhTZ1dDWl9HaUNfYVhqWVBuaUc5VjJpbXBSR2pZSXFydHFYZm5DTHFQLTFvMXdoZUZ6WUxtUHB1NVBKOEtMbUc3c3pycG9ncmhLb0hBVGI5bkxJbHVJYzhjMkV1?oc=5"
       }
     ]
   }
