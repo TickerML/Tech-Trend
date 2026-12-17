@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 17, 2026 · 04:17 PM ET",
-  "updated_hkt": "Dec 18, 2026 · 05:17 HKT",
+  "updated_et": "Dec 17, 2026 · 05:00 PM ET",
+  "updated_hkt": "Dec 18, 2026 · 06:00 HKT",
   "qqq": {
-    "price": 664.59,
+    "price": 663.63,
     "close": 667.39,
-    "change_pct": -0.42,
-    "return_1m": 1.16,
+    "change_pct": -0.56,
+    "return_1m": 1.02,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.89,
+    "price": 50.67,
     "close": 51.51,
-    "change_pct": -1.2,
-    "return_1m": -1.78,
+    "change_pct": -1.63,
+    "return_1m": -2.2,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 114.15,
+    "price": 114.13,
     "close": 114.13,
-    "change_pct": 0.02,
-    "return_1m": 1.94,
+    "change_pct": 0.0,
+    "return_1m": 1.92,
     "ema50": 114.29,
     "ema100": 115.46,
     "ema200": 113.63,
@@ -102,15 +102,15 @@
     }
   },
   "iwm": {
-    "price": 264.77,
-    "close": 264.86,
-    "change_pct": -0.03,
-    "return_1m": -1.19,
+    "price": 264.79,
+    "close": 264.92,
+    "change_pct": -0.05,
+    "return_1m": -1.18,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
-    "rsi14": 45.67,
-    "hv30": 28.44,
+    "rsi14": 45.75,
+    "hv30": 28.46,
     "macd_daily": {
       "macd": -3.4,
       "signal": -2.6,
@@ -118,8 +118,8 @@
       "bullish": false
     },
     "macd_monthly": {
-      "macd": 18.33,
-      "signal": 19.62,
+      "macd": 18.34,
+      "signal": 19.63,
       "hist": -1.29,
       "bullish": false
     },
@@ -128,36 +128,36 @@
       "value": 270.88,
       "upper_band": 278.24,
       "lower_band": 263.51,
-      "dist_pct": -2.22,
+      "dist_pct": -2.2,
       "fractal_dim": 1.84,
       "band_pos": "INSIDE",
       "trend": "CHOP"
     }
   },
   "nq_futures": {
-    "price": 27628.5,
+    "price": 27554.75,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.25
+    "change_pct": -0.52
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.11,
-    "zn_change_pct": -0.69,
+    "zn_price": 106.12,
+    "zn_change_pct": -0.67,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.54,
-    "change_pct": -0.16,
+    "rate": 161.56,
+    "change_pct": -0.14,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 26.7,
-    "change_pct": -12.46
+    "value": 27.11,
+    "change_pct": -11.11
   },
   "vix": {
-    "value": 20.19,
-    "change_pct": -15.06
+    "value": 20.38,
+    "change_pct": -14.26
   },
   "breadth": {
     "ema50": 38.8,
@@ -181,9 +181,9 @@
     "alert_2sigma": true
   },
   "strategy_signals": {
-    "iv_val": 26.7,
+    "iv_val": 27.11,
     "hv30": 44.14,
-    "iv_hv_spread": -17.44,
+    "iv_hv_spread": -17.03,
     "vol_regime": "CHEAP_IV",
     "credit_z": 2.49,
     "credit_ok": false,
@@ -192,23 +192,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
-      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Low fractal dimension signals directional bullish efficiency.",
-      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
@@ -466,6 +466,16 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+        "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
+      },
+      {
+        "tag": "MACRO",
+        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
         "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
       },
@@ -483,19 +493,19 @@
         "tag": "SEMI",
         "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
         "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
-        "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-        "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
       }
     ],
     "zh": [
+      {
+        "tag": "MACRO",
+        "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
+        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeVFNOUNTdGJxQzNOajJJM2F2ZEJmNVZ3cVNwdkJzWVVnbzlrVzctX1lCdWpjLV9hTEVyU3RIN2NweVlmWjRJcTVRTWdjbHowUmxwTDVRMGxJQWZQOTk5ZUdIeld4SW03TXRoZVhZWldGWmdkRFBVajlHZWRBN1pkZ2tyenpYMUdQTkY2S0FaNEluckpqaXlURmdUd2VyN3VtLU9RV3VfSUc2WUNTQ2w3dHdhTkw5MXJpWk5Hak52RzNYVTBneThyQmZackY4NzJzbTREeU1OT0p6cHpIVEJORGN0eUlnOEZza0p6RFgxTHAzV0lmd1VjV0RjN2VWRy1LeHBSSlFKQjV0MXVUUHdrenRkYnNlbVZRdlRjdXA0ZWVKTlo1LTI1U01RNHFYREdYOEhZdjJDZlNjOE1QVW1EUDFRY0lfVnkyMTlsNEhrcER1dzZS?oc=5"
+      },
       {
         "tag": "SEMI",
         "title": "輝達勁彈10%洗頹勢 納指曾飆3%",
@@ -513,18 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1iQ3Y3bEJySUt2UTJqYlZsUHhFdGpJbGJZeGkzb2otbmdCeVNZdS1aSUFkU0JWUEtwcXJJeTktSHlXeU1fb21QNzFQV1VZQQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股｜英偉達領漲晶片股 美光業績成下一焦點",
-        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOUTRoeE9JaXdSWWR1TXhjNk9MYUZnYUI4MHp2MllxZS10MEJpdGpJSDVkVXJBQnZPS1JMZFVqcW91bm5LN0xfanVrQU1tT0x6bG1xbnE3aklxMEFTQjZzdm9kLXgtWU0xR3F2Mkx3a251Mm40R245TlM2ZDI4ZW9ieTNfbnpMLXdsS1pLRy14QmZfU19zSHd4XzQwUmVzeVBqM1dHNXZ2dUJrMHZNZWlidHlyaXNsZVRGVVNwUTJlVDd3QlRhNkRfUE55OGtFWHo1WlczSU44SnF3TzVXQWpGWlN4UGpYeEVDT3FOcWtxLTRSQ2ViSVNFTkhEeTVFVjZuWmR5OTFjSE10WmlSWFBjV3IzV0x0X0Y4V08xUGNXbWpyU0Q2R2pvaXZtWF84WXl0d21sWG92MWE4UQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股跌過頭？小摩：市場憂經濟衰退機率逾四成比專家預測高一倍| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cnhzLWthR2FHVEI2OFNrbXR0VXdVeWVNLWo0UV8yTGVyS1R4RW1fMFVYYXotUFNxUDhtMFdHTm9GMWJ1UUhrUmhoRExOWUw0?oc=5"
+        "title": "納斯達克100指數在英偉達引領科技股反彈之際重返27,000點os.getenv('END_OF_TURN')",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0FzU0FaZHBFd2VicVNhbFZLQ1JDUnpTRFhzMnhoaW5mcHlFekYteWRJckdrYmZuUTJBNWxILWZETkI3TlRQQV82WE15YVJ0VlQ2TjNDUExhcUtvQUZVMUdSYUhBV0hHR3Bpa0MtZzlLLVR5RVM2Rld6bzVFbExvTVBiMHA5QTZmWUItRnY1T2VobUdYMVY2V2ZKTVo2R3pFRE1WQ2toUVRiSkxjdER2MVNCM19ESWFFRzRmcWlxbFo2RTdNOXdPMGtnQnFGeXZQeElXRHBWMS1oUzlZZlRKaGRYWUpuLVUzbGh3?oc=5"
       }
     ]
   }
