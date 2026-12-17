@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 16, 2026 · 06:47 PM ET",
-  "updated_hkt": "Dec 17, 2026 · 07:47 HKT",
+  "updated_et": "Dec 16, 2026 · 07:38 PM ET",
+  "updated_hkt": "Dec 17, 2026 · 08:38 HKT",
   "qqq": {
-    "price": 640.5,
+    "price": 641.13,
     "close": 638.94,
-    "change_pct": 0.24,
-    "return_1m": -3.21,
+    "change_pct": 0.34,
+    "return_1m": -3.12,
     "ema50": 671.93,
     "ema100": 685.12,
     "ema200": 676.61,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 45.77,
+    "price": 45.95,
     "close": 45.45,
-    "change_pct": 0.7,
-    "return_1m": -13.69,
+    "change_pct": 1.1,
+    "return_1m": -13.35,
     "ema50": 56.22,
     "ema100": 61.65,
     "ema200": 62.4,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 258.78,
+    "price": 258.93,
     "close": 258.54,
-    "change_pct": 0.09,
-    "return_1m": -4.8,
+    "change_pct": 0.15,
+    "return_1m": -4.75,
     "ema50": 272.44,
     "ema100": 276.39,
     "ema200": 273.55,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26586.0,
-    "anchor_1600_et": 26513.5,
-    "change_pct": 0.27
+    "price": 26564.5,
+    "anchor_1600_et": 26512.75,
+    "change_pct": 0.2
   },
   "us10y": {
     "yield_pct": 4.89,
     "change_bps": 5.6,
-    "zn_price": 106.72,
-    "zn_change_pct": -0.44,
+    "zn_price": 106.67,
+    "zn_change_pct": -0.48,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.14,
-    "change_pct": 0.23,
+    "rate": 162.1,
+    "change_pct": 0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,11 +192,11 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
       "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
@@ -204,16 +204,16 @@
       "zh": "現價位於下彎的 FRAMA 中線下方，空頭趨勢結構尚未扭轉。"
     },
     "macd": {
-      "en": "Dual-timeframe downside alignment argues against aggressive dip-buying.",
-      "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
+      "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
+      "zh": "雙週期空頭排列下防禦優先，避免過早承接高槓桿部位。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,34 +497,34 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "道指升202點 納指高收近1.5% 美光升近8%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tN0oza2VkM2xoU3hVQ0QxZ2xXOW5CT3RKYjVocWdCeUQwSmhFWlN5c3c4SEdTTDVMdUpmcHV2ZnR2cnJ2S1RxUU5FeDUyVXE5elBEOXp4QnUxNkdRQ2tlU0hweE1UTldMTnliajF2MA?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局鮑曼：降通脹仍是重中之重 關注政策收緊對科技業投資影響",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5neGZwUWYtSXRra1NNcG1BLS1xWVN0dTlFOGFqR2NYd2lKQkotZWtVdDNlSXM0VE9JMVBiendLZUtvdXNCT3lNTDdVeWZLLTZZWVd1MHFJbFZ4LURxM1FMZmhSVWFCYWRtc1gyUS1yTQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "貝森特批評美聯儲過度依賴歷史數據美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHNiS1pkZGdFTE1ueHVzd2dXbDA5WXlzUnNpQVNHMDRkZ3l5N0lqV2JRa285Y3NFaHhwSWRESnVfVFdQeDhicFpnX2VCX0dfeXNDTDQtcEVyOFBJdERyX3k3ZWdWSVlYcUQ5VUtDbFdTQW5WaWlTRllDZ3dwYnhYUF8xeEt5VmNhM3c?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "阿波羅與高盛設計創新融資結構，以支持英偉達5000億美元芯片項目",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb3ppc3Y5cnJGeVkwa3lySXVYVzYwTlZGTU9QVVh6bXExb3JKRnlmN1Q3and1QzgzSVJ4dnoxMzFTbi1Wdko3NFpCUXluYm1ZcW4wMG5icnJWVFpFTkd6cXlNaWFFVmI0dUl6dGhnVVdwNmN4c0trRE1hbUNlX1pRUm1LMERKcHBXVlhoYVJmZWlTcmhCRVBtdkRvSVNrQ3hC?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "中國連續五個月減持美債",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWGNkZlRuMktYV0d4M2ViOW10cE44am1GTlVKRzBELUtoTHd4cWRhamNxUWtHM2l3aE83ZU1ObVJHRjBTSXZGci1ndHY4V3M5OThmeUFIQTVfMVh3Slo1UDQyM1JHOThhZXVvWU1rbGYtNlNQb01YV0M5ZTc3T2M5UlRNMmQwNExFaUtZcmFObktRODB2UEw0YXgwbUpOQ19tdDN2VF9fWENMaUhfVXZrVXFDa3hyN2hocTV6UjlVX0pjbnpnazRoTGN3NXJLRVFnc2pQTFgzMDRnZHZwQXk3UTVPVXJNbXY3Qmhv?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股收盤／川普願擴大對陸出口晶片 費半飆6% 美光大漲7.9%",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4ybVFzTVF0eUtvZndOcjNMcnMwZ3dSY1FaLTZ1UWQ0NmRCN0tjOUZseFRhT1pCczJiT2R0SG1PV2VyRkxOaE1UUmpfaEVDSEl1SjdoRmpiR19LcnhY0gFiQVVfeXFMTzJZV0EySXBYallfbmp2VlJ2UmpvSTVvM0RvenVBeC1LdVZUMWRRbmhveU9KVVVDXzl6bm9ROXliOHg2VkdsU0V0ekZPYURDT0NjWVpXb2dIb3ZaWnUyNFVvSmc?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "市場憂慮美國聯儲局會續加息加上美元上升 金價跌至兩周低位",
-        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOdHBjMWtGSnhqX05oYlFwU3ZFUnFEMVhhQ0p1NWVyVE1hdWNMREc4UHE5OXI5RzhIejBDT1dmLXNvYVJjRW1zZ3pfemhNRk1vU1pXaFFqWHhXaElJR1ozQWRIbEdTdWt2R2VIc1kzUHVBTm1FOUx3TDhGN1czWERGMVh2VEYtbnZPN1k3YlhPWEVHRktuWG5iZFRBOTVUZmZWb1docjZ2N2NuQ0xUZ0NOY3dXY25EOHE5N2l4R0dvY0YyQmFBdWd4MnBmMERoTWoyOFp0VDNYM21ZTE92T29wT3VhUzFKdmRzaGxhX1JzN3dsRWJ3Y1MyZUhKenlKcW9YQmdVcHRDVFpxQUF2cVB0Y2xxN1d4dWYwOTUzVWhrWDM5ckVubGdINi1Sa3JTRzBWUWpPSVlMMFBSNTR6SlNkSDV4LTVaZFhEdFpBTW1nMXE3cmhVVjlRemI2MEhfWnFhZzJ6ZzR5aWMtTEQ0V2FybklaNkpTTGlzc1kwSktxcldkQmZrZkZIenZyMA?oc=5"
+        "title": "拋售加劇！華爾街老將清倉英偉達 現在想法是「低買高賣」",
+        "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQbzZON1VlWFYyTlZBTExVYm11R1ZNQ0stWVp1OGpYaTlvSlZEaHJteDhYVGRlR3M5WDFSUk9pUmFaZTgzYVpKdk5hOWFSOEFrUXNCaGppNHpTX2hwMWQ4NGlRbS1SeS1ralhwcVJvQ2FxSXA5d1M2M0RzbG50RE1EY1poc1FXVGk4U2RUekJ4S0tJekVrWjhYM0JaRGFjTUJJejcxQnkxa0RkSFgzb25BMmE2aXlwWVRCOW1lRHhhYzdESktkaGFhZFNyMzVOYmwzVlNCamVHaEJYeWQ1RmFQSUJOeDFOU0o2NTNadDNlaXE3aDl5dVZOcmF6QlVYVV9CejlwSG1QMzE0N0ZGV1Y1Y1kzTTdZbzR4Y05meFFfUzcycDN4R2tMX3p3RDhXeGpZb3M0ZG5TUHdueXJrMEdUSWpLQUpsX0xVa3dvNEZRaEw1WWxEOExITVBRNi1OOVFReW1qR1E0bmVta1U5MnlWM1RMMmtuUlR6Qm5OMmtIT2hjdE0waG9Jai1XMGtZZw?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "美股收高，科技股領漲",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yNU5HOEY1T2ZvZW02Zml5ekVlNXc2LVNqVkVMdnItWmpTVFNzQmg0WHd5cW1zZFZ5WW5vRWpfa3RnZWRPcGR3VXo2MEpLYTdvZ29GSnQ5blBwdC1OY2FGZGoxcTBfeDVJY1R6eXE0V09mRjcyLWNz?oc=5"
+        "title": "科技股領軍 美股反彈收紅",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE85a2JaLS03RmpMUHNUWGdGd01lV3NSTlFVdkZINTdlTUE3NlhVeHBzREl3ekNLSzVQdXpIMmpnLTBiZ19sUjZKbjR2SFo0cnNkLVZteVNCWlY?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "金價挫逾2% 美股反覆回升",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPd3ZqM1dLTm1RWkpvSFdoZDd6UGl1TGV4M3ZWRWk0RmlEczB0RnRfODhSd1VOMmFEb1R1NllCazRPT2ZGRy1Xb2lqbVRzS2lJUktxOVpZTEtfSFZkQ3ctUWhXTmlZWmpfRG5Md3F2M280RUhBX3lUVWNHMzMxRFNNckljY2tsZENKRWN4Q1BwNDFBcW0zTVk1MzRUSnBPQVVlWjBSZXNDVnZTWl81RGtyanBvYnJ4TkIyZjQweUxhekNqcUk1SXJXV0MyR1NrdVRFY09HTlRfMzBLNDJ6dXByN0RFaFAxZw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "【美國息口】美財長貝森特批聯儲局利率政策欠前瞻思維 冀當局不要過度緊縮",
+        "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQY1Z6TEdwWWduVXotWDl4ZVpVR2p6TWNQRXlvTFBPR3k2LUk2TEhoWmdQcUc3OFliekkydlVZdW84SkV4TkdXVmhrMnlOWEw0WWN5eHc4VEE4U2FOWmxNZDl6NTNUMlhldl9fUm90T2s0Skpndko4NWJnaXR3NkhnLTdneUpHRWVsclRKdmhmbTVIX3lkOUhnOUhtbWNFSHN5SGNJTE5OblJVLUs3OER0bjBsMllHdUdIS1pUY0xnV2xXd1cxZm1jNWhiQnR0WWJMVkREaEpoREJMNDUyMFc5S3g3Sml2WXJIS1dvbXRFWFlnUFRJZEtOcUZ3N2hqYWdNNjdQMEs4ajliWTR5cnAzV3VzT0FqZkNoRTQxYjFNamFsa1FkZzFTX19fbXZrNExsLXVsYWt5U09hM2otTHAyc1c0Mnh2Y0syTGNub2tON2NKX2x4V3ZNVjhpTERyXzFzaWhlaU5Wb0xGWEJaQ3l1TzF0bW5EZnVCS2tLbzgyb3NCbTF0TlF5YWo3Z3pCcjE1RWlTX0JJeUEwRElEcVpGLUwtOWxDWW9IRWhRTkpvWWlRUkVucTUtTmo0VUdyRFFKcEV6VkFya3M5dk96N05GOXdDaHFPeE5FanBqV2NqZDlxdlp3akpaNkRRRG1jUkJJUWNDdEctbm9vSU9Wd2F0cVJR?oc=5"
       }
     ]
   }
