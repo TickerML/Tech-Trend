@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 16, 2026 · 10:50 PM ET",
-  "updated_hkt": "Dec 17, 2026 · 11:50 HKT",
+  "updated_et": "Dec 16, 2026 · 11:35 PM ET",
+  "updated_hkt": "Dec 17, 2026 · 12:35 HKT",
   "qqq": {
     "price": 638.94,
     "close": 638.94,
@@ -135,19 +135,19 @@
     }
   },
   "nq_futures": {
-    "price": 26723.5,
+    "price": 26776.75,
     "anchor_1600_et": 26513.5,
-    "change_pct": 0.79
+    "change_pct": 0.99
   },
   "us10y": {
     "yield_pct": 4.89,
     "change_bps": 5.6,
-    "zn_price": 106.53,
-    "zn_change_pct": -0.61,
+    "zn_price": 106.52,
+    "zn_change_pct": -0.63,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.15,
+    "rate": 162.16,
     "change_pct": 0.22,
     "regime": "CALM"
   },
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
-      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
+      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
+      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
+      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
     },
     "macd": {
-      "en": "Dual-timeframe downside alignment argues against aggressive dip-buying.",
-      "zh": "日線與月線 MACD 雙雙偏空，長短線動能同步向下。"
+      "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
+      "zh": "雙週期空頭排列下防禦優先，避免過早承接高槓桿部位。"
     },
     "credit": {
       "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -499,7 +499,12 @@
       {
         "tag": "SEMI",
         "title": "盧特尼克今面對輝達晶片質詢！去職機率達62% 調查恐波及其他AI業者",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUcwdmxkeWpaMUFPNVZ0ZENKam80Y3ppQ1pSaFEyTHVJeFM2eXFvUVVjOHE5M2NMSlBDUElFOTNsUGcyelpOVHJnR1lqR1d2bnQ2MjhqX2lEMHpMbko5SENmX2ozZ05UcG4wYWJOTWFrM1A4VFRwZWNOT0RYd3B2STNQWDhvMmNQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOcndsdEJHbUpKcnZYTmE2akRub1MtSHZZQzRLREtUdTVXaFJEcW0ybnFRMW1fSEZDMlhjOEljdDdjUjdnRU1IZGMtU3hXVHZuOXRfOGxyQk5aQk5mS1Jta1hwT3RUS2kyZC1DdllUOVdJUlN0TWkwWUVNY3dIT3JMdHdtSDYwTllzRjZYeXk0R2VlYURnbWw0MXV3SkJkbW12cVlJUHBOV1g5QkxaLUQxNkktWV9mT3V1aTJuUVY0UEFod1hOcVBFNlFveDZwcHpYMHdaaXl1d3ctOGJidHlRSE91M20yZ1Y4d2tpZk1SelNWdE9SalNGaEQ1Mm8zLVhlZ0JpWXBVTTdyU1FBZzlxNHkxUzlFSTlISVZ1RktadU1TcG9YbGdqRGZBdGlUSFBtWnltNDJtLU5Ia2dtb0tUM3FJLVNYNXhPY2FZQWc1dnhBcEMtZkVDWVU0UlV1S1hCWkZheWRpTll4U3ZuWlNOSUV6UDgzaXVySE94YUtWWWkwRE5YT01nbHZtLWNPZklvS2lwdGY0M0ZfeUJka05lTVoxbEJDTzM2bHc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達超2億美金被盜芯片被追回美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYjR6VXBxbS0tdFNtbEt3TXR2aDRPOFFEbGZqUVhIYmVWZEdMLXd0YzhuVVR6ODNJODlmUnN3a0xQbGE1eWkwTUtzSjlpSTRiWkM3aDl0Vk42ck95Tlhwa2JBelgyQ2psMUhzNGtEcmhMY0g4RU5qWUtDZUtlTkFZem9CSl8tYlBaZmc?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -507,24 +512,19 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5neGZwUWYtSXRra1NNcG1BLS1xWVN0dTlFOGFqR2NYd2lKQkotZWtVdDNlSXM0VE9JMVBiendLZUtvdXNCT3lNTDdVeWZLLTZZWVd1MHFJbFZ4LURxM1FMZmhSVWFCYWRtc1gyUS1yTQ?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "路透：Anthropic擬貸款170億美元購英偉達晶片 料惹循環融資憂慮",
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxOTkRQMXNqQzlzYWs1NXdJeHpCVzhWYVlKTTJrQ3JEb3htQnktdUZabHIxeEdWcDJoYWxqb2ExaDc4YXBIRkNFUDRZbUdwMGJBb2I0T1VJVGpTWjdhVXZNX2xrX3pKMnpSTmY1aE9sdFo4UTBnU05tdV9uSkJkUWRTR1hlV2h1bnFsek9BajZ4Z09iTVdFNVpVbHNQYUpiVFREWWRMNTFkaEZ1UmtiOUVaT0NpcHFEMDB5akhLdWJmYU5fYTdqUjBLeVFoakNFZXZJTFJvVzFwMVVlVEVWbUJEUkt1aEVXcVBsWGo1NHhHLXFUTFNTSVB6cjRpUnB4dndFVTZYQ2tRd2dyOWF6MFIzZHMzVUlYZVJTNHZ6T2hjcXlzNFNVc3NJaE1MRTVjUTZBc1ZwQUtQTnd2d2twcW9nek95YWdhNW15bXMtb2dTMG12WDJxdlNTT0gtUFVMeEN3NHVIN3dBeUgwU0F6ZUFJYklESnZvTnduUExnMDZQZm9Qa1VtQk5IM2drQnJySzEz?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "關注明年續加息美股跌勢未止 匯控承壓恐拖恒指後腿",
         "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOQkp3cHpEUHJSanRNc1FmOHY4TklFU1BzLUMxTEhKOU5iV0JESUFRa3NxNzdHZ2EtVVhsMktBOUNWRnlNRGJIR29yZmFyTWt2NS1Db3RHN0l1eTlPOXlvQlJIUGJiNjdhWWRqUUtPM1NUeHhlWl9hNTVMVjlxVHFJV3FnQlVwZllnVnJRcnlLMDE2c2hwWlRGNmNwR2NaX2ZTbktNRlE2ZFBBU0NTTE41d1pVR0h5OHY5SU1ZdUlPVUZQQ0VhcVEwM2p0cjFUMzNKSUdsWlRka3l2ZzZyQS05ZWdycXZYM1FvSTZzdkxnTGNlSEczVXEwWDJZVjJqcTVJc19hek1FRF9XZDdjejhBUFkydmFId0VLYmFaa0VTLXVyMVc2UG1DRlRyNWxyN0V0d3B0UWw0UHUwR2c1WWNVZUlPUGhuYmZiOWpONWZ3X2gtS1puWTBvQWtCbVBsbFB1dUlDbzJGd2F2akpiWnNXVWZBVQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美媒：紐約州向英偉達發傳票 追查旗下晶片是否走私到中國",
-        "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxOaWxaWGpoRmN5elNUVnpZbldFcmpRX1lDbGhLdzFOd21YMFFIeTdfc1hqU3JuV3hPUUtJT1N3UnJWeHc5aUs4UG5rSDA1T3cydVR4WDVCMTdhc0JZejBDZUIzQ2NIT05scDMwQ0RnRnZaWFFqTlhhNWlNZTMxSFlldWZtUF9KWmphREZ0ak1fbnlFOWVjN3phUHBUSndMX0hKeUdsOU5YZmhIMEdKcF9hU0tpSUFLa1owZkpQbmRKUm9GSGdFTWVwY0hwOWNidW1DTk1jWjV0eGIxLVktbnJJUG9rZmI2OVZzUUxDTHNtWE5QZ0NINUhKOG9GczdMenJwaV9FbkpKbGlNd2h3ZHZfZmNnLTE5QU5YS29jX1BZUm9qYnl5cTlwbzlha1pzVEdlRktyZF80TFl6SmQ5SFBRVVZOR2ZSUUN3ZzNidGd4YkR1MGZlNEtZZzFCcFBMbWViRG5KSW1Xek51ZEtOTHBHLUVEWGJfUGs1R2hvbUhPUGhpaTY5bkZmbVhOMmQ0Z0xFN2VPWU9YU3dNaWhMWkNxenhYeHA?oc=5"
-      },
-      {
         "tag": "FED/RATES",
-        "title": "貝森特：聯儲局不要過度收緊貨幣政策 鮑曼：通脹降至2%目標仍是重中之重",
-        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQY0V2aXJYQnpxOFhHa3QxNU5fVXM5aHNKUnJJVzRMWDdUYl9fUVI5aXYzWGw2bGVybEJyRU9nQl83NU5xblRyNXlWRlZvWWJRR3ExcHRGaVU2ZGtBWmpWSUwwd2RoODJ1VndzYmVXWmpzLW5mbUM5TzcyM0d0ZW5LRndqRUc2Z2hZV21BazVIU09TbGMxdDhOWnV4Y2pUWHNxeXBycm0taVJiQzctbEtaVzQ2SEp4Ty1lbi1ucGFsTW1RZS1LYWx1ejNBc3NidWFaZms2dDRYa0RTLXc2c2NJc18ySm5mZ3dJdXdFT2szUHNJc1BldzVOcmh0X09wdThHNnBoUVBnUmFOQ1hfRlZRcnFid2Uwa1dNLXZPb3lRX1JqTWhEMWpoLUw1cXcxVnJkc1VOcWFmSmEwUmNiTUZCWTcxanpOTWJnTmdBM25adTltbktDaFlnSGdCbExMNDQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "加州警方檢獲約值兩億美元失竊輝達晶片 據報FBI以國安方向調查",
-        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOMDJBTnF3eExWT1V5LWM4ZGV1OXBlM251VDctbzByU19LczcwYWFxOFJ3T05yMV9oaFAycTlHYnExV1oyT08teVVVRE9EYmpQbURWQlZFWTFNWU9VMEZ1T01nSDM2ZGtiZUhONWtGMExCRjVkWW1SdEhNc0QtY3VLeW9GcUVtdU9lM0VvWnBHS2N2WlVQd2dHV3JPcDEyWGdVVFhzZXFNSkNSYUg0dXlnZl8wSUVzU0pCV19GcnI3ay1IRDZxV3M1UTdnR2J2eXZLWHRPR0dCYWc4OFRDTmxQLXp1SHVxTkpoZ0s5ampyc0N3U3JpVHRDeElRUHRSOE1EQ2o1eXk1OFlmYjhxa2lMU2ZXT0pPWFVXM0lJSHozUUg0WGdra2hmNDRlb1FqclYwbk9ncjh5T3dhLWZxZzIwOXJMejlmR0tYRy0wdTYtODJnNGNWVll0OGdGa0xUUWRYU1h3VHNoS1M5QWhyaTFZZXdzZWVONV9tN0loX3d4S1R3SWd5Z3pWNUx0Qm5YQmM?oc=5"
+        "title": "分析指聯儲局加息未必能迅速壓低通脹反而可能損害美國經濟美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSzM4T3dLZC1uTWh2aWtpZnlUbXpwNGxyOTRzZjNNWFR2SzBOalpDTGFNX0c2a3FOYmNlYUV3SVFjTkNlcjR4WnRZSVo1T2R6SkxJa3hfMDY3UWY3blRiWThKYWRTNF93dlg2S29sRlJwNDAwbkVGMEpyMGlZekNsN2l0ZUcwVUpNMXRn?oc=5"
       }
     ]
   }
