@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 17, 2026 · 05:00 PM ET",
-  "updated_hkt": "Dec 18, 2026 · 06:00 HKT",
+  "updated_et": "Dec 17, 2026 · 05:43 PM ET",
+  "updated_hkt": "Dec 18, 2026 · 06:43 HKT",
   "qqq": {
-    "price": 663.63,
+    "price": 663.14,
     "close": 667.39,
-    "change_pct": -0.56,
-    "return_1m": 1.02,
+    "change_pct": -0.64,
+    "return_1m": 0.94,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.67,
+    "price": 50.45,
     "close": 51.51,
-    "change_pct": -1.63,
-    "return_1m": -2.2,
+    "change_pct": -2.06,
+    "return_1m": -2.62,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 114.13,
+    "price": 114.2,
     "close": 114.13,
-    "change_pct": 0.0,
-    "return_1m": 1.92,
+    "change_pct": 0.06,
+    "return_1m": 1.98,
     "ema50": 114.29,
     "ema100": 115.46,
     "ema200": 113.63,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.79,
+    "price": 264.63,
     "close": 264.92,
-    "change_pct": -0.05,
-    "return_1m": -1.18,
+    "change_pct": -0.11,
+    "return_1m": -1.24,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27554.75,
+    "price": 27545.25,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.52
+    "change_pct": -0.55
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.12,
-    "zn_change_pct": -0.67,
+    "zn_price": 106.11,
+    "zn_change_pct": -0.69,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.56,
-    "change_pct": -0.14,
+    "rate": 161.48,
+    "change_pct": -0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
@@ -497,14 +497,24 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
+        "tag": "SEMI",
+        "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
+        "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPN0J5S3lMb29lMG1QSjRNVml4ZHdYdWJFaHFwdHg4R2trQU1xVmw4cjFlVWZxNUpQZk5kZFBLYUlBcXBtcTFvYjRrTnVQbkpPUkJ0QmhNYzdSQksyY0hMS3VPWnFydmFidGtoZ0owS1VSaG1CSTQ0MTVjeGViSkdMaTJPZ1ZyWFVQbEs3VXUyU1pQemdtWnpXU2ZONVB4Znl3UlFpbndMUXRUREI3Zm9yNUtlTVg2Ui16clFNdEVSVzdmcDBrSGpJRjFDZ1FrQmVNelIzVlFCUUJTQm1QUnJlcS1XcGFNSnFnUDI1REkxRVh5d1E1MDBZTHFvQ2dhbFF2Z1VDaWVENF9TQzNJSHFtbE0tZUNTbkN2RmkwOHVlb21PdGhMcHVELTdMRXBpVUdObmFZVFA4bXl6RzdYWkwtLTFFX1pqQ212M1hycEczSElWRUZzMlFEaGNSNHVCek8zNzRLTTFIZnJfNGtXNTNZM3pEOGtsOG9fS1ZCMg?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeVFNOUNTdGJxQzNOajJJM2F2ZEJmNVZ3cVNwdkJzWVVnbzlrVzctX1lCdWpjLV9hTEVyU3RIN2NweVlmWjRJcTVRTWdjbHowUmxwTDVRMGxJQWZQOTk5ZUdIeld4SW03TXRoZVhZWldGWmdkRFBVajlHZWRBN1pkZ2tyenpYMUdQTkY2S0FaNEluckpqaXlURmdUd2VyN3VtLU9RV3VfSUc2WUNTQ2w3dHdhTkw5MXJpWk5Hak52RzNYVTBneThyQmZackY4NzJzbTREeU1OT0p6cHpIVEJORGN0eUlnOEZza0p6RFgxTHAzV0lmd1VjV0RjN2VWRy1LeHBSSlFKQjV0MXVUUHdrenRkYnNlbVZRdlRjdXA0ZWVKTlo1LTI1U01RNHFYREdYOEhZdjJDZlNjOE1QVW1EUDFRY0lfVnkyMTlsNEhrcER1dzZS?oc=5"
+        "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "隔夜美股 | 三大指數年內收益轉正 費半漲超8% 英偉達(NVDA.US)漲11.75%",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ3plZW1CQ2lKWDRJQTVuYTZLNldGRzNqZEptSDhodmhja3J3SWpTTkc0XzBXa1NDRW1qdWllRWVPWjl3LXFpRFllaTRvanBLdV92Y3RPX19WYXBZYzFOTjRHaVRDV3NxR0tadTg5NE1TYVpKN2xLcnFOWEZDYmRPLTZyYnhUN2pId3hLcg?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,19 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPdk5nVFZGT1Bacm9ZYkZrc0lSVjlmLXNDSVFmeWdqQXBoN2wyd2VyWHZDcUp4TDE2bDZwV1RYUHoyM3YzMVVHVnN0S0R0MWs0T3ZFRzdzb2NkUkxLcGpPLXVyaktsenBXSzRuZVE3Um1jTHc2aEpabUMyQmM4TFcyNFJVTjIzVEdZbURjN21yS0JvWU1lNHpjRXJZaExIM0FaRmdBTEUyTVIzSklrR0pzM1liNnB0TTN6NUtVc3pKcXRiTU1QQ3FpTDRtejJPb2RBUnpOS1BnN0U5VWxvVmhMMURGR29SLVowQzRnYTNEOW0yZzNrQ0JjOA?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股初段升約1%至近3% 納指升幅較大",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ja2ViZkNkeUU5YmwzRDd4R294S2Nid2NDQXMwbEU1MF9IeXdHZ3pyNzg1dzBDVWJ2RWpEUUl1b2ZxTXBXZ1VsZmpSUXdNYkZ2OXhLQ2JkT2dXY1JMRkNGWThmRC1OYzN0NmpLZFpzVQ?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "更新：輝達帶動科技股造好 美股中段上升",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNS0FpeTVpWHJYdzNlUWVyai16QVhCblhKR2dDbVBwTGZyUUNlT2I2UDVoSm84ekVEbl8xQTVaVEcwaWgyUzZBdEM2OFIyOEFxQzNNYklsMS1OTmF2bGhIUkZUWkdKa0dNazA1THlUeGlHYVUxaU12NGJUbl9ycTN6YlVfODVWZktJbnh1aklPc2RYYjNraldlYmdEbDZKNmJrNGc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "納斯達克100指數在英偉達引領科技股反彈之際重返27,000點os.getenv('END_OF_TURN')",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQY0FzU0FaZHBFd2VicVNhbFZLQ1JDUnpTRFhzMnhoaW5mcHlFekYteWRJckdrYmZuUTJBNWxILWZETkI3TlRQQV82WE15YVJ0VlQ2TjNDUExhcUtvQUZVMUdSYUhBV0hHR3Bpa0MtZzlLLVR5RVM2Rld6bzVFbExvTVBiMHA5QTZmWUItRnY1T2VobUdYMVY2V2ZKTVo2R3pFRE1WQ2toUVRiSkxjdER2MVNCM19ESWFFRzRmcWlxbFo2RTdNOXdPMGtnQnFGeXZQeElXRHBWMS1oUzlZZlRKaGRYWUpuLVUzbGh3?oc=5"
+        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
+        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeVFNOUNTdGJxQzNOajJJM2F2ZEJmNVZ3cVNwdkJzWVVnbzlrVzctX1lCdWpjLV9hTEVyU3RIN2NweVlmWjRJcTVRTWdjbHowUmxwTDVRMGxJQWZQOTk5ZUdIeld4SW03TXRoZVhZWldGWmdkRFBVajlHZWRBN1pkZ2tyenpYMUdQTkY2S0FaNEluckpqaXlURmdUd2VyN3VtLU9RV3VfSUc2WUNTQ2w3dHdhTkw5MXJpWk5Hak52RzNYVTBneThyQmZackY4NzJzbTREeU1OT0p6cHpIVEJORGN0eUlnOEZza0p6RFgxTHAzV0lmd1VjV0RjN2VWRy1LeHBSSlFKQjV0MXVUUHdrenRkYnNlbVZRdlRjdXA0ZWVKTlo1LTI1U01RNHFYREdYOEhZdjJDZlNjOE1QVW1EUDFRY0lfVnkyMTlsNEhrcER1dzZS?oc=5"
       }
     ]
   }
