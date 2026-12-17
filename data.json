@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 17, 2026 · 08:41 AM ET",
-  "updated_hkt": "Dec 17, 2026 · 21:41 HKT",
+  "updated_et": "Dec 17, 2026 · 09:29 AM ET",
+  "updated_hkt": "Dec 17, 2026 · 22:29 HKT",
   "qqq": {
-    "price": 648.65,
+    "price": 650.42,
     "close": 638.94,
-    "change_pct": 1.52,
-    "return_1m": -1.98,
+    "change_pct": 1.8,
+    "return_1m": -1.71,
     "ema50": 671.93,
     "ema100": 685.12,
     "ema200": 676.61,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 47.51,
+    "price": 47.92,
     "close": 45.45,
-    "change_pct": 4.53,
-    "return_1m": -10.41,
+    "change_pct": 5.43,
+    "return_1m": -9.64,
     "ema50": 56.22,
     "ema100": 61.65,
     "ema200": 62.4,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 260.06,
+    "price": 260.15,
     "close": 258.54,
-    "change_pct": 0.59,
-    "return_1m": -4.33,
+    "change_pct": 0.62,
+    "return_1m": -4.3,
     "ema50": 272.44,
     "ema100": 276.39,
     "ema200": 273.55,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 26935.0,
+    "price": 26985.25,
     "anchor_1600_et": 26513.5,
-    "change_pct": 1.59
+    "change_pct": 1.78
   },
   "us10y": {
     "yield_pct": 4.95,
-    "change_bps": 5.2,
-    "zn_price": 106.39,
-    "zn_change_pct": -0.42,
+    "change_bps": 5.4,
+    "zn_price": 106.38,
+    "zn_change_pct": -0.44,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.24,
-    "change_pct": -0.34,
+    "rate": 161.4,
+    "change_pct": -0.24,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -4.81
   },
   "vix": {
-    "value": 22.05,
-    "change_pct": -7.24
+    "value": 22.04,
+    "change_pct": -7.28
   },
   "breadth": {
     "ema50": 27.6,
@@ -167,7 +167,7 @@
   },
   "fear_greed": {
     "score": 25,
-    "rating": "fear"
+    "rating": "extreme fear"
   },
   "credit_stress": {
     "ig_oas": 1.03,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
       "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
-      "zh": "FRAMA 確認偏空方向性動能，操作應以風險控管為先。"
+      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
-      "en": "Both Daily and Monthly MACD are bearish—defensive posture is warranted.",
+      "en": "Dual-timeframe downside alignment argues against aggressive dip-buying.",
       "zh": "雙週期空頭排列下防禦優先，避免過早承接高槓桿部位。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -466,11 +466,6 @@
     "en": [
       {
         "tag": "SEMI",
-        "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
-        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
-      },
-      {
-        "tag": "SEMI",
         "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
         "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html"
       },
@@ -493,13 +488,23 @@
         "tag": "AI/TECH",
         "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
         "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html"
       }
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股跌過頭？小摩：市場憂經濟衰退機率逾四成比專家預測高一倍| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3cnhzLWthR2FHVEI2OFNrbXR0VXdVeWVNLWo0UV8yTGVyS1R4RW1fMFVYYXotUFNxUDhtMFdHTm9GMWJ1UUhrUmhoRExOWUw0?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "美股前瞻 | 三大股指期貨齊漲 英偉達領漲半導體反彈 英國央行意外按兵不動、歐央行決議今夜揭曉",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXRERXJ5QkQzRzV3VHhkbUlCdzAtWTQ2a1N4UTRIQklZZklxNkUxTVNiUW5FVWU5bzl6X2NmU0NNdkRaeHJlNEM3bEc2Z3dBcGFRTDVaZ3NOQWh5SEl1b0cyNDJacW80anBoaWp2dVU0NlhERkFMbE1yV1ZIQnpzZjA5TWFmenBZZExicQ?oc=5"
+        "title": "美股盤前要點｜Anthropic擬籌資170億美元買英偉達芯片？美光業績盤後放榜",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmVhSElkY2xvV1QxcDQtc0pHSkRpYjE4Z25HeU8yaFJFUlhYT1A2Vndsd0ZpZ2NsU3YwN19Ic2wzdVZkamwzcjQtWFFtOXR5N1JKT0FLQ3lSNmwtRTRVa3NEQi14M0FqNEZQYnhfRUcxVmxLaFRFNUJpMERCVmZQamQxV0EtTUpjZHc?oc=5"
       },
       {
         "tag": "RISK",
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNmF1SEt1dUV1cV9WT0tNY1l1MFFuZnBFb2w4Um5SdmlaTVU3d2dZRmpPZVBZY0JxVVNKYVF1VlllV2xKWmZMY3ZSdWlQbnZLWlVnQlJXVVNId0xzaW5ZTjJKbk14LVhaMUZqZlMySkU4Wk9UX243Y1RmTjZCTFd2bHV2NVluVU0xZUpfSVFn?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "放任英偉達Nvidia晶片流向中國？ 美商務部長今面臨國會5大拷問",
-        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNeGtsbS1zdWM1bzVpSGRFYnRrU3hCTHo0VVJJZVdEdFUyMXM3TlEzT2N2SlM0MS0zZEt3Wi1VOFJkcVJfcXo1UnBsT2dEWlRyS2FMQ2VxM2UzTlpqcGtqc2ZfRC1La2FsWG5tWVFjdDA1c1BXVFlORGZvbmFqMnYxM3FXaEFBUGd3R0xIMkgxMWs1Z0RYWXE1R2ltclc5bVdaTGdNX3RNV1JxREFhSGxtTGo4VTg5ZE9IODFtOGlDYkJJZ2RpVGFGd3NHSzFxVzVEOXpEanNSZjRnWlZCZHMwZEhhbXktTjhkYjg2bFZycWFsclZEZ0c1ejV2MmFoMURXUTFDckdJbDFiRnhOUFdRVzZ1a2d0cmp6YUN4YllxYTVPZ3NZM3ZXTEp6a1ByLUlyLThacDBUR0pqY2xYOUpVdUtsUjBOQVpZTGJwVmt6eUU1X0U2OG9pcXZ5SlpzZmM1V244MTZpcnRoMGxESDBBYWlEX1pBOXZYQ1FPNEd0ZHJzR2JLYVZ4TExkVUdFUV9UWGhsekpOS3J5QmYxSlpkdw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股異動丨Moderna盤前飆升40% 默沙東漲超7%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZU53aDNaSk85S3V3YkF6UVI1cWhMNHNqeTVqT0VtbHZLYWlpU2hxbWlMV2ZFdXhWUjgzYkNlR1BVZVlTbkI1aXk5LUxSVHdhY1EzYXE2RU5ZX2Z1MC0xOVp3czVuYzlVUDJtT0NhdUY3T0tWeF81UWpSbC1CZ050cjdXX3FmZHRwcVE?oc=5"
+        "tag": "FED/RATES",
+        "title": "哈馬克:聯儲局明年需再加息幾次",
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOa0ZEQXBzdHR6MDZDWkJONW1Td3RPdkk0UmgyZDJfeGVtQWxpZHc3eEY0ay1yX0M1TW9QQTkzNUdxSGxHelZDRWkzbWRSQnpIN1BRVGNSblFEbUdEQlRYVEhaVzM5RjhLcm13Qzd6ZmczSUtoS2NqamF4OVJhM09Rd2hXSTJ5TDBKT0t4eTRqQmpLOE9XYXU3eEtXcFNnRGZkd1JUVHg0N3NKRFpPdWtxQUdtdlVYUEZ5WGRMQkg4b2hCZzEydU5mcUJMaWtpY3g1Snc1Z2sydU03QVlCa3YwRjVQNk9QNHpjZ242WThVYnJzRXl2M0RJNHd1RGtrZlh6dVI1TXpsNUVJWDJyS0hDWURxejZKQnllS0hkQw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股盤前要點｜Anthropic擬籌資170億美元買英偉達芯片？美光業績盤後放榜",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMmVhSElkY2xvV1QxcDQtc0pHSkRpYjE4Z25HeU8yaFJFUlhYT1A2Vndsd0ZpZ2NsU3YwN19Ic2wzdVZkamwzcjQtWFFtOXR5N1JKT0FLQ3lSNmwtRTRVa3NEQi14M0FqNEZQYnhfRUcxVmxLaFRFNUJpMERCVmZQamQxV0EtTUpjZHc?oc=5"
+        "title": "捲英偉達晶片出口風波 美商務部長盧特尼克出席參院聽證會｜直播",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxOZDZKN0didVd6b1liZDlQZlF5ZFNIQkFQd1hjSlJ5RGtEYndTSlRLQy1qTU9MeEkxZ1FmUXZ0ZUR5S3FVblRjTl9rUFdSTHBVa0hGOV9teG9LZ1gtQks5cW1scGVvdlRfZzEzcFBJZzl0b0Nrb1c5LWFaWllEZzFpdzdHLTR5aVgzbUdibm83TXViM243OFU4OUhJUmxGcUNWWUtHYlZLQk1ubjdLdVZxUzJuN1hzZU9CRlZnd3NkNDR2bHNYcjlyX3pQdF9uSm5KQ3dwclotTHM3b3MyTjJLWEpvLXZYMnBOVGNBWjBBUnU0NFlBTFE4cjMzeGpfOVkxMVYwMEg0OU9VZVZHM0pyUU5fem53ZHlsbkVBeUhsZjBaWnJqeGxKNXBhS0xHSktKdlp3QWV4VjNIYVR6Ny1zQ01RSXR0S01lVUdoX05hX25nOXFTeDBHUGFZbm5FVXBEZmJWS01ibkpsTGhuUkJBZWdTUU5YM3A0QkhkRk44WTg0NUE4OHBfSWtlZVRyUk1fOE03UVNIdDFDNHhfVTlkZGNiV2VFeVZzTTJaXzNyMllPZU1RR0xUUEtQb0UwdndncDU5OWNUa2U?oc=5"
       }
     ]
   }
