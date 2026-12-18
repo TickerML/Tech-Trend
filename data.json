@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 18, 2026 · 04:58 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 05:58 HKT",
+  "updated_et": "Dec 18, 2026 · 05:29 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 06:29 HKT",
   "qqq": {
-    "price": 677.75,
+    "price": 677.5,
     "close": 677.9,
-    "change_pct": -0.02,
-    "return_1m": 2.77,
+    "change_pct": -0.06,
+    "return_1m": 2.73,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 115.85,
+    "price": 116.0,
     "close": 115.85,
-    "change_pct": 0.0,
-    "return_1m": 3.43,
+    "change_pct": 0.13,
+    "return_1m": 3.56,
     "ema50": 114.35,
     "ema100": 115.47,
     "ema200": 113.64,
@@ -102,7 +102,7 @@
     }
   },
   "iwm": {
-    "price": 266.77,
+    "price": 266.78,
     "close": 266.81,
     "change_pct": -0.01,
     "return_1m": -0.84,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28106.0,
+    "price": 28126.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": -0.09
+    "change_pct": -0.01
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.19,
-    "zn_change_pct": -0.18,
+    "zn_price": 106.2,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.8,
-    "change_pct": -0.21,
+    "rate": 161.78,
+    "change_pct": -0.23,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
       "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -497,9 +497,19 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股大盤回檔陷修正 4大非主流族群逆勢走揚成避風港",
+        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUHBhRjduUFdMQ1lZclppWUkzQzZYWHBVc1NTZUtLQ3hOLWVVQmM4Y3pVNExlLWVBYlBZSUJSUlZ5a25LNkliX19WZTBqQjhUUktncXdYMk02cC0xU3BNakVwQzlvWTQzTEdRWUdyalhUVTkyTDZGZTV6SFdyQUliZmw4YXN5OEg5RktSUXhHNEd0R0t4ekJEWGxtcmhLbkFqNHZYQmhWVVFCQ2ZGNnZqWk9ESTRvZkxnb1dKNHVyTGlxMDJkbGRpS2pTX1FRSmF1bHgzTV9pZjcwQ1FtLUVVWV9mT2dVV251RHg1cU9SblFBYU0tN0tJYm14NXQ5aXBNTE1IQ05kN24tZENLNHZEZ0xWNG5nMF9kZFhvdnBHdVdDSVU1QkJBODVpWk91Szl0QUJ6V0NmVlhMYS1SYV8yMzNsZUpEZG5XV280NXdBOHp3VWdVWkJXTHpMT1N1QThqUnpUM3VXYkZyNDBPcmJTVTZR?oc=5"
+      },
+      {
         "tag": "AI/TECH",
-        "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ1B2MjFLOG5nWG5YNk5FNGhyc0RuUGdGdTZKUlNET2tYR3R0LUdSeGx4M1hhUnJweW8yNDc5V1ZSOUMwUW1Cbm5ZTkZXcUdVSkdkZkU1NDBpTEE0LXBxU3FjdFdVM3QwSlZCWDB3OUNWZUY5Q1JhSDJQQ1AxX3FTSFd5ZlBOa3BO?oc=5"
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "12月18日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZjE2aW8xRklaSjJSa0RLdHB0QzBRSUtNQXpJSUQ0ZlU2eEVZaDBpLVppdjhnbUR5dWxzcXpGVFB4a3pkdG1hWklnOUVTYW5wQTAxOWRyM3JxeHdGRk41elNyMTlENC1PU2lWQ3FLbjFRRVBmeHR5UUNON2RWMXp4bzNzWjZqZ0l1WjBR?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -507,24 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQMHc1LWpsMUV4aEVVc2tsY3d5bW56b2pEZWlYUzFtXzZJckhuZDY0Mm9NZXBZQ2NuOHlDcUsxbHZXRTIzS0JYQlY1aWFyU3U3NFN0V0UzX1RUX2NnUTZwS285TGNwMzlTdnJWYk9mZnctQlRGLTVwcVJacDJydWdfelpyRlRBTG5iREJoaXBJWXQ3ZGlXZjhmd19xS3ZzX3EzcmJhNXN2LXhZTHUwQnBaVHhUaHI0TnNIaFVRMDFkM3QxVDY3LWZqYWFCX2lRSXp2d01UM0tMdkFVT2dEQUhHZm5Ickdtczh5UzViZ2wyLUpKQUhGbHFaVkhkamRFbVI1UGhWWHBWeE1ZMmxQMnJrZUJxclFyeEJ5WFh1S1pJQURQNXlVdXloaGw5V0ZTR2NhdVkzckl0RzNaMHkxdHc?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "標普500恐連跌4個月 美股面臨85年首見年底頹勢",
-        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQa2ZldGl4Und1RmViZEhBU3pqdUZFdkF5MXhtNURYLVc1bmJMcGJoR0JpaTljT0drWE9zSy1EcEwxczdLT040TjNYOFZuTXdUNkNFd05tTEY1UkxFMU9MSWFnR3dBa2xCNjhwUFRpaUNIa2oybG9XZHllQzJNRUhFaVNOdm15RUdUYzctaF9EZmdwWHF2UWJBVTE1cFgxVjJEWW5CUVl3UXN5cVlUUHR0aXhQbkltTjdrQU1qMWliX3dsdWZ3ejBla1FYc1hHSlVFSW43VEpqV09mOHBadkFRUGJWTEo5R3dfMGRfUVJqMkJ0bGlReUttbndDRXhuWDRyWFBrWE1QSG9CTVU3RFp2M09KNjFsSHI5Vnc4aDhZMHczZ3ZXTFU1b3ZDSWZBWEppcnNpVnpoc25XdnYt?oc=5"
+        "tag": "AI/TECH",
+        "title": "納斯達克100指數在沒有美光科技助力的情況下觸及一個月高點",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFJkRHh0U1FUNVRQOV9RdFI4YWZ0V1A3SFlGVi1uc3BobTRJa2ROYlN3cTNtMi10SkdrQWVsZXZ6emV5Wi0yNFNPek9FWXh6U0NURDdwVVZQbnZhenhsUlN4eWd2clZaTmg5bzZ1bXdLa0ZOQ0kyQ0JkRld3OXRiNTQ3V3N3bFQwa2xya0MxeVVzMG5UNTJVd1huTFI1c245ZXVVS2VWVHpnekRZSTNIQ1NqQ01ORmFXb3NuNGJhMjYxVkcySC1KaGFzWEEtVThOdEFnSnNvQQ?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美股日誌｜四巫日有驚無險 3大指數齊升 Anthropic狂升13%",
         "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPaUp5WmI5S0llLV8xNjZUVXk2UUdScXhTX1VTTV9WcVE4WTNCYUJIU1NJa1N5dVJtWWNZMzZJOVlYaFFLV0J6UnF2X0s1dFlTdUFnYW9IaHhVMF8yaU9kckFndUtJNm9tSWVmcUYtR0tGV0N6Tk1UWThFcVcxTXhzRFNFNVNLUUdHOFhfMFVFS2lKWTZKWVNwc2RiQXozNXJiZ0RudXRiajFuWlNraG9rZzhJQmF3dDYwOGlPSTlNcTFqV3JXdWhpY2tabkVSQkNsX3lVX2tROXBOa1lqV3ZEa3ZLUGpsRkJYcmdSMGpjUE82T3RqVy1iZFJMX3BPLU5NakVnVFRMRWZPV2Y2Y3NjMW9WWVBEcmxZTmthSEljaWQ4cmR1LUdaZmFxdVFKMzJlZ19weFdfLU9pbTRoQlBicXhNYm1LbVU?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股道指早段繼續上升 納指低開",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTWFpcktsRGNWUFdMVThqeDlzdkNQRmt4emdZYTFvTHVQOUFNQkNsMENEV0VnVXFMdkVMdGh3S1hPRndEUVRrcmttdlRwQ1JhcFo2dTJvb3Nmc295RHkxdi1mdDl1cks0MkVOYW1uaFp2NWlqZExQbGlHNVRWdDE1TFgwMGZaQWJqWGJONG5FX0hiN2NnVnlXZFczQ0VaMmVaNl95NzFGV1NOZ09TOHEwbXlkUG5ndlh5c2ZreEVmOHdmSDJMeHB0djJ6dXo3dVg5SDhxc3lKWUNOc1BZRGxEbGVhdWZ3NlpEYUl3WHZhWQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "12月18日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZjE2aW8xRklaSjJSa0RLdHB0QzBRSUtNQXpJSUQ0ZlU2eEVZaDBpLVppdjhnbUR5dWxzcXpGVFB4a3pkdG1hWklnOUVTYW5wQTAxOWRyM3JxeHdGRk41elNyMTlENC1PU2lWQ3FLbjFRRVBmeHR5UUNON2RWMXp4bzNzWjZqZ0l1WjBR?oc=5"
       }
     ]
   }
