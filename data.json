@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 17, 2026 · 08:16 PM ET",
-  "updated_hkt": "Dec 18, 2026 · 09:16 HKT",
+  "updated_et": "Dec 17, 2026 · 09:09 PM ET",
+  "updated_hkt": "Dec 18, 2026 · 10:09 HKT",
   "qqq": {
     "price": 638.94,
     "close": 638.94,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27458.5,
+    "price": 27444.5,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.86
+    "change_pct": -0.91
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.6,
+    "zn_price": 106.23,
+    "zn_change_pct": -0.57,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.33,
-    "change_pct": -0.5,
+    "rate": 161.22,
+    "change_pct": -0.57,
     "regime": "WATCH"
   },
   "vxn": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
-      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
+      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
-      "en": "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
-      "zh": "日圓買盤浮現，若單日跌幅擴大至 -1.0% 以下將轉為警訊。"
+      "en": "USD/JPY softening suggests early caution in global carry positioning.",
+      "zh": "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。"
     },
     "frama": {
-      "en": "FRAMA confirms directional downside pressure; respect risk limits.",
+      "en": "Price remains below a declining FRAMA—bearish trend structure intact.",
       "zh": "碎形指標顯示下跌趨勢明確，宜維持防禦姿態並保留對沖。"
     },
     "macd": {
@@ -495,37 +495,6 @@
         "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "AI/TECH",
-        "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR0gFnQVVfeXFMT25LLTdpeF9Xa183dFlQMnVHRXRadWdyM0hOVU9VdUxXTmpPV1loZU5Ib0l3N01HanYydVNMOEtEZ1ViWlFpRThrZ3JBUDJnRGw4MmhrWnlkNE1WWHlDS19GOTluNjJLbw?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "特朗普：對聯儲局主席沃什感到失望稱減息可助美國政府減債美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcEtZZ1VreUJpWTJ2NkRSNXNNVDRGMEJGYVF4TVRXTVRPNTZwd0FUY3hRdmxPVm9XUVUyM2VIaGQtVWgzbklPVWh2M2Z2Wk9xTVh4a3FzMHlYSWZmX3FOdG5aWGx4dXFDeVRXeUtXMnNWWFJEUlJnZG04SmdOSHB4eEVuZUcwbnhQMDNR?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股走勢丨道指收市漲1057點 納指飆4.14% 輝達彈11.8%",
-        "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQVUN5WHAyRUI2d2o5ZnJaQ1d4ZEl3eGJoTXBUUlZpajBfM0pGb2owZHF5WnJRcGRZelI2OEVqSVNOVjhVaTJNWmt4eWVXMUV4TnprbU83dTNlWmhLZ3BqSHNtZVZaN0dMYTNQSWhlWUNjNWV1QWVsSnhXQVRaaHpGN2xBOWotV3REYUE4bGpLQl83ekl2blhDdnBjMWF3UFd0U2ZLa3dsZ0V4OG5EaktJc0pSMFRLdlRBNHM1ZERQNzRudnVKb3NmWlVTS1Y0MjEtc3ZwYzdGNkRHQy1LX2ZWZ0RoMjg5TFhzRUJCNWdtNFh0VDgzT1VrVGxaa3k4V0VjSm1POEFjLW1PLVFZTXhzSFk0dkM0Wnl4OFNvZEl3T01xY3dwS2QxVE5scmt2MWhHX3ZNdWpuSFE5QVVaYlAzalJWR2pqQkFtNnRXMEhaWjN1N3EtUU95YkFLSHZaZzVVZlV2LURiVzBoaDZNRFNTSng3SzhZZDhJNTFrYTJDQ08wcU94LThuNEhhRUh1OS1Yb3lvZjlkZllVZVRvazJRWnFnNks5VnhjcVVuZWVUa2ZuWGF0aGs2dlJVRWlENHhpS0p5OFJzbGFkTUxkSWJiZ1k0cW9XRk1LWEE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "據報輝達向雲服務供應商提出新收入分成條款",
-        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQVlNzQVljVzIyWHhhWkkyNldWTjR2WmVmRE5yQ2Q0VjBiOUlDcDd5bmdqSEZ6eVFtR3RGTGJ0SDJTNkd2OE1tTWRjbVc1dl81VnE4SW5uWk1ITE1OVDQ2M0FhcXJmWUI3Sk0zVHh4SDFISTJLSm9QODctQWpSd0U2WUpndzBIZEFMQUNOcDhJUHh1ZGltenNIWEJtdDBXUU9LUDloc3dVaURBV2tYRFByWXBqa3NCYnFQZWNpVkFsUXVjbHRNQTFMTlVYR21WYjdVOGxRZTlzZmNmMEplN2JoLU1DcVRXMktlV0FFTkxuMGhaS0VuQVlDZGFHTUg0dGlzRXU4Z01OblR1OG53Sk9nUlBibEkyeDJZRF8xbEtRNWMzNTE0Z0x5RGpYVXVDeE5xdGtZMGI2UQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeVFNOUNTdGJxQzNOajJJM2F2ZEJmNVZ3cVNwdkJzWVVnbzlrVzctX1lCdWpjLV9hTEVyU3RIN2NweVlmWjRJcTVRTWdjbHowUmxwTDVRMGxJQWZQOTk5ZUdIeld4SW03TXRoZVhZWldGWmdkRFBVajlHZWRBN1pkZ2tyenpYMUdQTkY2S0FaNEluckpqaXlURmdUd2VyN3VtLU9RV3VfSUc2WUNTQ2w3dHdhTkw5MXJpWk5Hak52RzNYVTBneThyQmZackY4NzJzbTREeU1OT0p6cHpIVEJORGN0eUlnOEZza0p6RFgxTHAzV0lmd1VjV0RjN2VWRy1LeHBSSlFKQjV0MXVUUHdrenRkYnNlbVZRdlRjdXA0ZWVKTlo1LTI1U01RNHFYREdYOEhZdjJDZlNjOE1QVW1EUDFRY0lfVnkyMTlsNEhrcER1dzZS?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
