@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 18, 2026 · 12:13 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 13:13 HKT",
+  "updated_et": "Dec 18, 2026 · 12:54 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 13:54 HKT",
   "qqq": {
     "price": 667.39,
     "close": 667.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27446.25,
+    "price": 27395.75,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.91
+    "change_pct": -1.09
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.22,
+    "zn_change_pct": -0.15,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.06,
-    "change_pct": -0.67,
+    "rate": 160.88,
+    "change_pct": -0.78,
     "regime": "WATCH"
   },
   "vxn": {
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
       "en": "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
-      "zh": "日圓溫和轉強，持續觀察 USD/JPY 是否進一步擴大跌幅。"
+      "zh": "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "en": "Low fractal dimension signals directional bullish efficiency.",
       "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
@@ -208,12 +208,12 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "How managers can coach their teams as AI changes the job",
+        "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+      },
+      {
         "tag": "MACRO",
         "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
         "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
@@ -488,23 +493,23 @@
         "tag": "AI/TECH",
         "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
         "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
       }
     ],
     "zh": [
       {
         "tag": "SEMI",
-        "title": "美股｜納指急漲4.1% 英偉達反彈 科網股TROOPS單日颷逾兩成半",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVlA5ZGVGZVhQR0xrOE92N0NFMXlmcVMxbWpJbUtvMVJCSGhkSHFDNnN2dVlLcTV3OWt0bkhObXBLMjdUd2cxYTk1YjhEc1ZaQ19WekpSZktoUmdTWFh2Nkx0djN2VmhCUEdXQzRULWJUeFpaNVBQS1NQcGpHWElPemtJQmhJSjk0QjdfZUwzRVphWDFFdkxhV3pOYkdjZHJGcUhPUVBQLV8zWGtpSnFfcHRMa3NNWGJwSFZkdUFVVElGV3NsVUVYZVVKTmFhVUFvV3pObkpoNlAyRjdaNFM2dkdnM0NtSnRIRXEySm12MzZxN19uV0E3cEYxQlRjYTNvcnFNaHFXT1owbURPZlpoQjRZb2FDQXRGOWdZcS1EQmV1RW42UTM0SHA5c2xnQnprQmFRYWM4VzRSbHVBWXVqRjlYYllOaXVoT3pyUy05OVBCYTh3TjJYMEdKMGV2WXJ6LWNfa1pEMlIydw?oc=5"
+        "title": "美股｜英偉達股價飆12% 美商務部長稱黃仁勳不應因晶片走私被起訴",
+        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQenRvd1RnQjVhUnA4QURxUkllQUw5YmI2dVBFaFFnN3ZwZzdGZUFxazFCOXphblMzZlVkRHo3NzR3bmpON2VteTJLMHA3ekJhc25RUW81bTloajduUjJ3a2gyZUxSTGdmbFdKQWV5WUZrb2dWZ1pSeXFfNmxQbHc1OUx0bF9PaUdraUs2ekhCNTRLZXo0SWg4TDVaTXFqSC12cXk3c1BsZTFCdU56TjJzbWFjVU5EQk41emJvbFFtVXpRUl9kYmFVYUhMQWVDcm51VEJhcE1JaWt2VE10NjVZdFd3dHRMZDV6Q0JkM2dvR1F0MXNPV2lSVWhPZWlydDhxNTJZeDh2VHlyZW0wTlBfaXNWcGhueWFlU2tQS3pMTEcwQXhmajdDUlBpY0VmUEJldk9zZ1k4Mm5CTDg0eE0tcFQ4emF5MkdheElHWl9QUXhPcUZ4RU80NVdlX2tWdnRrQTlEd2ZIcm9OTVNSYndlOGtYclo3Rkp3NXA5Zm5RUDJhckEtbVVMeE5JcDJxdTF5NlQzY1VodWRtX1V1Z3hqOTVfbjdmNUU?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "聯儲局理事Waller：Fedwire若停擺銀行系統無法運作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUJPOHhpdzFNVlB5YV9OM2RFSzBqaG5Jb1cwb2dicDhaNjhXVnlycVlyZENPemp0c2JQdzlWNmQyUXRDYVpoVlRDM2QwUVBiREZGQkotSWROM2Qwa2R4RTBVQ3doRTE0ZVFLUmc2bm9rbkhoTE1LYldBbmtaakNEYXhXNW9KX0w5MWRv?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股｜英偉達股價飆12% 美商務部長稱黃仁勳不應因晶片走私被起訴",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQenRvd1RnQjVhUnA4QURxUkllQUw5YmI2dVBFaFFnN3ZwZzdGZUFxazFCOXphblMzZlVkRHo3NzR3bmpON2VteTJLMHA3ekJhc25RUW81bTloajduUjJ3a2gyZUxSTGdmbFdKQWV5WUZrb2dWZ1pSeXFfNmxQbHc1OUx0bF9PaUdraUs2ekhCNTRLZXo0SWg4TDVaTXFqSC12cXk3c1BsZTFCdU56TjJzbWFjVU5EQk41emJvbFFtVXpRUl9kYmFVYUhMQWVDcm51VEJhcE1JaWt2VE10NjVZdFd3dHRMZDV6Q0JkM2dvR1F0MXNPV2lSVWhPZWlydDhxNTJZeDh2VHlyZW0wTlBfaXNWcGhueWFlU2tQS3pMTEcwQXhmajdDUlBpY0VmUEJldk9zZ1k4Mm5CTDg0eE0tcFQ4emF5MkdheElHWl9QUXhPcUZ4RU80NVdlX2tWdnRrQTlEd2ZIcm9OTVNSYndlOGtYclo3Rkp3NXA5Zm5RUDJhckEtbVVMeE5JcDJxdTF5NlQzY1VodWRtX1V1Z3hqOTVfbjdmNUU?oc=5"
+        "title": "美股｜納指急漲4.1% 英偉達反彈 科網股TROOPS單日颷逾兩成半",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVlA5ZGVGZVhQR0xrOE92N0NFMXlmcVMxbWpJbUtvMVJCSGhkSHFDNnN2dVlLcTV3OWt0bkhObXBLMjdUd2cxYTk1YjhEc1ZaQ19WekpSZktoUmdTWFh2Nkx0djN2VmhCUEdXQzRULWJUeFpaNVBQS1NQcGpHWElPemtJQmhJSjk0QjdfZUwzRVphWDFFdkxhV3pOYkdjZHJGcUhPUVBQLV8zWGtpSnFfcHRMa3NNWGJwSFZkdUFVVElGV3NsVUVYZVVKTmFhVUFvV3pObkpoNlAyRjdaNFM2dkdnM0NtSnRIRXEySm12MzZxN19uV0E3cEYxQlRjYTNvcnFNaHFXT1owbURPZlpoQjRZb2FDQXRGOWdZcS1EQmV1RW42UTM0SHA5c2xnQnprQmFRYWM4VzRSbHVBWXVqRjlYYllOaXVoT3pyUy05OVBCYTh3TjJYMEdKMGV2WXJ6LWNfa1pEMlIydw?oc=5"
       }
     ]
   }
