@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 18, 2026 · 07:09 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 20:09 HKT",
+  "updated_et": "Dec 18, 2026 · 08:00 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 21:00 HKT",
   "qqq": {
-    "price": 664.72,
+    "price": 663.55,
     "close": 667.39,
-    "change_pct": -0.4,
-    "return_1m": 1.18,
+    "change_pct": -0.58,
+    "return_1m": 1.0,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.86,
+    "price": 50.62,
     "close": 51.51,
-    "change_pct": -1.26,
-    "return_1m": -1.83,
+    "change_pct": -1.73,
+    "return_1m": -2.3,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 265.08,
+    "price": 264.9,
     "close": 264.92,
-    "change_pct": 0.06,
-    "return_1m": -1.08,
+    "change_pct": -0.01,
+    "return_1m": -1.14,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,19 +135,19 @@
     }
   },
   "nq_futures": {
-    "price": 27581.25,
+    "price": 27549.25,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.42
+    "change_pct": -0.54
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.16,
-    "zn_change_pct": -0.21,
+    "zn_price": 106.22,
+    "zn_change_pct": -0.15,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.49,
+    "rate": 161.5,
     "change_pct": -0.4,
     "regime": "CALM"
   },
@@ -156,8 +156,8 @@
     "change_pct": -11.11
   },
   "vix": {
-    "value": 20.81,
-    "change_pct": 2.11
+    "value": 20.71,
+    "change_pct": 1.62
   },
   "breadth": {
     "ema50": 38.8,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 31,
+    "score": 35,
     "rating": "fear"
   },
   "credit_stress": {
@@ -193,11 +193,11 @@
   "active_narratives": {
     "us10y": {
       "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
-      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
@@ -209,10 +209,10 @@
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -465,6 +465,21 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+        "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+      },
+      {
+        "tag": "SEMI",
+        "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+        "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+      },
+      {
         "tag": "MACRO",
         "title": "Micron earnings test tech-fueled stock market rally",
         "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
@@ -478,21 +493,6 @@
         "tag": "MACRO",
         "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
         "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-        "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-        "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-        "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
       }
     ],
     "zh": [
@@ -513,8 +513,8 @@
       },
       {
         "tag": "AI/TECH",
-        "title": "美股異動丨CoreWeave盤前跌2.65%，將被剔除出納指100，下週一正式生效",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcURRTHcxQ2lCZWlUTlljSTM3SkdhcHRDU0dpUHJyUVE3TGNxYWcxTDhzaWI0V2lWRkpkQ1d5aDgxZ1VQSzl0MTBwREJtZ1h3dFB2N18tbXNscDhqWDAtQ19VYmM1SDFicE5CZlVOX25TZlZ2eEJrZWZwbnVqVldaanhIcnF3YnNwOFE?oc=5"
+        "title": "美股前瞻 | 三大股指期貨漲跌不一 美光績後下挫拖累AI硬件股 史上最大“三巫日”今晚駕到",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTZ5TGpTWjZxd3JZdHVlMEx3b2l2RkVla1dSRWdHV01YWURkOTR0aWdhSF9zNEtnZ0JkVEljeUVtMWc2ZGh2NHcxQmdsX252T1J3Uy1oX1BWLWZZZTBEeFZ3ZzRoVUJXemVpaXo2T19Bbm1VRG1uOVp1VUJCZWtla1BpU3NIdHhVR2ZMVA?oc=5"
       },
       {
         "tag": "SEMI",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "AI/TECH",
-        "title": "三菱日聯：AI引領美股反彈，利好亞洲科技出口企業美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjNyX3c5SmROUHBFNGdTOFZaZGFORzlTYnpEd1NXd0ZqSEtFTHhlQUxwaEtXT3BMS0NMOC1fd3psTjE2RXlhbkZZdVNoVVZ3NFc5dXgtSXB6Y0Y1VUd6RFNtbXpPaXpfLVdmUjhfNDJaRi1xY2lRdzUyVzAybmFNSkZPSzlRdnhscHc?oc=5"
+        "title": "美股異動丨CoreWeave盤前跌2.65%，將被剔除出納指100，下週一正式生效",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcURRTHcxQ2lCZWlUTlljSTM3SkdhcHRDU0dpUHJyUVE3TGNxYWcxTDhzaWI0V2lWRkpkQ1d5aDgxZ1VQSzl0MTBwREJtZ1h3dFB2N18tbXNscDhqWDAtQ19VYmM1SDFicE5CZlVOX25TZlZ2eEJrZWZwbnVqVldaanhIcnF3YnNwOFE?oc=5"
       }
     ]
   }
