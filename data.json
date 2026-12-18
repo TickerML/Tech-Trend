@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 18, 2026 · 06:30 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 19:30 HKT",
+  "updated_et": "Dec 18, 2026 · 07:09 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 20:09 HKT",
   "qqq": {
-    "price": 663.67,
+    "price": 664.72,
     "close": 667.39,
-    "change_pct": -0.56,
-    "return_1m": 1.02,
+    "change_pct": -0.4,
+    "return_1m": 1.18,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.59,
+    "price": 50.86,
     "close": 51.51,
-    "change_pct": -1.79,
-    "return_1m": -2.35,
+    "change_pct": -1.26,
+    "return_1m": -1.83,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.72,
+    "price": 265.08,
     "close": 264.92,
-    "change_pct": -0.08,
-    "return_1m": -1.21,
+    "change_pct": 0.06,
+    "return_1m": -1.08,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27547.0,
+    "price": 27581.25,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.54
+    "change_pct": -0.42
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.16,
+    "zn_change_pct": -0.21,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.46,
-    "change_pct": -0.42,
+    "rate": 161.49,
+    "change_pct": -0.4,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -11.11
   },
   "vix": {
-    "value": 20.83,
-    "change_pct": 2.21
+    "value": 20.81,
+    "change_pct": 2.11
   },
   "breadth": {
     "ema50": 38.8,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
       "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
       "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Micron earnings test tech-fueled stock market rally",
+        "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "How managers can coach their teams as AI changes the job",
         "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
@@ -488,11 +493,6 @@
         "tag": "AI/TECH",
         "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
         "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-        "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
       }
     ],
     "zh": [
@@ -512,11 +512,6 @@
         "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPSXdkcFFvbzh1MWd4Mnc1NTNVSU4tNnZINzlRRDFURjVMSnJPdVI3ZUlsRXNhUmtxNUxoZVBNR3I0eDNDX09yRDVLYzg3ODdPQW52ZFhDNTE2OTdzUk54RHhqblBxbWkzSWc3SDU1V0E0UGVfOFZhdWpWZC1OMWpDYWhtWmM2NElaMHdCRTllazhHc3NaelFLMG4xYUtLeEdqZ0JtQzFlM2FSQmwyVjdiTjVueVFqV1gzdGJOTlg0UW50MDBXZm10eHh1NWxCdmo2cVliUV9EYy1Vc0FlSF9Hb3oxWkNjOGpwOVh5b1JaVkFWRHI1ZDVVaUlpSC0yR2piWG5XWTdTaDVZZ2lmb2lDZlZPTjBVWjgwcmszZ0R4amstcDBqSy1jVDZXUHc5a3ZZSk85MDVmXzFZLURieTd1R1hQMmQ4N0syOUpqTF81NlRtMThIdkJOYzMwN0RDb3h0MGhjV3lRSXMwUWg4MzRReEJweUxnanRrTk40bzRIdzJSNHJrQ0IyaDlXa2FXVXpXRGlfRjFOOEdZdVhLQnZWeFdhaw?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "「摸底王」阿克曼稱美股「便宜得離譜」：低吸微軟Netflix、重倉Uber，為何拒買英偉達？|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc3FSaXdWa1dnOUxEUVZISlJ0X05sakNIbmlnQlJQcVpIRXFGUi1vUjEyQW9tbTFUN3FLOUdPbDhMNzdWRjVpaEhPQmtCYXdhTWNfNk5LcW1OODhHVE1jRXp2OUpja2VTcTJRSGNyaEpKaEVDSkUwN3NjV1BhbENORWU0bjkxQQ?oc=5"
-      },
-      {
         "tag": "AI/TECH",
         "title": "美股異動丨CoreWeave盤前跌2.65%，將被剔除出納指100，下週一正式生效",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcURRTHcxQ2lCZWlUTlljSTM3SkdhcHRDU0dpUHJyUVE3TGNxYWcxTDhzaWI0V2lWRkpkQ1d5aDgxZ1VQSzl0MTBwREJtZ1h3dFB2N18tbXNscDhqWDAtQ19VYmM1SDFicE5CZlVOX25TZlZ2eEJrZWZwbnVqVldaanhIcnF3YnNwOFE?oc=5"
@@ -525,6 +520,11 @@
         "tag": "SEMI",
         "title": "美股｜納指急漲4.1% 英偉達反彈 科網股TROOPS單日颷逾兩成半",
         "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVlA5ZGVGZVhQR0xrOE92N0NFMXlmcVMxbWpJbUtvMVJCSGhkSHFDNnN2dVlLcTV3OWt0bkhObXBLMjdUd2cxYTk1YjhEc1ZaQ19WekpSZktoUmdTWFh2Nkx0djN2VmhCUEdXQzRULWJUeFpaNVBQS1NQcGpHWElPemtJQmhJSjk0QjdfZUwzRVphWDFFdkxhV3pOYkdjZHJGcUhPUVBQLV8zWGtpSnFfcHRMa3NNWGJwSFZkdUFVVElGV3NsVUVYZVVKTmFhVUFvV3pObkpoNlAyRjdaNFM2dkdnM0NtSnRIRXEySm12MzZxN19uV0E3cEYxQlRjYTNvcnFNaHFXT1owbURPZlpoQjRZb2FDQXRGOWdZcS1EQmV1RW42UTM0SHA5c2xnQnprQmFRYWM4VzRSbHVBWXVqRjlYYllOaXVoT3pyUy05OVBCYTh3TjJYMEdKMGV2WXJ6LWNfa1pEMlIydw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "三菱日聯：AI引領美股反彈，利好亞洲科技出口企業美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQjNyX3c5SmROUHBFNGdTOFZaZGFORzlTYnpEd1NXd0ZqSEtFTHhlQUxwaEtXT3BMS0NMOC1fd3psTjE2RXlhbkZZdVNoVVZ3NFc5dXgtSXB6Y0Y1VUd6RFNtbXpPaXpfLVdmUjhfNDJaRi1xY2lRdzUyVzAybmFNSkZPSzlRdnhscHc?oc=5"
       }
     ]
   }
