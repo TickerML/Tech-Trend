@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 17, 2026 · 06:44 PM ET",
-  "updated_hkt": "Dec 18, 2026 · 07:44 HKT",
+  "updated_et": "Dec 17, 2026 · 07:14 PM ET",
+  "updated_hkt": "Dec 18, 2026 · 08:14 HKT",
   "qqq": {
-    "price": 661.44,
+    "price": 661.6,
     "close": 667.39,
-    "change_pct": -0.89,
-    "return_1m": 0.68,
+    "change_pct": -0.87,
+    "return_1m": 0.71,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.1,
+    "price": 50.18,
     "close": 51.51,
-    "change_pct": -2.74,
-    "return_1m": -3.3,
+    "change_pct": -2.58,
+    "return_1m": -3.15,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.32,
+    "price": 264.39,
     "close": 264.92,
-    "change_pct": -0.23,
-    "return_1m": -1.36,
+    "change_pct": -0.2,
+    "return_1m": -1.33,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27450.5,
+    "price": 27433.75,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.89
+    "change_pct": -0.95
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.16,
-    "zn_change_pct": -0.64,
+    "zn_price": 106.19,
+    "zn_change_pct": -0.61,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.49,
-    "change_pct": -0.19,
+    "rate": 161.52,
+    "change_pct": -0.38,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are pushing higher, pressuring long-duration tech multiples.",
-      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
-      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
+      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
+        "url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
         "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html"
@@ -488,11 +493,6 @@
         "tag": "AI/TECH",
         "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
         "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-        "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
       }
     ],
     "zh": [
@@ -502,9 +502,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "隔夜美股 | 三大指數年內收益轉正 費半漲超8% 英偉達(NVDA.US)漲11.75%",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa08wUVo4ZHBfbmw5NHBLT2Rib1VicDgwTmVTSlNxSmRoQWsybzdtSUdNR3hmV2NqaTQ3QVpLSE1Bc2t3SXpIUzR2V1NSVnprbURPcE5fVDFOeUkza1daUjNEX0wxTDBiMFdGZmpDQ2xXNHJZdU1qcTFBOWhLT0RMMUpTNFd4a044bmZJTGZLVC1KS2g5aVgwUHVPUEY0bmctM1JR?oc=5"
+        "tag": "AI/TECH",
+        "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,14 +512,14 @@
         "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPNEIzdVVxWFhQU2xGM2lIdV9sQk9TMEVFUlV3VnphVkoxUW1DVUNtUDJUdkNIcUphN2ZSREhtdFpKdENtMENDUkRPRHNkOFprRHlsUXFfOXBxd3B6WlU0YU4xZW1lY0N0aEVLVnJCSEJwNWxlZTJzbno5cmpsZmFxb3pSbE00cEhlYjdWWFpNSXlVZmhveU04SWt1bllqalNUNkx0YzRoR213QjFrcVVkaVBrQlB4U19NWU5ubzZIUGMwWTgtTlhPM2ZyczRDeVpaQ2F2NzA4bXdZUnJtSGtPZnpSRGRBRUViMlQ1aTk5V2ZOcXJYT210UVpxWHg4ZlZZdEQzdDFYUUlrY2FpOXhPX0R4cXFvZGNxU2JTQUMxYXItV0FOQlREd3huczVoLTlGS1ZGWVhRbVB6a0h1RXhEa1hjbEtrQVcxRjdMZlNIYngtdkZtUURN?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "特朗普對聯儲局主席沃什至今表現失望",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yTGp3eklvZFhmM01PbDlHVEh4Und4V3hrbElXYVNZRkUzbElDZ3RfTTJ3T0JES0JKUHV2b2JxTWdTVjN3SlNFTmw4VFNtLW4xejR3SUU5MU9MMGNUbGkzWW80OUlsZzQ?oc=5"
+        "tag": "SEMI",
+        "title": "隔夜美股 | 三大指數年內收益轉正 費半漲超8% 英偉達(NVDA.US)漲11.75%",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa08wUVo4ZHBfbmw5NHBLT2Rib1VicDgwTmVTSlNxSmRoQWsybzdtSUdNR3hmV2NqaTQ3QVpLSE1Bc2t3SXpIUzR2V1NSVnprbURPcE5fVDFOeUkza1daUjNEX0wxTDBiMFdGZmpDQ2xXNHJZdU1qcTFBOWhLT0RMMUpTNFd4a044bmZJTGZLVC1KS2g5aVgwUHVPUEY0bmctM1JR?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "貝森特：不會對中國出售比英偉達H200先進晶片",
-        "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOeVFNOUNTdGJxQzNOajJJM2F2ZEJmNVZ3cVNwdkJzWVVnbzlrVzctX1lCdWpjLV9hTEVyU3RIN2NweVlmWjRJcTVRTWdjbHowUmxwTDVRMGxJQWZQOTk5ZUdIeld4SW03TXRoZVhZWldGWmdkRFBVajlHZWRBN1pkZ2tyenpYMUdQTkY2S0FaNEluckpqaXlURmdUd2VyN3VtLU9RV3VfSUc2WUNTQ2w3dHdhTkw5MXJpWk5Hak52RzNYVTBneThyQmZackY4NzJzbTREeU1OT0p6cHpIVEJORGN0eUlnOEZza0p6RFgxTHAzV0lmd1VjV0RjN2VWRy1LeHBSSlFKQjV0MXVUUHdrenRkYnNlbVZRdlRjdXA0ZWVKTlo1LTI1U01RNHFYREdYOEhZdjJDZlNjOE1QVW1EUDFRY0lfVnkyMTlsNEhrcER1dzZS?oc=5"
+        "tag": "MACRO",
+        "title": "美股收盘光模块/高速互联、Neocloud集体大涨，BitMine涨超17%",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUTNoR3Fjbjg5dWlVX1ZUUGNuNnQybTA3M2JyRVdPV25sSDZ2cE9UUTJ4emxLaVdqUHE2a0twM0F3a0NlLU1ta21JUl9oQUtjQ3lNQTl2V1ZhNlJIb3pZUnR6ZTBLUQ?oc=5"
       },
       {
         "tag": "MACRO",
