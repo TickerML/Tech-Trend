@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 18, 2026 · 06:01 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 07:01 HKT",
+  "updated_et": "Dec 18, 2026 · 06:39 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 07:39 HKT",
   "qqq": {
-    "price": 678.4,
+    "price": 678.85,
     "close": 677.9,
-    "change_pct": 0.07,
-    "return_1m": 2.86,
+    "change_pct": 0.14,
+    "return_1m": 2.93,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.98,
+    "price": 54.1,
     "close": 53.88,
-    "change_pct": 0.19,
-    "return_1m": 2.94,
+    "change_pct": 0.41,
+    "return_1m": 3.17,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 266.99,
+    "price": 267.17,
     "close": 266.81,
-    "change_pct": 0.07,
-    "return_1m": -0.76,
+    "change_pct": 0.13,
+    "return_1m": -0.69,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -497,9 +497,9 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "美股大盤回檔陷修正 4大非主流族群逆勢走揚成避風港",
-        "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOUHBhRjduUFdMQ1lZclppWUkzQzZYWHBVc1NTZUtLQ3hOLWVVQmM4Y3pVNExlLWVBYlBZSUJSUlZ5a25LNkliX19WZTBqQjhUUktncXdYMk02cC0xU3BNakVwQzlvWTQzTEdRWUdyalhUVTkyTDZGZTV6SFdyQUliZmw4YXN5OEg5RktSUXhHNEd0R0t4ekJEWGxtcmhLbkFqNHZYQmhWVVFCQ2ZGNnZqWk9ESTRvZkxnb1dKNHVyTGlxMDJkbGRpS2pTX1FRSmF1bHgzTV9pZjcwQ1FtLUVVWV9mT2dVV251RHg1cU9SblFBYU0tN0tJYm14NXQ5aXBNTE1IQ05kN24tZENLNHZEZ0xWNG5nMF9kZFhvdnBHdVdDSVU1QkJBODVpWk91Szl0QUJ6V0NmVlhMYS1SYV8yMzNsZUpEZG5XV280NXdBOHp3VWdVWkJXTHpMT1N1QThqUnpUM3VXYkZyNDBPcmJTVTZR?oc=5"
+        "tag": "SEMI",
+        "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
+        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -507,24 +507,24 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "科技股繼續有追捧 帶動美股三大指數均升逾1%",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeW5FV1JTRDBfcFl3WWlrV1ZLVW5pU2xXRWV6OS1JVFhIM2w1RWVYSWQ1bHJyRzlCU3dXRlBPRWo4dVpzNEF5b1ZEUHlIUFhWNlpfMnJjNThWOEc1R3BBTEhTSFRhYlhSeFh2eDh3UEdSVDRuY1ptRW11bk03N1ZqeUZoX3k4MlVmZVBKUVl0bzBMNkRBcWV4dXVVODBDNGhkRHNGbnpxQTdKdzlNSmtBUWJEM1kyZk01bVM5NzE2T2lDNWVZWGZqakVzT2phc3p2SDJPaFpUdU5xcU12OE8yZU9kZFdOZGpDc1NpTmF0enh5S1JsSjFVX1FhOXhOb1cyRFhhMjN0bHE0WDZGbVhlLUxGYlYtNjlWY1JiRm9MZjdHRnBBN0oyRjY3el8?oc=5"
+        "tag": "SEMI",
+        "title": "輝達如何從最熱門AI交易標的淪為表現最差半導體股之一？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFd1ZWw3VXRpMV9jUXktR2FXX19aNE1JTDM1UjdlWUlfVFkwWGJsRmlHemR4aVFPNURvWGpKd0pUc2FrMW9TdkFrRWdsOHJGLUd4bjdUM0wxbzlTZ0xBTFl5QmhXNTBzUVFZdC0yNDBsRXI3YzRxLWJVQ0NOcE1mYnQ2RHVVV1dL?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股走勢丨道指高收600點 納指漲1.92% Anthropic飆12.8%",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQMHc1LWpsMUV4aEVVc2tsY3d5bW56b2pEZWlYUzFtXzZJckhuZDY0Mm9NZXBZQ2NuOHlDcUsxbHZXRTIzS0JYQlY1aWFyU3U3NFN0V0UzX1RUX2NnUTZwS285TGNwMzlTdnJWYk9mZnctQlRGLTVwcVJacDJydWdfelpyRlRBTG5iREJoaXBJWXQ3ZGlXZjhmd19xS3ZzX3EzcmJhNXN2LXhZTHUwQnBaVHhUaHI0TnNIaFVRMDFkM3QxVDY3LWZqYWFCX2lRSXp2d01UM0tMdkFVT2dEQUhHZm5Ickdtczh5UzViZ2wyLUpKQUhGbHFaVkhkamRFbVI1UGhWWHBWeE1ZMmxQMnJrZUJxclFyeEJ5WFh1S1pJQURQNXlVdXloaGw5V0ZTR2NhdVkzckl0RzNaMHkxdHc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "據悉Waymo遊説紐約重啟自動駕駛出租車落地計劃美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjFxNXVUeDVKSWl2UE9zaTBzUzZRNTNUMG1jWHVhQmR4U3J0UVlobkxfSXFXTy1OS1dRc3RuZTZiaXZQYlUxaFRQaFllOXpnU3hvMUdjemRLQW9ja2l1VFhybFFBRVNhVVlyQjhTU1plc1lxc0ZJcldrbFZzNlp0OWxibnBQbDB2WUE?oc=5"
+        "tag": "SEMI",
+        "title": "黃仁勳婚外情｜據報輝達曾去信參議員解釋 因擔心影響公司前景讓其復職",
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOSk1GTnNkTVRTTU5yZUhPZklhSS1RSlphODhFOGMtMGlvNDFnVXNBOHMtMWZDblRTSE5qSXkxQTJUdlJ6Zmp5V1VESzJiU0NZY1FxaGp0bTg3TEthbGN1RmhDektMc2FYZWlqSkVORVc1MS1QVms2ZTlTcEUtR05jVV9FMURPSFMteE9WWXczeTFicjhxLXdnSXMtY2p0T1B3dVVmNlhpcHg1ek1DQm5JS3hiUzdxWkpSWXE1U3ZJdEZKY3lMdWZDRVBzdXJKeHBEb29KMEtkYTUxeHpCYkxqT2MyeEhrdGpab3doWUpHYXJXSlFYN0x0MTlPRlNpaU9zeUZUMWtVUUNpS2o4dk96Z1VvcHBkSEtBZmJtWjctMlFOZjhfNWNqcmtOTkVKTXZrRlhvZExJS1NtX2ZhZzUzU3FxUHVlNC1zVEdSejdqcDlVUzhXMERGQTFVSFlUaHgxOG9iclpBb2JRa0FuSnh1WVVtYWd2cTN4UmpRcGEzRDMwSF92OTNvbk5ZRlNLYXc0RVg0Q3hYaW9SM2pxZUI5bnpkZXI2c2l0cWduZnVidzBXVEVCZHNocUtwOA?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "納斯達克100指數在沒有美光科技助力的情況下觸及一個月高點",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFJkRHh0U1FUNVRQOV9RdFI4YWZ0V1A3SFlGVi1uc3BobTRJa2ROYlN3cTNtMi10SkdrQWVsZXZ6emV5Wi0yNFNPek9FWXh6U0NURDdwVVZQbnZhenhsUlN4eWd2clZaTmg5bzZ1bXdLa0ZOQ0kyQ0JkRld3OXRiNTQ3V3N3bFQwa2xya0MxeVVzMG5UNTJVd1huTFI1c245ZXVVS2VWVHpnekRZSTNIQ1NqQ01ORmFXb3NuNGJhMjYxVkcySC1KaGFzWEEtVThOdEFnSnNvQQ?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "股市急升，納斯達克約升4%，科技股帶動反彈",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVWYzTV9hS2F1WmhQRXRlanpiX2FaWmhlZTVBUmZjMWtIbnNNWVZTVnJGZ1l1eVFEZENLbjBUeEFBRTAtZEpzVDNGVkM5QlJlWmZaWHZvemxNdWMtS3ltNjB4cHZBOVFHQXlFcXBvcTFkV2VlTldUcGxDM01Sa2dqMjVNX1VYemxsZVFnbTR3OTFMUEVGYkc5NlFwdjFjRjRMSEJmR0F2WGNKRm5UZlJPSWdaWTU1WWZrcC0tUTNuQzFiQ2RudUVmcDJGZHZZd1FMZ3J3andtdWtYdFBqbVVZQWpTR2hEZGpHTEFybmwzZ1dyOWRnc3NEMlJvODZ2NXdEdjJaZmlVV0o1c1dRcGszbTFfbWtCWDNwc2lvdjVIeHY0NmJBa3o0?oc=5"
       }
     ]
   }
