@@ -1,27 +1,27 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 18, 2026 · 03:05 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 04:05 HKT",
+  "updated_et": "Dec 18, 2026 · 03:45 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 04:45 HKT",
   "qqq": {
-    "price": 676.63,
-    "close": 676.63,
-    "change_pct": 1.38,
-    "return_1m": 2.6,
-    "ema50": 671.95,
-    "ema100": 684.61,
+    "price": 676.41,
+    "close": 676.41,
+    "change_pct": 1.35,
+    "return_1m": 2.56,
+    "ema50": 671.94,
+    "ema100": 684.6,
     "ema200": 676.39,
-    "rsi14": 55.84,
-    "hv30": 39.64,
+    "rsi14": 55.78,
+    "hv30": 39.63,
     "macd_daily": {
-      "macd": -5.99,
+      "macd": -6.01,
       "signal": -10.17,
-      "hist": 4.18,
+      "hist": 4.17,
       "bullish": true
     },
     "macd_monthly": {
-      "macd": 57.86,
-      "signal": 62.59,
-      "hist": -4.73,
+      "macd": 57.84,
+      "signal": 62.58,
+      "hist": -4.74,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
@@ -29,30 +29,30 @@
       "value": 650.95,
       "upper_band": 676.28,
       "lower_band": 625.62,
-      "dist_pct": 3.94,
+      "dist_pct": 3.91,
       "fractal_dim": 1.66,
       "band_pos": "ABOVE_UPPER",
       "trend": "CHOP"
     }
   },
   "tqqq": {
-    "price": 53.62,
-    "close": 53.62,
-    "change_pct": 4.1,
-    "return_1m": 2.25,
+    "price": 53.56,
+    "close": 53.56,
+    "change_pct": 3.98,
+    "return_1m": 2.14,
     "ema50": 55.94,
     "ema100": 61.29,
     "ema200": 62.17,
-    "rsi14": 53.51,
-    "hv30": 113.87,
+    "rsi14": 53.44,
+    "hv30": 113.84,
     "macd_daily": {
-      "macd": -2.36,
+      "macd": -2.37,
       "signal": -3.43,
       "hist": 1.07,
       "bullish": true
     },
     "macd_monthly": {
-      "macd": 7.21,
+      "macd": 7.2,
       "signal": 8.85,
       "hist": -1.64,
       "bullish": false
@@ -62,22 +62,22 @@
       "value": 48.49,
       "upper_band": 54.57,
       "lower_band": 42.4,
-      "dist_pct": 10.59,
+      "dist_pct": 10.47,
       "fractal_dim": 1.61,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "qqqe": {
-    "price": 115.91,
-    "close": 115.91,
-    "change_pct": 1.56,
-    "return_1m": 3.48,
-    "ema50": 114.36,
+    "price": 115.89,
+    "close": 115.89,
+    "change_pct": 1.54,
+    "return_1m": 3.46,
+    "ema50": 114.35,
     "ema100": 115.47,
     "ema200": 113.65,
-    "rsi14": 56.69,
-    "hv30": 31.08,
+    "rsi14": 56.65,
+    "hv30": 31.07,
     "macd_daily": {
       "macd": -0.53,
       "signal": -0.95,
@@ -95,21 +95,21 @@
       "value": 112.39,
       "upper_band": 115.72,
       "lower_band": 109.07,
-      "dist_pct": 3.13,
+      "dist_pct": 3.11,
       "fractal_dim": 1.67,
       "band_pos": "ABOVE_UPPER",
       "trend": "CHOP"
     }
   },
   "iwm": {
-    "price": 266.9,
-    "close": 266.91,
-    "change_pct": 0.75,
-    "return_1m": -0.79,
+    "price": 266.94,
+    "close": 266.94,
+    "change_pct": 0.76,
+    "return_1m": -0.78,
     "ema50": 271.94,
     "ema100": 275.98,
     "ema200": 273.33,
-    "rsi14": 48.26,
+    "rsi14": 48.3,
     "hv30": 25.2,
     "macd_daily": {
       "macd": -2.98,
@@ -128,41 +128,41 @@
       "value": 270.79,
       "upper_band": 278.13,
       "lower_band": 263.45,
-      "dist_pct": -1.43,
+      "dist_pct": -1.42,
       "fractal_dim": 1.88,
       "band_pos": "INSIDE",
       "trend": "CHOP"
     }
   },
   "nq_futures": {
-    "price": 28076.0,
-    "anchor_1600_et": 28076.0,
+    "price": 28074.0,
+    "anchor_1600_et": 28074.0,
     "change_pct": 0.0
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.23,
-    "zn_change_pct": -0.13,
+    "zn_price": 106.2,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.69,
-    "change_pct": -0.28,
+    "rate": 161.76,
+    "change_pct": -0.24,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 23.4,
-    "change_pct": -13.68
+    "value": 23.51,
+    "change_pct": -13.28
   },
   "vix": {
-    "value": 17.51,
-    "change_pct": -14.08
+    "value": 17.55,
+    "change_pct": -13.89
   },
   "breadth": {
     "ema50": 51.0,
     "ema100": 51.0,
-    "ema200": 55.1,
+    "ema200": 56.1,
     "sample_size": 98
   },
   "fear_greed": {
@@ -174,18 +174,18 @@
     "ig_oas_z": 2.44,
     "hy_oas": 3.71,
     "hy_oas_z": 2.41,
-    "ig_proxy_ratio": 0.8807,
-    "ig_proxy_z": 1.07,
-    "composite_z": 2.02,
+    "ig_proxy_ratio": 0.8812,
+    "ig_proxy_z": 1.17,
+    "composite_z": 2.05,
     "regime": "STRESS_2SIGMA",
     "alert_2sigma": true
   },
   "strategy_signals": {
-    "iv_val": 23.4,
-    "hv30": 39.64,
-    "iv_hv_spread": -16.24,
+    "iv_val": 23.51,
+    "hv30": 39.63,
+    "iv_hv_spread": -16.12,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.02,
+    "credit_z": 2.05,
     "credit_ok": false,
     "breadth_ok": true,
     "hedge_status": "HEDGE_ACTIVE"
@@ -193,22 +193,22 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "FED/RATES",
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "Google launches Gemini Helium AI model that can cut coding costs",
         "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
@@ -488,23 +493,18 @@
         "tag": "SEMI",
         "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
         "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Micron earnings test tech-fueled stock market rally",
-        "url": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html"
       }
     ],
     "zh": [
       {
         "tag": "MACRO",
-        "title": "標普500恐連跌4個月 美股面臨85年首見年底頹勢",
-        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQa2ZldGl4Und1RmViZEhBU3pqdUZFdkF5MXhtNURYLVc1bmJMcGJoR0JpaTljT0drWE9zSy1EcEwxczdLT040TjNYOFZuTXdUNkNFd05tTEY1UkxFMU9MSWFnR3dBa2xCNjhwUFRpaUNIa2oybG9XZHllQzJNRUhFaVNOdm15RUdUYzctaF9EZmdwWHF2UWJBVTE1cFgxVjJEWW5CUVl3UXN5cVlUUHR0aXhQbkltTjdrQU1qMWliX3dsdWZ3ejBla1FYc1hHSlVFSW43VEpqV09mOHBadkFRUGJWTEo5R3dfMGRfUVJqMkJ0bGlReUttbndDRXhuWDRyWFBrWE1QSG9CTVU3RFp2M09KNjFsSHI5Vnc4aDhZMHczZ3ZXTFU1b3ZDSWZBWEppcnNpVnpoc25XdnYt?oc=5"
+        "title": "12月18日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZjE2aW8xRklaSjJSa0RLdHB0QzBRSUtNQXpJSUQ0ZlU2eEVZaDBpLVppdjhnbUR5dWxzcXpGVFB4a3pkdG1hWklnOUVTYW5wQTAxOWRyM3JxeHdGRk41elNyMTlENC1PU2lWQ3FLbjFRRVBmeHR5UUNON2RWMXp4bzNzWjZqZ0l1WjBR?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股異動丨Anthropic漲超4%，再創歷史新高美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjl2WGlObFR4NWlsbWY5QU1LZUNrbklVaGRyYk1ZZXZzX3VlRnJBdUp1VzhDSHdkVVcwQjFpVVVuZ0V3RjhOczMwdjdMcTR3cVpfZDVaVHJjemF4anAzdjY3U2lQZmVQTkcyVl9PczQ2U0ZRM2Q0bVh3OXBFOC1NRFNKdGg5U2Z6TEE?oc=5"
+        "title": "標普500恐連跌4個月 美股面臨85年首見年底頹勢",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQa2ZldGl4Und1RmViZEhBU3pqdUZFdkF5MXhtNURYLVc1bmJMcGJoR0JpaTljT0drWE9zSy1EcEwxczdLT040TjNYOFZuTXdUNkNFd05tTEY1UkxFMU9MSWFnR3dBa2xCNjhwUFRpaUNIa2oybG9XZHllQzJNRUhFaVNOdm15RUdUYzctaF9EZmdwWHF2UWJBVTE1cFgxVjJEWW5CUVl3UXN5cVlUUHR0aXhQbkltTjdrQU1qMWliX3dsdWZ3ejBla1FYc1hHSlVFSW43VEpqV09mOHBadkFRUGJWTEo5R3dfMGRfUVJqMkJ0bGlReUttbndDRXhuWDRyWFBrWE1QSG9CTVU3RFp2M09KNjFsSHI5Vnc4aDhZMHczZ3ZXTFU1b3ZDSWZBWEppcnNpVnpoc25XdnYt?oc=5"
       },
       {
         "tag": "MACRO",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTWFpcktsRGNWUFdMVThqeDlzdkNQRmt4emdZYTFvTHVQOUFNQkNsMENEV0VnVXFMdkVMdGh3S1hPRndEUVRrcmttdlRwQ1JhcFo2dTJvb3Nmc295RHkxdi1mdDl1cks0MkVOYW1uaFp2NWlqZExQbGlHNVRWdDE1TFgwMGZaQWJqWGJONG5FX0hiN2NnVnlXZFczQ0VaMmVaNl95NzFGV1NOZ09TOHEwbXlkUG5ndlh5c2ZreEVmOHdmSDJMeHB0djJ6dXo3dVg5SDhxc3lKWUNOc1BZRGxEbGVhdWZ3NlpEYUl3WHZhWQ?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "【美股開市】美光績後挫7% 納指跌0.1%、道指升216點（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxNMk5MV2IyWjByTTh5MkIwTTlBQnVyM0ZhZjBTSG9teGZ2VTFEVlN0QUFPMm1uc21Ra0wxWkdvN0NaUllxTTd2RDQ0LWpJR3MwZ1FqeE1fN1ROdmhpLTRNcHhDaHdtRkVNaG1oZm1WYmxSU0J0R3ljM0RyZHFKVFVycnhrcnZOUWhOblQyRlhNSnBMd25yRmJkVWUybVFlNkd0UzQtREZiVzNfckJHWFpMZjZaMTdUOTNOdElESmQtS0Z0RjF0a2ZZNEdGSEktM3hnRkJuRGJ6T0E5c1hqeDhOejQzbUJaQk9wZm82TXlUUmlFcW5ubnI4UjRIekVvLWtabFd6VjBiMXRZaFRaWjhOa2RuSXF3Ti1nYjFmRG1LSGNETWNKUGJpQkVaRUpwVm1vTXZ2UFRCZEpva3lIUmxHbmlLRFhkcC1zZk9PRk9CRnFxVFo4QU1wUmdwUnc5WEFGZmtiZFlNX0xqSVNuTDZHQUVXYkNCX3FQVXMyZV9jaFdPcmlBOWhFMjFsT0FRWFdsZVcwbQ?oc=5"
+        "tag": "MACRO",
+        "title": "美股異動丨Anthropic漲超4%，再創歷史新高美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbjl2WGlObFR4NWlsbWY5QU1LZUNrbklVaGRyYk1ZZXZzX3VlRnJBdUp1VzhDSHdkVVcwQjFpVVVuZ0V3RjhOczMwdjdMcTR3cVpfZDVaVHJjemF4anAzdjY3U2lQZmVQTkcyVl9PczQ2U0ZRM2Q0bVh3OXBFOC1NRFNKdGg5U2Z6TEE?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "華爾街受強勁消費者信心報告帶動盤中上升美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWDlhNzBoaUplNVJYSHlVeG93U0xPWVpFYzg2MFlrSk1jTUg2TmdUU3dVWnZIZFRzLUtobnhBczlWNU83VUpVT09NT1ZITnRxaEZHeUdTaWNaT1U3eVVtbVFNUTVYZGQ2cGRnd0V0OEtDSDVialBnb1hBVXFyOFlTa1ZDYUpDODVwSmlJ?oc=5"
+        "title": "美股走勢丨道指漲逾600點 美光瀉超過11%",
+        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPZmFPbml0LVM3TmN1M2NfR1UxWlpJU0dTZmVmQXpqVnU5RVRseDI0ZTc0cy11YzdwbjVpcHZodnNRTmhGanZsSHdqTG9BbUNBYmZmWWktLTlIeThiUl9RZkxpWlh4b2JwbGtBU0pqckhSYkdNVmVFMWxneW03bk5OUFZTWjhYSzdTSFBPMk05THFSV2o1bVBERG4yV0tFQVd2MnFlSS1VQkhCUG5uRkI2d0pJWVE0NVNyeEx4bTN4TERfbmVpYWp6WEtNS1c0MlRjaFNLNWZONzhTa0t3cTc2VXp4NEtIY185ZFIyTG1TcFVHMzNtTFZUSWh0WUo5Mk1ndkhXcDJmdmJiLUdEQzVEcWs1THpOTnJGVVEyZEZ0Y25DWVZucVpTWXUxLVh4Uk43?oc=5"
       }
     ]
   }
