@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 18, 2026 · 01:39 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 14:39 HKT",
+  "updated_et": "Dec 18, 2026 · 02:45 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 15:45 HKT",
   "qqq": {
     "price": 667.39,
     "close": 667.39,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 27404.0,
+    "price": 27454.0,
     "anchor_1600_et": 27697.5,
-    "change_pct": -1.06
+    "change_pct": -0.88
   },
   "us10y": {
     "yield_pct": 4.97,
@@ -147,8 +147,8 @@
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 160.95,
-    "change_pct": -0.74,
+    "rate": 161.28,
+    "change_pct": -0.54,
     "regime": "WATCH"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
-      "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
+      "en": "Keep an eye on Yen strength; a deeper break below -1.0% would signal stress.",
       "zh": "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
       "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -502,14 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQenRvd1RnQjVhUnA4QURxUkllQUw5YmI2dVBFaFFnN3ZwZzdGZUFxazFCOXphblMzZlVkRHo3NzR3bmpON2VteTJLMHA3ekJhc25RUW81bTloajduUjJ3a2gyZUxSTGdmbFdKQWV5WUZrb2dWZ1pSeXFfNmxQbHc1OUx0bF9PaUdraUs2ekhCNTRLZXo0SWg4TDVaTXFqSC12cXk3c1BsZTFCdU56TjJzbWFjVU5EQk41emJvbFFtVXpRUl9kYmFVYUhMQWVDcm51VEJhcE1JaWt2VE10NjVZdFd3dHRMZDV6Q0JkM2dvR1F0MXNPV2lSVWhPZWlydDhxNTJZeDh2VHlyZW0wTlBfaXNWcGhueWFlU2tQS3pMTEcwQXhmajdDUlBpY0VmUEJldk9zZ1k4Mm5CTDg0eE0tcFQ4emF5MkdheElHWl9QUXhPcUZ4RU80NVdlX2tWdnRrQTlEd2ZIcm9OTVNSYndlOGtYclo3Rkp3NXA5Zm5RUDJhckEtbVVMeE5JcDJxdTF5NlQzY1VodWRtX1V1Z3hqOTVfbjdmNUU?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達推進收購開源平台Hugging Face，承諾將保持平台完全開放",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaC01ZnYwZVhfdEpYTDhVTzNNYzMtd0haYjVxcUc5dTI5N2lrSlJOSGdUUm1nSldEQUFQS1lOVER4S1FYNVM3aDhHVGJpQzBTaFV0d2ctS0hNWWFEWGRadTRpWlFKX0xyMFFMazdGbFpJRnQ3eC12eXBfNnVwYzdGWmZfbVVaRlRqUkE?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局理事Waller：Fedwire若停擺銀行系統無法運作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUJPOHhpdzFNVlB5YV9OM2RFSzBqaG5Jb1cwb2dicDhaNjhXVnlycVlyZENPemp0c2JQdzlWNmQyUXRDYVpoVlRDM2QwUVBiREZGQkotSWROM2Qwa2R4RTBVQ3doRTE0ZVFLUmc2bm9rbkhoTE1LYldBbmtaakNEYXhXNW9KX0w5MWRv?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
         "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "牛牛有計 | 英偉達一夜升近12%！黃仁勳迎來轉機，更準備變身「AI 算力包租公」？",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQelFzVTdlTUF1dTlUSm96UjUyTVBMQ1UwV3NaTGlNcDZyRHp6X2hGMXpMRl9kV3hoR0pOOVdLb2lVNFBmX3p2emhzXzZQU3pLemc1Q05oZ0lkUkVHbVI3NEN6RXh3by1FYkVDZWNDYXBuMmhCM19BVXBBUzlhcGgwYkVn?oc=5"
       },
       {
         "tag": "SEMI",
@@ -520,11 +525,6 @@
         "tag": "AI/TECH",
         "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR0gFnQVVfeXFMT25LLTdpeF9Xa183dFlQMnVHRXRadWdyM0hOVU9VdUxXTmpPV1loZU5Ib0l3N01HanYydVNMOEtEZ1ViWlFpRThrZ3JBUDJnRGw4MmhrWnlkNE1WWHlDS19GOTluNjJLbw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "晶片製造商逃避監管多年，英偉達會是例外嗎？",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDdoRkZPM09FQWdDSFoyd3VObjRDS181MFVFNUdiV3VyUHJ5U1k2MDZKZ1hQMkRPQzB5SzFjcVRzRGxjYWtxeG00ZHVyRDFvNVcyN2M5VHZHNnZfWndHcHBwNXpUX3FGanlhQ21fS0lSbG95aDVQcTBPTTdPLUc1TzNsZw?oc=5"
       }
     ]
   }
