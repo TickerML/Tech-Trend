@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 18, 2026 · 05:56 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 18:56 HKT",
+  "updated_et": "Dec 18, 2026 · 06:30 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 19:30 HKT",
   "qqq": {
-    "price": 663.15,
+    "price": 663.67,
     "close": 667.39,
-    "change_pct": -0.64,
-    "return_1m": 0.94,
+    "change_pct": -0.56,
+    "return_1m": 1.02,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.58,
+    "price": 50.59,
     "close": 51.51,
-    "change_pct": -1.81,
-    "return_1m": -2.37,
+    "change_pct": -1.79,
+    "return_1m": -2.35,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.57,
+    "price": 264.72,
     "close": 264.92,
-    "change_pct": -0.13,
-    "return_1m": -1.27,
+    "change_pct": -0.08,
+    "return_1m": -1.21,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27550.0,
+    "price": 27547.0,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.53
+    "change_pct": -0.54
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.23,
-    "zn_change_pct": -0.13,
+    "zn_price": 106.2,
+    "zn_change_pct": -0.16,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.43,
-    "change_pct": -0.44,
+    "rate": 161.46,
+    "change_pct": -0.42,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -11.11
   },
   "vix": {
-    "value": 20.82,
-    "change_pct": 2.16
+    "value": 20.83,
+    "change_pct": 2.21
   },
   "breadth": {
     "ema50": 38.8,
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
       "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
     },
     "macd": {
@@ -212,7 +212,7 @@
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
