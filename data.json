@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 18, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 06:29 HKT",
+  "updated_et": "Dec 18, 2026 · 06:01 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 07:01 HKT",
   "qqq": {
-    "price": 677.5,
+    "price": 678.4,
     "close": 677.9,
-    "change_pct": -0.06,
-    "return_1m": 2.73,
+    "change_pct": 0.07,
+    "return_1m": 2.86,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.85,
+    "price": 53.98,
     "close": 53.88,
-    "change_pct": -0.06,
-    "return_1m": 2.69,
+    "change_pct": 0.19,
+    "return_1m": 2.94,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 266.78,
+    "price": 266.99,
     "close": 266.81,
-    "change_pct": -0.01,
-    "return_1m": -0.84,
+    "change_pct": 0.07,
+    "return_1m": -0.76,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -170,49 +170,49 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": 0.99,
-    "ig_oas_z": 2.44,
-    "hy_oas": 3.71,
-    "hy_oas_z": 2.41,
+    "ig_oas": null,
+    "ig_oas_z": 0.0,
+    "hy_oas": null,
+    "hy_oas_z": 0.0,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.19,
-    "composite_z": 2.06,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "composite_z": 0.36,
+    "regime": "NORMAL",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.06,
-    "credit_ok": false,
+    "credit_z": 0.36,
+    "credit_ok": true,
     "breadth_ok": true,
-    "hedge_status": "HEDGE_ACTIVE"
+    "hedge_status": "RESONANCE_GO"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -507,9 +507,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "12月18日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZjE2aW8xRklaSjJSa0RLdHB0QzBRSUtNQXpJSUQ0ZlU2eEVZaDBpLVppdjhnbUR5dWxzcXpGVFB4a3pkdG1hWklnOUVTYW5wQTAxOWRyM3JxeHdGRk41elNyMTlENC1PU2lWQ3FLbjFRRVBmeHR5UUNON2RWMXp4bzNzWjZqZ0l1WjBR?oc=5"
+        "tag": "AI/TECH",
+        "title": "科技股繼續有追捧 帶動美股三大指數均升逾1%",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOeW5FV1JTRDBfcFl3WWlrV1ZLVW5pU2xXRWV6OS1JVFhIM2w1RWVYSWQ1bHJyRzlCU3dXRlBPRWo4dVpzNEF5b1ZEUHlIUFhWNlpfMnJjNThWOEc1R3BBTEhTSFRhYlhSeFh2eDh3UEdSVDRuY1ptRW11bk03N1ZqeUZoX3k4MlVmZVBKUVl0bzBMNkRBcWV4dXVVODBDNGhkRHNGbnpxQTdKdzlNSmtBUWJEM1kyZk01bVM5NzE2T2lDNWVZWGZqakVzT2phc3p2SDJPaFpUdU5xcU12OE8yZU9kZFdOZGpDc1NpTmF0enh5S1JsSjFVX1FhOXhOb1cyRFhhMjN0bHE0WDZGbVhlLUxGYlYtNjlWY1JiRm9MZjdHRnBBN0oyRjY3el8?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQMHc1LWpsMUV4aEVVc2tsY3d5bW56b2pEZWlYUzFtXzZJckhuZDY0Mm9NZXBZQ2NuOHlDcUsxbHZXRTIzS0JYQlY1aWFyU3U3NFN0V0UzX1RUX2NnUTZwS285TGNwMzlTdnJWYk9mZnctQlRGLTVwcVJacDJydWdfelpyRlRBTG5iREJoaXBJWXQ3ZGlXZjhmd19xS3ZzX3EzcmJhNXN2LXhZTHUwQnBaVHhUaHI0TnNIaFVRMDFkM3QxVDY3LWZqYWFCX2lRSXp2d01UM0tMdkFVT2dEQUhHZm5Ickdtczh5UzViZ2wyLUpKQUhGbHFaVkhkamRFbVI1UGhWWHBWeE1ZMmxQMnJrZUJxclFyeEJ5WFh1S1pJQURQNXlVdXloaGw5V0ZTR2NhdVkzckl0RzNaMHkxdHc?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "據悉Waymo遊説紐約重啟自動駕駛出租車落地計劃美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQjFxNXVUeDVKSWl2UE9zaTBzUzZRNTNUMG1jWHVhQmR4U3J0UVlobkxfSXFXTy1OS1dRc3RuZTZiaXZQYlUxaFRQaFllOXpnU3hvMUdjemRLQW9ja2l1VFhybFFBRVNhVVlyQjhTU1plc1lxc0ZJcldrbFZzNlp0OWxibnBQbDB2WUE?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "納斯達克100指數在沒有美光科技助力的情況下觸及一個月高點",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaFJkRHh0U1FUNVRQOV9RdFI4YWZ0V1A3SFlGVi1uc3BobTRJa2ROYlN3cTNtMi10SkdrQWVsZXZ6emV5Wi0yNFNPek9FWXh6U0NURDdwVVZQbnZhenhsUlN4eWd2clZaTmg5bzZ1bXdLa0ZOQ0kyQ0JkRld3OXRiNTQ3V3N3bFQwa2xya0MxeVVzMG5UNTJVd1huTFI1c245ZXVVS2VWVHpnekRZSTNIQ1NqQ01ORmFXb3NuNGJhMjYxVkcySC1KaGFzWEEtVThOdEFnSnNvQQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股日誌｜四巫日有驚無險 3大指數齊升 Anthropic狂升13%",
-        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPaUp5WmI5S0llLV8xNjZUVXk2UUdScXhTX1VTTV9WcVE4WTNCYUJIU1NJa1N5dVJtWWNZMzZJOVlYaFFLV0J6UnF2X0s1dFlTdUFnYW9IaHhVMF8yaU9kckFndUtJNm9tSWVmcUYtR0tGV0N6Tk1UWThFcVcxTXhzRFNFNVNLUUdHOFhfMFVFS2lKWTZKWVNwc2RiQXozNXJiZ0RudXRiajFuWlNraG9rZzhJQmF3dDYwOGlPSTlNcTFqV3JXdWhpY2tabkVSQkNsX3lVX2tROXBOa1lqV3ZEa3ZLUGpsRkJYcmdSMGpjUE82T3RqVy1iZFJMX3BPLU5NakVnVFRMRWZPV2Y2Y3NjMW9WWVBEcmxZTmthSEljaWQ4cmR1LUdaZmFxdVFKMzJlZ19weFdfLU9pbTRoQlBicXhNYm1LbVU?oc=5"
       }
     ]
   }
