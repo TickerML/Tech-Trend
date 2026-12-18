@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 18, 2026 · 08:00 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 21:00 HKT",
+  "updated_et": "Dec 18, 2026 · 08:50 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 21:50 HKT",
   "qqq": {
-    "price": 663.55,
+    "price": 662.36,
     "close": 667.39,
-    "change_pct": -0.58,
-    "return_1m": 1.0,
+    "change_pct": -0.75,
+    "return_1m": 0.82,
     "ema50": 671.76,
     "ema100": 684.77,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 50.62,
+    "price": 50.32,
     "close": 51.51,
-    "change_pct": -1.73,
-    "return_1m": -2.3,
+    "change_pct": -2.31,
+    "return_1m": -2.88,
     "ema50": 56.04,
     "ema100": 61.45,
     "ema200": 62.26,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 264.9,
+    "price": 264.8,
     "close": 264.92,
-    "change_pct": -0.01,
-    "return_1m": -1.14,
+    "change_pct": -0.05,
+    "return_1m": -1.18,
     "ema50": 272.14,
     "ema100": 276.16,
     "ema200": 273.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27549.25,
+    "price": 27503.25,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.54
+    "change_pct": -0.7
   },
   "us10y": {
-    "yield_pct": 4.97,
-    "change_bps": 7.6,
-    "zn_price": 106.22,
-    "zn_change_pct": -0.15,
-    "regime": "HEADWIND"
+    "yield_pct": 4.98,
+    "change_bps": 1.2,
+    "zn_price": 106.17,
+    "zn_change_pct": -0.19,
+    "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.5,
-    "change_pct": -0.4,
+    "rate": 161.67,
+    "change_pct": -0.29,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -11.11
   },
   "vix": {
-    "value": 20.71,
-    "change_pct": 1.62
+    "value": 20.74,
+    "change_pct": 1.77
   },
   "breadth": {
     "ema50": 38.8,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 35,
+    "score": 34,
     "rating": "fear"
   },
   "credit_stress": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
-      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
-      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
+      "en": "Low fractal dimension signals directional bullish efficiency.",
+      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
       "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -503,28 +503,28 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股｜英偉達股價飆12% 美商務部長稱黃仁勳不應因晶片走私被起訴",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQenRvd1RnQjVhUnA4QURxUkllQUw5YmI2dVBFaFFnN3ZwZzdGZUFxazFCOXphblMzZlVkRHo3NzR3bmpON2VteTJLMHA3ekJhc25RUW81bTloajduUjJ3a2gyZUxSTGdmbFdKQWV5WUZrb2dWZ1pSeXFfNmxQbHc1OUx0bF9PaUdraUs2ekhCNTRLZXo0SWg4TDVaTXFqSC12cXk3c1BsZTFCdU56TjJzbWFjVU5EQk41emJvbFFtVXpRUl9kYmFVYUhMQWVDcm51VEJhcE1JaWt2VE10NjVZdFd3dHRMZDV6Q0JkM2dvR1F0MXNPV2lSVWhPZWlydDhxNTJZeDh2VHlyZW0wTlBfaXNWcGhueWFlU2tQS3pMTEcwQXhmajdDUlBpY0VmUEJldk9zZ1k4Mm5CTDg0eE0tcFQ4emF5MkdheElHWl9QUXhPcUZ4RU80NVdlX2tWdnRrQTlEd2ZIcm9OTVNSYndlOGtYclo3Rkp3NXA5Zm5RUDJhckEtbVVMeE5JcDJxdTF5NlQzY1VodWRtX1V1Z3hqOTVfbjdmNUU?oc=5"
-      },
-      {
-        "tag": "SEMI",
         "title": "富士康員工涉嫌盜取英偉達芯片運往中國，公司稱正配合調查",
         "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxPSXdkcFFvbzh1MWd4Mnc1NTNVSU4tNnZINzlRRDFURjVMSnJPdVI3ZUlsRXNhUmtxNUxoZVBNR3I0eDNDX09yRDVLYzg3ODdPQW52ZFhDNTE2OTdzUk54RHhqblBxbWkzSWc3SDU1V0E0UGVfOFZhdWpWZC1OMWpDYWhtWmM2NElaMHdCRTllazhHc3NaelFLMG4xYUtLeEdqZ0JtQzFlM2FSQmwyVjdiTjVueVFqV1gzdGJOTlg0UW50MDBXZm10eHh1NWxCdmo2cVliUV9EYy1Vc0FlSF9Hb3oxWkNjOGpwOVh5b1JaVkFWRHI1ZDVVaUlpSC0yR2piWG5XWTdTaDVZZ2lmb2lDZlZPTjBVWjgwcmszZ0R4amstcDBqSy1jVDZXUHc5a3ZZSk85MDVmXzFZLURieTd1R1hQMmQ4N0syOUpqTF81NlRtMThIdkJOYzMwN0RDb3h0MGhjV3lRSXMwUWg4MzRReEJweUxnanRrTk40bzRIdzJSNHJrQ0IyaDlXa2FXVXpXRGlfRjFOOEdZdVhLQnZWeFdhaw?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "美股前瞻 | 三大股指期貨漲跌不一 美光績後下挫拖累AI硬件股 史上最大“三巫日”今晚駕到",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMTZ5TGpTWjZxd3JZdHVlMEx3b2l2RkVla1dSRWdHV01YWURkOTR0aWdhSF9zNEtnZ0JkVEljeUVtMWc2ZGh2NHcxQmdsX252T1J3Uy1oX1BWLWZZZTBEeFZ3ZzRoVUJXemVpaXo2T19Bbm1VRG1uOVp1VUJCZWtla1BpU3NIdHhVR2ZMVA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股｜納指急漲4.1% 英偉達反彈 科網股TROOPS單日颷逾兩成半",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPVlA5ZGVGZVhQR0xrOE92N0NFMXlmcVMxbWpJbUtvMVJCSGhkSHFDNnN2dVlLcTV3OWt0bkhObXBLMjdUd2cxYTk1YjhEc1ZaQ19WekpSZktoUmdTWFh2Nkx0djN2VmhCUEdXQzRULWJUeFpaNVBQS1NQcGpHWElPemtJQmhJSjk0QjdfZUwzRVphWDFFdkxhV3pOYkdjZHJGcUhPUVBQLV8zWGtpSnFfcHRMa3NNWGJwSFZkdUFVVElGV3NsVUVYZVVKTmFhVUFvV3pObkpoNlAyRjdaNFM2dkdnM0NtSnRIRXEySm12MzZxN19uV0E3cEYxQlRjYTNvcnFNaHFXT1owbURPZlpoQjRZb2FDQXRGOWdZcS1EQmV1RW42UTM0SHA5c2xnQnprQmFRYWM4VzRSbHVBWXVqRjlYYllOaXVoT3pyUy05OVBCYTh3TjJYMEdKMGV2WXJ6LWNfa1pEMlIydw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWXZoSkdDYnpWR1ZRZ2U5Z1JrcV9OSkJ2YTJPejVRSHlnWVR5MUx1d1V4dkhWTDBYN2Rqcld4blFGWkZBR1p4X3BGNDBXWk1MZ1psNHJtMEg5WTFuYTBvdGJlTTE3R1YxdU1jMWhXRFFHV21UVVBRZnd2cF9RUGlaYS00Vl93emNmZXBIeQ?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "美股異動丨CoreWeave盤前跌2.65%，將被剔除出納指100，下週一正式生效",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcURRTHcxQ2lCZWlUTlljSTM3SkdhcHRDU0dpUHJyUVE3TGNxYWcxTDhzaWI0V2lWRkpkQ1d5aDgxZ1VQSzl0MTBwREJtZ1h3dFB2N18tbXNscDhqWDAtQ19VYmM1SDFicE5CZlVOX25TZlZ2eEJrZWZwbnVqVldaanhIcnF3YnNwOFE?oc=5"
+        "title": "美股期貨盤前大致向下 科技股升勢暫停",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUY3WTgydmZSQjg1WVh6VzhaRU5qX01UQkVzcFdKQ29uaXF0VU9fR3hHVzcwWWk4bmw1cERGY2xxZUFpQ2dQV0hiX0hIMVlvQ1BHaVJMQ1FnQlZ3SUJsNVB1VHRVdGJ1QzlyY2hwcmIzdTI3dVo4TWJBZk1EQXgwbUF4eG5PaFljcHF1Y25fb2FFTVY0MERVczdWamRERnRaalE?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "債務集中到期疊加利率居高不下美股“SaaS浩劫”恐捲土重來美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZDdFODI5T0xKdU1xRDdZTHZtVWxZMWlrZTRLQTFZSXpnMHppck5mMmF6VlJxeU04TVJNbXliZlQxMVF2bk85TVhYM3BXQ0dRZmFyUm44TkRwSjhLV0hsdUJzM1BueUs0VV92ZDVFQU5HSUZobUwxY2lzVldIRVNBQll6aVlDTVllS0E?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美國AI企業縮減股票回購規模美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2VWbXpxb1JaMXM5TGluR0lTTm5VekFLWE05emF0VjdNYVh5UG44ODg4VnZ6d29kclQyUjgwNnhLVjlHUGliM1BGQXBLTkpSWlFjNDdfZUdFNGVCLXlOQ29BVmxudHpsbEVwcXp5cnJLMktiX01sSXZraThPbVRFQ2xId3V0TGU5SXc?oc=5"
       }
     ]
   }
