@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 18, 2026 · 02:45 AM ET",
-  "updated_hkt": "Dec 18, 2026 · 15:45 HKT",
+  "updated_et": "Dec 18, 2026 · 03:41 AM ET",
+  "updated_hkt": "Dec 18, 2026 · 16:41 HKT",
   "qqq": {
     "price": 667.39,
     "close": 667.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27454.0,
+    "price": 27500.5,
     "anchor_1600_et": 27697.5,
-    "change_pct": -0.88
+    "change_pct": -0.71
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.22,
-    "zn_change_pct": -0.15,
+    "zn_price": 106.23,
+    "zn_change_pct": -0.13,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.28,
-    "change_pct": -0.54,
+    "rate": 161.29,
+    "change_pct": -0.53,
     "regime": "WATCH"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -11.11
   },
   "vix": {
-    "value": 20.38,
-    "change_pct": -14.26
+    "value": 21.12,
+    "change_pct": 3.63
   },
   "breadth": {
     "ema50": 38.8,
@@ -196,8 +196,8 @@
       "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Keep an eye on Yen strength; a deeper break below -1.0% would signal stress.",
-      "zh": "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。"
+      "en": "Mild USD/JPY pullback warrants watching Asian-session liquidity flows.",
+      "zh": "日圓買盤浮現，若單日跌幅擴大至 -1.0% 以下將轉為警訊。"
     },
     "frama": {
       "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,14 +502,14 @@
         "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQenRvd1RnQjVhUnA4QURxUkllQUw5YmI2dVBFaFFnN3ZwZzdGZUFxazFCOXphblMzZlVkRHo3NzR3bmpON2VteTJLMHA3ekJhc25RUW81bTloajduUjJ3a2gyZUxSTGdmbFdKQWV5WUZrb2dWZ1pSeXFfNmxQbHc1OUx0bF9PaUdraUs2ekhCNTRLZXo0SWg4TDVaTXFqSC12cXk3c1BsZTFCdU56TjJzbWFjVU5EQk41emJvbFFtVXpRUl9kYmFVYUhMQWVDcm51VEJhcE1JaWt2VE10NjVZdFd3dHRMZDV6Q0JkM2dvR1F0MXNPV2lSVWhPZWlydDhxNTJZeDh2VHlyZW0wTlBfaXNWcGhueWFlU2tQS3pMTEcwQXhmajdDUlBpY0VmUEJldk9zZ1k4Mm5CTDg0eE0tcFQ4emF5MkdheElHWl9QUXhPcUZ4RU80NVdlX2tWdnRrQTlEd2ZIcm9OTVNSYndlOGtYclo3Rkp3NXA5Zm5RUDJhckEtbVVMeE5JcDJxdTF5NlQzY1VodWRtX1V1Z3hqOTVfbjdmNUU?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局理事Waller：Fedwire若停擺銀行系統無法運作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUJPOHhpdzFNVlB5YV9OM2RFSzBqaG5Jb1cwb2dicDhaNjhXVnlycVlyZENPemp0c2JQdzlWNmQyUXRDYVpoVlRDM2QwUVBiREZGQkotSWROM2Qwa2R4RTBVQ3doRTE0ZVFLUmc2bm9rbkhoTE1LYldBbmtaakNEYXhXNW9KX0w5MWRv?oc=5"
+        "tag": "MACRO",
+        "title": "美股史上最大期權到期日來襲：價值約7.7萬億美元美股相關期權今日到期",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWWlyVVRJcTRwaUhLY21BR1g1OWwwQ0F4M2ItM3RYLU43bUtoTHVyQUtGd29yQVpZTjBycHNaRlFIUjJaQTNOcU80VmVuODBZdUg1UVpiajRSZ3RpaWV0bktwTVF2a3liYmFpeDk2bXEzUEdnWW91emVmZWRsXzA2YXFiM21rRWFOQ1E?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
+        "tag": "AI/TECH",
+        "title": "【美股期貨】美光夜盤挫7% 納指期貨跌1%、道指期貨跌53點（不斷更新）",
+        "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQRVdweDBYRmpKTEhHMC1JUVdQYmRPbVBCLWpNNGY3bUV6cjBnRGVFMVZROGNVd0hISjVtU0JHRUNTaF9uSk01Zm1HSFhZaTNrQmFyS1g4ZTJHNWVRbGdvRktaR2FEVnpNcVo3Q0FHUm53X0dkSDdRcUpQcVh0RWxOSGE2bEttNDBtcW83Y2NXWFhOX0xMNFZYU3dQQkd0WTU1NzUxc1Q3aUZiWXU0TDJUMDJlMGRabks3UGw5a0RPUTRqTVpPV2RSRVNEOEdvQ0FsWWtrYXJXM1VjZ0piS2NqMmFZd2hjVDhvM1lnUDNVWmxFaFQ4RHdsV3h1bWx4cm1RZ183VlNIMGxvMy1zN28tRkt0YllJQ1NnOUgtMzhjNUNGeF8tVkwxaExVWkxDWGdfMkNpNTU3TVpOSTdxeTA1cjFsUEdKZlh2MXBEQWlzZlVCOWQ2S0QtSjhUTE5PSDNTWDg5bmxqQklxTkt5MVcxbng3Qkd4b1ZBM2tqV3pPOVlhS2hqZnVmTGxMejJqLW9OVUlFd3FvMnkwYjhhdTVMSHJ3Nmw4VnZheUJQclFOa1NCTXUwYVNtRF9KSV9qWGhT?oc=5"
       },
       {
         "tag": "SEMI",
@@ -518,13 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達股價一夜暴漲11.75% 市值單日增加3500億美元",
-        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPRUhRVkt4Qm1uaUZSbUUxcndyUGppVlFsSjVwNVA0akxkZmN5VFJyQ3hMY3pZclNZRDRlV0JLLTFzNnFhSGlIajZpcFVtcElOSmtzV05JX3cyeTBlNjNnY0h5VEpLU0dQMXByOVFSVWVHMm1RTS1pSS15MENJaXIzY2k5dkZHMXFSWUZRbG5WRnVKYnc4ckxUM0U0MWFuTlBHWUtqSkt5TUs1ekh2dG5yejktRDhqRXZrOWpnc3RQM25JSWJCcEVhcTU2QjRVY1Yzd2RrQ0FKd19lbXNfZWlBSnVUdFMxc1JrV2g3dHdKcGg5eW1fZF9tRElNY0J0UWJBN3JXMWxHQktYc1FoT1A2dkY0N09mbTZQNUwxa3dnRnRWX09kZ1J2V0RKd2VMb0phdkpIZFpYNkFrcUVhWGRJa0lFa2FhRG45eld6eGVEX1RrZm1fNFg5VDV4T196Y0tqS2hoSXNaX0N4TFQza1NMZC1nYlk5SU9sdWdpWFQ2MHdBaHZL?oc=5"
+        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "AI樂觀助美股大漲 盧特尼克指黃仁勳未危國安、美光盤後挫5%",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWHFzOHVZbjlWWmRCZVBZYkI0aUduZXBNM1ZHbktXRWR6RDZtMUJxVkZfM0g2Zm14Z0RIaVRhZFFJZGtRUWkxU251SDdNMTZwamN4ZGNDZ0JzdnFqNlBmVWZR0gFnQVVfeXFMT25LLTdpeF9Xa183dFlQMnVHRXRadWdyM0hOVU9VdUxXTmpPV1loZU5Ib0l3N01HanYydVNMOEtEZ1ViWlFpRThrZ3JBUDJnRGw4MmhrWnlkNE1WWHlDS19GOTluNjJLbw?oc=5"
+        "tag": "SEMI",
+        "title": "輝達股價一夜暴漲11.75% 市值單日增加3500億美元",
+        "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPRUhRVkt4Qm1uaUZSbUUxcndyUGppVlFsSjVwNVA0akxkZmN5VFJyQ3hMY3pZclNZRDRlV0JLLTFzNnFhSGlIajZpcFVtcElOSmtzV05JX3cyeTBlNjNnY0h5VEpLU0dQMXByOVFSVWVHMm1RTS1pSS15MENJaXIzY2k5dkZHMXFSWUZRbG5WRnVKYnc4ckxUM0U0MWFuTlBHWUtqSkt5TUs1ekh2dG5yejktRDhqRXZrOWpnc3RQM25JSWJCcEVhcTU2QjRVY1Yzd2RrQ0FKd19lbXNfZWlBSnVUdFMxc1JrV2g3dHdKcGg5eW1fZF9tRElNY0J0UWJBN3JXMWxHQktYc1FoT1A2dkY0N09mbTZQNUwxa3dnRnRWX09kZ1J2V0RKd2VMb0phdkpIZFpYNkFrcUVhWGRJa0lFa2FhRG45eld6eGVEX1RrZm1fNFg5VDV4T196Y0tqS2hoSXNaX0N4TFQza1NMZC1nYlk5SU9sdWdpWFQ2MHdBaHZL?oc=5"
       }
     ]
   }
