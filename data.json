@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 17, 2026 · 10:36 PM ET",
-  "updated_hkt": "Dec 18, 2026 · 11:36 HKT",
+  "updated_et": "Dec 17, 2026 · 11:27 PM ET",
+  "updated_hkt": "Dec 18, 2026 · 12:27 HKT",
   "qqq": {
     "price": 667.39,
     "close": 667.39,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 27429.0,
+    "price": 27430.0,
     "anchor_1600_et": 27697.5,
     "change_pct": -0.97
   },
   "us10y": {
     "yield_pct": 4.97,
     "change_bps": 7.6,
-    "zn_price": 106.17,
-    "zn_change_pct": -0.63,
+    "zn_price": 106.19,
+    "zn_change_pct": -0.61,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 161.07,
-    "change_pct": -0.66,
+    "rate": 161.09,
+    "change_pct": -0.65,
     "regime": "WATCH"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
       "zh": "美債 10 年期殖利率走高，對長存續期科技股估值形成壓抑。"
     },
     "usdjpy": {
-      "en": "Yen is firming moderately—monitor USD/JPY for any acceleration lower.",
-      "zh": "USD/JPY 小幅回落，留意亞洲時段流動性與期指連動變化。"
+      "en": "Keep an eye on Yen strength; a deeper break below -1.0% would signal stress.",
+      "zh": "套利交易情緒略趨保守，暫未失控但需留意匯率關鍵支撐。"
     },
     "frama": {
-      "en": "FRAMA (26) confirms a clean uptrend with low fractal noise.",
-      "zh": "現價穩居上揚的 FRAMA 中線之上，動能有利順勢持有。"
+      "en": "Price holds above a rising FRAMA midline—momentum favors trend-following.",
+      "zh": "FRAMA (26) 確認多頭趨勢流暢，碎形雜訊偏低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,18 +498,13 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "「聯準會看跌選擇權」不靈了！高盛警告：通膨未明顯降溫前 Fed難降息撐美股",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRWhOdkJ3SnlnTlkzbWhsRTFLVlJtdnVpME9zX1dYdU1USEcxcnMtUVpKZ2NFdnZMdzAtS2FoX3dPb2FNM05mXzRGeVlsXzJLc3JIU3UtZktxTUE3cXNYMEt6NjRjRGQzVTk5aG9DLTdkaXVhQWNNTHpNOEJmRjBwWGlRVVBCMDYw?oc=5"
+        "title": "聯儲局理事Waller：Fedwire若停擺銀行系統無法運作美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWUJPOHhpdzFNVlB5YV9OM2RFSzBqaG5Jb1cwb2dicDhaNjhXVnlycVlyZENPemp0c2JQdzlWNmQyUXRDYVpoVlRDM2QwUVBiREZGQkotSWROM2Qwa2R4RTBVQ3doRTE0ZVFLUmc2bm9rbkhoTE1LYldBbmtaakNEYXhXNW9KX0w5MWRv?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "美國商務部長盧特尼克稱輝達若客戶審查不力或面臨巨額罰款",
         "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQRnNmMXRGT0hvV1p2RDRKN2ExN21BSXVIUi1wcUdQYU81Z1NzUTdUS3hpMXY2emIycnRIa1pueHMyaE1NRFZreGRJa1UyeXBNRTY5SFM0QXNwWVZVWVNwV19UUGZfcFZpMXM4TWlkR3g2V0VCb0NfM09VZGpqbW9pWHhEaHRON2hGdm14NGhKQnhHRXV4WE80RDZfWGd3STEyMXQ5ajE4OTUwZTBqcTF4NG1MZlM1WjBFN19Db0VRcFdad01JRU81am0yUWZzY3ZVQ2c4NFphdy1TYjcyS1cyZ2xWUldoa05mTUFtWkEwRFNFWHQ4ck9wM3RqRXRiT0wtNkdIWnlKcDcwZERkbW5iZ3EyVDUzSkZoQldPUjhNSEhVZTNaNUdqUl83TXE4bEgzakhvaHIzVlR5M0tnTkN0RlktMkJtdnZNQ3hVdE9udTNoZU9GNnZ1dFU3RW11ZGVPQ293ajhJVVlrRDIwc3oyd0M0VU9QYVVnT08welpjeTdBWTRtd3FfQlpMbTIyaGNVY0JIWjM0V2pwTk9xcDVTbURB?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -518,13 +513,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股走勢丨道指收市漲1057點 納指飆4.14% 輝達彈11.8%",
-        "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxQVUN5WHAyRUI2d2o5ZnJaQ1d4ZEl3eGJoTXBUUlZpajBfM0pGb2owZHF5WnJRcGRZelI2OEVqSVNOVjhVaTJNWmt4eWVXMUV4TnprbU83dTNlWmhLZ3BqSHNtZVZaN0dMYTNQSWhlWUNjNWV1QWVsSnhXQVRaaHpGN2xBOWotV3REYUE4bGpLQl83ekl2blhDdnBjMWF3UFd0U2ZLa3dsZ0V4OG5EaktJc0pSMFRLdlRBNHM1ZERQNzRudnVKb3NmWlVTS1Y0MjEtc3ZwYzdGNkRHQy1LX2ZWZ0RoMjg5TFhzRUJCNWdtNFh0VDgzT1VrVGxaa3k4V0VjSm1POEFjLW1PLVFZTXhzSFk0dkM0Wnl4OFNvZEl3T01xY3dwS2QxVE5scmt2MWhHX3ZNdWpuSFE5QVVaYlAzalJWR2pqQkFtNnRXMEhaWjN1N3EtUU95YkFLSHZaZzVVZlV2LURiVzBoaDZNRFNTSng3SzhZZDhJNTFrYTJDQ08wcU94LThuNEhhRUh1OS1Yb3lvZjlkZllVZVRvazJRWnFnNks5VnhjcVVuZWVUa2ZuWGF0aGs2dlJVRWlENHhpS0p5OFJzbGFkTUxkSWJiZ1k0cW9XRk1LWEE?oc=5"
+        "title": "晶片製造商逃避監管多年，英偉達會是例外嗎？",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDdoRkZPM09FQWdDSFoyd3VObjRDS181MFVFNUdiV3VyUHJ5U1k2MDZKZ1hQMkRPQzB5SzFjcVRzRGxjYWtxeG00ZHVyRDFvNVcyN2M5VHZHNnZfWndHcHBwNXpUX3FGanlhQ21fS0lSbG95aDVQcTBPTTdPLUc1TzNsZw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "晶片製造商逃避監管多年，英偉達會是例外嗎？",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVDdoRkZPM09FQWdDSFoyd3VObjRDS181MFVFNUdiV3VyUHJ5U1k2MDZKZ1hQMkRPQzB5SzFjcVRzRGxjYWtxeG00ZHVyRDFvNVcyN2M5VHZHNnZfWndHcHBwNXpUX3FGanlhQ21fS0lSbG95aDVQcTBPTTdPLUc1TzNsZw?oc=5"
+        "title": "道指急升1057點 納指升逾4% Nvidia飆約12%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HcnRTY1BnWFpuSjBpMU5JN212MWhhWTgtVDdwaFkzSmN4Tkx0REdfU05MN1IyZ2FKTXIyMkpPTF8ycDNYUlVJdmdxU0RfWHpaRjFMclFPV3E3UzY5ZTVyUnozYzNWbEIzNnVkM1RDVQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股走勢丨道指收市漲1057點 納指飆4.14% 輝達彈11.8%",
+        "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPNEIzdVVxWFhQU2xGM2lIdV9sQk9TMEVFUlV3VnphVkoxUW1DVUNtUDJUdkNIcUphN2ZSREhtdFpKdENtMENDUkRPRHNkOFprRHlsUXFfOXBxd3B6WlU0YU4xZW1lY0N0aEVLVnJCSEJwNWxlZTJzbno5cmpsZmFxb3pSbE00cEhlYjdWWFpNSXlVZmhveU04SWt1bllqalNUNkx0YzRoR213QjFrcVVkaVBrQlB4U19NWU5ubzZIUGMwWTgtTlhPM2ZyczRDeVpaQ2F2NzA4bXdZUnJtSGtPZnpSRGRBRUViMlQ1aTk5V2ZOcXJYT210UVpxWHg4ZlZZdEQzdDFYUUlrY2FpOXhPX0R4cXFvZGNxU2JTQUMxYXItV0FOQlREd3huczVoLTlGS1ZGWVhRbVB6a0h1RXhEa1hjbEtrQVcxRjdMZlNIYngtdkZtUURN?oc=5"
       }
     ]
   }
