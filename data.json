@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 03:26 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 04:26 HKT",
+  "updated_et": "Dec 19, 2026 · 03:57 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 04:57 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -498,8 +498,18 @@
     "zh": [
       {
         "tag": "AI/TECH",
+        "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "AI 投資疑慮緩解！美股連三漲期待耶誕行情本周盯PCE物價指數| 全球財經| 全球",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTjEyU1l1d3dza3BmakVjR05mUEY0ZU5RcHg1NTd1Z3ZidkRfeW9KX29BNzgxOUpCWWxZSk80NWlGdGNvNHRrbHBXR0t5YmpR?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5"
       },
       {
         "tag": "SEMI",
@@ -508,23 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達介入引疑雲 美調查Megaspeed內幕曝光",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wUlpRVjVQblJpNnBRcFpJbmFKVzk3eTUxQXhkbHItTFNndXpPWFB6TVlYbWxDYy15NmRZRHNkSDdFbGVYMGRkNjB5RktwMHR2SG5MU0JRN3hJd2ZuNFBtcklB0gFnQVVfeXFMT2hGaVVyZkhBLTFwN3VRSWo5WWFoVGVDVnlPMHdXRE5tZlBucFR4WUxJak12bHkweUtEOFVVdFZlUDg2X2U2MjltUWdWcC1UazItVTZzWlBDM3pZUzdJOFVaMUZZUm1kbw?oc=5"
+        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "股市震盪買債避險反受傷！ 法人：美股平均跌四成、美債報酬不到一成",
-        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNNEZOUFZqb0prTXhPRzlHR2hTR2tNQjNkRjYwR1AyMXEzaURaVVVmNkIyTGlXQXNtd3YzbFBWX3FObko0QnJuWXlZT2NQNmhQaThyTjFRSnJWS1N5a0pXN0c0YnNZYzdXb3REY3pJQWFhY3l2OGh2S0ZxajZDQkwybER0TFZfbzJNeTVGVFRPcjdNal9Sam1SeXNVNXVKdlMtTjQ2cFRmU3JPTk9DNzZHb01EaUhEenczM3RTRDVMZE9BWjQ0ZFVnS0U0eWxuU1A5NVJwV24xRXFFa3ppOGs1ZnVTWGNYaEN0Q2JlTFV0OFZpTWwtZVFuZFFDNE43QWM3Qm1zSy1DTmQxZ2Z3VHJpZ0w4MUV5M25GUjJPVl9NeUVuS05FMTRPMTJ1TUpIdG5mMld6bV9YdDV2eEszV2pBSWxvLUppNXNMVTNTYURkdnRQZHFLc0hPOHZxVHBQM2pYc3hLU2pyTEgwMVAwUTBZU1RTMGt4dUZYNkRDZkhCU3NQWG9CV1ZydmJVUXAwVFlvOWJHN3hHQTl3el9W?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "對聯儲局理事不依不饒 特朗普再表態欲炒庫克",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LYTdFUDMwa1NHZ3ZRLVdkZW9VeWJEZWdBbFhkY0xIZmdkZ0NkUkhmc0NWcTV3dHZLdWRSUU5FeGh0dVVXenQzM0ZxNjJHNEtqMDVhSzFfUmVoY1Y3b2JlSC1WaHZMVnRMNWlPQkpzS3h2eGpnSEUxQw?oc=5"
+        "title": "英偉達介入引疑雲 美調查Megaspeed內幕曝光",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wUlpRVjVQblJpNnBRcFpJbmFKVzk3eTUxQXhkbHItTFNndXpPWFB6TVlYbWxDYy15NmRZRHNkSDdFbGVYMGRkNjB5RktwMHR2SG5MU0JRN3hJd2ZuNFBtcklB0gFnQVVfeXFMT2hGaVVyZkhBLTFwN3VRSWo5WWFoVGVDVnlPMHdXRE5tZlBucFR4WUxJak12bHkweUtEOFVVdFZlUDg2X2U2MjltUWdWcC1UazItVTZzWlBDM3pZUzdJOFVaMUZZUm1kbw?oc=5"
       }
     ]
   }
