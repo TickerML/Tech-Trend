@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 03:57 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 04:57 HKT",
+  "updated_et": "Dec 19, 2026 · 04:25 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 05:25 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -170,34 +170,34 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": null,
-    "ig_oas_z": 0.0,
-    "hy_oas": null,
-    "hy_oas_z": 0.0,
+    "ig_oas": 0.99,
+    "ig_oas_z": 2.44,
+    "hy_oas": 3.71,
+    "hy_oas_z": 2.41,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 0.31,
-    "regime": "NORMAL",
-    "alert_2sigma": false
+    "composite_z": 2.01,
+    "regime": "STRESS_2SIGMA",
+    "alert_2sigma": true
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 0.31,
-    "credit_ok": true,
+    "credit_z": 2.01,
+    "credit_ok": false,
     "breadth_ok": true,
-    "hedge_status": "RESONANCE_GO"
+    "hedge_status": "HEDGE_ACTIVE"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
@@ -208,11 +208,11 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -518,13 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
+        "title": "內情曝光 黃仁勳辭英偉達CEO 董事會即推動復職",
+        "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNQmR6d0kzU0w3bXZpQUt0S1l5ZEJsdURxTVVPVGtNZjd1UU1xOHBzc3VJNDhTLVh6b1hsc2dUZnV2dmtMZDRkdTB2dmNPX2hUSng5LVBKckx1MEdBMkJNWE5JUXpQcXh6TzhVUEVYbDloemxyLVFleEt5T3ZXMm01RWN1ZFdwSHRfZGlhRXJWNjJVVDNGdjZGVE95SkxWZnBZYUZNWFQ0TUdudlNqVjlGYldGUG1lX09vQV83ZmFJUHJXZDh5aEJoX3h1R2NWRktzTHNXUEtxbmZyQ2pPbFV3VGtLY2oyeHJCVTd3WVYyTF9wV0FvSmM1eXVPYk5aRG94YjlkODY5Y3hoRl9UMURnZ3U5OTVwLUxuRE1GWC1QbEk0d29hVlNya1o5LUdocTBRR2ZCQlBZcE5SclV4OEtqcGNxeEkzV3NrSjcxbG41Uk5neF9wY3ZtNklheVliMzlUTF92MzJVSndtWU1ILXREcUd6QXZnQVRTdFV0ekRIbFJxZ05uRTVMS1pKMHhSemFI?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達介入引疑雲 美調查Megaspeed內幕曝光",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wUlpRVjVQblJpNnBRcFpJbmFKVzk3eTUxQXhkbHItTFNndXpPWFB6TVlYbWxDYy15NmRZRHNkSDdFbGVYMGRkNjB5RktwMHR2SG5MU0JRN3hJd2ZuNFBtcklB0gFnQVVfeXFMT2hGaVVyZkhBLTFwN3VRSWo5WWFoVGVDVnlPMHdXRE5tZlBucFR4WUxJak12bHkweUtEOFVVdFZlUDg2X2U2MjltUWdWcC1UazItVTZzWlBDM3pZUzdJOFVaMUZZUm1kbw?oc=5"
+        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
       }
     ]
   }
