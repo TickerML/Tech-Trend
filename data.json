@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 01:06 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 02:06 HKT",
+  "updated_et": "Dec 19, 2026 · 01:48 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 02:48 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -212,8 +212,8 @@
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+        "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
         "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
@@ -488,11 +493,6 @@
         "tag": "SEMI",
         "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
         "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
       }
     ],
     "zh": [
@@ -500,6 +500,11 @@
         "tag": "SEMI",
         "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "AI 投資疑慮緩解！美股連三漲 期待耶誕行情 本周盯 PCE 物價指數",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOYmFSU1pwTDRzM2NjcnpOemthLVJiVU43TUJ4WEp3bXFXRXd0Vl9mS19CVmswMjZyQVluWHQyaFJPeXR2UVhQN0p1RGRSQURjc2FISnR3cWE4NFI40gFiQVVfeXFMT1Vrdmx1MUROejJHTjRPWi1lZUxGbUxZSUdIZF9SYjE2YWJzSFR6Z0gtcDFQeGNwZlJLLVJZV1htMTZkZ3VHWWd5WjB1OTFVYklnLXlJZm1jRVNiRlJfczVoemc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -515,11 +520,6 @@
         "tag": "SEMI",
         "title": "趁輝達對中出貨受阻搶市！華為明年AI晶片拚200萬顆 記憶體缺到要求客戶自備",
         "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPOXB1RkYxcjRmZ3VKMTFlRl9IRkVWQnltai1XNUpoT2xGc0ZTdk9IQ1NUbUw0WU4ta2poSjNCVFZmb0NoODFzbEViSzhRclZxRm1OZllySm84c0M2TkhkbXVLZ0YxZ0RlaVBWaDJPaER3NGlJY3hyTlFtRURLSEllbW0wTWFKVXpXUWRHR3hZN2VkWHVGOHRwdXh1ZFpyd2Q0bDBVdS1MQmNKV3lMNERnWU43bjd6LXJWbFUtLVF0eWdQVkZSMzNfUmJrREhwcnZJUTExWDFsV2tNT2RkYTYwakZiU1E1a0laUGl6VEU4R0NhYVdSeWxpbGE2YlFfMEJZOVI0c2JMQUZOT0VlWlU4clRNdnh5cENQcUNManluaG8tNklBR0JrUDRsYjFVQUxzOFExNlJYS0FhLV8xc0piZ3ZLUnRmUkdfNU44cE5xMktxY0k5MENzLUlONWM0SWpwZGpGZFEweUd0QkhvYUprRHE0bWh1ajdxTndTdkI1d0VPOUFNaVBSYXJxR1kwZTJDN1hZQkhfN0Rock1PT25qR1NHVURCaDczWjB2NFVvd09GMVQwdEFxRWhWWDVnSXN6bDZiOEY2NGJQWUJ0dnpSVldtcU9YOERT?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "紐時公開內幕 黃仁勳復職…輝達缺乏接替人選",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZFZrVU83QkxBUXI1NF9kaEJjSjFCazVPUmpDWUV0VElIMmdTYkc2Q3Z4bThIU3k0V1hvcC1iZWtkZ3B0UEtwUUxISzFlbkwzX0JqUWhtN1B4aDhW0gFiQVVfeXFMUHFvaWptNjhHX3MzTUU4Y2JyeFpCQWQyRWo0T2hQNHQ0S1U0T0diVUVSVXZ5ckZPcmMwMUYwdkVWeUxheUprUkRPOFRqV01wY0ZWekMtMnFDZWN3ZDlaZGMyM3c?oc=5"
       },
       {
         "tag": "FED/RATES",
