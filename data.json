@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 18, 2026 · 06:39 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 07:39 HKT",
+  "updated_et": "Dec 18, 2026 · 07:10 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 08:10 HKT",
   "qqq": {
-    "price": 678.85,
+    "price": 679.2,
     "close": 677.9,
-    "change_pct": 0.14,
-    "return_1m": 2.93,
+    "change_pct": 0.19,
+    "return_1m": 2.99,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 54.1,
+    "price": 54.21,
     "close": 53.88,
-    "change_pct": 0.41,
-    "return_1m": 3.17,
+    "change_pct": 0.61,
+    "return_1m": 3.38,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.17,
+    "price": 267.29,
     "close": 266.81,
-    "change_pct": 0.13,
-    "return_1m": -0.69,
+    "change_pct": 0.18,
+    "return_1m": -0.65,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.78,
-    "change_pct": -0.23,
+    "rate": 161.5,
+    "change_pct": -0.4,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,26 +193,26 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -497,9 +497,9 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
-        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
+        "tag": "FED/RATES",
+        "title": "市場傳聞：押注聯儲局議息前10年期債息跌穿4%的倉位成國債期權市場最大持倉",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVNGeVRQWDg0MGsxX1VWOUYtVWVHeWo0V2dpUUdPS3BJaEp3TXBTekxrelBjaHZBZmpwbkxzcDlRNmJqNmVJSTcxRkl6MzduQVg2NmtzbERjTTdWQjRrYjNvWW9XSlBpS1VvRlYxLW9WaEl5emNLVTd4VmdLbFB3akJ6R0hXdTRQOTBn?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -508,8 +508,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達如何從最熱門AI交易標的淪為表現最差半導體股之一？美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcFd1ZWw3VXRpMV9jUXktR2FXX19aNE1JTDM1UjdlWUlfVFkwWGJsRmlHemR4aVFPNURvWGpKd0pUc2FrMW9TdkFrRWdsOHJGLUd4bjdUM0wxbzlTZ0xBTFl5QmhXNTBzUVFZdC0yNDBsRXI3YzRxLWJVQ0NOcE1mYnQ2RHVVV1dL?oc=5"
+        "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
+        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
       },
       {
         "tag": "SEMI",
