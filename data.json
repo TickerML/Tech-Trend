@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 04:55 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 05:55 HKT",
+  "updated_et": "Dec 19, 2026 · 05:21 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 06:21 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -503,6 +503,16 @@
       },
       {
         "tag": "MACRO",
+        "title": "財經分析/誰是美股23小時制的幕後推手？\\李靈修",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6T1NNSG5VU3QtWi1sRFhGbFVsOGh4ZEt3MHpQQnJWejk4dVdIMWhoVnZnU0tDYjItSTNGeDFNbmJ4bEVqZ1BkZ2lqX0VJaXlQazdrS2hRejRpZG45dEdYMHpFLWJySFJXUWJuWmJOemtNSENr?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "市場或低估聯儲局加息幅度：股票估值更具吸引力！普徠仕投資策略曝光",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbksxNWlDQVJ0NjZYamlwM1RfSGl1MHI4TFlfSXJKNEhsYkotNUE0SDk3RVl2ZjRDcUxzTzZlN2JIU1o3LTVFN0NUV2tuRHRnUVlOSGJXQlMtZWlJR2k2YkwwVnYxaDN4clh1Q3hJOXdmai10dnd0YVB4RDROc094LVE2N0FuVV8wN3h6UU9wWDh6a1pWNWFzMkU0YkFoTnJEMWhwY05kaFM4TXBoU1VjYnNyZGtLM3g2R3Z5bWk4bmFZMXJqbUtfbnhrY3N2R2tpaVNtTXFwS0t6SFcwSHRyb0l3YmViOVdBaDh4U01FVE9tb2huOF9Db3pHVUdWMlJOcVFZTVFKblNzdnFMR3ZJMzQxb1hLUnJJRXRWQVhQNnNza2NDb1Jibnc0dlJuWTJ2TmpzSmtFOGxxN3JpNUVndVMxMWd3UQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
         "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5"
       },
@@ -515,16 +525,6 @@
         "tag": "SEMI",
         "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpeGxPcF9mWElfbmhlNWlTZzMxbk1zZzNtbDQ5dGcybFVHZzgwUVJncXczTVlDVUJQOGtya1NRRGNoc3ZWWmFqRDNlYkdQbFBEY3ZibGhMTnF4cUUtNFU5NURBNWhjZ1R3UUE?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
       }
     ]
   }
