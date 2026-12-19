@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 01:48 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 02:48 HKT",
+  "updated_et": "Dec 19, 2026 · 02:27 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 03:27 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -170,33 +170,33 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": null,
-    "ig_oas_z": 0.0,
-    "hy_oas": null,
-    "hy_oas_z": 0.0,
+    "ig_oas": 0.99,
+    "ig_oas_z": 2.44,
+    "hy_oas": 3.71,
+    "hy_oas_z": 2.41,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 0.31,
-    "regime": "NORMAL",
-    "alert_2sigma": false
+    "composite_z": 2.01,
+    "regime": "STRESS_2SIGMA",
+    "alert_2sigma": true
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 0.31,
-    "credit_ok": true,
+    "credit_z": 2.01,
+    "credit_ok": false,
     "breadth_ok": true,
-    "hedge_status": "RESONANCE_GO"
+    "hedge_status": "HEDGE_ACTIVE"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
@@ -204,15 +204,15 @@
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -497,24 +497,24 @@
     ],
     "zh": [
       {
+        "tag": "AI/TECH",
+        "title": "AI 投資疑慮緩解！美股連三漲期待耶誕行情本周盯PCE物價指數| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTjEyU1l1d3dza3BmakVjR05mUEY0ZU5RcHg1NTd1Z3ZidkRfeW9KX29BNzgxOUpCWWxZSk80NWlGdGNvNHRrbHBXR0t5YmpR?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "AI 投資疑慮緩解！美股連三漲 期待耶誕行情 本周盯 PCE 物價指數",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOYmFSU1pwTDRzM2NjcnpOemthLVJiVU43TUJ4WEp3bXFXRXd0Vl9mS19CVmswMjZyQVluWHQyaFJPeXR2UVhQN0p1RGRSQURjc2FISnR3cWE4NFI40gFiQVVfeXFMT1Vrdmx1MUROejJHTjRPWi1lZUxGbUxZSUdIZF9SYjE2YWJzSFR6Z0gtcDFQeGNwZlJLLVJZV1htMTZkZ3VHWWd5WjB1OTFVYklnLXlJZm1jRVNiRlJfczVoemc?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達介入引疑雲 美調查Megaspeed內幕曝光",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wUlpRVjVQblJpNnBRcFpJbmFKVzk3eTUxQXhkbHItTFNndXpPWFB6TVlYbWxDYy15NmRZRHNkSDdFbGVYMGRkNjB5RktwMHR2SG5MU0JRN3hJd2ZuNFBtcklB0gFnQVVfeXFMT2hGaVVyZkhBLTFwN3VRSWo5WWFoVGVDVnlPMHdXRE5tZlBucFR4WUxJak12bHkweUtEOFVVdFZlUDg2X2U2MjltUWdWcC1UazItVTZzWlBDM3pZUzdJOFVaMUZZUm1kbw?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
         "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "$英偉達 (NVDA.US)$",
-        "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNUGxTaWhJTExPOTdqWlpweVlaak9CdlFxU3R2TEsyWHhLQ01tYjJuZWpOMkJOTkowZlVXNVI2OHo5c3BHNDN3cUxkT3A4SURSd04wZ1ZuY1hTZ2ZrWHlTcHp5MjNTN3M0MGc5TkdxVkhSS0lhNTkzYlh2d0ZRNUd1bU9vS3FmOEZyb2tQSVFWQUVOUVJ6dVF6d3Z3ZEZjbFhnR05HR1dnU3ROYmU2Zm52cmFxZG5lY3FhUjdlZWljRENqeEstX3ZlSjJRZTkydFl2Vnp3dVJGZENETU5xbXgxWnlxNzFEMVEzdXRCSFhPRGpyVFFkYkt1bTh1T3piaTZubURIbnBnenE0bFhhVUFRbUNuRGpKazBlZWlCdnNZa2JBeE1RTklublE4UU5rcXhtbENtaVpWMXlLN2lTYzlvc2FoUG9zWmVrdDVpUGE4bFpKZElVYmdNTmNvQnIxWndpYW14UmtMZ0VHZ0R5cDFBY2hOZWl4TE5jUE8w?oc=5"
       },
       {
         "tag": "SEMI",
