@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 06:19 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 07:19 HKT",
+  "updated_et": "Dec 19, 2026 · 06:51 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 07:51 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "AI 投資疑慮緩解！美股連三漲期待耶誕行情本周盯PCE物價指數| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTjEyU1l1d3dza3BmakVjR05mUEY0ZU5RcHg1NTd1Z3ZidkRfeW9KX29BNzgxOUpCWWxZSk80NWlGdGNvNHRrbHBXR0t5YmpR?oc=5"
+        "tag": "SEMI",
+        "title": "盧特尼克貿易部長面對兩黨憤怒，推卸英偉達醜聞的責任",
+        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPQ2tFR2h0U1RCT3o0YndnVDR2M19PN1NNMzhXb05aSWhqVzR5Zlk3RFFVRXJDcjktQkpOVFRJRUs4V2l4ZHpsY21iNm56M0lONDZYWGQzbFpLaUhWX0xrbnVUOEIwZFZiTktOMlBSbEZadnVySXZhN0dNWjc2LUVwM29fc1BJaGtRRDJyNWtma05vYWo0MHZZWEg3N1JnalpQMk9tbTFiOHFEblY0WjVENGdUOC00X1JKLTR0TTY3YnJZdXdaUlpzOFB1Yl9ONGhYV29DNkVxR2JabFR5SGhKamNwZWxZWUZRUHVDWVd4dGNNUE5GSktITzRsX1F0WG5GaFM0cVhkNGxpV2NGZk95Zi1fRHVReE05bktJX2lRSnFSNmdnTG9qdzZjWVBFUVFFdGF6WFVXd3R6dE5jR2ppbXVDMElJeERoc0E?oc=5"
       }
     ]
   }
