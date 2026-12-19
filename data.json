@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 12:59 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 13:59 HKT",
+  "updated_et": "Dec 19, 2026 · 01:46 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 14:46 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -495,6 +495,37 @@
         "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "AI/TECH",
+        "title": "GoodVision AI敲響納斯達克收盤鍾慶祝公司上市美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNm5qeGJBb1oxb0dZQ1J6V0FpbFk2RWR2SFVXS0hMeUhaNXBRSUFJQUNtS3M4Y1FadjY2Z3RmUTdLajBiV0hWSlNmdzdzVDlyQTdfTEc3eHpfNmZscmJfb00xOHRmS3dCb280dHNTWW5FRjNYcTI0alltY3dSWGpXVDhUS213NlhMNWc?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
+        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股走勢丨道指高收600點 納指漲1.92% Anthropic飆12.8%",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UcVdEZHcwdmpXRGlfYnI5Umx0cHNwTkV0OWk0UHllYURNeXAtYWdPYjFzOTBLOFVEMWpWTUxLWUNxTTdsa1VsUEdaMmhrdzVnTjM5bUlQNk1CWkRLWmFZ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳婚外情｜據報輝達曾去信參議員解釋 因擔心影響公司前景讓其復職",
+        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNaEwxRmZQMlJvYndTSTV2UmZEX2NfUFBfczRDU3lMZ2ZscTdTMHpDN2RIT0kzZVV6bzhUUjVSQTRIeUhnLXBhUVRWSnZrdzl1Rld3Q05XbVcwcW5BRHVxM0FTVFRMMW5BX1dWbmhqV3M5WkFiSWdQS0l1aHYzWmw1ckN5eDhWMmw3amx1UjlvS0NEM3BHTi1fbzA5MVo3TGlGcWRYaTRFSk52UnhhUlR3TVlFNGgwWFFxbXlRak9DWGRnR0puUVF2cTl2YnNkbGE3Z29fTkRUcXgyRTFPNTV3NnV3dHVoTlduOEtjZWMzaEp3MDBWY3Z3OFNKRENHNDBvcGYyRkJvTGdvQlRXek1IVFkzanhMTGNicGk4UmlzVS1Lay1JTkFaZ3pnVktRaDV0eGctYVVYMXZGU1Q0N2hWd19heWZ3VGE5NnREZnpHdC1Rb1FWaEcta09JMVVtV2stcTZvblB5R2ZPUl85bUNNVkE4LVE1dVJrZVo0aEdBdVFnNTRsdTZlb3NBSjVLbDJMZnlpbjlManR4blNpcUpycVNlcjFGSmtHa1dzaTBtUXlJVjlkNW1CUk9uaw?oc=5"
+      }
+    ]
   }
 }
