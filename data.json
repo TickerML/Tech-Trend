@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 07:32 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 20:32 HKT",
+  "updated_et": "Dec 19, 2026 · 08:23 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 21:23 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -209,7 +209,7 @@
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
