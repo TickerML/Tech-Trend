@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 02:27 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 03:27 HKT",
+  "updated_et": "Dec 19, 2026 · 02:57 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 03:57 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -170,37 +170,37 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": 0.99,
-    "ig_oas_z": 2.44,
-    "hy_oas": 3.71,
-    "hy_oas_z": 2.41,
+    "ig_oas": null,
+    "ig_oas_z": 0.0,
+    "hy_oas": null,
+    "hy_oas_z": 0.0,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 2.01,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "composite_z": 0.31,
+    "regime": "NORMAL",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.01,
-    "credit_ok": false,
+    "credit_z": 0.31,
+    "credit_ok": true,
     "breadth_ok": true,
-    "hedge_status": "HEDGE_ACTIVE"
+    "hedge_status": "RESONANCE_GO"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
@@ -208,12 +208,12 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -517,9 +517,9 @@
         "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "趁輝達對中出貨受阻搶市！華為明年AI晶片拚200萬顆 記憶體缺到要求客戶自備",
-        "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPOXB1RkYxcjRmZ3VKMTFlRl9IRkVWQnltai1XNUpoT2xGc0ZTdk9IQ1NUbUw0WU4ta2poSjNCVFZmb0NoODFzbEViSzhRclZxRm1OZllySm84c0M2TkhkbXVLZ0YxZ0RlaVBWaDJPaER3NGlJY3hyTlFtRURLSEllbW0wTWFKVXpXUWRHR3hZN2VkWHVGOHRwdXh1ZFpyd2Q0bDBVdS1MQmNKV3lMNERnWU43bjd6LXJWbFUtLVF0eWdQVkZSMzNfUmJrREhwcnZJUTExWDFsV2tNT2RkYTYwakZiU1E1a0laUGl6VEU4R0NhYVdSeWxpbGE2YlFfMEJZOVI0c2JMQUZOT0VlWlU4clRNdnh5cENQcUNManluaG8tNklBR0JrUDRsYjFVQUxzOFExNlJYS0FhLV8xc0piZ3ZLUnRmUkdfNU44cE5xMktxY0k5MENzLUlONWM0SWpwZGpGZFEweUd0QkhvYUprRHE0bWh1ajdxTndTdkI1d0VPOUFNaVBSYXJxR1kwZTJDN1hZQkhfN0Rock1PT25qR1NHVURCaDczWjB2NFVvd09GMVQwdEFxRWhWWDVnSXN6bDZiOEY2NGJQWUJ0dnpSVldtcU9YOERT?oc=5"
+        "tag": "FED/RATES",
+        "title": "股市震盪買債避險反受傷！ 法人：美股平均跌四成、美債報酬不到一成",
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxNNEZOUFZqb0prTXhPRzlHR2hTR2tNQjNkRjYwR1AyMXEzaURaVVVmNkIyTGlXQXNtd3YzbFBWX3FObko0QnJuWXlZT2NQNmhQaThyTjFRSnJWS1N5a0pXN0c0YnNZYzdXb3REY3pJQWFhY3l2OGh2S0ZxajZDQkwybER0TFZfbzJNeTVGVFRPcjdNal9Sam1SeXNVNXVKdlMtTjQ2cFRmU3JPTk9DNzZHb01EaUhEenczM3RTRDVMZE9BWjQ0ZFVnS0U0eWxuU1A5NVJwV24xRXFFa3ppOGs1ZnVTWGNYaEN0Q2JlTFV0OFZpTWwtZVFuZFFDNE43QWM3Qm1zSy1DTmQxZ2Z3VHJpZ0w4MUV5M25GUjJPVl9NeUVuS05FMTRPMTJ1TUpIdG5mMld6bV9YdDV2eEszV2pBSWxvLUppNXNMVTNTYURkdnRQZHFLc0hPOHZxVHBQM2pYc3hLU2pyTEgwMVAwUTBZU1RTMGt4dUZYNkRDZkhCU3NQWG9CV1ZydmJVUXAwVFlvOWJHN3hHQTl3el9W?oc=5"
       },
       {
         "tag": "FED/RATES",
