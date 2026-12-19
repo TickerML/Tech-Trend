@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 11:30 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 00:30 HKT",
+  "updated_et": "Dec 19, 2026 · 12:12 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 01:12 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,19 +192,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -495,6 +495,37 @@
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "$英偉達 (NVDA.US)$",
+        "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNUGxTaWhJTExPOTdqWlpweVlaak9CdlFxU3R2TEsyWHhLQ01tYjJuZWpOMkJOTkowZlVXNVI2OHo5c3BHNDN3cUxkT3A4SURSd04wZ1ZuY1hTZ2ZrWHlTcHp5MjNTN3M0MGc5TkdxVkhSS0lhNTkzYlh2d0ZRNUd1bU9vS3FmOEZyb2tQSVFWQUVOUVJ6dVF6d3Z3ZEZjbFhnR05HR1dnU3ROYmU2Zm52cmFxZG5lY3FhUjdlZWljRENqeEstX3ZlSjJRZTkydFl2Vnp3dVJGZENETU5xbXgxWnlxNzFEMVEzdXRCSFhPRGpyVFFkYkt1bTh1T3piaTZubURIbnBnenE0bFhhVUFRbUNuRGpKazBlZWlCdnNZa2JBeE1RTklublE4UU5rcXhtbENtaVpWMXlLN2lTYzlvc2FoUG9zWmVrdDVpUGE4bFpKZElVYmdNTmNvQnIxWndpYW14UmtMZ0VHZ0R5cDFBY2hOZWl4TE5jUE8w?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "趁輝達對中出貨受阻搶市！華為明年AI晶片拚200萬顆 記憶體缺到要求客戶自備",
+        "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPOXB1RkYxcjRmZ3VKMTFlRl9IRkVWQnltai1XNUpoT2xGc0ZTdk9IQ1NUbUw0WU4ta2poSjNCVFZmb0NoODFzbEViSzhRclZxRm1OZllySm84c0M2TkhkbXVLZ0YxZ0RlaVBWaDJPaER3NGlJY3hyTlFtRURLSEllbW0wTWFKVXpXUWRHR3hZN2VkWHVGOHRwdXh1ZFpyd2Q0bDBVdS1MQmNKV3lMNERnWU43bjd6LXJWbFUtLVF0eWdQVkZSMzNfUmJrREhwcnZJUTExWDFsV2tNT2RkYTYwakZiU1E1a0laUGl6VEU4R0NhYVdSeWxpbGE2YlFfMEJZOVI0c2JMQUZOT0VlWlU4clRNdnh5cENQcUNManluaG8tNklBR0JrUDRsYjFVQUxzOFExNlJYS0FhLV8xc0piZ3ZLUnRmUkdfNU44cE5xMktxY0k5MENzLUlONWM0SWpwZGpGZFEweUd0QkhvYUprRHE0bWh1ajdxTndTdkI1d0VPOUFNaVBSYXJxR1kwZTJDN1hZQkhfN0Rock1PT25qR1NHVURCaDczWjB2NFVvd09GMVQwdEFxRWhWWDVnSXN6bDZiOEY2NGJQWUJ0dnpSVldtcU9YOERT?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達晶片「只租不賣」更好賺？ 分析師揭獲利盤算| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjQWdFYnc4SzRTYklVMml6cnJETGdWb3FtYzV3TVhYeWxHRHRDMEJUY0RuX1hqMzgzV3ZDQnBHemQ5QVdDRW9yY1FySVdYNmtr?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "彭博：黃仁勳復職女兒黃敏珊變和善 曾被指遭英偉達員工投訴嚴厲",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQUUhqX01tZDEyQXJ3VllLcnh6TmFpZ3h6RU5qT3RON3FPTmE3VWdfTWJYR3RRc0hZYlhNckt1YmY1TnhLNnNLSklZN0NKSkcwcE5kN203TFFfd3NCR0JJa2RqZGoxYlVHVi00TmF1bW0yT2ZfT2NWNE4tU2RzUTE3aEUtTmQzN3NIbTJTcy1UbGRicDVpWUNUcWcyZkRZUF81X2JWOWhpcWxZXzU2WXJfTFllNF8xTzZfQUFNRzFVQUhKaTJYdHBjQ2R6dEt6andyS1VwQW9RUjVxejUyZTlEek5rcXpidjVGU0dtazRNZnlNM1dtY2xYZS1KNTJpT2ZTeXhMbzAwNkpJS29yT0l0V1MxSEIwTk14SVZjeWF6akdIR3h1MEhnbkphRDBpZDc2Rmx1aEZxTV9uUkhfUlQ4NHhoNHJYRG5vR3cwZU51cllWS3VxQmpkMS1fRFgxTDF4Z0hCR0JnYjgzbzdZZndZNU5sdVZWYWRpbWFPTjhQMjJNX3RxaE96VDBuR3FmcllNdTIxMVdwOHBabEFGcWs1V0lOMGpoTHhXa1pRdmZ3dk5jaFZ3WkZ4S1p0VHdqRU9VVzJmY3ZqM1Y?oc=5"
+      }
+    ]
   }
 }
