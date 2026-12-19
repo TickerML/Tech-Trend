@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 12:40 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 01:40 HKT",
+  "updated_et": "Dec 19, 2026 · 01:06 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 02:06 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -508,23 +508,23 @@
       },
       {
         "tag": "SEMI",
+        "title": "$英偉達 (NVDA.US)$",
+        "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNUGxTaWhJTExPOTdqWlpweVlaak9CdlFxU3R2TEsyWHhLQ01tYjJuZWpOMkJOTkowZlVXNVI2OHo5c3BHNDN3cUxkT3A4SURSd04wZ1ZuY1hTZ2ZrWHlTcHp5MjNTN3M0MGc5TkdxVkhSS0lhNTkzYlh2d0ZRNUd1bU9vS3FmOEZyb2tQSVFWQUVOUVJ6dVF6d3Z3ZEZjbFhnR05HR1dnU3ROYmU2Zm52cmFxZG5lY3FhUjdlZWljRENqeEstX3ZlSjJRZTkydFl2Vnp3dVJGZENETU5xbXgxWnlxNzFEMVEzdXRCSFhPRGpyVFFkYkt1bTh1T3piaTZubURIbnBnenE0bFhhVUFRbUNuRGpKazBlZWlCdnNZa2JBeE1RTklublE4UU5rcXhtbENtaVpWMXlLN2lTYzlvc2FoUG9zWmVrdDVpUGE4bFpKZElVYmdNTmNvQnIxWndpYW14UmtMZ0VHZ0R5cDFBY2hOZWl4TE5jUE8w?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "趁輝達對中出貨受阻搶市！華為明年AI晶片拚200萬顆 記憶體缺到要求客戶自備",
         "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPOXB1RkYxcjRmZ3VKMTFlRl9IRkVWQnltai1XNUpoT2xGc0ZTdk9IQ1NUbUw0WU4ta2poSjNCVFZmb0NoODFzbEViSzhRclZxRm1OZllySm84c0M2TkhkbXVLZ0YxZ0RlaVBWaDJPaER3NGlJY3hyTlFtRURLSEllbW0wTWFKVXpXUWRHR3hZN2VkWHVGOHRwdXh1ZFpyd2Q0bDBVdS1MQmNKV3lMNERnWU43bjd6LXJWbFUtLVF0eWdQVkZSMzNfUmJrREhwcnZJUTExWDFsV2tNT2RkYTYwakZiU1E1a0laUGl6VEU4R0NhYVdSeWxpbGE2YlFfMEJZOVI0c2JMQUZOT0VlWlU4clRNdnh5cENQcUNManluaG8tNklBR0JrUDRsYjFVQUxzOFExNlJYS0FhLV8xc0piZ3ZLUnRmUkdfNU44cE5xMktxY0k5MENzLUlONWM0SWpwZGpGZFEweUd0QkhvYUprRHE0bWh1ajdxTndTdkI1d0VPOUFNaVBSYXJxR1kwZTJDN1hZQkhfN0Rock1PT25qR1NHVURCaDczWjB2NFVvd09GMVQwdEFxRWhWWDVnSXN6bDZiOEY2NGJQWUJ0dnpSVldtcU9YOERT?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達晶片「只租不賣」更好賺？ 分析師揭獲利盤算| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjQWdFYnc4SzRTYklVMml6cnJETGdWb3FtYzV3TVhYeWxHRHRDMEJUY0RuX1hqMzgzV3ZDQnBHemQ5QVdDRW9yY1FySVdYNmtr?oc=5"
+        "title": "紐時公開內幕 黃仁勳復職…輝達缺乏接替人選",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zZFZrVU83QkxBUXI1NF9kaEJjSjFCazVPUmpDWUV0VElIMmdTYkc2Q3Z4bThIU3k0V1hvcC1iZWtkZ3B0UEtwUUxISzFlbkwzX0JqUWhtN1B4aDhW0gFiQVVfeXFMUHFvaWptNjhHX3MzTUU4Y2JyeFpCQWQyRWo0T2hQNHQ0S1U0T0diVUVSVXZ5ckZPcmMwMUYwdkVWeUxheUprUkRPOFRqV01wY0ZWekMtMnFDZWN3ZDlaZGMyM3c?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "對聯儲局理事不依不饒 特朗普再表態欲炒庫克",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LYTdFUDMwa1NHZ3ZRLVdkZW9VeWJEZWdBbFhkY0xIZmdkZ0NkUkhmc0NWcTV3dHZLdWRSUU5FeGh0dVVXenQzM0ZxNjJHNEtqMDVhSzFfUmVoY1Y3b2JlSC1WaHZMVnRMNWlPQkpzS3h2eGpnSEUxQw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       }
     ]
   }
