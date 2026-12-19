@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 05:56 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 18:56 HKT",
+  "updated_et": "Dec 19, 2026 · 06:24 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 19:24 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -196,16 +196,16 @@
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "彭博：黃仁勳復職女兒黃敏珊變和善 曾被指遭英偉達員工投訴嚴厲",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQUUhqX01tZDEyQXJ3VllLcnh6TmFpZ3h6RU5qT3RON3FPTmE3VWdfTWJYR3RRc0hZYlhNckt1YmY1TnhLNnNLSklZN0NKSkcwcE5kN203TFFfd3NCR0JJa2RqZGoxYlVHVi00TmF1bW0yT2ZfT2NWNE4tU2RzUTE3aEUtTmQzN3NIbTJTcy1UbGRicDVpWUNUcWcyZkRZUF81X2JWOWhpcWxZXzU2WXJfTFllNF8xTzZfQUFNRzFVQUhKaTJYdHBjQ2R6dEt6andyS1VwQW9RUjVxejUyZTlEek5rcXpidjVGU0dtazRNZnlNM1dtY2xYZS1KNTJpT2ZTeXhMbzAwNkpJS29yT0l0V1MxSEIwTk14SVZjeWF6akdIR3h1MEhnbkphRDBpZDc2Rmx1aEZxTV9uUkhfUlQ4NHhoNHJYRG5vR3cwZU51cllWS3VxQmpkMS1fRFgxTDF4Z0hCR0JnYjgzbzdZZndZNU5sdVZWYWRpbWFPTjhQMjJNX3RxaE96VDBuR3FmcllNdTIxMVdwOHBabEFGcWs1V0lOMGpoTHhXa1pRdmZ3dk5jaFZ3WkZ4S1p0VHdqRU9VVzJmY3ZqM1Y?oc=5"
+        "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
       }
     ]
   }
