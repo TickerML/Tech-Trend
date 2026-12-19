@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 06:56 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 19:56 HKT",
+  "updated_et": "Dec 19, 2026 · 07:32 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 20:32 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -495,6 +495,37 @@
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "做空機構再點名輝達！控替亞馬遜800億美元採購買單 恐陷「自己賣晶片、自己借錢」循環",
+        "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPdXVudDVHR09OZ3ZDeVRPSnFZMlhKUERQbGxGaVlNODBBRE1teHVVREF2SnkwcU84aWJkRVB5dkpWRmczSTJBUVBUS3gwaFlyZVlQc2M3VHBJZUJFcnZkV2tQMXlUdEV5bHg0MTE0SzdUc3BQVFF3SGR6TmZnNGJ4am5sZmpjNkNqV3QtSUcwXzVJc0JVNGNuWDA4b1AzTDEyZG8xazJjTTlNVDBVLTl5OE91NnBOWW0zZHc3b1UwRmlwTHNYTjUzWVdQdG1oZ0xNeVhVa1U3ODlMNFpndW5jN2tWcW5GTkZ2OW9UeGlHMGFrWWJGWXpzZU5ZRHR0Zms2SWpXUkowNTZnX1BKRHE5clFBbG5DMmIyQnY1YTNQV1MtMGRFMDlCdDAybXh0MlBoY1RuY2JwQzhpNVhmekQ1MDRsX0RLRTFfTTNqTkViVjJtR1FOdGFNb2pna0pwVVUyeDRuU3RqcTVYYkFJSUVjZm4ycV9za2lqZGdwaC1ISVQwYWUzX3lBWi1vV0Z4N1h6U2U0NmwtUXhJOVdBSExudXpyS3RPaGl0MVBxSUVFNEthMk1xSU5WaTRSc0pVWmE3aGk2VWhiOHQyVVRNUzFqYzBORzk3eklVUU5GaTVtc1UxRC1H?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR09zeUZPRURuNjJ1LXhPWEZWOW9rUS1SUzdjZ3VTZ2dkSDNvZ2x1ZjBaZmhDZGJjQmo3YzRrTWY3czBqTG1nZFNkcTRwVHhVVHhjMzI4dkw4S3BJM3VsVGF1ZlZFNUhDdnc?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳出軌｜黃敏珊傳火爆變和氣 不再狠批英偉達員工",
+        "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNYjdMQjAzLW1uYXNWUWFOaTUzMmd0cHN1VjY2bTdBTmxKQ1RFQWhITFByTGRqOEhaR0xzb3FRYlotODhxLTlSNkI5N0luOHk5MFJIRnc4bG5kR1lTc21YcFp3My01MUVqYWU4X3NiZmhMM0p4T2JaQnd5aU1FenlXWnR4NGFEMGxZLVNwenlwNnFJUWlYdm9pcUdoMzktX3kwb3R0XzZzWkpIRExZbWlMVlFTeHJiSUZlTXFXQkVyWUZXY3VBQ2pDN1dBSzJFUkJkMmtDTGMyQ202amlvVG85dzU5VXZ3WlZQZmtDcDlFMVFzM0ViZ3hKZjdnRkllMDlJbmFiSVl2dnFZeklVNzFYejR6RENVNzdQYlFFS0dISzNRSW9wa1VDUUtGMjRCZjdhMTNFLUFhaWxSZHFHM0hkNC1xTWo5S296eks3d29DNG8yWXhWM29UWFh2X0d3anMwUDRYa2h6Nmg1U0daazVwdUF0aHdaVktm?oc=5"
+      }
+    ]
   }
 }
