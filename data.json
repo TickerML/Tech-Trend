@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 18, 2026 · 11:48 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 12:48 HKT",
+  "updated_et": "Dec 19, 2026 · 12:26 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 13:26 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -142,8 +142,8 @@
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.33,
+    "zn_change_pct": -0.04,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -209,11 +209,11 @@
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -499,12 +499,7 @@
       {
         "tag": "AI/TECH",
         "title": "GoodVision AI敲響納斯達克收盤鍾慶祝公司上市美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM1FyT2pLY0tjcjRCRUZnX0hidV9JenVBSUlFaXVVeXhZQnJiQm9nYjlCVGUzbTN1dmhacjJFc3pQdGZzQXQ4Y2ZkaG5mWnM3MmJvWkVNV051ZUhMYmY4MG5QdHVZS3VmMjc2ZlYxR2FfWFpVT3hfRmlTaWNDenpoVDAzQUVDUEd5cFE?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNm5qeGJBb1oxb0dZQ1J6V0FpbFk2RWR2SFVXS0hMeUhaNXBRSUFJQUNtS3M4Y1FadjY2Z3RmUTdLajBiV0hWSlNmdzdzVDlyQTdfTEc3eHpfNmZscmJfb00xOHRmS3dCb280dHNTWW5FRjNYcTI0alltY3dSWGpXVDhUS213NlhMNWc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -515,6 +510,11 @@
         "tag": "SEMI",
         "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
         "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
         "tag": "AI/TECH",
