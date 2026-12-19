@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 09:58 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 22:58 HKT",
+  "updated_et": "Dec 19, 2026 · 10:28 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 23:28 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -503,11 +503,6 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達晶片「只租不賣」更好賺？ 分析師揭獲利盤算| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjQWdFYnc4SzRTYklVMml6cnJETGdWb3FtYzV3TVhYeWxHRHRDMEJUY0RuX1hqMzgzV3ZDQnBHemQ5QVdDRW9yY1FySVdYNmtr?oc=5"
-      },
-      {
-        "tag": "SEMI",
         "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
         "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
       },
@@ -518,8 +513,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "做空機構再點名輝達！控替亞馬遜800億美元採購買單 恐陷「自己賣晶片、自己借錢」循環",
-        "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPdXVudDVHR09OZ3ZDeVRPSnFZMlhKUERQbGxGaVlNODBBRE1teHVVREF2SnkwcU84aWJkRVB5dkpWRmczSTJBUVBUS3gwaFlyZVlQc2M3VHBJZUJFcnZkV2tQMXlUdEV5bHg0MTE0SzdUc3BQVFF3SGR6TmZnNGJ4am5sZmpjNkNqV3QtSUcwXzVJc0JVNGNuWDA4b1AzTDEyZG8xazJjTTlNVDBVLTl5OE91NnBOWW0zZHc3b1UwRmlwTHNYTjUzWVdQdG1oZ0xNeVhVa1U3ODlMNFpndW5jN2tWcW5GTkZ2OW9UeGlHMGFrWWJGWXpzZU5ZRHR0Zms2SWpXUkowNTZnX1BKRHE5clFBbG5DMmIyQnY1YTNQV1MtMGRFMDlCdDAybXh0MlBoY1RuY2JwQzhpNVhmekQ1MDRsX0RLRTFfTTNqTkViVjJtR1FOdGFNb2pna0pwVVUyeDRuU3RqcTVYYkFJSUVjZm4ycV9za2lqZGdwaC1ISVQwYWUzX3lBWi1vV0Z4N1h6U2U0NmwtUXhJOVdBSExudXpyS3RPaGl0MVBxSUVFNEthMk1xSU5WaTRSc0pVWmE3aGk2VWhiOHQyVVRNUzFqYzBORzk3eklVUU5GaTVtc1UxRC1H?oc=5"
+        "title": "輝達晶片「只租不賣」更好賺？ 分析師揭獲利盤算| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjQWdFYnc4SzRTYklVMml6cnJETGdWb3FtYzV3TVhYeWxHRHRDMEJUY0RuX1hqMzgzV3ZDQnBHemQ5QVdDRW9yY1FySVdYNmtr?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "對聯儲局理事不依不饒 特朗普再表態欲炒庫克",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LYTdFUDMwa1NHZ3ZRLVdkZW9VeWJEZWdBbFhkY0xIZmdkZ0NkUkhmc0NWcTV3dHZLdWRSUU5FeGh0dVVXenQzM0ZxNjJHNEtqMDVhSzFfUmVoY1Y3b2JlSC1WaHZMVnRMNWlPQkpzS3h2eGpnSEUxQw?oc=5"
       },
       {
         "tag": "SEMI",
