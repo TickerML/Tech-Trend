@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 03:20 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 16:20 HKT",
+  "updated_et": "Dec 19, 2026 · 04:01 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 17:01 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 28118.25,
+    "price": 28126.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": -0.04
+    "change_pct": -0.01
   },
   "us10y": {
     "yield_pct": 4.98,
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,19 +497,9 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "納斯達克100指數年度調整下週一生效：Anthropic、通用汽車等5家公司獲納入",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeWhTcE9QZjA5RGZjaTJGS0w3b1ZDdzJ4TmxGZC1WTUNYcnZKN2w3bzFVdDBTSHAzVmNxWXBWRUhnbHVPT29aM2NQMGx4VGE3cEQ3QjlsbkNQd0d5T0daVkczT2RybUtVcmRjSC12cWdDWTRULW9IcHp5MDFNQm1xeWphWkx1RWVBNEE?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
-        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
       },
       {
         "tag": "MACRO",
@@ -518,13 +508,23 @@
       },
       {
         "tag": "AI/TECH",
-        "title": "美股走勢丨道指高收600點 納指漲1.92% Anthropic飆12.8%",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UcVdEZHcwdmpXRGlfYnI5Umx0cHNwTkV0OWk0UHllYURNeXAtYWdPYjFzOTBLOFVEMWpWTUxLWUNxTTdsa1VsUEdaMmhrdzVnTjM5bUlQNk1CWkRLWmFZ?oc=5"
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達AI算力恐流向解放軍！黃樂企業網絡遭起底 牽出中國政府千億資金",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RMlByWTg2Z29iN2YwcVZWS25PTUplei05UEVRQzhjM3Q4WEVSUndnendFSV9ERjZ6dC13QzFJMEQ1RzJHSGRLWkRyZER6UHRGY3c3cGVXR09zQ2c4Zjg00gFkQVVfeXFMT01HaWFObkd5RDJJaGh4d3NnMU5ITHlfUUxITXFLQ1FrSTU3NktRVkVTWEtqUHZyRTdBVjQtanViTU5ZN1o3WGw3a1lINFZPbXNUbmFSSGt1QmdaZDl3Q3ZpMzg3VA?oc=5"
+        "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
+        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳出軌｜黃敏珊傳火爆變和氣 不再狠批英偉達員工",
+        "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNYjdMQjAzLW1uYXNWUWFOaTUzMmd0cHN1VjY2bTdBTmxKQ1RFQWhITFByTGRqOEhaR0xzb3FRYlotODhxLTlSNkI5N0luOHk5MFJIRnc4bG5kR1lTc21YcFp3My01MUVqYWU4X3NiZmhMM0p4T2JaQnd5aU1FenlXWnR4NGFEMGxZLVNwenlwNnFJUWlYdm9pcUdoMzktX3kwb3R0XzZzWkpIRExZbWlMVlFTeHJiSUZlTXFXQkVyWUZXY3VBQ2pDN1dBSzJFUkJkMmtDTGMyQ202amlvVG85dzU5VXZ3WlZQZmtDcDlFMVFzM0ViZ3hKZjdnRkllMDlJbmFiSVl2dnFZeklVNzFYejR6RENVNzdQYlFFS0dISzNRSW9wa1VDUUtGMjRCZjdhMTNFLUFhaWxSZHFHM0hkNC1xTWo5S296eks3d29DNG8yWXhWM29UWFh2X0d3anMwUDRYa2h6Nmg1U0daazVwdUF0aHdaVktm?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美股走勢丨道指高收600點 納指漲1.92% Anthropic飆12.8%",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UcVdEZHcwdmpXRGlfYnI5Umx0cHNwTkV0OWk0UHllYURNeXAtYWdPYjFzOTBLOFVEMWpWTUxLWUNxTTdsa1VsUEdaMmhrdzVnTjM5bUlQNk1CWkRLWmFZ?oc=5"
       }
     ]
   }
