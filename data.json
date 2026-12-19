@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 05:55 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 06:55 HKT",
+  "updated_et": "Dec 19, 2026 · 06:19 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 07:19 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -507,6 +507,11 @@
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6T1NNSG5VU3QtWi1sRFhGbFVsOGh4ZEt3MHpQQnJWejk4dVdIMWhoVnZnU0tDYjItSTNGeDFNbmJ4bEVqZ1BkZ2lqX0VJaXlQazdrS2hRejRpZG45dEdYMHpFLWJySFJXUWJuWmJOemtNSENr?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "Claude iOS應用部分用户無法通過蘋果賬號登錄美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzlSMUVSVGc2cFhEenFPdTJDXzN1dDM3QkFrZUN3UkFFZ0dpbjFVQWNiQ1FrRHdmc2VvcTF5aHlTTkNLZE80YkN6ckdIT0ZyNUltR2RMbUMzTENQYjhoaXpkU2lmOWJ1SXJHUkZhTjJVeFNndWswRHNVNW52YzhfdVBLMXVZM2E1Wmc?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "市場或低估聯儲局加息幅度：股票估值更具吸引力！普徠仕投資策略曝光",
         "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbksxNWlDQVJ0NjZYamlwM1RfSGl1MHI4TFlfSXJKNEhsYkotNUE0SDk3RVl2ZjRDcUxzTzZlN2JIU1o3LTVFN0NUV2tuRHRnUVlOSGJXQlMtZWlJR2k2YkwwVnYxaDN4clh1Q3hJOXdmai10dnd0YVB4RDROc094LVE2N0FuVV8wN3h6UU9wWDh6a1pWNWFzMkU0YkFoTnJEMWhwY05kaFM4TXBoU1VjYnNyZGtLM3g2R3Z5bWk4bmFZMXJqbUtfbnhrY3N2R2tpaVNtTXFwS0t6SFcwSHRyb0l3YmViOVdBaDh4U01FVE9tb2huOF9Db3pHVUdWMlJOcVFZTVFKblNzdnFMR3ZJMzQxb1hLUnJJRXRWQVhQNnNza2NDb1Jibnc0dlJuWTJ2TmpzSmtFOGxxN3JpNUVndVMxMWd3UQ?oc=5"
@@ -520,11 +525,6 @@
         "tag": "AI/TECH",
         "title": "AI 投資疑慮緩解！美股連三漲期待耶誕行情本周盯PCE物價指數| 全球財經| 全球",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VTjEyU1l1d3dza3BmakVjR05mUEY0ZU5RcHg1NTd1Z3ZidkRfeW9KX29BNzgxOUpCWWxZSk80NWlGdGNvNHRrbHBXR0t5YmpR?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達傳轉型「包租公」！Bernstein估比「賣鏟人」更賺錢、但也背上重資產風險",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
       }
     ]
   }
