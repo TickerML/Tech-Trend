@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 05:15 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 18:15 HKT",
+  "updated_et": "Dec 19, 2026 · 05:56 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 18:56 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -196,8 +196,8 @@
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -208,11 +208,11 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -507,9 +507,14 @@
         "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "華爾街10大投行看2027美股 德銀最樂觀喊9000點、小摩下調目標最保守",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPRzZ3VEJNM3JWb2l0V2ZPU0xUQVdzZ3ZJeEJhVDJMZlpibm1mXzNpZzFQaGZNd1liZG5hOVlFdk44VC1HWjg0SU5veHMtQXZkR2NOZXZlcVMyYWExTWdpeVN2VmNiNFBzUDVZOFlUME1ENzI1MVJDU3FDQU4wTmN3ZVdRSnA3LWxTdS1GTGNOb3p3eWtGMm9sWklmbmptUnZHVHF5OEdCLVRRVDRWVlZiQ3dxTHZKSVJROHJ3U3dJVi1DWkdndzdyZmZRWHZQUnExdUFNa3VfYVhRS1B3dzVTOEVxVFcwSUlWa0Nla08xLWtMTERwb2dnTmpVb0hod2hVLXpkOWp5MWZpRENVRk9XSENNVGJnYlZKMmlXbGFDZ0dCM1Rpd1M0VWl0TFhTRUZLWWdpRWs4NzgxR2ZOYV9qVnZKYU9aTlhQZ1VZZHZLYmprVTFZbVlwTmIwQUk0NG5vVUp1V2Q5VEhmdTFEMEFIRU1mS195Tjdrd1V0eTRlcG5kNEYtanNyQUJCNU5hejc2RWtzT092cw?oc=5"
+        "tag": "SEMI",
+        "title": "做空機構再點名輝達！控替亞馬遜800億美元採購買單 恐陷「自己賣晶片、自己借錢」循環",
+        "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPdXVudDVHR09OZ3ZDeVRPSnFZMlhKUERQbGxGaVlNODBBRE1teHVVREF2SnkwcU84aWJkRVB5dkpWRmczSTJBUVBUS3gwaFlyZVlQc2M3VHBJZUJFcnZkV2tQMXlUdEV5bHg0MTE0SzdUc3BQVFF3SGR6TmZnNGJ4am5sZmpjNkNqV3QtSUcwXzVJc0JVNGNuWDA4b1AzTDEyZG8xazJjTTlNVDBVLTl5OE91NnBOWW0zZHc3b1UwRmlwTHNYTjUzWVdQdG1oZ0xNeVhVa1U3ODlMNFpndW5jN2tWcW5GTkZ2OW9UeGlHMGFrWWJGWXpzZU5ZRHR0Zms2SWpXUkowNTZnX1BKRHE5clFBbG5DMmIyQnY1YTNQV1MtMGRFMDlCdDAybXh0MlBoY1RuY2JwQzhpNVhmekQ1MDRsX0RLRTFfTTNqTkViVjJtR1FOdGFNb2pna0pwVVUyeDRuU3RqcTVYYkFJSUVjZm4ycV9za2lqZGdwaC1ISVQwYWUzX3lBWi1vV0Z4N1h6U2U0NmwtUXhJOVdBSExudXpyS3RPaGl0MVBxSUVFNEthMk1xSU5WaTRSc0pVWmE3aGk2VWhiOHQyVVRNUzFqYzBORzk3eklVUU5GaTVtc1UxRC1H?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR09zeUZPRURuNjJ1LXhPWEZWOW9rUS1SUzdjZ3VTZ2dkSDNvZ2x1ZjBaZmhDZGJjQmo3YzRrTWY3czBqTG1nZFNkcTRwVHhVVHhjMzI4dkw4S3BJM3VsVGF1ZlZFNUhDdnc?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "黃仁勳辭職11天復職 美媒揭英偉達董事會信件：後繼無人必須回巢",
-        "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxOdHhBZUtrbTBHR2YxcUlDZ0JTVGY1ZDJBTW1tZTlmTU5FYXRMeGUydTZEMU5rZjgwUVI1RXpRNC1VQk9NTm9US2YwVFIxQ19rR081SkxxaldPZzFnNjZjQk56TnBaOGpjUHh6RTNhMVBmV1VFdnd2d0V0MVBFcEF3TzlZS3dtYW81NU1LZXd1NTBaNnpKVzdOcXZlS2xzY2VPQ2V5dE1rUTFXbXVsMWpVcHlpVEJNZDNuMklmaVhSa091SUZOVUZwXzliLU1ieW8wZm5raHlPWDVHcFNXdEVHT2NUUEZ2N3pHVmtpSXJlUjVvT2hWUW5OZ0w0Tm9NMDBHNV9UY3BkY0lrb1FiWXYtUUE3RkdidTF6ZUJOSUxVbk5qOGVPelNHMjBYQnRodW9LNlY4OTF2aHNYY0hmOW1yNFNCeUNKZGhPaThaMWQ3b2cwQTVUTnlQVFNVQkVqN2tmdExEU1NvbzJDZWdjVWluYi1VV2E1SHo5ZzRmSWxqRVhhNmlyNVhpclVkdm1JU0FNczU3RXc2aTJXcUpVNjhQeG8zZXBWMXByaXY1a1BQT3VOTlRXOVV0bWFpbjVHM1k?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR09zeUZPRURuNjJ1LXhPWEZWOW9rUS1SUzdjZ3VTZ2dkSDNvZ2x1ZjBaZmhDZGJjQmo3YzRrTWY3czBqTG1nZFNkcTRwVHhVVHhjMzI4dkw4S3BJM3VsVGF1ZlZFNUhDdnc?oc=5"
+        "title": "彭博：黃仁勳復職女兒黃敏珊變和善 曾被指遭英偉達員工投訴嚴厲",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxQUUhqX01tZDEyQXJ3VllLcnh6TmFpZ3h6RU5qT3RON3FPTmE3VWdfTWJYR3RRc0hZYlhNckt1YmY1TnhLNnNLSklZN0NKSkcwcE5kN203TFFfd3NCR0JJa2RqZGoxYlVHVi00TmF1bW0yT2ZfT2NWNE4tU2RzUTE3aEUtTmQzN3NIbTJTcy1UbGRicDVpWUNUcWcyZkRZUF81X2JWOWhpcWxZXzU2WXJfTFllNF8xTzZfQUFNRzFVQUhKaTJYdHBjQ2R6dEt6andyS1VwQW9RUjVxejUyZTlEek5rcXpidjVGU0dtazRNZnlNM1dtY2xYZS1KNTJpT2ZTeXhMbzAwNkpJS29yT0l0V1MxSEIwTk14SVZjeWF6akdIR3h1MEhnbkphRDBpZDc2Rmx1aEZxTV9uUkhfUlQ4NHhoNHJYRG5vR3cwZU51cllWS3VxQmpkMS1fRFgxTDF4Z0hCR0JnYjgzbzdZZndZNU5sdVZWYWRpbWFPTjhQMjJNX3RxaE96VDBuR3FmcllNdTIxMVdwOHBabEFGcWs1V0lOMGpoTHhXa1pRdmZ3dk5jaFZ3WkZ4S1p0VHdqRU9VVzJmY3ZqM1Y?oc=5"
       }
     ]
   }
