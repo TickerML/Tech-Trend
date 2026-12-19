@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 04:44 AM ET",
-  "updated_hkt": "Dec 19, 2026 · 17:44 HKT",
+  "updated_et": "Dec 19, 2026 · 05:15 AM ET",
+  "updated_hkt": "Dec 19, 2026 · 18:15 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 28126.0,
+    "price": 28118.25,
     "anchor_1600_et": 28130.0,
-    "change_pct": -0.01
+    "change_pct": -0.04
   },
   "us10y": {
     "yield_pct": 4.98,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
       "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+      },
+      {
         "tag": "MACRO",
         "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
         "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
@@ -488,11 +493,6 @@
         "tag": "SEMI",
         "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
         "url": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-        "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
       }
     ],
     "zh": [
@@ -502,9 +502,9 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemVjNWZjbktkdWh5MVhPd3NTT2w3UlI0WHlmWFVyaWxmcTlKRU4wNVdXMFlEM0lNOS1oWVBaZHFFQ1lrZkU1UDhyb2dGMHhmYUZWMGM2X21PckM5UmNVakdjYmNadjExdjVpMV9vYjNSNWZsczFfWWZhVnVYb2wwelBsVjNqTE5Y?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
+        "tag": "SEMI",
+        "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
+        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
       },
       {
         "tag": "MACRO",
@@ -512,9 +512,9 @@
         "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPRzZ3VEJNM3JWb2l0V2ZPU0xUQVdzZ3ZJeEJhVDJMZlpibm1mXzNpZzFQaGZNd1liZG5hOVlFdk44VC1HWjg0SU5veHMtQXZkR2NOZXZlcVMyYWExTWdpeVN2VmNiNFBzUDVZOFlUME1ENzI1MVJDU3FDQU4wTmN3ZVdRSnA3LWxTdS1GTGNOb3p3eWtGMm9sWklmbmptUnZHVHF5OEdCLVRRVDRWVlZiQ3dxTHZKSVJROHJ3U3dJVi1DWkdndzdyZmZRWHZQUnExdUFNa3VfYVhRS1B3dzVTOEVxVFcwSUlWa0Nla08xLWtMTERwb2dnTmpVb0hod2hVLXpkOWp5MWZpRENVRk9XSENNVGJnYlZKMmlXbGFDZ0dCM1Rpd1M0VWl0TFhTRUZLWWdpRWs4NzgxR2ZOYV9qVnZKYU9aTlhQZ1VZZHZLYmprVTFZbVlwTmIwQUk0NG5vVUp1V2Q5VEhmdTFEMEFIRU1mS195Tjdrd1V0eTRlcG5kNEYtanNyQUJCNU5hejc2RWtzT092cw?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "黃仁勳復職內幕：英偉達曾獲特朗普政府官員保證，復職不構成國安風險",
-        "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNbFBleGNjNXpIMVlVdVRjOTZ6SnFtYTFqWHZpdVVYV05nc29iY3lVdEVZam4zN3ZJYndhWEktTm1xbXNmMGRRSndGU2lRMFR6c2RBd3B6dkZFZktSZ05udGMwaGZ6VmY4dFlwZzhxcEVHd1Y1d2RuN3NmaXNpMzFENlRyb1VGOEJmMFA1U21HRVhMWXpYQVY4emM5LS1FQzNjS09NV1FMdjJhUHBHaEYwMU1kSzNHQmVlX0NLOXR1R1Mya1VxZzJfVkEyUm1jNGYxcWhuZWRzb0g3VzlYU1NsaDNKRVJWUDBDczdIazE2UElTQURvQXVDczRDXzl1VEVJU3B6WGJUQ2o5NVQzTmtJaFh3dk9XVUFDSmgzcXU3UzlPbXBReTl5TjMyQjRxb19tbTNtRFoxMXI5dFJEY1d3ZEwwU2U2cVhYNmpVbUdqdFotODl2SXgzYXZpb0NkZXlkcDNHVHR6UjhyMEZQT0lvVjVneU1rNlluRTUwS0RfTlYwb1NMWXRSd0U1N2RHV044dzFTaGlJVTRnZEgtWkQzbVhTNGxMeUJrZjRwMkxvX29YVTFvVVFjZTZxZlp0TTExVFdiMUw0SFBSakRJY0hFWW1MWlo?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股高收 納指升逾1.9% 美光績後挫逾6%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
         "tag": "SEMI",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達研出租算力創長遠收入 兼防AI晶片轉運中國",
-        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPRWJpdDBNbzVueWI3ZjJYUm15RTJMUmpybGVQNFhDZ2I4TjhkTUg2RW14U3NJTE04YldXWjBBQ2R4bVB3T2w4akRrZ2hNZERTMmlFZzh4LWcyUGttVHlsNnVDVzFaMGhXRnZiY1h3d1pyMUNxUFhNU09yOENXTU1BVkxhaVo2MkpYblpaMlctU2VIekRFOEZzeWx5RjRDbkNpdzdxUHJXUjI5VGdyWDQ3SkN5X2NpNjg1ZFN5dlFTdjhuSkM5WXJlcU5PLVhVWEZ4MDhaZXBILXpqWnpKM0NsaUhNa3BzWHFvM2dYX0RWNE5SeE9hR2VqS3BNUU9wWjBfY1NPY203Ni1hdzNiQUdQNExYSG8wbkdaY2RTeU9PeDlZZjZRS0pNakkweTRocnRjWjl5UVQwOVpqSnhKekRyaTNvWDZxdlU1R2hya2Q1bWh1Q3JtSVdVbnpsUkJfNUEwSWc?oc=5"
+        "title": "從AI狂熱到焦慮，英偉達的“驚魂”2026！",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rR09zeUZPRURuNjJ1LXhPWEZWOW9rUS1SUzdjZ3VTZ2dkSDNvZ2x1ZjBaZmhDZGJjQmo3YzRrTWY3czBqTG1nZFNkcTRwVHhVVHhjMzI4dkw4S3BJM3VsVGF1ZlZFNUhDdnc?oc=5"
       }
     ]
   }
