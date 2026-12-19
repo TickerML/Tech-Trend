@@ -1,21 +1,21 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 18, 2026 · 08:58 PM ET",
-  "updated_hkt": "Dec 19, 2026 · 09:58 HKT",
+  "updated_et": "Dec 18, 2026 · 09:39 PM ET",
+  "updated_hkt": "Dec 19, 2026 · 10:39 HKT",
   "qqq": {
-    "price": 667.39,
-    "close": 667.39,
+    "price": 677.9,
+    "close": 677.9,
     "change_pct": 0.0,
-    "return_1m": 1.59,
-    "ema50": 671.76,
-    "ema100": 684.77,
-    "ema200": 676.38,
-    "rsi14": 53.3,
-    "hv30": 44.14,
+    "return_1m": 2.79,
+    "ema50": 672.0,
+    "ema100": 684.63,
+    "ema200": 676.39,
+    "rsi14": 56.17,
+    "hv30": 39.69,
     "macd_daily": {
-      "macd": -9.02,
-      "signal": -11.21,
-      "hist": 2.19,
+      "macd": -5.89,
+      "signal": -10.15,
+      "hist": 4.26,
       "bullish": true
     },
     "macd_monthly": {
@@ -26,29 +26,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 649.96,
-      "upper_band": 675.47,
-      "lower_band": 624.45,
-      "dist_pct": 2.68,
-      "fractal_dim": 1.63,
-      "band_pos": "INSIDE",
-      "trend": "BULL"
+      "value": 650.93,
+      "upper_band": 676.31,
+      "lower_band": 625.56,
+      "dist_pct": 4.14,
+      "fractal_dim": 1.66,
+      "band_pos": "ABOVE_UPPER",
+      "trend": "CHOP"
     }
   },
   "tqqq": {
-    "price": 51.51,
-    "close": 51.51,
+    "price": 53.88,
+    "close": 53.88,
     "change_pct": 0.0,
-    "return_1m": -0.58,
-    "ema50": 56.04,
-    "ema100": 61.45,
-    "ema200": 62.26,
-    "rsi14": 50.79,
-    "hv30": 128.66,
+    "return_1m": 2.75,
+    "ema50": 55.95,
+    "ema100": 61.3,
+    "ema200": 62.17,
+    "rsi14": 53.83,
+    "hv30": 114.02,
     "macd_daily": {
-      "macd": -3.07,
-      "signal": -3.7,
-      "hist": 0.63,
+      "macd": -2.34,
+      "signal": -3.43,
+      "hist": 1.09,
       "bullish": true
     },
     "macd_monthly": {
@@ -59,29 +59,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 48.25,
-      "upper_band": 54.39,
-      "lower_band": 42.11,
-      "dist_pct": 6.76,
-      "fractal_dim": 1.6,
+      "value": 48.49,
+      "upper_band": 54.59,
+      "lower_band": 42.39,
+      "dist_pct": 11.12,
+      "fractal_dim": 1.61,
       "band_pos": "INSIDE",
       "trend": "BULL"
     }
   },
   "qqqe": {
-    "price": 114.13,
-    "close": 114.13,
+    "price": 115.85,
+    "close": 115.85,
     "change_pct": 0.0,
-    "return_1m": 1.92,
-    "ema50": 114.29,
-    "ema100": 115.46,
-    "ema200": 113.62,
-    "rsi14": 53.14,
-    "hv30": 34.28,
+    "return_1m": 3.43,
+    "ema50": 114.35,
+    "ema100": 115.47,
+    "ema200": 113.64,
+    "rsi14": 56.58,
+    "hv30": 31.06,
     "macd_daily": {
-      "macd": -0.93,
-      "signal": -1.06,
-      "hist": 0.13,
+      "macd": -0.53,
+      "signal": -0.95,
+      "hist": 0.42,
       "bullish": true
     },
     "macd_monthly": {
@@ -92,29 +92,29 @@
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 112.27,
-      "upper_band": 115.59,
-      "lower_band": 108.94,
-      "dist_pct": 1.66,
-      "fractal_dim": 1.62,
-      "band_pos": "INSIDE",
-      "trend": "BULL"
+      "value": 112.39,
+      "upper_band": 115.72,
+      "lower_band": 109.07,
+      "dist_pct": 3.07,
+      "fractal_dim": 1.67,
+      "band_pos": "ABOVE_UPPER",
+      "trend": "CHOP"
     }
   },
   "iwm": {
-    "price": 264.92,
-    "close": 264.92,
+    "price": 266.81,
+    "close": 266.81,
     "change_pct": 0.0,
-    "return_1m": -1.14,
-    "ema50": 272.14,
-    "ema100": 276.16,
-    "ema200": 273.39,
-    "rsi14": 45.75,
-    "hv30": 28.46,
+    "return_1m": -0.82,
+    "ema50": 271.93,
+    "ema100": 275.98,
+    "ema200": 273.32,
+    "rsi14": 48.14,
+    "hv30": 25.19,
     "macd_daily": {
-      "macd": -3.4,
-      "signal": -2.6,
-      "hist": -0.8,
+      "macd": -2.99,
+      "signal": -2.68,
+      "hist": -0.31,
       "bullish": false
     },
     "macd_monthly": {
@@ -125,11 +125,11 @@
     },
     "macd_regime": "ALIGNED_BEAR",
     "frama": {
-      "value": 270.88,
-      "upper_band": 278.24,
-      "lower_band": 263.51,
-      "dist_pct": -2.2,
-      "fractal_dim": 1.84,
+      "value": 270.79,
+      "upper_band": 278.13,
+      "lower_band": 263.45,
+      "dist_pct": -1.47,
+      "fractal_dim": 1.88,
       "band_pos": "INSIDE",
       "trend": "CHOP"
     }
@@ -160,9 +160,9 @@
     "change_pct": -14.67
   },
   "breadth": {
-    "ema50": 38.8,
-    "ema100": 39.8,
-    "ema200": 48.0,
+    "ema50": 50.0,
+    "ema100": 48.0,
+    "ema200": 53.1,
     "sample_size": 98
   },
   "fear_greed": {
@@ -170,46 +170,46 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": 0.99,
-    "ig_oas_z": 2.44,
-    "hy_oas": 3.71,
-    "hy_oas_z": 2.41,
+    "ig_oas": null,
+    "ig_oas_z": 0.0,
+    "hy_oas": null,
+    "hy_oas_z": 0.0,
     "ig_proxy_ratio": 0.8813,
-    "ig_proxy_z": 1.19,
-    "composite_z": 2.06,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "ig_proxy_z": 1.03,
+    "composite_z": 0.31,
+    "regime": "NORMAL",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 23.53,
-    "hv30": 44.14,
-    "iv_hv_spread": -20.61,
+    "hv30": 39.69,
+    "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.06,
-    "credit_ok": false,
-    "breadth_ok": false,
-    "hedge_status": "HEDGE_ACTIVE"
+    "credit_z": 0.31,
+    "credit_ok": true,
+    "breadth_ok": true,
+    "hedge_status": "RESONANCE_GO"
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Low fractal dimension signals directional bullish efficiency.",
-      "zh": "低碎形維度顯示上攻結構扎實，適合趨勢型策略運作。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "企業信用利差突破 +2σ 警戒線，強制紅燈防禦優先於股市反彈。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,9 +497,9 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "市場傳聞：押注聯儲局議息前10年期債息跌穿4%的倉位成國債期權市場最大持倉",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW1YSy1keHNnWW5lSEhJWTV3SU5EYmhkUEktT21DRlVlcTRzcnc1VEZDZnNOemg3QzE3MWZneHBZWld1V2NvTGd3YnRYbmo5WURpS0YzaC14Q1ZkRHhBbWJVMWhOMWFUWkdUWkxQMGpuQXBnYjZpRG9KNVBNME8yenVvc0VFTVNfZGtz?oc=5"
+        "tag": "SEMI",
+        "title": "輝達揭黃仁勳復職內幕！董事會曾與「這幾位」川普政府高層磋商、「未談」川普介入引質疑",
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNM0VtUm91ZUdWeDE5Rm9fbnNMYzAtSWFHOWdORFdkcDB4bzJlYjlnSTNvN2ljaUZ4MTNxSWxpaEFqOFFCQmdsaDMwamFQWGdXR2lOVjBYS09MX0llN3BRVmFWd2U3ck5QVHE1Vmo1Q09TRzdQemNnb2dHaDBab0IxZDl4VUp3TV9ZTkFzVkZWRXZ6TEh1LUU0WFItOGFpMXRzWkJKSWNmVjN4X1VVN1VMMy1KTGNBWnFYd1VuTEFjeUJ5bm9RN2RlNmg0NlZuNTBidHozNWlXWDhDMThJSDVhS085dWs2MU5Uc0dKc1ZDNHdJYWM1THZnQjZrU2ltRnc4TGpRckE5WEI3NnRZLS02TWZQX29xSFpZZE1pbUpGSVRBZ0lDRHFWMXFKRXMtc1M3bnp3c01EcHFOYVVwc3VTbDE2YXo4d1lORHcwWEZQejRjaTVBSU5nZ1FZOXNlZHdUR0JDTUVtclFSdGJrbU9HSjJjc3BsaE5TQ2psWjZtSl92UlJYemVqTWkwRVF6R0hNUlNaTklFeGM1MmdqSzMzdUIyNVc5dTRzYVBmQXdOdVh3eFU?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -507,9 +507,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TYnRkN1lHb09wZzM5Zm5iR2hvV3p2ckJnLUo5ZXl4TVFvVjh0dGR3MmVJOGRuUGFEMGNWRlZ1ei1pQzlPdS10QmxreHlPTVZ4VWNBcTFuVUF0ZVVtallQR3JKblNDdTA2dDdHd2YzMA?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達披露黃仁勳復職前美國財長曾與董事會討論安全問題",
-        "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPcmp6aEJEelVoQ3U1ejRiU2JMYTIxWnBNeUYyOS1NTkYxdmZSdlRnSlY0a1FCR2JqUFA1MjA2cG1mZkFQRlRFY2VlNndmVE9FYmlXUHI2SHlNVm9XanlmWXJ0c2QxRk9NTk02dWJzV3VzMWI0dGMxeVllX2tmWTF1VFhmVGpNSzFYZEJ5b0RoZTc2UzZqN3c5WUlFSTN6Q0NveWNwVnBTYnZCOG1lN0hzWVY0UDcwcnNCOEdMY2ZGQmFoTWJsaDBpN3lwQ3htckhrMmlFMVpYbEU5WTFFcjVsVkZDSVd5cmpyWXVkcVM1TzVtdjBHMVJwN1JNMHZSWmRwRlIybjZmY21XdDQ0dldBUC0zQzNYMEZDY2tNY2tEamw5Y1NNcU1NZkpHSmE4LTZ0S0xOS3Z6aE9JYUpmay1jOTVkQUY2WlVqRmU1d1ZJbDVOQXUxSEZtc1JuNzBqMzVXVk82ZnZnVmZPVXdBbVlVN0U0OHlKQlc4akQ0Q2hsYmJCQ3I1TmREQTJB?oc=5"
+        "tag": "FED/RATES",
+        "title": "市場傳聞：押注聯儲局議息前10年期債息跌穿4%的倉位成國債期權市場最大持倉",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW1YSy1keHNnWW5lSEhJWTV3SU5EYmhkUEktT21DRlVlcTRzcnc1VEZDZnNOemg3QzE3MWZneHBZWld1V2NvTGd3YnRYbmo5WURpS0YzaC14Q1ZkRHhBbWJVMWhOMWFUWkdUWkxQMGpuQXBnYjZpRG9KNVBNME8yenVvc0VFTVNfZGtz?oc=5"
       },
       {
         "tag": "SEMI",
@@ -518,13 +518,13 @@
       },
       {
         "tag": "AI/TECH",
-        "title": "美股延續漲勢，投資者對AI重燃樂觀情緒",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWx0al9aVk9ZTnAtX0pPQzU0NkZPajM5OVBGUzRSaWZqZ19nemh6Ty0yR3dSclpQNGRBQkZacEFWUTk0REhTaXdxV2J2Vmw1Qy1uWEdscDhhdzBCdlgybjdaeEF3UWVVSXRBZ0xPenVBZUJ6N2VGODcta1VFdFBaaFJpUGEzNFVqT19fWW1tX0V6aGxIQ3FkSEM0bS1mM3hJdkE2aDJocVBBTFo4M1U0c2MydmwtOV9la0pYU3R0U2ppNDNYNE45Z2VfclUydFJrVFVVdnBLZWFtMzluZmdvYUJ2TnJ4OFROTGVMbzJCN0w5SmdxVGQyaDZVejM0T191TWtFTHdOanFfWFg0b2VYaXBR?oc=5"
+        "title": "美股走勢丨道指高收600點 納指漲1.92% Anthropic飆12.8%",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UcVdEZHcwdmpXRGlfYnI5Umx0cHNwTkV0OWk0UHllYURNeXAtYWdPYjFzOTBLOFVEMWpWTUxLWUNxTTdsa1VsUEdaMmhrdzVnTjM5bUlQNk1CWkRLWmFZ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達信件指黃仁勳辭職後不久已與政府官員商討復職相關事宜(周凱勁報道)",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4ZmxkU1p6dXVWeW5tZ0doRkdXcmw4ajQyUERiU0lEY0JCaXR3QUpyTWE1T21qd0dvRTd5R3o4ZzRodDZOZnFNMlJtQ3k1ZGg0cjR5NE56MEduc0JQbHlYOFpXdU4yMWJvcnBjcA?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股延續漲勢，投資者對AI重燃樂觀情緒",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPRWx0al9aVk9ZTnAtX0pPQzU0NkZPajM5OVBGUzRSaWZqZ19nemh6Ty0yR3dSclpQNGRBQkZacEFWUTk0REhTaXdxV2J2Vmw1Qy1uWEdscDhhdzBCdlgybjdaeEF3UWVVSXRBZ0xPenVBZUJ6N2VGODcta1VFdFBaaFJpUGEzNFVqT19fWW1tX0V6aGxIQ3FkSEM0bS1mM3hJdkE2aDJocVBBTFo4M1U0c2MydmwtOV9la0pYU3R0U2ppNDNYNE45Z2VfclUydFJrVFVVdnBLZWFtMzluZmdvYUJ2TnJ4OFROTGVMbzJCN0w5SmdxVGQyaDZVejM0T191TWtFTHdOanFfWFg0b2VYaXBR?oc=5"
       }
     ]
   }
