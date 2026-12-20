@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 04:43 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 17:43 HKT",
+  "updated_et": "Dec 20, 2026 · 05:14 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 18:14 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -497,24 +497,19 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 新聞精選",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "蘋果Siri團隊：正研發新一代AI智能體美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGJUd2g4N2wyTllCdms5endpcXVVWFh1TUlkUmVTOEZyNHBLck94RVhEYzgzZ1JFRnp6MGc5bWZfQVZXRklaRndCRnJWZ0pjLS1jZ1ZzamxRbnU0WHlfemZGb3d6UUxmUUwxd1hLSVNpWmFLcHFxY0JXTXkxTVpKaHUxQi1TUUNCcGc?oc=5"
+        "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "【美股盤前1218】AI晶片股強勢反攻，那指大漲4.14%，科技股帶動美股全面反彈｜豐雲學堂2026 年 12 月",
-        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPaWNzUmxUUVZzWGFSOFB0eHhWUHNhQWlBQnZ1RS1PSVpLNEtTVU5sY1FiM1QwNkZPa3luQjVZUjJReHJDcERtNFBTMEFkNEJJS2lvUGFmR1dWWllUWVBjY0dvSDFDSUszSkkySnREMkJPd3NUQlpTOC13blpYM3NVQVVPUklaNzZoQ2t1anE3RXpHbk51bVoyWVFUZlpTWWRQSi01bkxjeXRWbXYxZFZseGV5X2dUZXl4TU85akdFUmZremN4Ylo1d0JDeEVBZ09haEU3UXVpNDVkcjMyYTZrTnl0THpFNTBBR0FLeW5MNUdQRFhfNjAwLWdocnR1ZlZObHZJaXpzVGdydU5jUHFSUXRJeWgyaW9oMVNVZ1c3a3Q3ZHdIeW5TbVItTFBBODJkb0ZySUFZSFBKbE1VdzFOdXZfSjNTYzdxaXRWYjAwR0dFSmJlaGJTdkd2c3lla0RWRUFJQ2lxWnJmRXAxdWs4a21leV9hZ1ktWnRKWUNtcTV1STFMNmYzU0VTQU9KcXIwV3VCeW5sN0FoNU9hclozNVhYNnV4b0hybzFNUmx5REFfQzZGWl9oQ3B0eHlQbTg0TVU0cDh1OXhVWXI4YTh3Uw?oc=5"
+        "tag": "AI/TECH",
+        "title": "蘋果Siri團隊：正研發新一代AI智能體美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGJUd2g4N2wyTllCdms5endpcXVVWFh1TUlkUmVTOEZyNHBLck94RVhEYzgzZ1JFRnp6MGc5bWZfQVZXRklaRndCRnJWZ0pjLS1jZ1ZzamxRbnU0WHlfemZGb3d6UUxmUUwxd1hLSVNpWmFLcHFxY0JXTXkxTVpKaHUxQi1TUUNCcGc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -525,6 +520,11 @@
         "tag": "MACRO",
         "title": "Tom Lee：美股风险回报比仍具吸引力，不应对市场过度悲观",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9PQ05RXzNpWFU5aEdESFdSSG9NYUVCcm5OeDdmWEtKckhtM1VUNWFCLWlLYmVMYTA2bEJWTkpFcEs5UWJvbWVLX055RHk2Q0huUE1wWk0wbWVtaGIyYnp4MGY1MkI0Zw?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "突然大漲反而危險？美股再現99年罕見走勢 前9次隔月表現出人意料",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wUHdQU0gwYy04OS00azZ5enNrUW9hWERKdHVTakFvVEFqZDBIdHpsWlhNd2x5QkdUb2M4alZYMFVjb05VSGR3WHc3d0RrMDBna0lyRE5xbHBBVW5pWEFN0gFkQVVfeXFMTXlXUEZ4eXJpdHBBZjVMbUlqNHpsb2V6VVVIWHlZX1J2ZUd4M3B2RGxqRUk3WGxHdU5rUUkzdDRwLXp5UW1JbXcxNnJCeWN0bUw5dU4ydFdydHp5VkNxQzRkZ2piMQ?oc=5"
       }
     ]
   }
