@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 04:28 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 05:28 HKT",
+  "updated_et": "Dec 20, 2026 · 05:15 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 06:15 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.5,
-    "change_pct": -0.4,
+    "rate": 161.69,
+    "change_pct": 0.12,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
       "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -503,6 +503,11 @@
       },
       {
         "tag": "MACRO",
+        "title": "美股本周3日半市 關注PCE物價指數等數據",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcm55c2VHNWprMGEzN25hOEdwRGFnc18yNDVsX0RRVkFKdVgyaVRlQ1lyWEtwMEVHMVFleHNCZWNDc0Z4VmYxdjlYaE9sVE1rU3dNdWloUUs4SU5sLUNnREdDSm1rQ3NZVF9RNVcyMDdLeGxBV1ZBY0lyWVNMQ0hLTnF3WElQUnc?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股「快錢」回流 反彈非轉勢",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pxR2VmRnluQ2t6M3I2cVlqMVpCU2JqUHplOHI3dXVMa2M1TkdRaTBqZ1ZxanJjWWlpRUNOZ3lBTkpiTXhYWGtzNERYMDh3TVZhZVFUU09lMHZ4TU9ibklKTUtPMWlqU1RFWVhuNUdBdkFxUURmUmRxNEtNSjdtWURPMXM1N2pSQURLMEs2eHRHSTAyNTFyRndsN29jY0ROX2owMXBqUDhtaFByY2JXYVEyQjdyUU8xR1lKdmFnQXZqdm9CMFloWUo3eU1uUjdzaE1idjdwb1V0OFMza1FqMkhnU25HY2VtWVFMS2RWeFRybFhMSzEzTHZaUmw3QmJJT20zS1ZNOA?oc=5"
       },
@@ -520,11 +525,6 @@
         "tag": "MACRO",
         "title": "美股面臨投機活動升溫考驗",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY29FYjNaSnVkLUVMRXpzeUxXLWlXRHVWSmxTUUVuM0RoREhuNTJHaXhpSDRUdkJRUk40YlpycnVkX3ZsTlJxUDZxcDEtNzl4YnNqdG94c3JHcnF3OHA2Q0Fic3VLM1ZQYjFyTHUzWVJaRnVFOGVNM2prVmNFbnNyM3ZDblFya2M0UkZZRHFuR3dzYy1va05BQndDSHFxYV9kbmZBUkhCRVc1MDhZVjJnei1FQnNNRkcwZlRGQlN4R2JHaXkxZXAtb21yREtzMFY0QXNpWWFkTFVxOUNxZDlra2xGTVBYaGtqa3hoQnB3?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEQ3RlJ3RFJ3V0FVaFpJcVFaMVpHN3FIVXFIRXBicnZxT0MtTlBrSENYanhGX0VJNzZ2TXQxRFBWYXFmWUxPZUpDcy1FaDlMbzQxRnlaQnItbHNNSlM1THR5SGx0bGdjUkFDYzlpMVN6aVNCUDhoRVRHOW1LSHc0TTdCeHQ2MVpFYU5yVks0azUyTENNMzh3UzhhZlZmNmM?oc=5"
       }
     ]
   }
