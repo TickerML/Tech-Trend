@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 01:28 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 02:28 HKT",
+  "updated_et": "Dec 20, 2026 · 02:16 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 03:16 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -465,8 +465,13 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      },
+      {
         "tag": "SEMI",
-        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
         "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
       },
       {
@@ -488,18 +493,18 @@
         "tag": "FED/RATES",
         "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
         "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Google launches Gemini Helium AI model that can cut coding costs",
-        "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html"
       }
     ],
     "zh": [
       {
         "tag": "MACRO",
-        "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
+        "title": "美股「快錢」回流 反彈非轉勢",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pxR2VmRnluQ2t6M3I2cVlqMVpCU2JqUHplOHI3dXVMa2M1TkdRaTBqZ1ZxanJjWWlpRUNOZ3lBTkpiTXhYWGtzNERYMDh3TVZhZVFUU09lMHZ4TU9ibklKTUtPMWlqU1RFWVhuNUdBdkFxUURmUmRxNEtNSjdtWURPMXM1N2pSQURLMEs2eHRHSTAyNTFyRndsN29jY0ROX2owMXBqUDhtaFByY2JXYVEyQjdyUU8xR1lKdmFnQXZqdm9CMFloWUo3eU1uUjdzaE1idjdwb1V0OFMza1FqMkhnU25HY2VtWVFMS2RWeFRybFhMSzEzTHZaUmw3QmJJT20zS1ZNOA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美國共和黨參議員加大對盧特尼克的批評 並質疑輝達可信度",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOTURmX1Rwcm1vdnhRUFREcUZ6VWtuNGlXOGdVakVEOUNBOUJXRXB6T2ZWWVJKLXU1LVBGNHlWaVN6U1V4dXpqRkV0RjRlMkV0WXJKaU16Y2VNS1VzdDNIbVJfZFZNVEw1OUk4bFZvUXZhajJXWkxMQktCX25Uc2ViVVJsaTdWVy1WdVNCLW05T01ETjNXWkdRUllmV1VKT3BneUdXU0tWSENoOGdlcHYzdEVsWHNZdTA3eFpPNUc4TjJwOENEWUVuQkxkRHhqbkRqaXFNa0YwdllWMzlpMWY2ejNtSUViSkVjUUFRS0JNRkNnOVRMRjZnLVJjVEx5aWMxN3JYT1RRTE5oeFlxOHR4eThfZFZhZFhhSGExS29Wa05WN044R2pfVnBGVmFleWVnLTlDQi12REJVUmdtWWotTHB5TW1mbHRnVmZtTXJvY2RySFV4dGZNVVdKZndRbktILXRRUGFKV0N5MzYyMktZcVdRT2JxTDRJVG94SmJUb01mcXJKOFhuNzF3NlY4dHB0VUlVWWduRQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達董事會：恢復黃仁勳職務是因為「別無選擇」",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbERLclgyaXc1TnJFSWtpUXdJTUFaNTdieWktRGZKUEV5UTh0YzVGaEFRdzdHeHJ3LUQyRXR6RXRWOTd6VUdmbXNkdlRwdlg5WGhnNXQ3R3JTSVFfUzFreVJDcG42aG5Ra1dpckt0VkVhdWtOeFh5TjJldw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股年底還有漲勢？巴隆點出利多帶動反彈",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE94VUxYM2dXWjM1YmJzbk0xQk94c3RVR0I2SGVLdDRkTmdmeXU1OTVKRGhZS0hqb2NvbnctZ3JPdWxtV0R1M0w1WEpIaWc1aE1fRUpMVnB6VExKdjEx0gFiQVVfeXFMTmNJVnFxZjdtQlFZWHl1Zy1EQ21lbGMyNGlVUDFzT043dWE4NG9mR3Q2UldzQ3hrR0VpSnFGYnlxcHBxb0lHdFVfem5ab2sxYkhMUlhrTWJMZHZIRmVTN1Y3eFE?oc=5"
+        "title": "英偉達助以色列謝巴醫療中心建研究中心",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ERl9sRFBaSVl3Ym10WVk3c01xS2tDcXZnNGVoUmhIcklZcGdRWWFtVS1NLTBUdzhoUnZlZUtEWEpNaklpRWtYVjNfVkRGbnlnLXFybklqb0xpaUgzMVlsMDFYSEotNXY3aV9aNjJrOGpFYXhFdEg0?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "分析師：英偉達Blackwell GPU價格或再跌48%，仍可維持盈利 作者 Investing.com - Investing.com 香港",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhS0pXT1JEX0phQ0ZvSWozWGU0bDdEQ3JIUHR2UDZKUmd0VUNaS21SV3JHM0JydEYtMEI1cFJIUE91VlJ5VXFBZTg0MjEzWTJRQUlkd0NoNkdCaEpwdGlVajBaalJPcno0UTVaeWhR?oc=5"
+        "title": "英偉達董事會：恢復黃仁勳職務是因為「別無選擇」",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbERLclgyaXc1TnJFSWtpUXdJTUFaNTdieWktRGZKUEV5UTh0YzVGaEFRdzdHeHJ3LUQyRXR6RXRWOTd6VUdmbXNkdlRwdlg5WGhnNXQ3R3JTSVFfUzFreVJDcG42aG5Ra1dpckt0VkVhdWtOeFh5TjJldw?oc=5"
       }
     ]
   }
