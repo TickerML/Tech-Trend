@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 02:57 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 03:57 HKT",
+  "updated_et": "Dec 20, 2026 · 03:45 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 04:45 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -212,8 +212,8 @@
       "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,6 +498,11 @@
     "zh": [
       {
         "tag": "MACRO",
+        "title": "美股造好助港股喘穩專家：年底宜守不宜攻- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYzlDM1hOSEktWG84dWs3VUc4LXJfMEdfTXd4cHYyM1NTR190MUZmX2c5OVN2R1RYRXYwTzk1ZmhUWU5zLU81UHNfVHB2bGN3X3JyYndTTDhGQi1LbWxkUFY1eTJ3ZmhaRVdUaXZ0VlhEcFhTRGdR?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股「快錢」回流 反彈非轉勢",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pxR2VmRnluQ2t6M3I2cVlqMVpCU2JqUHplOHI3dXVMa2M1TkdRaTBqZ1ZxanJjWWlpRUNOZ3lBTkpiTXhYWGtzNERYMDh3TVZhZVFUU09lMHZ4TU9ibklKTUtPMWlqU1RFWVhuNUdBdkFxUURmUmRxNEtNSjdtWURPMXM1N2pSQURLMEs2eHRHSTAyNTFyRndsN29jY0ROX2owMXBqUDhtaFByY2JXYVEyQjdyUU8xR1lKdmFnQXZqdm9CMFloWUo3eU1uUjdzaE1idjdwb1V0OFMza1FqMkhnU25HY2VtWVFMS2RWeFRybFhMSzEzTHZaUmw3QmJJT20zS1ZNOA?oc=5"
       },
@@ -507,9 +512,9 @@
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMzZselRuOHU1azU5UWpJWUJvQlI1SEVVOFVfXzlSdm5jSXg2T0Z3d3lZWEJ4cEd0b2hXWHJsWUgzMGRBVW1RX0hnR0ozdHpRNjJwWE43dHF2OXJHaGZPNW9Cb0tMMDhHVjF6QTEzTW1FMjhxQkJFXzVjQm81YUFFTkZLLXpLVkxWcFdqMUtONlluMVY2Vm1veW5DYjhBaFV6VTdDR0RzbVNwd0lnbWNKN2VlWEJYcjJFRHdleEdSeUk5UXpYWWZTVG5QY2hRdGJoZTZlX0VkTm5JYUZXOWJndklfSENiSFJfRnQyM1M1RDVpdzUwMzNHOGE4aFdTMzlBLXA3RXBiQ05tSzFlek5pbE51c0JreThOd1VSU2ZYdk1HQkNjSTV4Ry1MX2Y?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美國共和黨參議員加大對盧特尼克的批評 並質疑輝達可信度",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOTURmX1Rwcm1vdnhRUFREcUZ6VWtuNGlXOGdVakVEOUNBOUJXRXB6T2ZWWVJKLXU1LVBGNHlWaVN6U1V4dXpqRkV0RjRlMkV0WXJKaU16Y2VNS1VzdDNIbVJfZFZNVEw1OUk4bFZvUXZhajJXWkxMQktCX25Uc2ViVVJsaTdWVy1WdVNCLW05T01ETjNXWkdRUllmV1VKT3BneUdXU0tWSENoOGdlcHYzdEVsWHNZdTA3eFpPNUc4TjJwOENEWUVuQkxkRHhqbkRqaXFNa0YwdllWMzlpMWY2ejNtSUViSkVjUUFRS0JNRkNnOVRMRjZnLVJjVEx5aWMxN3JYT1RRTE5oeFlxOHR4eThfZFZhZFhhSGExS29Wa05WN044R2pfVnBGVmFleWVnLTlDQi12REJVUmdtWWotTHB5TW1mbHRnVmZtTXJvY2RySFV4dGZNVVdKZndRbktILXRRUGFKV0N5MzYyMktZcVdRT2JxTDRJVG94SmJUb01mcXJKOFhuNzF3NlY4dHB0VUlVWWduRQ?oc=5"
+        "tag": "MACRO",
+        "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -518,13 +523,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "【美股一周前瞻】美股本周聖誕假僅三日半市 聚焦11月PCE數據",
-        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQOWdmdmVydEVDb3puNHdYTURwVGRNZldMQWtYM0Zocmd2QzBhN0I0QklIWWw4Z1Bpak05ejd0bXpkbnRiUGphdHRaWUxJYVpiY0JpNklqQnFvWW5mVGd2clNIZG1mVW5tQ3hyeXZUblZCUkZRa0UzLU4yaTBwVV9XQmNNTlVOT08xTVNZaVNzYW9BSXNaR0V5ZEV4YlNnaEhJWDFoWnVGOVBoeWNISjRvRWgyZW01RjZFdlhET0dqVEs5VjRwRkxMM29Xdjc1SXBfRE83Z0oxT0tIOXQxVHdhc1NRQkthdjVqWWpnczhOaktadHljOWcyS1p1N3FhMHpKelduV3VBQjhCcXRYU0RxVGRWVF9INjJrdDlCTzFnVjZrN0ZpMURaMVpWMllIWE1IR0F0Rk52THVhdF81TXdNSVZid0I1R095dDMyNnRzdHJrWWd3cUFIeVZ5bHdtdTJ4Z1dIN3pic09sWHh2bGxjNlRVU2lITm1PNnF0UzBmLTFaOTlQM3g3ZTlreF9kLWs?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股年底還有漲勢？巴隆點出利多帶動反彈| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RUVUwZXNIWDItNFdfQTRJN0RKT0M5V05LMnhQOXlTejE4R2RfbUY4Z0tVQWVJTkUzbFVnckROMWRFdUE3X2l1RnRBdF82cm81?oc=5"
+        "title": "美股面臨投機活動升溫考驗",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY29FYjNaSnVkLUVMRXpzeUxXLWlXRHVWSmxTUUVuM0RoREhuNTJHaXhpSDRUdkJRUk40YlpycnVkX3ZsTlJxUDZxcDEtNzl4YnNqdG94c3JHcnF3OHA2Q0Fic3VLM1ZQYjFyTHUzWVJaRnVFOGVNM2prVmNFbnNyM3ZDblFya2M0UkZZRHFuR3dzYy1va05BQndDSHFxYV9kbmZBUkhCRVc1MDhZVjJnei1FQnNNRkcwZlRGQlN4R2JHaXkxZXAtb21yREtzMFY0QXNpWWFkTFVxOUNxZDlra2xGTVBYaGtqa3hoQnB3?oc=5"
       }
     ]
   }
