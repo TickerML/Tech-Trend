@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 04:03 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 17:03 HKT",
+  "updated_et": "Dec 20, 2026 · 04:43 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 17:43 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -170,50 +170,50 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": 0.99,
-    "ig_oas_z": 2.44,
-    "hy_oas": 3.71,
-    "hy_oas_z": 2.41,
+    "ig_oas": null,
+    "ig_oas_z": 0.0,
+    "hy_oas": null,
+    "hy_oas_z": 0.0,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 2.01,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "composite_z": 0.31,
+    "regime": "NORMAL",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.01,
-    "credit_ok": false,
+    "credit_z": 0.31,
+    "credit_ok": true,
     "breadth_ok": true,
-    "hedge_status": "HEDGE_ACTIVE"
+    "hedge_status": "RESONANCE_GO"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit stress is elevated; keep hedges active until spreads mean-revert.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,24 +497,24 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 新聞精選",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
-      },
-      {
         "tag": "AI/TECH",
         "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
+        "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 新聞精選",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "蘋果Siri團隊：正研發新一代AI智能體美股US Stocks Quote - 外圍新聞內容Golbal News Content",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGJUd2g4N2wyTllCdms5endpcXVVWFh1TUlkUmVTOEZyNHBLck94RVhEYzgzZ1JFRnp6MGc5bWZfQVZXRklaRndCRnJWZ0pjLS1jZ1ZzamxRbnU0WHlfemZGb3d6UUxmUUwxd1hLSVNpWmFLcHFxY0JXTXkxTVpKaHUxQi1TUUNCcGc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【美股盤前1218】AI晶片股強勢反攻，那指大漲4.14%，科技股帶動美股全面反彈｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPaWNzUmxUUVZzWGFSOFB0eHhWUHNhQWlBQnZ1RS1PSVpLNEtTVU5sY1FiM1QwNkZPa3luQjVZUjJReHJDcERtNFBTMEFkNEJJS2lvUGFmR1dWWllUWVBjY0dvSDFDSUszSkkySnREMkJPd3NUQlpTOC13blpYM3NVQVVPUklaNzZoQ2t1anE3RXpHbk51bVoyWVFUZlpTWWRQSi01bkxjeXRWbXYxZFZseGV5X2dUZXl4TU85akdFUmZremN4Ylo1d0JDeEVBZ09haEU3UXVpNDVkcjMyYTZrTnl0THpFNTBBR0FLeW5MNUdQRFhfNjAwLWdocnR1ZlZObHZJaXpzVGdydU5jUHFSUXRJeWgyaW9oMVNVZ1c3a3Q3ZHdIeW5TbVItTFBBODJkb0ZySUFZSFBKbE1VdzFOdXZfSjNTYzdxaXRWYjAwR0dFSmJlaGJTdkd2c3lla0RWRUFJQ2lxWnJmRXAxdWs4a21leV9hZ1ktWnRKWUNtcTV1STFMNmYzU0VTQU9KcXIwV3VCeW5sN0FoNU9hclozNVhYNnV4b0hybzFNUmx5REFfQzZGWl9oQ3B0eHlQbTg0TVU0cDh1OXhVWXI4YTh3Uw?oc=5"
       },
       {
         "tag": "SEMI",
