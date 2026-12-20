@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 07:34 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 20:34 HKT",
+  "updated_et": "Dec 20, 2026 · 08:30 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 21:30 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -498,8 +498,13 @@
     "zh": [
       {
         "tag": "MACRO",
+        "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "下週大事提醒丨聖誕周PCE與GDP數據檢驗美聯儲1月加息預期，Anthropic入納、俄烏停火三天",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWlKT00zYVdkQ0FoNElpVGU4cER4czVvSFV1TlZ0MlRPdXhwakZpNm5NcWxadjR1a3NSQkdraV81c052SGo5Z0pKS2FQXzNMWlhDU2hWSnhmUWJ6VTc3Z1FOQklPMkVYWEhYRWw1Q0wtcFUzYjczYTlCemRWbEVpQXJWVG5kX3ItVWc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeE9CYlR5MG95Ny1ob0NkZWJqRDFvelFCU2d1MjlFNDdDNExtbkZmUktCcEU1TmU2NUxaNTBaX1BKNm5QMDZUNlRoQ3VGTmtKWk1oVXlMUXNzMnphVnFISndfUS0yNTJTSmdlbmUzbmp0Z0dXUGhjM3RqU0VmV1dyYkI2X01tQUhrR3c?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達殺逾4成別慌？倫敦機構喊AI過度悲觀：重押美股、點名台積電與2巨頭",
-        "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOaVY3cE9vRmVYd3FGeG4xaF85Yjh2LWZRaXFDMFB2cnM0SDVtSlZ1bkN6SVNSSHo5bGU0R3RjMjlmT01pbW10OUxRdEoybUdoYmd4eC1SanhUOUh6ODM3M3JWWnhncGJPOVhjMHlpU24tMHdnM2pmcVNkWVFJT2gzajZtLWh5SzNzUGVoUkNONVpUZ0ZZcDl6dEVjald2VGhGelZXRUtUYWN4Ri1feld6cjhwdUoyLWx2ZVZyWGYxTmxVWUhvWXFBRUo4MHJ2eGY4OXNqRldMaXVHcGhIZmxSRGk1ZFVnNTNJNGNFYWhVWmFZY2JGNTQ0cTJXc2tnaFBwZUp2UjJiUjA1OHZjR19tOXZUWWNDdm5lVVV4UHEzdHlPM2hkQXZqdEJoU0luRWMzajFxVHBnaElBSzlLQ1lTZ25fNFgzS3ZyZC1sSjZlV0Zld05vVXEtWGNVSEhIZnRJWDFmYmU5VEgxc2RjbmRrbThuUUNWcFJBTDBCeFR1c1R5bkljRDZsYTRGY1Mwb2pFQktaVHJfdG1PRGczMEp1RXY4aUNVV2ZaTERIeA?oc=5"
+        "title": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05ZHl6Zjc4c3hpNDItY2pBTTRwLWlGUmF2czFDdjByVEotU0hTNU9JYVRRR1V3UDREOERvd0l5bFIwdWF0aDVtemVZTHNuOGM?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "加州警方查獲價值超過2億美元的被盜英偉達晶片",
         "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOUdRNTluZjNGSjNHMmphSkwtazhScDdacGpfR1RmX0dYMVRWYklIRnhLYS15SjR2ck1nV1NiUk9QNUtGYjVzekJkWUw1MzBqOXNQWVAzeFdpY3VQUktxR2pBNHB0ZHRsaUM2NDhnRkNuRkJQazNBVHB6YlBESHB6VEFfajI5YmRHNUdVZDBZX0FFWXlYaXItNUdRejl4elZDcmFCcGQxeVZBd3JlakRWaGF1bEtBZENsdkVaTmluNk9qODdFRTJxNTc3RVY3ZW5PWFhIYUc3X2ZXMkxPM21jbXhDay1JUWI4bWx4dzE1dC1fRUJFNE45MzI0ZEUyRkZITlJSN2t2NHh5Q1pTdFk0N05GV0d6aVlrLWh3eEZoQ0xpbXQ4MzRMNXN1VXNjYVFWZjlIdW5naW90anBzaVpR?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "走過2026｜黃仁勳戲劇性重返英偉達 全球AI循環融資規模或破1萬億美元",
-        "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOVDVHQjF4Z3hOWTVCdVE2ZTczeDE2OWtSX1JsXzBSSTMyeU13ZUJMaUtFN3ZBNWNJeDNEQ0VudVl0akZKenB4Z0dMRFY2bWg0RWE1Z1ZaVDQ3ZkRpbWU2dEdhUFVPNXJKSVpjUVg1Y3RkT1JINHRDYXAyUE9DYmRUT1FVenpFcFNadmFXS2xiRnFFeHd4QzRsa0VOWFNqRmp1LVhaTzF2WEJZcUFLckcxOXpkVmZtS0pzQUd5TkRHUFhHQXhCOVVtd2hvRXJxdmxOT0FyN2hHNjNzdmtlcEJqdWFNX3lsNWtodi1LU3c1SUtJeWhCVFI0c2dlbjItQjRGU3FBZjltRjBtN1VCcDFVRUh1cjREc0FuejQxbjVxd2hHc2pxQzVDckZpaUJwSmF0UnJkQm5RX2pmaDZpeVdFQlJxSG9uanU3X0IwbzlOUnlQNWJ5S05Ea2ZlVEd3TzVYSjFyc2hn?oc=5"
       }
     ]
   }
