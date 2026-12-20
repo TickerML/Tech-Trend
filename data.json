@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 06:56 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 19:56 HKT",
+  "updated_et": "Dec 20, 2026 · 07:34 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 20:34 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,6 +497,11 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "下週大事提醒丨聖誕周PCE與GDP數據檢驗美聯儲1月加息預期，Anthropic入納、俄烏停火三天",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQWlKT00zYVdkQ0FoNElpVGU4cER4czVvSFV1TlZ0MlRPdXhwakZpNm5NcWxadjR1a3NSQkdraV81c052SGo5Z0pKS2FQXzNMWlhDU2hWSnhmUWJ6VTc3Z1FOQklPMkVYWEhYRWw1Q0wtcFUzYjczYTlCemRWbEVpQXJWVG5kX3ItVWc?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 新聞精選",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
@@ -507,14 +512,9 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "蘋果Siri團隊：正研發新一代AI智能體美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcGJUd2g4N2wyTllCdms5endpcXVVWFh1TUlkUmVTOEZyNHBLck94RVhEYzgzZ1JFRnp6MGc5bWZfQVZXRklaRndCRnJWZ0pjLS1jZ1ZzamxRbnU0WHlfemZGb3d6UUxmUUwxd1hLSVNpWmFLcHFxY0JXTXkxTVpKaHUxQi1TUUNCcGc?oc=5"
+        "tag": "SEMI",
+        "title": "輝達殺逾4成別慌？倫敦機構喊AI過度悲觀：重押美股、點名台積電與2巨頭",
+        "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOaVY3cE9vRmVYd3FGeG4xaF85Yjh2LWZRaXFDMFB2cnM0SDVtSlZ1bkN6SVNSSHo5bGU0R3RjMjlmT01pbW10OUxRdEoybUdoYmd4eC1SanhUOUh6ODM3M3JWWnhncGJPOVhjMHlpU24tMHdnM2pmcVNkWVFJT2gzajZtLWh5SzNzUGVoUkNONVpUZ0ZZcDl6dEVjald2VGhGelZXRUtUYWN4Ri1feld6cjhwdUoyLWx2ZVZyWGYxTmxVWUhvWXFBRUo4MHJ2eGY4OXNqRldMaXVHcGhIZmxSRGk1ZFVnNTNJNGNFYWhVWmFZY2JGNTQ0cTJXc2tnaFBwZUp2UjJiUjA1OHZjR19tOXZUWWNDdm5lVVV4UHEzdHlPM2hkQXZqdEJoU0luRWMzajFxVHBnaElBSzlLQ1lTZ25fNFgzS3ZyZC1sSjZlV0Zld05vVXEtWGNVSEhIZnRJWDFmYmU5VEgxc2RjbmRrbThuUUNWcFJBTDBCeFR1c1R5bkljRDZsYTRGY1Mwb2pFQktaVHJfdG1PRGczMEp1RXY4aUNVV2ZaTERIeA?oc=5"
       },
       {
         "tag": "SEMI",
