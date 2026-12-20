@@ -1,7 +1,7 @@
 {
-  "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 05:58 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 06:58 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 20, 2026 · 06:34 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 07:34 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28118.25,
+    "price": 28182.5,
     "anchor_1600_et": 28130.0,
-    "change_pct": -0.04
+    "change_pct": 0.19
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.17,
+    "zn_change_pct": -0.15,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.55,
-    "change_pct": 0.04,
+    "rate": 161.73,
+    "change_pct": 0.15,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,19 +193,19 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
@@ -523,8 +523,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "美國共和黨參議員加大對盧特尼克的批評 並質疑輝達可信度",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOTURmX1Rwcm1vdnhRUFREcUZ6VWtuNGlXOGdVakVEOUNBOUJXRXB6T2ZWWVJKLXU1LVBGNHlWaVN6U1V4dXpqRkV0RjRlMkV0WXJKaU16Y2VNS1VzdDNIbVJfZFZNVEw1OUk4bFZvUXZhajJXWkxMQktCX25Uc2ViVVJsaTdWVy1WdVNCLW05T01ETjNXWkdRUllmV1VKT3BneUdXU0tWSENoOGdlcHYzdEVsWHNZdTA3eFpPNUc4TjJwOENEWUVuQkxkRHhqbkRqaXFNa0YwdllWMzlpMWY2ejNtSUViSkVjUUFRS0JNRkNnOVRMRjZnLVJjVEx5aWMxN3JYT1RRTE5oeFlxOHR4eThfZFZhZFhhSGExS29Wa05WN044R2pfVnBGVmFleWVnLTlDQi12REJVUmdtWWotTHB5TW1mbHRnVmZtTXJvY2RySFV4dGZNVVdKZndRbktILXRRUGFKV0N5MzYyMktZcVdRT2JxTDRJVG94SmJUb01mcXJKOFhuNzF3NlY4dHB0VUlVWWduRQ?oc=5"
+        "title": "輝達投資客戶又幫忙擔保？專家揭「借錢買自家晶片」背後盤算",
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQNEpONXE5cUNGT3dUX25FeU5qWTBaeGJhVjE0ekxlVzFYN0ZUR28zWDJwYjZfS0Y5TWtmemVEVTZodEFSQzFnMmIwMkdtdjZ6dmM0OTJRR2ktTXl1bllnb2gyX2tjT05zMXBZX0Y0NFR5T3djM2swQkpnQ0xqazBrNkJILXZCVWJfVWk2cWtYT2JwRUo0N1JfWTNIVU9QUWJxcTNoUGpzbjQxcTRodkRRUXB0X1ZBc0JGY25WcjN3X1pSTG1ockphdlQ1X2J5dWJ3R0hVT3d3REJMSV92Nm1BX2lPNi05aElVX19tTmJnQnlUTGxvbGVQVWpETjhXNUdvbGpmZXlGR2lQODhLeWtlTXV5MC1RWm93Q1NuQXJoeWVtblVDTVhBUWJ4bkdPUFhWWkFFcmlaNF84VHBmYjZLVGNUdDhYczJzQ2RPX1lmNjZGZ0VpQTFRbWs2dkptU2JHMlB2aXhCOEphb3FmX3B6REhkVkJvSXFucGhwbmFwcUlSQko0dTdZTWpwVQ?oc=5"
       }
     ]
   }
