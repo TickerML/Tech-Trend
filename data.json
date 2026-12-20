@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 11:53 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 00:53 HKT",
+  "updated_et": "Dec 20, 2026 · 12:44 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 01:44 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -193,26 +193,26 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
       "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbERLclgyaXc1TnJFSWtpUXdJTUFaNTdieWktRGZKUEV5UTh0YzVGaEFRdzdHeHJ3LUQyRXR6RXRWOTd6VUdmbXNkdlRwdlg5WGhnNXQ3R3JTSVFfUzFreVJDcG42aG5Ra1dpckt0VkVhdWtOeFh5TjJldw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
         "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "分析師：英偉達Blackwell GPU價格或再跌48%，仍可維持盈利 作者 Investing.com - Investing.com 香港",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBhS0pXT1JEX0phQ0ZvSWozWGU0bDdEQ3JIUHR2UDZKUmd0VUNaS21SV3JHM0JydEYtMEI1cFJIUE91VlJ5VXFBZTg0MjEzWTJRQUlkd0NoNkdCaEpwdGlVajBaalJPcno0UTVaeWhR?oc=5"
       }
     ]
   }
