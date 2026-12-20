@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 10:21 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 23:21 HKT",
+  "updated_et": "Dec 20, 2026 · 11:00 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 00:00 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -170,49 +170,49 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": null,
-    "ig_oas_z": 0.0,
-    "hy_oas": null,
-    "hy_oas_z": 0.0,
+    "ig_oas": 0.99,
+    "ig_oas_z": 2.44,
+    "hy_oas": 3.71,
+    "hy_oas_z": 2.41,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 0.31,
-    "regime": "NORMAL",
-    "alert_2sigma": false
+    "composite_z": 2.01,
+    "regime": "STRESS_2SIGMA",
+    "alert_2sigma": true
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 0.31,
-    "credit_ok": true,
+    "credit_z": 2.01,
+    "credit_ok": false,
     "breadth_ok": true,
-    "hedge_status": "RESONANCE_GO"
+    "hedge_status": "HEDGE_ACTIVE"
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
+      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -512,14 +512,14 @@
         "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQOWdmdmVydEVDb3puNHdYTURwVGRNZldMQWtYM0Zocmd2QzBhN0I0QklIWWw4Z1Bpak05ejd0bXpkbnRiUGphdHRaWUxJYVpiY0JpNklqQnFvWW5mVGd2clNIZG1mVW5tQ3hyeXZUblZCUkZRa0UzLU4yaTBwVV9XQmNNTlVOT08xTVNZaVNzYW9BSXNaR0V5ZEV4YlNnaEhJWDFoWnVGOVBoeWNISjRvRWgyZW01RjZFdlhET0dqVEs5VjRwRkxMM29Xdjc1SXBfRE83Z0oxT0tIOXQxVHdhc1NRQkthdjVqWWpnczhOaktadHljOWcyS1p1N3FhMHpKelduV3VBQjhCcXRYU0RxVGRWVF9INjJrdDlCTzFnVjZrN0ZpMURaMVpWMllIWE1IR0F0Rk52THVhdF81TXdNSVZid0I1R095dDMyNnRzdHJrWWd3cUFIeVZ5bHdtdTJ4Z1dIN3pic09sWHh2bGxjNlRVU2lITm1PNnF0UzBmLTFaOTlQM3g3ZTlreF9kLWs?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "英偉達董事會：恢復黃仁勳職務是因為「別無選擇」",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9wbERLclgyaXc1TnJFSWtpUXdJTUFaNTdieWktRGZKUEV5UTh0YzVGaEFRdzdHeHJ3LUQyRXR6RXRWOTd6VUdmbXNkdlRwdlg5WGhnNXQ3R3JTSVFfUzFreVJDcG42aG5Ra1dpckt0VkVhdWtOeFh5TjJldw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 新聞精選",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
       },
       {
         "tag": "SEMI",
