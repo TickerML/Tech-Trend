@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 09:31 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 22:31 HKT",
+  "updated_et": "Dec 20, 2026 · 10:21 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 23:21 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -509,7 +509,7 @@
       {
         "tag": "MACRO",
         "title": "【美股一周前瞻】美股本周聖誕假僅三日半市 聚焦11月PCE數據",
-        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPZmlpRDgzekc1RWsxMlpCa2VxeVBHWTdaOC1fX29VbzBjX1hEeGxqamt3RnI3MUtWSWxDQklhRUNfTUxTUTQxb25wMDFFRmR4VTU4S05Va3RnanNBanQwTVlvaXJVam01RXRPMEVXS0dJSTUzRkZ6NGxXV2hYX3BucldaUHhybzFTR2ZibVNtc0FRdmVyUzRNRHVHZlo2bF9FZjR2OFNDd1NsaDI1U1ZhTEdiT2NfUDdDZ2FsRmU5dEZLX0E1MThUbldYT0JocGd5ZzFJcEtiNE8zYzRaTGJLX0trLXhXZnhZUnRoUDFVNGJfY0lIZllsN1l2VmV0eUhpcUxwQnJHTUZ1SnNiYzQyNVNlWGx6ZERyYmMxTFNuNjZBQkpwakl1Q1VCVlI4TGJoNlotcktrQkoyZ3lZQ0VJa1ZyWVVic2FPdzBma1dXRDI3MDVZNUNTWlVlR0xNaFFCTWIyRktYTnFPYWhJbVgzWnpQU3J1Q09pa1JyUkxMZTFmSXVyeDZsY2VpZ0VRdTVzSnZoczktZXBNWE5V?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQOWdmdmVydEVDb3puNHdYTURwVGRNZldMQWtYM0Zocmd2QzBhN0I0QklIWWw4Z1Bpak05ejd0bXpkbnRiUGphdHRaWUxJYVpiY0JpNklqQnFvWW5mVGd2clNIZG1mVW5tQ3hyeXZUblZCUkZRa0UzLU4yaTBwVV9XQmNNTlVOT08xTVNZaVNzYW9BSXNaR0V5ZEV4YlNnaEhJWDFoWnVGOVBoeWNISjRvRWgyZW01RjZFdlhET0dqVEs5VjRwRkxMM29Xdjc1SXBfRE83Z0oxT0tIOXQxVHdhc1NRQkthdjVqWWpnczhOaktadHljOWcyS1p1N3FhMHpKelduV3VBQjhCcXRYU0RxVGRWVF9INjJrdDlCTzFnVjZrN0ZpMURaMVpWMllIWE1IR0F0Rk52THVhdF81TXdNSVZid0I1R095dDMyNnRzdHJrWWd3cUFIeVZ5bHdtdTJ4Z1dIN3pic09sWHh2bGxjNlRVU2lITm1PNnF0UzBmLTFaOTlQM3g3ZTlreF9kLWs?oc=5"
       },
       {
         "tag": "MACRO",
