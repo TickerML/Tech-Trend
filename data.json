@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 06:51 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 07:51 HKT",
+  "updated_et": "Dec 19, 2026 · 07:27 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 08:27 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbksxNWlDQVJ0NjZYamlwM1RfSGl1MHI4TFlfSXJKNEhsYkotNUE0SDk3RVl2ZjRDcUxzTzZlN2JIU1o3LTVFN0NUV2tuRHRnUVlOSGJXQlMtZWlJR2k2YkwwVnYxaDN4clh1Q3hJOXdmai10dnd0YVB4RDROc094LVE2N0FuVV8wN3h6UU9wWDh6a1pWNWFzMkU0YkFoTnJEMWhwY05kaFM4TXBoU1VjYnNyZGtLM3g2R3Z5bWk4bmFZMXJqbUtfbnhrY3N2R2tpaVNtTXFwS0t6SFcwSHRyb0l3YmViOVdBaDh4U01FVE9tb2huOF9Db3pHVUdWMlJOcVFZTVFKblNzdnFMR3ZJMzQxb1hLUnJJRXRWQVhQNnNza2NDb1Jibnc0dlJuWTJ2TmpzSmtFOGxxN3JpNUVndVMxMWd3UQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
-        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "盧特尼克貿易部長面對兩黨憤怒，推卸英偉達醜聞的責任",
         "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPQ2tFR2h0U1RCT3o0YndnVDR2M19PN1NNMzhXb05aSWhqVzR5Zlk3RFFVRXJDcjktQkpOVFRJRUs4V2l4ZHpsY21iNm56M0lONDZYWGQzbFpLaUhWX0xrbnVUOEIwZFZiTktOMlBSbEZadnVySXZhN0dNWjc2LUVwM29fc1BJaGtRRDJyNWtma05vYWo0MHZZWEg3N1JnalpQMk9tbTFiOHFEblY0WjVENGdUOC00X1JKLTR0TTY3YnJZdXdaUlpzOFB1Yl9ONGhYV29DNkVxR2JabFR5SGhKamNwZWxZWUZRUHVDWVd4dGNNUE5GSktITzRsX1F0WG5GaFM0cVhkNGxpV2NGZk95Zi1fRHVReE05bktJX2lRSnFSNmdnTG9qdzZjWVBFUVFFdGF6WFVXd3R6dE5jR2ppbXVDMElJeERoc0E?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股高估值示警 機構估未來十年年化報酬恐腰斬至 4.6%",
+        "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRzhEUzYzU050Rmw1U21lcHlpLXF0NEZDb0J3ZUZJWlp3N2RrREt4SFRLNm1jNXFUX3JTZ2NBQmxESUpzU0thSGl1ODU4bkwtajRxOWNPN1ZLRzVIcnJUTkRXMEV5TXhlX3FKS2l1QktnTE1RT1pvZDhsNk9zVXl3TnhpUUtfcjFpREYtSzRibjlYMVFJXzNwZmtCSDRPd2tQSkVRLThTc09NOXcxUnNNSWxWVGs5c3kxemFTaEEtOEE2WjZSWXdabjdTYzJzWkJ2Q0lneGNsLS02VWszS3ppSy1NOEtRRV9ISTVHUWN3Q1loVkdzVWZBTW1iV1NBMnlZUnNjdUVEMUpiV0t6RXBtYnEydUd4bXViaUtGY2p0N1BVUEJRbGVrWV9LaUl2QXhxUFJ5ZVE5M2taQzRaSTBFU1ZBV1NDYlViX0p4ZDFVVUJWWkxFNUdTejFRZzBWTGEyN21jYkxDd29Kdw?oc=5"
       }
     ]
   }
