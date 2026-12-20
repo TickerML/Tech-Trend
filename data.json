@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 19, 2026 · 10:30 PM ET",
-  "updated_hkt": "Dec 20, 2026 · 11:30 HKT",
+  "updated_et": "Dec 19, 2026 · 11:15 PM ET",
+  "updated_hkt": "Dec 20, 2026 · 12:15 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -193,19 +193,19 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
@@ -213,7 +213,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,19 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "蘋果Siri團隊：正研發新一代AI智能體美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOT0VxMm1ySDhQZXpMWk1HWFFzckFxY3I4bFd5TmNFV0prRlI2SlpYZDRBcGdWZGJfRHV6dkJhUi1FMmhaUEN1U2dnaDJaTmVCOUpGVEZMVzM3NVZkYllVeVN4X3AzdDdRN0ZveU80V3RCcmRza1hNWUlhOVpoQ3ZkWXFReHZqcUtnM3c?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "【美股盤前1218】AI晶片股強勢反攻，那指大漲4.14%，科技股帶動美股全面反彈｜豐雲學堂2026 年 12 月",
         "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxPaWNzUmxUUVZzWGFSOFB0eHhWUHNhQWlBQnZ1RS1PSVpLNEtTVU5sY1FiM1QwNkZPa3luQjVZUjJReHJDcERtNFBTMEFkNEJJS2lvUGFmR1dWWllUWVBjY0dvSDFDSUszSkkySnREMkJPd3NUQlpTOC13blpYM3NVQVVPUklaNzZoQ2t1anE3RXpHbk51bVoyWVFUZlpTWWRQSi01bkxjeXRWbXYxZFZseGV5X2dUZXl4TU85akdFUmZremN4Ylo1d0JDeEVBZ09haEU3UXVpNDVkcjMyYTZrTnl0THpFNTBBR0FLeW5MNUdQRFhfNjAwLWdocnR1ZlZObHZJaXpzVGdydU5jUHFSUXRJeWgyaW9oMVNVZ1c3a3Q3ZHdIeW5TbVItTFBBODJkb0ZySUFZSFBKbE1VdzFOdXZfSjNTYzdxaXRWYjAwR0dFSmJlaGJTdkd2c3lla0RWRUFJQ2lxWnJmRXAxdWs4a21leV9hZ1ktWnRKWUNtcTV1STFMNmYzU0VTQU9KcXIwV3VCeW5sN0FoNU9hclozNVhYNnV4b0hybzFNUmx5REFfQzZGWl9oQ3B0eHlQbTg0TVU0cDh1OXhVWXI4YTh3Uw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "財經分析/誰是美股23小時制的幕後推手？\\李靈修",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6T1NNSG5VU3QtWi1sRFhGbFVsOGh4ZEt3MHpQQnJWejk4dVdIMWhoVnZnU0tDYjItSTNGeDFNbmJ4bEVqZ1BkZ2lqX0VJaXlQazdrS2hRejRpZG45dEdYMHpFLWJySFJXUWJuWmJOemtNSENr?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Claude iOS應用部分用户無法通過蘋果賬號登錄美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkdBMWZCazNMY0F6M2g5dkhneGE3dHVfV0lBckxqbDBOcDBaQmZGcEdtd2xuRFlLdmdNV2lDaTRFTkkwS3d1c1AyX3I0dUhFMzBQempfV2JMcmx3aVFNc012eFIybkhXRkdmNWJvTF9iSU0tMVVBcmdOT19sVlhZZFJEWTZ4dVdUdXc?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達董事會致信美參議員：黃仁勳復職符合最大利益證曾接觸貝森特- 國際",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HWjB6b1ZLUzBtSG9udjFtUHpSZFh1Nk5YRmJoWkZJcFd1aldkdHBLSVJNNDFMT1h3UnZtN3lKTGZYZnhBTExHUDJCY0JXeDFBM3dVUW5rMmNoVU1GOVhkczRqRFo5RFRtNVF3M0tUT3FlSC1wV2ZjXzNB?oc=5"
       },
       {
         "tag": "SEMI",
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOVDVHQjF4Z3hOWTVCdVE2ZTczeDE2OWtSX1JsXzBSSTMyeU13ZUJMaUtFN3ZBNWNJeDNEQ0VudVl0akZKenB4Z0dMRFY2bWg0RWE1Z1ZaVDQ3ZkRpbWU2dEdhUFVPNXJKSVpjUVg1Y3RkT1JINHRDYXAyUE9DYmRUT1FVenpFcFNadmFXS2xiRnFFeHd4QzRsa0VOWFNqRmp1LVhaTzF2WEJZcUFLckcxOXpkVmZtS0pzQUd5TkRHUFhHQXhCOVVtd2hvRXJxdmxOT0FyN2hHNjNzdmtlcEJqdWFNX3lsNWtodi1LU3c1SUtJeWhCVFI0c2dlbjItQjRGU3FBZjltRjBtN1VCcDFVRUh1cjREc0FuejQxbjVxd2hHc2pxQzVDckZpaUJwSmF0UnJkQm5RX2pmaDZpeVdFQlJxSG9uanU3X0IwbzlOUnlQNWJ5S05Ea2ZlVEd3TzVYSjFyc2hn?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "市場或低估聯儲局加息幅度：股票估值更具吸引力！普徠仕投資策略曝光",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQbksxNWlDQVJ0NjZYamlwM1RfSGl1MHI4TFlfSXJKNEhsYkotNUE0SDk3RVl2ZjRDcUxzTzZlN2JIU1o3LTVFN0NUV2tuRHRnUVlOSGJXQlMtZWlJR2k2YkwwVnYxaDN4clh1Q3hJOXdmai10dnd0YVB4RDROc094LVE2N0FuVV8wN3h6UU9wWDh6a1pWNWFzMkU0YkFoTnJEMWhwY05kaFM4TXBoU1VjYnNyZGtLM3g2R3Z5bWk4bmFZMXJqbUtfbnhrY3N2R2tpaVNtTXFwS0t6SFcwSHRyb0l3YmViOVdBaDh4U01FVE9tb2huOF9Db3pHVUdWMlJOcVFZTVFKblNzdnFMR3ZJMzQxb1hLUnJJRXRWQVhQNnNza2NDb1Jibnc0dlJuWTJ2TmpzSmtFOGxxN3JpNUVndVMxMWd3UQ?oc=5"
+        "tag": "MACRO",
+        "title": "財經分析/誰是美股23小時制的幕後推手？\\李靈修",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6T1NNSG5VU3QtWi1sRFhGbFVsOGh4ZEt3MHpQQnJWejk4dVdIMWhoVnZnU0tDYjItSTNGeDFNbmJ4bEVqZ1BkZ2lqX0VJaXlQazdrS2hRejRpZG45dEdYMHpFLWJySFJXUWJuWmJOemtNSENr?oc=5"
       }
     ]
   }
