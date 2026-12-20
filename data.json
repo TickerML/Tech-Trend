@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 08:30 AM ET",
-  "updated_hkt": "Dec 20, 2026 · 21:30 HKT",
+  "updated_et": "Dec 20, 2026 · 09:31 AM ET",
+  "updated_hkt": "Dec 20, 2026 · 22:31 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -193,23 +193,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -502,9 +502,19 @@
         "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaEQ3RlJ3RFJ3V0FVaFpJcVFaMVpHN3FIVXFIRXBicnZxT0MtTlBrSENYanhGX0VJNzZ2TXQxRFBWYXFmWUxPZUpDcy1FaDlMbzQxRnlaQnItbHNNSlM1THR5SGx0bGdjUkFDYzlpMVN6aVNCUDhoRVRHOW1LSHc0TTdCeHQ2MVpFYU5yVks0azUyTENNMzh3UzhhZlZmNmM?oc=5"
+      },
+      {
         "tag": "MACRO",
-        "title": "下週大事提醒丨聖誕周PCE與GDP數據檢驗美聯儲1月加息預期，Anthropic入納、俄烏停火三天",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeE9CYlR5MG95Ny1ob0NkZWJqRDFvelFCU2d1MjlFNDdDNExtbkZmUktCcEU1TmU2NUxaNTBaX1BKNm5QMDZUNlRoQ3VGTmtKWk1oVXlMUXNzMnphVnFISndfUS0yNTJTSmdlbmUzbmp0Z0dXUGhjM3RqU0VmV1dyYkI2X01tQUhrR3c?oc=5"
+        "title": "【美股一周前瞻】美股本周聖誕假僅三日半市 聚焦11月PCE數據",
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPZmlpRDgzekc1RWsxMlpCa2VxeVBHWTdaOC1fX29VbzBjX1hEeGxqamt3RnI3MUtWSWxDQklhRUNfTUxTUTQxb25wMDFFRmR4VTU4S05Va3RnanNBanQwTVlvaXJVam01RXRPMEVXS0dJSTUzRkZ6NGxXV2hYX3BucldaUHhybzFTR2ZibVNtc0FRdmVyUzRNRHVHZlo2bF9FZjR2OFNDd1NsaDI1U1ZhTEdiT2NfUDdDZ2FsRmU5dEZLX0E1MThUbldYT0JocGd5ZzFJcEtiNE8zYzRaTGJLX0trLXhXZnhZUnRoUDFVNGJfY0lIZllsN1l2VmV0eUhpcUxwQnJHTUZ1SnNiYzQyNVNlWGx6ZERyYmMxTFNuNjZBQkpwakl1Q1VCVlI4TGJoNlotcktrQkoyZ3lZQ0VJa1ZyWVVic2FPdzBma1dXRDI3MDVZNUNTWlVlR0xNaFFCTWIyRktYTnFPYWhJbVgzWnpQU3J1Q09pa1JyUkxMZTFmSXVyeDZsY2VpZ0VRdTVzSnZoczktZXBNWE5V?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股逢七必跌？美銀示警2027年熊市 專家估10年報酬腰斬",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45andBOFVzX3JZVHZ1Z0ZSeHNOOTBRTjJTSXZKWWtRQndLeENtVXVnVkt4WklnOFhsQlZIbWEwTndoQnc4SmIwandQUQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -512,19 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IeXNGVE1LV04yeW5CZXBRODZMMW9YbjhiWU9jMVcxVUxGSFJTNmI3NFBsazVXa2NZX3k3RHBaM2JhX1BGdEJKbDZKWW1RaFFRbktnZEM3T1hGRHJzdEltSGxPcVFxb3JaZUpxaWpGT1Q?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "科技股空頭回補美股V彈分析籲審慎選擇標的聚焦AI電力及長壽板塊- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoTDdlT184aU8zcktscVRSYVNESGtmbXJtQTJDM0pQVWx4OTlpQTJVSE5ka3MzVjFhV210MHlqdXd1NTRTVEhpNWZyNWVSTVhnbFgzYWxxbExvUnF3dG94d1d3WXMxV1VXZHhsNFhFblA0TkFPLVA0?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "無人可替！輝達稱復職黃仁勳「別無選擇」 遭參議員質疑刻意迴避川普角色",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE05ZHl6Zjc4c3hpNDItY2pBTTRwLWlGUmF2czFDdjByVEotU0hTNU9JYVRRR1V3UDREOERvd0l5bFIwdWF0aDVtemVZTHNuOGM?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "加州警方查獲價值超過2億美元的被盜英偉達晶片",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOOUdRNTluZjNGSjNHMmphSkwtazhScDdacGpfR1RmX0dYMVRWYklIRnhLYS15SjR2ck1nV1NiUk9QNUtGYjVzekJkWUw1MzBqOXNQWVAzeFdpY3VQUktxR2pBNHB0ZHRsaUM2NDhnRkNuRkJQazNBVHB6YlBESHB6VEFfajI5YmRHNUdVZDBZX0FFWXlYaXItNUdRejl4elZDcmFCcGQxeVZBd3JlakRWaGF1bEtBZENsdkVaTmluNk9qODdFRTJxNTc3RVY3ZW5PWFhIYUc3X2ZXMkxPM21jbXhDay1JUWI4bWx4dzE1dC1fRUJFNE45MzI0ZEUyRkZITlJSN2t2NHh5Q1pTdFk0N05GV0d6aVlrLWh3eEZoQ0xpbXQ4MzRMNXN1VXNjYVFWZjlIdW5naW90anBzaVpR?oc=5"
+        "title": "美股盤後｜半導體類股延續漲勢，Nvidia大漲近12%，四大指數收紅1218｜豐雲學堂2026 年 12 月",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQTFIwY1ZwSFpxLWdkbFFtWVN3dTdNVFhBQVpDMVlQTWJOOXp4bzRla0FmcEVKd3UyQWZuUmxRMWlXeHYxU24xbDREUzRwQ3NuRXpnTXh2N3AwLXg2ZENEeWp4SVowWUtwZzhwZG9EWHJZYWktOUQ5OFdRT05GbENfZW5ia0xJRjA4WDFlUEhGSGctcENDc2VCS281YzdkMjNOQ19CUkRmNzQxOVZDUzlBMGlTVWhGVUVNclVDWFVIYk54OFVMUFQxTzNkYU1XalRyTHNJeFhzLW1VYm1NbjBrTzlDdTR6UVdaZTBmY2RJNVVTbmlGYkRESGdjQUJwV1NkaUFvQURORzlWS1V5anBzaTVPTW02MjRTcWFZenJXRXFvbURfdGJjM0VoVUNrZVVYX2w5STUxREV5V3hwc0EwdjFqZl90TThTY2dmOFhoeVd5Qy1pMnBkb20tOVdzM2tGUE1iLXQxMlBzLWZHZ0NOQnBldDU5Z3RaalNJTnlqaUpNTno2YWlYY3BJdXFjaWszMVpiOEZMUk95cUtMVnlEQWV5aw?oc=5"
       }
     ]
   }
