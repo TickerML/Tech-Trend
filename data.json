@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 20, 2026 · 05:15 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 06:15 HKT",
+  "updated_et": "Dec 20, 2026 · 05:58 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 06:58 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.69,
-    "change_pct": 0.12,
+    "rate": 161.55,
+    "change_pct": 0.04,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
       "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,13 +498,18 @@
     "zh": [
       {
         "tag": "MACRO",
+        "title": "美股本周3日半市 關注PCE物價指數等數據",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股造好助港股喘穩專家：年底宜守不宜攻- 財經",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYzlDM1hOSEktWG84dWs3VUc4LXJfMEdfTXd4cHYyM1NTR190MUZmX2c5OVN2R1RYRXYwTzk1ZmhUWU5zLU81UHNfVHB2bGN3X3JyYndTTDhGQi1LbWxkUFY1eTJ3ZmhaRVdUaXZ0VlhEcFhTRGdR?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股本周3日半市 關注PCE物價指數等數據",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcm55c2VHNWprMGEzN25hOEdwRGFnc18yNDVsX0RRVkFKdVgyaVRlQ1lyWEtwMEVHMVFleHNCZWNDc0Z4VmYxdjlYaE9sVE1rU3dNdWloUUs4SU5sLUNnREdDSm1rQ3NZVF9RNVcyMDdLeGxBV1ZBY0lyWVNMQ0hLTnF3WElQUnc?oc=5"
+        "title": "美聯儲明年1月加息25個基點的概率為83.8%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLTJ4cE4xVkhsT1FKTXBTN2Q2Vkx6Y1hway0xM2ZwV3BCUllEZlhZbjRVS0dHbzFYTllKNE9tYzc3WHk2NHBvYVBIOHNZbGU4R0U5eHh4THZBWlJ5UlJUUHVNODlsVzdfLXA5dTAtX0locDZ4QlN5Qkw2clJ2dDE0Yll3TzgzLVBRbEE?oc=5"
       },
       {
         "tag": "MACRO",
@@ -517,14 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMzZselRuOHU1azU5UWpJWUJvQlI1SEVVOFVfXzlSdm5jSXg2T0Z3d3lZWEJ4cEd0b2hXWHJsWUgzMGRBVW1RX0hnR0ozdHpRNjJwWE43dHF2OXJHaGZPNW9Cb0tMMDhHVjF6QTEzTW1FMjhxQkJFXzVjQm81YUFFTkZLLXpLVkxWcFdqMUtONlluMVY2Vm1veW5DYjhBaFV6VTdDR0RzbVNwd0lnbWNKN2VlWEJYcjJFRHdleEdSeUk5UXpYWWZTVG5QY2hRdGJoZTZlX0VkTm5JYUZXOWJndklfSENiSFJfRnQyM1M1RDVpdzUwMzNHOGE4aFdTMzlBLXA3RXBiQ05tSzFlek5pbE51c0JreThOd1VSU2ZYdk1HQkNjSTV4Ry1MX2Y?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "短期2度大漲更要提防？美股再現罕見走勢、前9次隔月結局曝",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPeDUwY1J2bFFJa3plYUozTF9oSFU5WmpweVZBdFRrMmZtSjBPdV9qTjk4ejNVeUtBbVJPT194NWhIUHFtWmJzVjVkeXB5Wmdfc25tRnlCTEdPUkM1QWFpTUZaMWNKVFNLV3Y3d3kwU1RYeDR3YmRaYnRYNXhHSFg5d3BUSzBlRXpLbkJIWWU3OGFnVWhkNlhWRC1hc05OOFZqWlQtdWFoMnFMWGxUZnR2NFNnZHNVUElSY243c0g4NXM3MzlfbGlLa3ZxX2lNcEtla0tMSEcwWTloSnlFTWVHWWs2QjB4VEJFb2FuLVRrVWxJbExPTDRkOWFiNzRpMDgycnRWY3FsZFdobERvd1NQbnJZSHpLaVJQV0g1TGZ4ZDBRdW5aaWJiVHpZcXJRbTI0TGxzUkV5QmRIb1ozM3E3YXdYc3lDM1BYekJGZmU3a191bzFaMmR4RGtlX1F5bkVVNXRHX0Jxb0l5T2loWHg2bWdpd2lUdmhSWWhfM3BxSXQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股面臨投機活動升溫考驗",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQY29FYjNaSnVkLUVMRXpzeUxXLWlXRHVWSmxTUUVuM0RoREhuNTJHaXhpSDRUdkJRUk40YlpycnVkX3ZsTlJxUDZxcDEtNzl4YnNqdG94c3JHcnF3OHA2Q0Fic3VLM1ZQYjFyTHUzWVJaRnVFOGVNM2prVmNFbnNyM3ZDblFya2M0UkZZRHFuR3dzYy1va05BQndDSHFxYV9kbmZBUkhCRVc1MDhZVjJnei1FQnNNRkcwZlRGQlN4R2JHaXkxZXAtb21yREtzMFY0QXNpWWFkTFVxOUNxZDlra2xGTVBYaGtqa3hoQnB3?oc=5"
+        "tag": "SEMI",
+        "title": "美國共和黨參議員加大對盧特尼克的批評 並質疑輝達可信度",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxOTURmX1Rwcm1vdnhRUFREcUZ6VWtuNGlXOGdVakVEOUNBOUJXRXB6T2ZWWVJKLXU1LVBGNHlWaVN6U1V4dXpqRkV0RjRlMkV0WXJKaU16Y2VNS1VzdDNIbVJfZFZNVEw1OUk4bFZvUXZhajJXWkxMQktCX25Uc2ViVVJsaTdWVy1WdVNCLW05T01ETjNXWkdRUllmV1VKT3BneUdXU0tWSENoOGdlcHYzdEVsWHNZdTA3eFpPNUc4TjJwOENEWUVuQkxkRHhqbkRqaXFNa0YwdllWMzlpMWY2ejNtSUViSkVjUUFRS0JNRkNnOVRMRjZnLVJjVEx5aWMxN3JYT1RRTE5oeFlxOHR4eThfZFZhZFhhSGExS29Wa05WN044R2pfVnBGVmFleWVnLTlDQi12REJVUmdtWWotTHB5TW1mbHRnVmZtTXJvY2RySFV4dGZNVVdKZndRbktILXRRUGFKV0N5MzYyMktZcVdRT2JxTDRJVG94SmJUb01mcXJKOFhuNzF3NlY4dHB0VUlVWWduRQ?oc=5"
       }
     ]
   }
