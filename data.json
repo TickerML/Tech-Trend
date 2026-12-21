@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 20, 2026 · 06:34 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 07:34 HKT",
+  "updated_et": "Dec 20, 2026 · 07:17 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 08:17 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28182.5,
+    "price": 28170.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.19
+    "change_pct": 0.14
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.17,
-    "zn_change_pct": -0.15,
+    "zn_price": 106.19,
+    "zn_change_pct": -0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.73,
-    "change_pct": 0.15,
+    "rate": 161.69,
+    "change_pct": 0.12,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,6 +502,11 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "美債交易員已將目光投向明年初 通膨和就業數據將成關注焦點",
+        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxObl85N3Z6VG80YzFPRXNPTXNHZTVGakR1eDVZaFNBbm5IQU1xVlVETy1BRTc3Yk5qbWl6ZjFZLS1faVdQUm9WYXdjenlweV9Nb2hUODdTLUJJSFJTT0pNV2ZzaUpURVhtY1I2cFRRSzVSSzZYNGFmNHFFZkFxd3JvQ25FX0x3ZjJDcm1MNS1DRjhRVklJemRnODhiZzNrNXYtQW5NR2JVNkVNRGY2YmY4U0xxYmd4RGFaMlR5RzdHNWtHZlhzam5JYmpLQWxyQlpCc1g2VTUyWllzVl81NV9YLTBGUTdOd0I1RUg1WEdjRWd0ZG9UMUV5d0FKMEUxQ0RiaDMySkRUX2g0MUpSWE1TNjM1V09rWGk5amtpLXdLb3FBRzVvdHV1VlExZTMzbXFVNXBvYnZERVdpOWVyRGQ4UUVTTjk2MElJN1k5SWFUcVlKN3Z2ZXhZSk5sSVh3NDRhY0YycWpCX2poWlE5dnpJUTJ6Z1N3VXpYUzFRSGJPQ3dzNk9ZZ00zVFBaZFBmZVZHVnJDQW1PSnNvZEpIazR6STNQTQ?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股造好助港股喘穩專家：年底宜守不宜攻- 財經",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYzlDM1hOSEktWG84dWs3VUc4LXJfMEdfTXd4cHYyM1NTR190MUZmX2c5OVN2R1RYRXYwTzk1ZmhUWU5zLU81UHNfVHB2bGN3X3JyYndTTDhGQi1LbWxkUFY1eTJ3ZmhaRVdUaXZ0VlhEcFhTRGdR?oc=5"
@@ -512,19 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLTJ4cE4xVkhsT1FKTXBTN2Q2Vkx6Y1hway0xM2ZwV3BCUllEZlhZbjRVS0dHbzFYTllKNE9tYzc3WHk2NHBvYVBIOHNZbGU4R0U5eHh4THZBWlJ5UlJUUHVNODlsVzdfLXA5dTAtX0locDZ4QlN5Qkw2clJ2dDE0Yll3TzgzLVBRbEE?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "財經早知道｜聖誕前夕焦點不斷！Anthropic入納指100 年底息口走向備受矚目- 財經快訊",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKNjVMV0t1dGhMR0F4MXRmQk0ybHpqQkxsb3RVdGV1ZkNwR0xyVnJmZHdDM0JKUmNTbVRXYy03OTdmcUtpUGJIYlNGY3A0T3VkcjBtVDFreTFkUE16RGxaOWpOTVVYMlhaeW1jQy10V19rUlh6OERRWDNn?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股「快錢」回流 反彈非轉勢",
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1pxR2VmRnluQ2t6M3I2cVlqMVpCU2JqUHplOHI3dXVMa2M1TkdRaTBqZ1ZxanJjWWlpRUNOZ3lBTkpiTXhYWGtzNERYMDh3TVZhZVFUU09lMHZ4TU9ibklKTUtPMWlqU1RFWVhuNUdBdkFxUURmUmRxNEtNSjdtWURPMXM1N2pSQURLMEs2eHRHSTAyNTFyRndsN29jY0ROX2owMXBqUDhtaFByY2JXYVEyQjdyUU8xR1lKdmFnQXZqdm9CMFloWUo3eU1uUjdzaE1idjdwb1V0OFMza1FqMkhnU25HY2VtWVFMS2RWeFRybFhMSzEzTHZaUmw3QmJJT20zS1ZNOA?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美債再度跑輸現金 創逾40載最差",
-        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQMzZselRuOHU1azU5UWpJWUJvQlI1SEVVOFVfXzlSdm5jSXg2T0Z3d3lZWEJ4cEd0b2hXWHJsWUgzMGRBVW1RX0hnR0ozdHpRNjJwWE43dHF2OXJHaGZPNW9Cb0tMMDhHVjF6QTEzTW1FMjhxQkJFXzVjQm81YUFFTkZLLXpLVkxWcFdqMUtONlluMVY2Vm1veW5DYjhBaFV6VTdDR0RzbVNwd0lnbWNKN2VlWEJYcjJFRHdleEdSeUk5UXpYWWZTVG5QY2hRdGJoZTZlX0VkTm5JYUZXOWJndklfSENiSFJfRnQyM1M1RDVpdzUwMzNHOGE4aFdTMzlBLXA3RXBiQ05tSzFlek5pbE51c0JreThOd1VSU2ZYdk1HQkNjSTV4Ry1MX2Y?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達投資客戶又幫忙擔保？專家揭「借錢買自家晶片」背後盤算",
-        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQNEpONXE5cUNGT3dUX25FeU5qWTBaeGJhVjE0ekxlVzFYN0ZUR28zWDJwYjZfS0Y5TWtmemVEVTZodEFSQzFnMmIwMkdtdjZ6dmM0OTJRR2ktTXl1bllnb2gyX2tjT05zMXBZX0Y0NFR5T3djM2swQkpnQ0xqazBrNkJILXZCVWJfVWk2cWtYT2JwRUo0N1JfWTNIVU9QUWJxcTNoUGpzbjQxcTRodkRRUXB0X1ZBc0JGY25WcjN3X1pSTG1ockphdlQ1X2J5dWJ3R0hVT3d3REJMSV92Nm1BX2lPNi05aElVX19tTmJnQnlUTGxvbGVQVWpETjhXNUdvbGpmZXlGR2lQODhLeWtlTXV5MC1RWm93Q1NuQXJoeWVtblVDTVhBUWJ4bkdPUFhWWkFFcmlaNF84VHBmYjZLVGNUdDhYczJzQ2RPX1lmNjZGZ0VpQTFRbWs2dkptU2JHMlB2aXhCOEphb3FmX3B6REhkVkJvSXFucGhwbmFwcUlSQko0dTdZTWpwVQ?oc=5"
       }
     ]
   }
