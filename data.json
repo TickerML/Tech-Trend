@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 21, 2026 · 06:10 PM ET",
-  "updated_hkt": "Dec 22, 2026 · 07:10 HKT",
+  "updated_et": "Dec 21, 2026 · 06:43 PM ET",
+  "updated_hkt": "Dec 22, 2026 · 07:43 HKT",
   "qqq": {
-    "price": 679.9,
+    "price": 678.9,
     "close": 677.99,
-    "change_pct": 0.28,
-    "return_1m": 5.4,
+    "change_pct": 0.13,
+    "return_1m": 5.25,
     "ema50": 672.23,
     "ema100": 684.5,
     "ema200": 676.47,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 54.67,
+    "price": 54.41,
     "close": 54.19,
-    "change_pct": 0.89,
-    "return_1m": 11.55,
+    "change_pct": 0.41,
+    "return_1m": 11.02,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 268.05,
+    "price": 267.98,
     "close": 267.59,
-    "change_pct": 0.17,
-    "return_1m": 1.86,
+    "change_pct": 0.15,
+    "return_1m": 1.83,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28163.25,
+    "price": 28224.0,
     "anchor_1600_et": 28184.5,
-    "change_pct": -0.08
+    "change_pct": 0.14
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.97,
-    "zn_change_pct": -0.34,
+    "zn_price": 105.95,
+    "zn_change_pct": -0.35,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.69,
-    "change_pct": 0.12,
+    "rate": 161.7,
+    "change_pct": 0.13,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
@@ -212,7 +212,7 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -497,9 +497,9 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVE11bzdOcVNSQUdZTXZFcklMME9wSFpkZVN5SHlDR29vYl9FSWZROGZ1VVRIQkJIdjhpbEo3WTNBRFFhX0NuNVl4bW53WDBLd2taTHMxbFo2Q0w2eEtlRmJpVGZlM0RTeEVVT0tWc1U3bml0d212SlhhVGc3MENrb2xYLVpuU1pMcmlPV0ZDcXE4M3IzTGRDc2FWRnN0bFp5Qi1tWmFkWno4S2p3RDZCNnVtMENpdnV0aUtSajJhd3J3bXN6ai1RVWJoTDF6VnJWcXBXclc2OWFWc2J3c1B0RGUyczV2UnJfZFE2b3JMWU1UcXR6VkVVektjcmFZM0V2dHR0ODhrSFFmUHNIbFBGLVU0VjZndG1FQ0pWbGxzU1UyX0VfWlQwZm00Y25DMFJnZm9Hb2FxSlgwWnRlZ2UtSjNIWWpvdw?oc=5"
+        "tag": "FED/RATES",
+        "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVFp3YkMxX1ZET1k4Zmh4MmRKNl9KNkRlb3Y2MEdreDJYX2VHZWNwRVRHd2VsM1VrVk8yVjVPWGFYbmRsR05tTVJLSWFFMm1QeWFDSXlxU0w4TzlUdjNfLTdSRDY0UGdLNExKMGpZUUViV2NEcVhrdlMteHVjc01PRGdFREFTYWxkTU5IbDYxV1l3QVVYbUgwM0k5ajFEdFhVZ3Fza3Q4MnpCd1hyaV9mTjlMMmE2dmhublU3d2xodDVBOVkzTXBpQ0txLUx5MktwZHV2WFExZ09fVmdWemlnUjZWZkpSVlgyclFRWk9FTDlXN1UyZmJwaHdhbVM0WnZwWmRxWTNvNDh5TTFjTjVHMkZmVFdpOFN5ZGktX2JORVZKWGdzSFh6WFpDUy15UE94U1NsNTF3NzJrLXdDZXRCaTJzSnBVaFFXcVZJRFJndjZGQm0xaEZOeTUxelhWRVlBZlZ0N25lbmdJczR5TWZmZVZHT1lPdS1YaUhTTFlvSngyazlHYTl2Nld2Z2hrb2xKcHVTbVhJVzJsVUNGcTVPYTMzSFZkblZwQnh3?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -507,24 +507,24 @@
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUJaWnB3amk4SEVWdVhXeTBQRlIzNmJkazltMEI4TWxMaHFQeklybkFHb1NyREFYTGdlNG83Z0JPczVCVzBveTFudUt1ekZLbWl5eVBUWnVjbXJIXzhPR0gxRkJxYjkzcDE5LXI2Rnd4dVJURExKTV9sUktjUlBJNXU5azdVU1k?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化",
-        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVFp3YkMxX1ZET1k4Zmh4MmRKNl9KNkRlb3Y2MEdreDJYX2VHZWNwRVRHd2VsM1VrVk8yVjVPWGFYbmRsR05tTVJLSWFFMm1QeWFDSXlxU0w4TzlUdjNfLTdSRDY0UGdLNExKMGpZUUViV2NEcVhrdlMteHVjc01PRGdFREFTYWxkTU5IbDYxV1l3QVVYbUgwM0k5ajFEdFhVZ3Fza3Q4MnpCd1hyaV9mTjlMMmE2dmhublU3d2xodDVBOVkzTXBpQ0txLUx5MktwZHV2WFExZ09fVmdWemlnUjZWZkpSVlgyclFRWk9FTDlXN1UyZmJwaHdhbVM0WnZwWmRxWTNvNDh5TTFjTjVHMkZmVFdpOFN5ZGktX2JORVZKWGdzSFh6WFpDUy15UE94U1NsNTF3NzJrLXdDZXRCaTJzSnBVaFFXcVZJRFJndjZGQm0xaEZOeTUxelhWRVlBZlZ0N25lbmdJczR5TWZmZVZHT1lPdS1YaUhTTFlvSngyazlHYTl2Nld2Z2hrb2xKcHVTbVhJVzJsVUNGcTVPYTMzSFZkblZwQnh3?oc=5"
+        "tag": "MACRO",
+        "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVE11bzdOcVNSQUdZTXZFcklMME9wSFpkZVN5SHlDR29vYl9FSWZROGZ1VVRIQkJIdjhpbEo3WTNBRFFhX0NuNVl4bW53WDBLd2taTHMxbFo2Q0w2eEtlRmJpVGZlM0RTeEVVT0tWc1U3bml0d212SlhhVGc3MENrb2xYLVpuU1pMcmlPV0ZDcXE4M3IzTGRDc2FWRnN0bFp5Qi1tWmFkWno4S2p3RDZCNnVtMENpdnV0aUtSajJhd3J3bXN6ai1RVWJoTDF6VnJWcXBXclc2OWFWc2J3c1B0RGUyczV2UnJfZFE2b3JMWU1UcXR6VkVVektjcmFZM0V2dHR0ODhrSFFmUHNIbFBGLVU0VjZndG1FQ0pWbGxzU1UyX0VfWlQwZm00Y25DMFJnZm9Hb2FxSlgwWnRlZ2UtSjNIWWpvdw?oc=5"
       },
       {
         "tag": "FED/RATES",
         "title": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSUZGc1FTdmRzZE5SQzMzOFN3X3dMZzNGc2NMUXNxeklXR0J3eW1tblJYUEJobDNOaEpZbDZ3aEtMSzBLWEhxT0NVWW5uZ1FCXzE4UlprUDdOUE5zV0JpUXB6NU1hYVhUbjQ4VTVVNk9BNVp2ZnN5eGhhMTlReTZvYXAyVkgzZ3hCeWhEb1hTOE9SQjZjaUVJZWJPSmtTTy1WZkF6YURQVzV1RXktM0d4OWtleXFib2JKV3BvMFVzNE9GV1B6Q1NVbnAwRkNyYzYyd3JQYTl2cGZNajMzRy1PTVQxLUZJZHAyRnJtRk5VTkRDZ0oyWF9wdzJiUW9WS3libTRSVWhkY3FuaWp2dV9uTkJsbHZWeHlGcFl2ZjZyUUR5Tlgxb1hYSUdzVnZRX1hPbDEwOEhvSTloaFpFZk5kSEtQSUtaSThTaFBsQzF0VGp5WGF0TjgwS05EM05KS3pDWWdvdS10TQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQRlpMTXE3YTkwQVhqaUJkSV9xbEpjLWNGWDBNMTg2TE9LR1R3YmR6RjNqR1NFTnBMbmsyQ0VodGVoUW5ZR3plSTd6WXhwRVdiVzFBQ0NjT3g4c1dZM0paOE5Gc2lkeV8xc1I4Y0VZZmdJN1pYRHg0a3diTDdLSkhBbmlncVR5eHpFZktOeWNHTWlKTmR0UDRJY1Z4VDdrLUNFOVBEUllHU2tsZXFVQU1uTm4zWjRkMEJobzUyUW92YTBsR0dfQ3NibUZXSHQzZkMtQy1VbHNsTjVwUDd3YjNpMXFRRkJaLTZwQkVCT012LXA3M1ZFcC1teVlaeU5EMDRTR2VVVnNSdUJLRW0wMHdfMWMwdFVSYVQ1RzVnUWl0Q3dyZ2ZsLVFjYjA0cVg3VGZtSTY4VlFEdThQZnE4VXd2MnRxbG4tbFpNM0Ewb2dwVU9nRVlZUU5ic3JDZ3VLWm9VSXVVczZNRQ?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "隔夜美股 | 三大指數上漲 Anthropic(ANT.US)跌4.24% 美元指數微跌",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2ZNWHlkM1o2NmNOLVVXVGVqa1lDRXU0clNuUU1QVzZDS2pVc1BrcC1JN2hYYkU0M2Q4enE4X1lSem0tYlNpZ1FSZnp3YmdiRFViaFhUcE5kME52a0NYYmhTOXg3Tkp0ckdqLUltaDRRZUhfMHFBdk5oYndPeXJrMnJDdmp5RjJ1M2VMUg?oc=5"
+        "title": "美國眾議院通過芯片出口管制法案美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQT0p5VkdGOXlucXVjaGdWa2RnY1Z0cWNYU1hPVmxZeXF3T3pzb29ScGZOZHVweVVPMG5UOUw2amhPRVpSX280T1QxRE04WGE4UHZELUdtVGRjV29ZcDA1TndzMS1IZGlyTGNueUc0SFFDLXgzZy1sUW9CU3d0MEdSVDF3d0lodFp4Vnc?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股走勢丨道指收市升225點 挑戰5萬關",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNd1dEMjdxU0NkWkZWMmVPXzJKUTBEYWJRVmZvWTYxY0FpVXl1NEcwTWd0ZDRSMWR0MUNzQ3JzZEJJUU1PeF9VRFhrTnlfd2xHcmVaUE8tWV9uOXkyVzMybzJYYk5IZlF2Y2RfanNCRDVaWldoaDZzSjVDa0FJSmhEeldJX21DVG5nM25BVDVDcXFfYnl4UVJxSGNlQUJRRVAwajZ3RUhzRjh3T2FBTHVzOWh4QjBrTk4zclNXendUZEZIZnZ2V2MySzZkdWpCUFpUWjZTSjhmTkZnOEg5WXpUYjBPLTNYQllzUDVOd2RpQ2ZrOE42ZFlENENzSmQ1ZWlta2NfMl96QXhLclFhaGJXZ1FCeEIzMFBvbVM5NWdEaDZwdjhwUkxMR1Y1Yw?oc=5"
+        "tag": "FED/RATES",
+        "title": "《美債》科技股強彈 10年債殖利率重返5% - 頭條新聞 - 新聞",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWHkwbk1QZ1ZYbzV4Tjk1bjZmWFRBUHBwcENoX2dNWnRBbTFLUDdWbUh6YlNSQm9xVjMwclJvNTFWY3VEU2ROSHdHbV9XZmVEakl2SUs0M2tISFhsSDhVcWFzX3BhcS1vbm9uSGFfQzRQRURxaUVQR3VOT3p0SU9vN2hqWEtaOTlVV3RDYy1jd0NBQQ?oc=5"
       }
     ]
   }
