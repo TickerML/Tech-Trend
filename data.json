@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 21, 2026 · 07:11 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 20:11 HKT",
+  "updated_et": "Dec 21, 2026 · 08:12 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 21:12 HKT",
   "qqq": {
-    "price": 679.55,
+    "price": 679.86,
     "close": 677.9,
-    "change_pct": 0.24,
-    "return_1m": 3.04,
+    "change_pct": 0.29,
+    "return_1m": 3.09,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 54.57,
+    "price": 54.66,
     "close": 53.88,
-    "change_pct": 1.28,
-    "return_1m": 4.06,
+    "change_pct": 1.45,
+    "return_1m": 4.23,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.56,
+    "price": 267.81,
     "close": 266.81,
-    "change_pct": 0.28,
-    "return_1m": -0.55,
+    "change_pct": 0.37,
+    "return_1m": -0.45,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28292.25,
+    "price": 28256.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.58
+    "change_pct": 0.45
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.06,
-    "zn_change_pct": -0.25,
+    "zn_price": 106.05,
+    "zn_change_pct": -0.26,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.52,
-    "change_pct": 0.02,
+    "rate": 161.61,
+    "change_pct": 0.07,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -13.21
   },
   "vix": {
-    "value": 17.58,
-    "change_pct": 1.09
+    "value": 17.38,
+    "change_pct": -0.06
   },
   "breadth": {
     "ema50": 50.0,
@@ -166,8 +166,8 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 39,
-    "rating": "fear"
+    "score": 45,
+    "rating": "neutral"
   },
   "credit_stress": {
     "ig_oas": null,
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -212,8 +212,8 @@
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,14 +497,19 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "每日期權前瞻 | Anthropic今日納入納指100、盤前跌2.98%；SpaceX重試星艦發射、升1.14%",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TdTZndG42OWw5RVJsbkJ0bEN6c0J3dXltZFJ5T2gwcmJPTTBMZVUwSzJVVS1iWlUyM1AtdDNhenpOOEJqR0w2WW5SaWVzcVdvTDFvUDdNMG1TdG1xdjhIQnVsNjF5X3VXRXh0c2s1THZ0eExkYTgw?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局剛無視特朗普 作出2026年第2次加息 歷史顯示股市接下來會怎樣",
+        "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxPWDJYTHZhamNDVG5fRzRlUlZmMFVGdjVBelV5dGJyZ0RVS0NJcFo5XzlEYndNd1Q4WjJ6djVweVVQTjBKZ0tVdUVzZC1CX003NGNyb2RpVnVLY2hPenVLdjUwOUwzZ3FYajI0TmlEdTRydFF0eGlMTnJCcUt0OWlZMEJVTTl5R0ZKQkEtODZna1VqeWdJUlFvSVdVazFvY3JyRk00cDhURE1FeDBrQk50c3NxYVlxeHlsV0FTc3kydWdZTDBwNjZGWnFwWVRoaV8tWkFPazNwTzZBWnJTc05SRjZJaWxpTmYwUk5sQlpnRGhKUHZ4NGlHZ0d5cS04LTFyS29zZE9ZaWhLbHUxYjBRN2RRZHZuQVFwTzhfbml6ZUQ1UFdBZXZUeG1UeUFaOGd3aEtnZWg3cEhLYjF6VFdPbTl3TXZFVzJHOHRzSF8wT2d2blpfN0htd3JUM2ZnTWtfb2FoQVJkcFFEemFpMTgzVWpINTk0SzUyU2dYVG9EelotaVlpTlpWeW11N2o0V2VSRmxST2V3ajdyMHNUcmQyNmlkNzFtbUY5Q3BObG55dUZUY0o1bjE0?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美股前瞻 | 三大股指期貨齊漲 PCE數據成本週關鍵變量 Anthropic盤前走低",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGw3QzlxUWwzWW95cVJWc01PMG44bThrTDNoSEdxNndQZF9oeUI0aWNjSDByTUN6SGNVS0Y1OEVGdjdVSWVOQWRBRUVwel95WHhrekZ3VkI4RkU3MnJLd3BZcGpkcW11MHpmM2hoUVo1Rm9qYWpxNl85MTZXSEh4Yy1XTTVwZk5JUnQzNw?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "每日期權前瞻 | Anthropic今日納入納指100、盤前跌2.98%；SpaceX重試星艦發射、升1.14%",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TdTZndG42OWw5RVJsbkJ0bEN6c0J3dXltZFJ5T2gwcmJPTTBMZVUwSzJVVS1iWlUyM1AtdDNhenpOOEJqR0w2WW5SaWVzcVdvTDFvUDdNMG1TdG1xdjhIQnVsNjF5X3VXRXh0c2s1THZ0eExkYTgw?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +518,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股2027年休市安排出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLS1pZzhoUUs1UlhJYnc2VG9nVWdxd1o1VTdXeS1NSWEtaDFDaFpxakpwbE9mZ3lhOE1BTGl0Y3o0WGVVdnhlc3F5cEhkWGlrVm53QkdxdXdJNWpZMjliXzh2NGFrbnkzcWRfRW53SXBQVWhfUmR1RFlyY1hsSmduU05aeS1kR0RkRVE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳答260次「不記得不知道」 英偉達法律總顧問卻盛讚好記性",
-        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTmx6SDNsWWNuVVlPZkJQUWJmR0drTk9MdXpVR1ZmNjV3S243MFloVEg1aGROTG1KX2RBSG1yNHNjNDJPWHNhdEthUERid1ZWZEFoTHN5OGhRQ05WbVUxblZoNlg2eGZoZ0NlVE5lc0I4SHRteFJrY0QxTHJra1lhdFNPTl8wMXF2M3E5Ym5ydWwwc2RhT1ZNUWdEVlZNN09GbnIzTjZVZHRWa3BEdHFHM0VJZkJlRTg3ZlB6Vk9ZNFNRWkUyUVhqdGVwXzFMendSVldMTTB1NDhRRk03VllvYVBhZGNSdVZ0VDExYkhCOXFweUZBa01vcGN3d3VKWkxuWVl1T2pUbzdWYmhMb1NwNjdGbTl6Nkw5SU53VGppSU9NcHhxajlpRzJEb3pwNFZBRUtGVk9ULWVsTm45STJvMUVVR3hCM2NFa2hxcVNGUTBjanhmMDhXWHlGVkdOdWRtVFVHQUdvcHZBTUVPTkNHRzlFeFlaa215d1BDLWZvLTROVHE1N0k0MVp6WnBGTTJKeWk3T2tLcE9lSWtxRTMzN2RDcU92S3ZF?oc=5"
+        "title": "環金動向｜美股聖誕升市？ 李浩然：慎防派禮物變派貨！",
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQNEdjbV94Y3ZZTExVN2JGSnRRdDNQQzI1Y2hTMU5JeE96RXY5bmFtQ1o3RWR3clFOUEN0bTZwdDhhNEhQNDJLbWNVZTlwM1cxc1R4RUpoMnhiNDl5UkVuaWdRUHZwOWNjUFlDVEQ1UHRMTUJmcTVqLWxHTUZGSWpRWEpnZkpOYVp4b2RqVFJfbVdBZkM4bTA5d3FxNnZSWDk5Y3k5U2VubEMyWjhDTkt1WjZ5T1duMWJkY1R3M25GckU5Nng4amNLZ0hoMTEzdjhDdzJyZmRHc1hFVDVmVGN0Z1lSY2w4NFBPUk9waDJwWjNWYnZsemFSVzNPVFZkMmFPTnJVemc5bUdINDlnLUsxb1pJMlA1b01Cd3NXclZPd1lzX3lpc2dkUGVZNzB4QmdybWZ1YjBQMnFwaEJfcV9XdllxNA?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股異動丨Cybercab部署加速，特斯拉盤前漲2.2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVNMaU9MTEd1enZaeVRscWswVEZqcFE2X0I3UlV2YWd6QkRqa3VEdHJacjRFSnl5cUFtYjgtZVFndXAwbkZsNU1MVGlTWVpYUjJmeG8tQXBDRXRoUnhkVHpMRWNwZmlzcmNMZ0JMdnhVMHlZczV4UmMwREVSbUJySDBnaDJubGVGY1E?oc=5"
+        "title": "美元周一早段下跌假期前一周展開美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOU0JnWGhHSnAzVWFlQVZNQ2JRMnRIekhVQjREcVVPWGNtczl2TTZWUEhvRWFGd1FyNVhPUGs1NnlGVzV2VU9lUFFnLWIxTkc4QzlNYkkzTWF5LUplb3BOTjBtY0tfWE02QmNzNXZvWW1ldFktRWJ1RHdQc3Vvc2NvbUlWZ1RhcWlGNTNF?oc=5"
       }
     ]
   }
