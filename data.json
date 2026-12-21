@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 21, 2026 · 05:26 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 18:26 HKT",
+  "updated_et": "Dec 21, 2026 · 06:16 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 19:16 HKT",
   "qqq": {
-    "price": 681.36,
+    "price": 680.02,
     "close": 677.9,
-    "change_pct": 0.51,
-    "return_1m": 3.31,
+    "change_pct": 0.31,
+    "return_1m": 3.11,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 55.0,
+    "price": 54.69,
     "close": 53.88,
-    "change_pct": 2.08,
-    "return_1m": 4.88,
+    "change_pct": 1.5,
+    "return_1m": 4.29,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.44,
+    "price": 267.35,
     "close": 266.81,
-    "change_pct": 0.24,
-    "return_1m": -0.59,
+    "change_pct": 0.2,
+    "return_1m": -0.62,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28314.25,
+    "price": 28281.25,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.65
+    "change_pct": 0.54
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.11,
-    "zn_change_pct": -0.21,
+    "zn_price": 106.12,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.58,
-    "change_pct": 0.05,
+    "rate": 161.47,
+    "change_pct": -0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -13.21
   },
   "vix": {
-    "value": 17.78,
-    "change_pct": 2.24
+    "value": 17.71,
+    "change_pct": 1.84
   },
   "breadth": {
     "ema50": 50.0,
@@ -192,20 +192,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
@@ -518,8 +518,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股異動丨Anthropic盤前跌3%，封禁外部大模型研究引眾怒美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR29xcFU1RmxHVjNUcHdoajRNenQ3bkpkU2U2UDZoNEpaeWlYaGpocXdsa0dPNDJwU0xpTjk3N1JyTVBEdDhleER6dUcxek5KVEY0dWlSSjBONWVJcDVGWk5LWEt3Q25qak5RdVNVcU56R3VBVVkzWFp3MEFEeU1ZZkl6MV9LWVpLblE?oc=5"
+        "title": "美股異動丨Cybercab部署加速，特斯拉盤前漲2.2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVNMaU9MTEd1enZaeVRscWswVEZqcFE2X0I3UlV2YWd6QkRqa3VEdHJacjRFSnl5cUFtYjgtZVFndXAwbkZsNU1MVGlTWVpYUjJmeG8tQXBDRXRoUnhkVHpMRWNwZmlzcmNMZ0JMdnhVMHlZczV4UmMwREVSbUJySDBnaDJubGVGY1E?oc=5"
       },
       {
         "tag": "SEMI",
