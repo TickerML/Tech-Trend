@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 21, 2026 · 02:00 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 15:00 HKT",
+  "updated_et": "Dec 21, 2026 · 03:25 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 16:25 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28264.0,
+    "price": 28304.5,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.48
+    "change_pct": 0.62
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.19,
-    "zn_change_pct": -0.13,
+    "zn_price": 106.17,
+    "zn_change_pct": -0.15,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.87,
-    "change_pct": 0.23,
+    "rate": 161.64,
+    "change_pct": 0.09,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,16 +192,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -209,7 +209,7 @@
     },
     "credit": {
       "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
-      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -497,14 +497,24 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "黃仁勳答260次「不記得不知道」 英偉達法律總顧問卻盛讚好記性",
-        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTmx6SDNsWWNuVVlPZkJQUWJmR0drTk9MdXpVR1ZmNjV3S243MFloVEg1aGROTG1KX2RBSG1yNHNjNDJPWHNhdEthUERid1ZWZEFoTHN5OGhRQ05WbVUxblZoNlg2eGZoZ0NlVE5lc0I4SHRteFJrY0QxTHJra1lhdFNPTl8wMXF2M3E5Ym5ydWwwc2RhT1ZNUWdEVlZNN09GbnIzTjZVZHRWa3BEdHFHM0VJZkJlRTg3ZlB6Vk9ZNFNRWkUyUVhqdGVwXzFMendSVldMTTB1NDhRRk03VllvYVBhZGNSdVZ0VDExYkhCOXFweUZBa01vcGN3d3VKWkxuWVl1T2pUbzdWYmhMb1NwNjdGbTl6Nkw5SU53VGppSU9NcHhxajlpRzJEb3pwNFZBRUtGVk9ULWVsTm45STJvMUVVR3hCM2NFa2hxcVNGUTBjanhmMDhXWHlGVkdOdWRtVFVHQUdvcHZBTUVPTkNHRzlFeFlaa215d1BDLWZvLTROVHE1N0k0MVp6WnBGTTJKeWk3T2tLcE9lSWtxRTMzN2RDcU92S3ZF?oc=5"
+        "tag": "MACRO",
+        "title": "美股2027年休市安排出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLS1pZzhoUUs1UlhJYnc2VG9nVWdxd1o1VTdXeS1NSWEtaDFDaFpxakpwbE9mZ3lhOE1BTGl0Y3o0WGVVdnhlc3F5cEhkWGlrVm53QkdxdXdJNWpZMjliXzh2NGFrbnkzcWRfRW53SXBQVWhfUmR1RFlyY1hsSmduU05aeS1kR0RkRVE?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "《大行》里昂：美股明年下行風險提升市場將審視科技AI投資回報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZlbXFFSzVnVS1qcXNkOUZja1pyNEJnb0wxYVN6d05NLTd4VU9OMGxQNzVlaGdkZ2dFLXdxOHZwR0pvMkxOTEdLM2NwU1RnWWVoalo3N2VtVnhIMGxRTFY3b190NkF5R3Z3VVBGdWhGRk5pVjMtX2tDb2ZyN2RXUnR4M2NORWdXa0pn?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達走私案延燒 高層自比槍商懶理晶片流向 出口申請竟抄維基",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNZldGMVRHYW5Gc1MtNWc5dGZtWnZhZmJ2RGo4TllZbWZ6QTVRX2ZTSnFHRl9RU1BGcFdYd2NnOFRfaXhOS2tKLWRha0l6cDBWSFlZb05qM1RPbXNiRTduN1cyMTlZWWtNcmhCRno4aHhyQWFuM213TGhvVW0xV29TdGtaUGh1NFJTMGU1cG1TbENEU05EVDBtY2l3ZXZWV0d2VkFuQ0lfajZnRm9EUnh2VEpVbWV6eHJvVG05YW5nMHVUaTRWUmVvaHRKUVZGNTR5bml1RmFiOEszem5uajdKR0JRVjRSY28wbWRMUVh4SXFwUXhEb3VKRzhpZlRLQmZzQlRJWkxFNnRxYlAyaEd5TnU5ZjBqS3lLbVc5WjlHLVFiYjNfWFNHaUZsR043SGQ4WU40WFN6SFMxaTdmU2RwU2RWYzFYWHhQOHBfQ2dOUVFpcGhYTl9SWHpOeEdmN1ZTMnBmT3MtTGVGWGtsdHNsSVpPZHBYM1NIblNiWXh1OUVxTXA3bVVpQVc0S1NNQ2RzZ3NJZDJYZjVUNTV3b1ptZmhHUUV3YTg2emZsLXdWZ1ZvNXdITkZ3Y2xkeHRfR2ROV0RRaWh4Q0k?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "環金動向｜美股聖誕升市？ 李浩然：慎防派禮物變派貨！",
+        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQNEdjbV94Y3ZZTExVN2JGSnRRdDNQQzI1Y2hTMU5JeE96RXY5bmFtQ1o3RWR3clFOUEN0bTZwdDhhNEhQNDJLbWNVZTlwM1cxc1R4RUpoMnhiNDl5UkVuaWdRUHZwOWNjUFlDVEQ1UHRMTUJmcTVqLWxHTUZGSWpRWEpnZkpOYVp4b2RqVFJfbVdBZkM4bTA5d3FxNnZSWDk5Y3k5U2VubEMyWjhDTkt1WjZ5T1duMWJkY1R3M25GckU5Nng4amNLZ0hoMTEzdjhDdzJyZmRHc1hFVDVmVGN0Z1lSY2w4NFBPUk9waDJwWjNWYnZsemFSVzNPVFZkMmFPTnJVemc5bUdINDlnLUsxb1pJMlA1b01Cd3NXclZPd1lzX3lpc2dkUGVZNzB4QmdybWZ1YjBQMnFwaEJfcV9XdllxNA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股科技板塊回暖 港股CRO值得留意",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZUFDVHhCS3ZGRnRCSTdjdXk4RzVPRm10SDBHc28zaUY3SXZYVU04Y0NkbWY4LWlWQ29wSE9uaGxrWGNjbHYzYUNkS1B0WGdoOG5POS1CYkV4WnFMV3h6RDNwZDh5RklUWFp3bEhDblJjaXhjVGlPdWVVQko1U3BQMmJBOWJTOXR5SWxPYTlCcHhGaVg0MUJ3ZG9MSjVkM25XOTg3Z05zUXlCTGsxakJieHl6b1NEQjlSbG5NNFU0Q0ctdjNpQXFrVFJxT3dieTU2clNLYm5aekM5YXdYeUQ0QmtMdU82WWl6amdBOVlEWmhEaHB4UEVlUG1FakRsOXh5aVZLTjNTRW5SamM?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -512,19 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3U0Q2ZNX2lxcHB4MlNTQ013X1NnUVc2ZTlpR2JmZ0sxeERPM0ZDcU03cERfU0gxVGhwd0V1cGhBV3d5aE96VlN3cS1XR24yX2VzSEZnYkVwMERxckNwSGFwbFNvR3RXNzQySzM0TEdMVzRVSmpmZGdVc1piRG1oVTN4S2tqUzRTZFlCc1lNMklOcTkyM3c?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "財金戰報｜輝達擬轉型「包租公」出租算力 股價是否值博？",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQcFZDQ2V3REg3YVYySDg1MVU1SnpkSFdGcFFtb2FVeXR5TUtvaWJWLXhTNG8tQVdzLWlBTkdKdTFBNUJ6eHU2X3ViZzlManpNRDNxOFJYdmg3dUhFZEFTVDY5X0tTV1JSc0ZlbmdrQzdib1VDT05xcko5T0ZyZVM5Y2hXVTEzbEtRRGtoTmlHYi1ZTEI2WWVsVU5LQ3BEQmtDYmtpU0l6cHFUbm1WMnl6QkRlNTAxT1RSaEZXOVQ3bzVoOTdmS0RzcERTMHhjbG1IQzl6YS1ueXgzTEZmSmVKRl9JWF8yQ3VJcGdMQVoyS2d3elRYaV9Sd2JHMTJlY1d6a3RkMHNzOGljLXRnMmJIUk9salVNd29RZEJZaEwtbGt5VVZwRGFGX1RxY2lMRlBqMFBSNkZ5eTBzVHRWdU1lZC1lb1JRYVQ4WmdjWmhocw?oc=5"
-      },
-      {
         "tag": "MACRO",
         "title": "【專家分析】美股今年出現「聖誕老人行情」機會微？",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTk1VVkFBRDAzcjdfeURjRHBuX280NWhMc1hoOEQyckRxMURTYjBCdk5zX1VONVFNc0ttNkw5TWZteWF0V3JFc3pWLThpMnZHSkVaMHFLRGpJaHVDbTR6QktjSlNHY3BkR3I0MHFGWVJxam9QUktz?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達如何借合規捷徑和變通手段從中國大舉淘金",
-        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcjN0dUNUek5PMVdyUUMzZ2hONFZjdVlib0hSSDhhVmw1M0hrUmpPVUtraUpxSEJqTGVjSmE1ZXpQRTNVcEdZWmFxTnlvWF9TMm1wUnF4WUVtZmRsMDZIM1owMkZsSkszSVoyN0hnOTE4ejJON3VNSk9EWU1WYi1YdE1aYUczOWhPaUpSMHhaU3U4UTFJNVhEdVo2ZVlRd05vMEk0NWpLZ1lxOGwtZ1FiSzdYMUUwalBLWnA2R0pxQTVVSjBwUmVfV2x5Rl9XU0Q4OExRekQ0ckFvYUhpejQ1THJJQnlnNktTdnVfaFVvSlBWMGJhNE1aNWQwQ3hWNFNNWnN3X1N3WGRLTXpqeXA5NkE5aEpQSEh3XzRlUGkxSUwwbHB4YThETXBNYU5OaWxNN3NuZFE2M0hTaHdPRHhOaVdEN01UYzFGcVE?oc=5"
       }
     ]
   }
