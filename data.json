@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 21, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 22, 2026 · 06:29 HKT",
+  "updated_et": "Dec 21, 2026 · 06:10 PM ET",
+  "updated_hkt": "Dec 22, 2026 · 07:10 HKT",
   "qqq": {
-    "price": 676.85,
+    "price": 679.9,
     "close": 677.99,
-    "change_pct": -0.17,
-    "return_1m": 4.93,
+    "change_pct": 0.28,
+    "return_1m": 5.4,
     "ema50": 672.23,
     "ema100": 684.5,
     "ema200": 676.47,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.97,
+    "price": 54.67,
     "close": 54.19,
-    "change_pct": -0.41,
-    "return_1m": 10.12,
+    "change_pct": 0.89,
+    "return_1m": 11.55,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.74,
+    "price": 268.05,
     "close": 267.59,
-    "change_pct": 0.06,
-    "return_1m": 1.74,
+    "change_pct": 0.17,
+    "return_1m": 1.86,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28171.0,
-    "anchor_1600_et": 28184.0,
-    "change_pct": -0.05
+    "price": 28163.25,
+    "anchor_1600_et": 28184.5,
+    "change_pct": -0.08
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.95,
-    "zn_change_pct": -0.35,
+    "zn_price": 105.97,
+    "zn_change_pct": -0.34,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.57,
-    "change_pct": 0.05,
+    "rate": 161.69,
+    "change_pct": 0.12,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,15 +192,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
@@ -212,8 +212,8 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -497,14 +497,24 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股週一盤中走揚 標普500與那斯達克挑戰連四紅",
+        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQVE11bzdOcVNSQUdZTXZFcklMME9wSFpkZVN5SHlDR29vYl9FSWZROGZ1VVRIQkJIdjhpbEo3WTNBRFFhX0NuNVl4bW53WDBLd2taTHMxbFo2Q0w2eEtlRmJpVGZlM0RTeEVVT0tWc1U3bml0d212SlhhVGc3MENrb2xYLVpuU1pMcmlPV0ZDcXE4M3IzTGRDc2FWRnN0bFp5Qi1tWmFkWno4S2p3RDZCNnVtMENpdnV0aUtSajJhd3J3bXN6ai1RVWJoTDF6VnJWcXBXclc2OWFWc2J3c1B0RGUyczV2UnJfZFE2b3JMWU1UcXR6VkVVektjcmFZM0V2dHR0ODhrSFFmUHNIbFBGLVU0VjZndG1FQ0pWbGxzU1UyX0VfWlQwZm00Y25DMFJnZm9Hb2FxSlgwWnRlZ2UtSjNIWWpvdw?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "美股連升4日 道指高收225點 納指重上25000點",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUJaWnB3amk4SEVWdVhXeTBQRlIzNmJkazltMEI4TWxMaHFQeklybkFHb1NyREFYTGdlNG83Z0JPczVCVzBveTFudUt1ekZLbWl5eVBUWnVjbXJIXzhPR0gxRkJxYjkzcDE5LXI2Rnd4dVJURExKTV9sUktjUlBJNXU5azdVU1k?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股｜道指早段升近200點 納指靠穩",
-        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTGhPMDRyTDZLc1V0eEtSWnlsRUJrdVZkQU9CNHc5NGhUWEZzUEJpTVoweXBQWTRDNmFVVGpHbXFnU3FmdmRNUDBDMkRsbWZjRlFPWVhrWjVxRjBNTWdNQWpfWjFxZURHSjBUNXctWWswckVwamg0U2NHTDhNQmZxclVySjF2Mkx4UEhZSFhWb0FDbGptWnpMYjB0X1pPY1JkZUdIVjY2RFNmUE5qSnA2NFA3bG1sWWc0YUpfVXhjRzZ0T3dnUkFwbzN0OGJmREJvRFgwYTVXaW5WY19yS0lGMjlpQjNzZjRnOF9oTjBPeVctX1ptcEQxbFJaYm1aUDFZc1FOa19TSVRGT19FRHdtajFiUmhPVXRr?oc=5"
+        "tag": "FED/RATES",
+        "title": "2027年利率展望 花旗︰美債上半年逢低佈局、歐日英曲線各有分化",
+        "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxOVFp3YkMxX1ZET1k4Zmh4MmRKNl9KNkRlb3Y2MEdreDJYX2VHZWNwRVRHd2VsM1VrVk8yVjVPWGFYbmRsR05tTVJLSWFFMm1QeWFDSXlxU0w4TzlUdjNfLTdSRDY0UGdLNExKMGpZUUViV2NEcVhrdlMteHVjc01PRGdFREFTYWxkTU5IbDYxV1l3QVVYbUgwM0k5ajFEdFhVZ3Fza3Q4MnpCd1hyaV9mTjlMMmE2dmhublU3d2xodDVBOVkzTXBpQ0txLUx5MktwZHV2WFExZ09fVmdWemlnUjZWZkpSVlgyclFRWk9FTDlXN1UyZmJwaHdhbVM0WnZwWmRxWTNvNDh5TTFjTjVHMkZmVFdpOFN5ZGktX2JORVZKWGdzSFh6WFpDUy15UE94U1NsNTF3NzJrLXdDZXRCaTJzSnBVaFFXcVZJRFJndjZGQm0xaEZOeTUxelhWRVlBZlZ0N25lbmdJczR5TWZmZVZHT1lPdS1YaUhTTFlvSngyazlHYTl2Nld2Z2hrb2xKcHVTbVhJVzJsVUNGcTVPYTMzSFZkblZwQnh3?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "市場預期美聯儲加息推高美債息率 金價跌至近三周低位",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPSUZGc1FTdmRzZE5SQzMzOFN3X3dMZzNGc2NMUXNxeklXR0J3eW1tblJYUEJobDNOaEpZbDZ3aEtMSzBLWEhxT0NVWW5uZ1FCXzE4UlprUDdOUE5zV0JpUXB6NU1hYVhUbjQ4VTVVNk9BNVp2ZnN5eGhhMTlReTZvYXAyVkgzZ3hCeWhEb1hTOE9SQjZjaUVJZWJPSmtTTy1WZkF6YURQVzV1RXktM0d4OWtleXFib2JKV3BvMFVzNE9GV1B6Q1NVbnAwRkNyYzYyd3JQYTl2cGZNajMzRy1PTVQxLUZJZHAyRnJtRk5VTkRDZ0oyWF9wdzJiUW9WS3libTRSVWhkY3FuaWp2dV9uTkJsbHZWeHlGcFl2ZjZyUUR5Tlgxb1hYSUdzVnZRX1hPbDEwOEhvSTloaFpFZk5kSEtQSUtaSThTaFBsQzF0VGp5WGF0TjgwS05EM05KS3pDWWdvdS10TQ?oc=5"
       },
       {
         "tag": "MACRO",
@@ -515,16 +525,6 @@
         "tag": "MACRO",
         "title": "美股走勢丨道指收市升225點 挑戰5萬關",
         "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNd1dEMjdxU0NkWkZWMmVPXzJKUTBEYWJRVmZvWTYxY0FpVXl1NEcwTWd0ZDRSMWR0MUNzQ3JzZEJJUU1PeF9VRFhrTnlfd2xHcmVaUE8tWV9uOXkyVzMybzJYYk5IZlF2Y2RfanNCRDVaWldoaDZzSjVDa0FJSmhEeldJX21DVG5nM25BVDVDcXFfYnl4UVJxSGNlQUJRRVAwajZ3RUhzRjh3T2FBTHVzOWh4QjBrTk4zclNXendUZEZIZnZ2V2MySzZkdWpCUFpUWjZTSjhmTkZnOEg5WXpUYjBPLTNYQllzUDVOd2RpQ2ZrOE42ZFlENENzSmQ1ZWlta2NfMl96QXhLclFhaGJXZ1FCeEIzMFBvbVM5NWdEaDZwdjhwUkxMR1Y1Yw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "經濟把脈/英偉達停供國產芯片替代提速\\袁淵- 經濟",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PNTJ5TGVaLU9sa3A1TmoxVU9CZkd3bjZRaDdsRlZPTUpIdC1XLWw0Q1RJd2NIeUZ3ZGJsdjFKVm5iU21GcEM3QW10a0N3bm1iWjFhSzhJakcyNkd4cGJDTEpicWdUakU3Vmp6ZzVqZUdOUE93?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股日誌｜提早「聖誕老人升市」 納指重上兩萬五 通用汽車升",
-        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPcnZ2NFZGMWxaX0lCYXhRdFY0M1Z5WW84VmUtdzlmcG5ZXzdBRWhsd0FSYUJfRHA5NDhDTm1xRFRPdnRGd25LQ0tWS1RhQ3FDU1dvU05ReC1WMGhPZ29BQTJQOXVnV1cyLWdXTW1raTFyVXBtM3BRakJJM2d4MFR6Rk1mNzZDUXlJTUZvTkJqdVlsbER0THV0azNDY1RsTjVIRzFTTUxpYXpydE5mMzJqVDRsZnprS1V1VWJIelJrdkFuUEpDQWFZcUh5LVdUVnhtYkpuY3A3TnNwUnZ3V3E0eEl3RVJLeDNqM2paNVdnWThJV21aZmR3aTNuLUV4aWM1c0hvRlFIZ04tNklLS3RiNC1ONjJZOWh2Y1g4a1ZDbkZic0Ixck4yQ25Lc2JhN1RyYmZObVVnSm9ISDJNSE12dFVRZWotVlZCdjRRRjhrMWJfM2hKX3hnbHRfNkRnbGRnSlJyaGx3anYxRklvYnMwNnhoRlJHb3FnYjJmVkZ3SkVOUVliaUtLb3hWQWhJbHhQS184aWpaNA?oc=5"
       }
     ]
   }
