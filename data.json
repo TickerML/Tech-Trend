@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 21, 2026 · 04:49 PM ET",
-  "updated_hkt": "Dec 22, 2026 · 05:49 HKT",
+  "updated_et": "Dec 21, 2026 · 05:29 PM ET",
+  "updated_hkt": "Dec 22, 2026 · 06:29 HKT",
   "qqq": {
-    "price": 677.73,
+    "price": 676.85,
     "close": 677.99,
-    "change_pct": -0.04,
-    "return_1m": 5.07,
+    "change_pct": -0.17,
+    "return_1m": 4.93,
     "ema50": 672.23,
     "ema100": 684.5,
     "ema200": 676.47,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 54.12,
+    "price": 53.97,
     "close": 54.19,
-    "change_pct": -0.13,
-    "return_1m": 10.43,
+    "change_pct": -0.41,
+    "return_1m": 10.12,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.78,
+    "price": 267.74,
     "close": 267.59,
-    "change_pct": 0.07,
-    "return_1m": 1.76,
+    "change_pct": 0.06,
+    "return_1m": 1.74,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 28180.75,
+    "price": 28171.0,
     "anchor_1600_et": 28184.0,
-    "change_pct": -0.01
+    "change_pct": -0.05
   },
   "us10y": {
     "yield_pct": 5.01,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.68,
-    "change_pct": 0.11,
+    "rate": 161.57,
+    "change_pct": 0.05,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,28 +192,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,18 +498,18 @@
     "zh": [
       {
         "tag": "AI/TECH",
+        "title": "美股連升4日 道指高收225點 納指重上25000點",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUJaWnB3amk4SEVWdVhXeTBQRlIzNmJkazltMEI4TWxMaHFQeklybkFHb1NyREFYTGdlNG83Z0JPczVCVzBveTFudUt1ekZLbWl5eVBUWnVjbXJIXzhPR0gxRkJxYjkzcDE5LXI2Rnd4dVJURExKTV9sUktjUlBJNXU5azdVU1k?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "美股｜道指早段升近200點 納指靠穩",
         "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNTGhPMDRyTDZLc1V0eEtSWnlsRUJrdVZkQU9CNHc5NGhUWEZzUEJpTVoweXBQWTRDNmFVVGpHbXFnU3FmdmRNUDBDMkRsbWZjRlFPWVhrWjVxRjBNTWdNQWpfWjFxZURHSjBUNXctWWswckVwamg0U2NHTDhNQmZxclVySjF2Mkx4UEhZSFhWb0FDbGptWnpMYjB0X1pPY1JkZUdIVjY2RFNmUE5qSnA2NFA3bG1sWWc0YUpfVXhjRzZ0T3dnUkFwbzN0OGJmREJvRFgwYTVXaW5WY19yS0lGMjlpQjNzZjRnOF9oTjBPeVctX1ptcEQxbFJaYm1aUDFZc1FOa19TSVRGT19FRHdtajFiUmhPVXRr?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "12月21日美國重要經濟數據每日概覽美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblItcldpMEFRR3FjQWswX3pSdHAwR1lZbU1Zd2MtTUl6WW5vNG9VaWJzRW9Ndm5VTVNmdEs5andfeDFrRjBEVnRCanpEdjE4UEtELU03bkwxVHBGTWx3cjdja0x6UEpXUHlTX3JxMVNjNmZ2SWtwSGhVTXJBTXFQUm00VmYyU1lJak04?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股初段靠穩",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xYkJ5Q1BHYjRjeHo5ejlyNk40RWdGX3Npb0Y4LXBuSEJrMURQNXhPazJYaU5CZHR6Z1IxUUhLLUtfdlNsUTh2UnlYbDR6aUczc0FQakVDT2FCVVpsYkFQQkN1dXhpTWVFTVVVSElqcw?oc=5"
+        "title": "隔夜美股 | 三大指數上漲 Anthropic(ANT.US)跌4.24% 美元指數微跌",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2ZNWHlkM1o2NmNOLVVXVGVqa1lDRXU0clNuUU1QVzZDS2pVc1BrcC1JN2hYYkU0M2Q4enE4X1lSem0tYlNpZ1FSZnp3YmdiRFViaFhUcE5kME52a0NYYmhTOXg3Tkp0ckdqLUltaDRRZUhfMHFBdk5oYndPeXJrMnJDdmp5RjJ1M2VMUg?oc=5"
       },
       {
         "tag": "MACRO",
@@ -522,9 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PNTJ5TGVaLU9sa3A1TmoxVU9CZkd3bjZRaDdsRlZPTUpIdC1XLWw0Q1RJd2NIeUZ3ZGJsdjFKVm5iU21GcEM3QW10a0N3bm1iWjFhSzhJakcyNkd4cGJDTEpicWdUakU3Vmp6ZzVqZUdOUE93?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達｜黃仁勳發內部信提振員工士氣 認汲取深刻教訓 誓全力以赴重建信任",
-        "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPNUlndnJ3YU54bzNfSmd5ODVoMlYtSjBCQmk5TVc5MlZEcVVIY21nQmhENk5SVnE0OGw1dE11SkFqRGhvLUV4NktvOTV6bmpvSzg0T2IwY3l1bklVOUpWbkhodHJfUHhlT2czTW9yalh2dUZLRlRzR0RfcEVIM3N1bTJZb3FFUUxpRzdUeVNsVkdNQW01RmdpcjAwSlVrRUNnWVg2STRkVEdUT1ljT19Ld2tLMkJJNzRQX3JEcTVWT0RKMVJmdUFVZWtnaTVMR29INHhWZnBmUFQtcHJ1Z1RjZ2VObzlpMkVfVUlfQlA1Ukhpc1gwc3pCVXM3dnItUU9kYlowUFpibXd3LXpIM1ZIam1oSnh4aFZtMThxNUdlSFRuQnl3YUU5UlZSM2tvVnR6SVljamdWX3RDOEh0NS10S2ZMRGpVZ1gwOXpIQzVnQml5T2xRR3NhSUNPRU50dk54bnFOMWdLZnUxZ1NkekFmQ053aHJWbzFTa0w2eUtFN0xVVXpSTXQwTVViMzdXTVhuSnJja0NtQmJaczBMZzdoeGNUMTMzc2tUUm94NkJ2M2dkcFZhRV9ocXNlSlowWjkya1RSRk5KbEtIVVE2ZkFYZGp5VE1uV1JnVk4tTUxCQ2FtY1JiQ3ZqcFlTMmprWkxUOXNGQg?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股日誌｜提早「聖誕老人升市」 納指重上兩萬五 通用汽車升",
+        "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxPcnZ2NFZGMWxaX0lCYXhRdFY0M1Z5WW84VmUtdzlmcG5ZXzdBRWhsd0FSYUJfRHA5NDhDTm1xRFRPdnRGd25LQ0tWS1RhQ3FDU1dvU05ReC1WMGhPZ29BQTJQOXVnV1cyLWdXTW1raTFyVXBtM3BRakJJM2d4MFR6Rk1mNzZDUXlJTUZvTkJqdVlsbER0THV0azNDY1RsTjVIRzFTTUxpYXpydE5mMzJqVDRsZnprS1V1VWJIelJrdkFuUEpDQWFZcUh5LVdUVnhtYkpuY3A3TnNwUnZ3V3E0eEl3RVJLeDNqM2paNVdnWThJV21aZmR3aTNuLUV4aWM1c0hvRlFIZ04tNklLS3RiNC1ONjJZOWh2Y1g4a1ZDbkZic0Ixck4yQ25Lc2JhN1RyYmZObVVnSm9ISDJNSE12dFVRZWotVlZCdjRRRjhrMWJfM2hKX3hnbHRfNkRnbGRnSlJyaGx3anYxRklvYnMwNnhoRlJHb3FnYjJmVkZ3SkVOUVliaUtLb3hWQWhJbHhQS184aWpaNA?oc=5"
       }
     ]
   }
