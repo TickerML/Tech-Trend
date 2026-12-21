@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 20, 2026 · 08:55 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 09:55 HKT",
+  "updated_et": "Dec 20, 2026 · 09:46 PM ET",
+  "updated_hkt": "Dec 21, 2026 · 10:46 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,9 +135,9 @@
     }
   },
   "nq_futures": {
-    "price": 28026.25,
+    "price": 28164.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": -0.37
+    "change_pct": 0.12
   },
   "us10y": {
     "yield_pct": 4.98,
@@ -147,8 +147,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.63,
-    "change_pct": 0.08,
+    "rate": 161.73,
+    "change_pct": 0.14,
     "regime": "CALM"
   },
   "vxn": {
@@ -170,46 +170,46 @@
     "rating": "fear"
   },
   "credit_stress": {
-    "ig_oas": 0.99,
-    "ig_oas_z": 2.44,
-    "hy_oas": 3.71,
-    "hy_oas_z": 2.41,
+    "ig_oas": null,
+    "ig_oas_z": 0.0,
+    "hy_oas": null,
+    "hy_oas_z": 0.0,
     "ig_proxy_ratio": 0.8813,
     "ig_proxy_z": 1.03,
-    "composite_z": 2.01,
-    "regime": "STRESS_2SIGMA",
-    "alert_2sigma": true
+    "composite_z": 0.31,
+    "regime": "NORMAL",
+    "alert_2sigma": false
   },
   "strategy_signals": {
     "iv_val": 23.53,
     "hv30": 39.69,
     "iv_hv_spread": -16.16,
     "vol_regime": "CHEAP_IV",
-    "credit_z": 2.01,
-    "credit_ok": false,
+    "credit_z": 0.31,
+    "credit_ok": true,
     "breadth_ok": true,
-    "hedge_status": "HEDGE_ACTIVE"
+    "hedge_status": "RESONANCE_GO"
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads breached +2σ—red-alert defense overrides equity bounces.",
-      "zh": "信用市場壓力顯著升溫，利差收斂前宜維持對沖保護。"
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
+      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "Nvidia customer Megaspeed could face further action in Singapore",
+        "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+      },
+      {
         "tag": "AI/TECH",
         "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
         "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html"
@@ -488,11 +493,6 @@
         "tag": "AI/TECH",
         "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
         "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-        "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
       }
     ],
     "zh": [
@@ -507,9 +507,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美債交易員已將目光投向明年初 通膨和就業數據將成關注焦點",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxObl85N3Z6VG80YzFPRXNPTXNHZTVGakR1eDVZaFNBbm5IQU1xVlVETy1BRTc3Yk5qbWl6ZjFZLS1faVdQUm9WYXdjenlweV9Nb2hUODdTLUJJSFJTT0pNV2ZzaUpURVhtY1I2cFRRSzVSSzZYNGFmNHFFZkFxd3JvQ25FX0x3ZjJDcm1MNS1DRjhRVklJemRnODhiZzNrNXYtQW5NR2JVNkVNRGY2YmY4U0xxYmd4RGFaMlR5RzdHNWtHZlhzam5JYmpLQWxyQlpCc1g2VTUyWllzVl81NV9YLTBGUTdOd0I1RUg1WEdjRWd0ZG9UMUV5d0FKMEUxQ0RiaDMySkRUX2g0MUpSWE1TNjM1V09rWGk5amtpLXdLb3FBRzVvdHV1VlExZTMzbXFVNXBvYnZERVdpOWVyRGQ4UUVTTjk2MElJN1k5SWFUcVlKN3Z2ZXhZSk5sSVh3NDRhY0YycWpCX2poWlE5dnpJUTJ6Z1N3VXpYUzFRSGJPQ3dzNk9ZZ00zVFBaZFBmZVZHVnJDQW1PSnNvZEpIazR6STNQTQ?oc=5"
+        "tag": "SEMI",
+        "title": "一周市場回顧：中美元首高頻互訪；輝達風波未平；日本等地央行加息",
+        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNSHJ2Wmh0OTd1MUdoeFZyZFhTaERrZzJhQTlaSUxtNTZwY1ZiUV9jb3p5WW0tcFVUTHdEVDcyblJxQ2hPLVhRVDZuZ3gtN1FPaktQTERJMUJDZG9Qdm81QWVRdzFPWDRXdGExeGlBb0prNjhvTVVleFhGMmk3aE9Edjd1RnJRanR1enduU2VkU1otUlYzUDIxMG16cl9Qa09PV0x0OTJpazhPQlFueFdVaGY4R0FsaTBnV0pDS0IySkNabHBMZ2d0OW0xbHR4aXhYQjNtb3JVTlBNUXItSXpQU1RKOUpaUmluRW80LV9naVFoaHotRGhWZ1c4MERxekRIN0J2cG91Y1NTVW9HdXk4Wk5fa0RtRkROLWNLcUhpaGFJcWxPUjlfMElXeGNpR2NBVnBiYjI4MFM5RVNCZkFjU0dCOFZmVHhrVU1OcjVxXzRJQWJJaDVjemxfTjRpY3dmdS1LbjVoRjlNNzdsaURERGE2MTBTbEFLX2JUTnYwZlZZeE53T01aYW4tbDhiNEVhUnpEWkJVeDRXUVdZVWZNR2dzSnQtUQ?oc=5"
       },
       {
         "tag": "MACRO",
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPWF9GbWVWZ0lrUXFDc00zUExfQU9NeHptVzNzWjBNcmVpVlU0TWZNRXpkb1FaeWR4SkQxam1LZ2FkU1k4ZlExMEkwWUNTSV9IckZsaVdzeUx2UmhfV2lHNkFKcUNWalFsNGRCUGNZS2Z5djhmaVlTR2VILWF1QzU5MnM5QXpYTWhnT1p0ZEQ1YWxxaEQ3dzIyUC1hd3Vfd3NnYnB3Q1VCcmRmSjEzdU5XNGtVWjlDb3pBRU0tMXNqaDhPYmdlLTUtVnRuYmlLV2l6dDdyUWFmSWYxdEh5bjdlbEZzRUlwa0JiV0pSRVBXZ0F3UEFlRFJ4c3lPSTJIUEVMZWxWbEhjYWZyWkg1eHZZSURDc1IxTE9XWHRoQkN6TUZSXzEwSkR4M0pqSlBaMjhDZUpEcjIxQQ?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "衍生財智(21/12/2026) 美股反彈遇上鷹派聯儲局ETF點部署？",
+        "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxPaDZDNTluNXp0RnNoby1VY2psUXA3QTNxMVlzS0N4N2ZZWjBhSloyMDQ5bElLcGZCNF8yelFKSTdjb1RldXVidkRDcG92TWVZSDh1YmI5eGhDNGFVNUt2WUlabmJiRDJaOEt3SGs5a2xhX0Q5MHJBZEhManEtY1ZtZmhiTVZzcFpXZ3h4M3NaNFBjeDFsdmZkWlBrZEtETUNpd2tyeGJQMTJKSGwtVG9wSnZXN2daSUdfMjRZbVBLNjM3LWs1ZzMtMUNXbmJKS1ZoQ25YcTZBSUc0MVdLZVFPeUsxek5jOFhYNnpZT1hPYWZMQ1JkTThuQjdJOHdGUUFQT3FWUkkzU1BZYzhOckpaOWNmRGg0enRQYm43SWxNY3B5S3Z5WjBYTGNQb0cyMGZTX1hfY244Tm9lMVZRUUxvQ1JFbXNFMFVod3dEbFdfbUNvZTVhVHdhYi10dHlhSG5VbGc?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股造好助港股喘穩專家：年底宜守不宜攻- 財經",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JYzlDM1hOSEktWG84dWs3VUc4LXJfMEdfTXd4cHYyM1NTR190MUZmX2c5OVN2R1RYRXYwTzk1ZmhUWU5zLU81UHNfVHB2bGN3X3JyYndTTDhGQi1LbWxkUFY1eTJ3ZmhaRVdUaXZ0VlhEcFhTRGdR?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股三大指數延續反彈勢頭，全周累升，納指升5.5%，道指升1.2%",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdGM5RGdwMnFXRE9zWkpzZUFJUldKLWd1X2cwSEZSS242TkM1SmJkdWhGT1JzNndnTGktTHRvaS15WmViTkFKWllGRzI1M3l4T3pnalZoSGdVaW5hbTM4VHRhM0JodXhwUlZDWG9DLWJoVEJSYkhxWWVxZGJqMzJMQnhZYmgwUXBHN1NoSkdPNGUteVoz?oc=5"
       }
     ]
   }
