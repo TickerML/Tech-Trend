@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 21, 2026 · 06:16 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 19:16 HKT",
+  "updated_et": "Dec 21, 2026 · 07:11 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 20:11 HKT",
   "qqq": {
-    "price": 680.02,
+    "price": 679.55,
     "close": 677.9,
-    "change_pct": 0.31,
-    "return_1m": 3.11,
+    "change_pct": 0.24,
+    "return_1m": 3.04,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 54.69,
+    "price": 54.57,
     "close": 53.88,
-    "change_pct": 1.5,
-    "return_1m": 4.29,
+    "change_pct": 1.28,
+    "return_1m": 4.06,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 267.35,
+    "price": 267.56,
     "close": 266.81,
-    "change_pct": 0.2,
-    "return_1m": -0.62,
+    "change_pct": 0.28,
+    "return_1m": -0.55,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28281.25,
+    "price": 28292.25,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.54
+    "change_pct": 0.58
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.12,
-    "zn_change_pct": -0.19,
+    "zn_price": 106.06,
+    "zn_change_pct": -0.25,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.47,
-    "change_pct": -0.02,
+    "rate": 161.52,
+    "change_pct": 0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -13.21
   },
   "vix": {
-    "value": 17.71,
-    "change_pct": 1.84
+    "value": 17.58,
+    "change_pct": 1.09
   },
   "breadth": {
     "ema50": 50.0,
@@ -193,14 +193,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -465,6 +465,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "AI/TECH",
+        "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+        "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Nvidia customer Megaspeed could face further action in Singapore",
         "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
@@ -488,11 +493,6 @@
         "tag": "MACRO",
         "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
         "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
       }
     ],
     "zh": [
@@ -503,8 +503,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股2027年休市安排出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLS1pZzhoUUs1UlhJYnc2VG9nVWdxd1o1VTdXeS1NSWEtaDFDaFpxakpwbE9mZ3lhOE1BTGl0Y3o0WGVVdnhlc3F5cEhkWGlrVm53QkdxdXdJNWpZMjliXzh2NGFrbnkzcWRfRW53SXBQVWhfUmR1RFlyY1hsSmduU05aeS1kR0RkRVE?oc=5"
+        "title": "美股前瞻 | 三大股指期貨齊漲 PCE數據成本週關鍵變量 Anthropic盤前走低",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVGw3QzlxUWwzWW95cVJWc01PMG44bThrTDNoSEdxNndQZF9oeUI0aWNjSDByTUN6SGNVS0Y1OEVGdjdVSWVOQWRBRUVwel95WHhrekZ3VkI4RkU3MnJLd3BZcGpkcW11MHpmM2hoUVo1Rm9qYWpxNl85MTZXSEh4Yy1XTTVwZk5JUnQzNw?oc=5"
       },
       {
         "tag": "SEMI",
@@ -513,18 +513,18 @@
       },
       {
         "tag": "MACRO",
-        "title": "環金動向｜美股聖誕升市？ 李浩然：慎防派禮物變派貨！",
-        "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQNEdjbV94Y3ZZTExVN2JGSnRRdDNQQzI1Y2hTMU5JeE96RXY5bmFtQ1o3RWR3clFOUEN0bTZwdDhhNEhQNDJLbWNVZTlwM1cxc1R4RUpoMnhiNDl5UkVuaWdRUHZwOWNjUFlDVEQ1UHRMTUJmcTVqLWxHTUZGSWpRWEpnZkpOYVp4b2RqVFJfbVdBZkM4bTA5d3FxNnZSWDk5Y3k5U2VubEMyWjhDTkt1WjZ5T1duMWJkY1R3M25GckU5Nng4amNLZ0hoMTEzdjhDdzJyZmRHc1hFVDVmVGN0Z1lSY2w4NFBPUk9waDJwWjNWYnZsemFSVzNPVFZkMmFPTnJVemc5bUdINDlnLUsxb1pJMlA1b01Cd3NXclZPd1lzX3lpc2dkUGVZNzB4QmdybWZ1YjBQMnFwaEJfcV9XdllxNA?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股異動丨Cybercab部署加速，特斯拉盤前漲2.2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVNMaU9MTEd1enZaeVRscWswVEZqcFE2X0I3UlV2YWd6QkRqa3VEdHJacjRFSnl5cUFtYjgtZVFndXAwbkZsNU1MVGlTWVpYUjJmeG8tQXBDRXRoUnhkVHpMRWNwZmlzcmNMZ0JMdnhVMHlZczV4UmMwREVSbUJySDBnaDJubGVGY1E?oc=5"
+        "title": "美股2027年休市安排出爐美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLS1pZzhoUUs1UlhJYnc2VG9nVWdxd1o1VTdXeS1NSWEtaDFDaFpxakpwbE9mZ3lhOE1BTGl0Y3o0WGVVdnhlc3F5cEhkWGlrVm53QkdxdXdJNWpZMjliXzh2NGFrbnkzcWRfRW53SXBQVWhfUmR1RFlyY1hsSmduU05aeS1kR0RkRVE?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "黃仁勳答260次「不記得不知道」 英偉達法律總顧問卻盛讚好記性",
         "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTmx6SDNsWWNuVVlPZkJQUWJmR0drTk9MdXpVR1ZmNjV3S243MFloVEg1aGROTG1KX2RBSG1yNHNjNDJPWHNhdEthUERid1ZWZEFoTHN5OGhRQ05WbVUxblZoNlg2eGZoZ0NlVE5lc0I4SHRteFJrY0QxTHJra1lhdFNPTl8wMXF2M3E5Ym5ydWwwc2RhT1ZNUWdEVlZNN09GbnIzTjZVZHRWa3BEdHFHM0VJZkJlRTg3ZlB6Vk9ZNFNRWkUyUVhqdGVwXzFMendSVldMTTB1NDhRRk03VllvYVBhZGNSdVZ0VDExYkhCOXFweUZBa01vcGN3d3VKWkxuWVl1T2pUbzdWYmhMb1NwNjdGbTl6Nkw5SU53VGppSU9NcHhxajlpRzJEb3pwNFZBRUtGVk9ULWVsTm45STJvMUVVR3hCM2NFa2hxcVNGUTBjanhmMDhXWHlGVkdOdWRtVFVHQUdvcHZBTUVPTkNHRzlFeFlaa215d1BDLWZvLTROVHE1N0k0MVp6WnBGTTJKeWk3T2tLcE9lSWtxRTMzN2RDcU92S3ZF?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股異動丨Cybercab部署加速，特斯拉盤前漲2.2%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVNMaU9MTEd1enZaeVRscWswVEZqcFE2X0I3UlV2YWd6QkRqa3VEdHJacjRFSnl5cUFtYjgtZVFndXAwbkZsNU1MVGlTWVpYUjJmeG8tQXBDRXRoUnhkVHpMRWNwZmlzcmNMZ0JMdnhVMHlZczV4UmMwREVSbUJySDBnaDJubGVGY1E?oc=5"
       }
     ]
   }
