@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 20, 2026 · 11:51 PM ET",
-  "updated_hkt": "Dec 21, 2026 · 12:51 HKT",
+  "updated_et": "Dec 21, 2026 · 12:51 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 13:51 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28240.5,
+    "price": 28254.75,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.39
+    "change_pct": 0.44
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.22,
-    "zn_change_pct": -0.1,
+    "zn_price": 106.2,
+    "zn_change_pct": -0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.78,
-    "change_pct": 0.18,
+    "rate": 161.84,
+    "change_pct": 0.21,
     "regime": "CALM"
   },
   "vxn": {
@@ -196,24 +196,24 @@
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -502,24 +502,24 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzEyX0lpS3Q5THI2SjdOQ2UwUWJuNDlUZVZfdkpFMVMyU0xnN3VIVktpb1QzV3hLd2NxZVVsT291Szg2QlVqX2JYbXFuVnlNNW52S01DampWM2VIVUhTb3QxOHVhYk00SHdldVVwZEhZYnpFeVNGaVc2N1c5V1NVY1JvcEs4VzdRWlN3?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "【美國息口】特朗普再向聯儲局施壓 籲減息3厘稱10年慳20萬億美元 惟市場料明年續加息",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3U0Q2ZNX2lxcHB4MlNTQ013X1NnUVc2ZTlpR2JmZ0sxeERPM0ZDcU03cERfU0gxVGhwd0V1cGhBV3d5aE96VlN3cS1XR24yX2VzSEZnYkVwMERxckNwSGFwbFNvR3RXNzQySzM0TEdMVzRVSmpmZGdVc1piRG1oVTN4S2tqUzRTZFlCc1lNMklOcTkyM3c?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "財金戰報｜輝達擬轉型「包租公」出租算力 股價是否值博？",
         "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQcFZDQ2V3REg3YVYySDg1MVU1SnpkSFdGcFFtb2FVeXR5TUtvaWJWLXhTNG8tQVdzLWlBTkdKdTFBNUJ6eHU2X3ViZzlManpNRDNxOFJYdmg3dUhFZEFTVDY5X0tTV1JSc0ZlbmdrQzdib1VDT05xcko5T0ZyZVM5Y2hXVTEzbEtRRGtoTmlHYi1ZTEI2WWVsVU5LQ3BEQmtDYmtpU0l6cHFUbm1WMnl6QkRlNTAxT1RSaEZXOVQ3bzVoOTdmS0RzcERTMHhjbG1IQzl6YS1ueXgzTEZmSmVKRl9JWF8yQ3VJcGdMQVoyS2d3elRYaV9Sd2JHMTJlY1d6a3RkMHNzOGljLXRnMmJIUk9salVNd29RZEJZaEwtbGt5VVZwRGFGX1RxY2lMRlBqMFBSNkZ5eTBzVHRWdU1lZC1lb1JRYVQ4WmdjWmhocw?oc=5"
       },
       {
         "tag": "MACRO",
+        "title": "【專家分析】美股今年出現「聖誕老人行情」機會微？",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTk1VVkFBRDAzcjdfeURjRHBuX280NWhMc1hoOEQyckRxMURTYjBCdk5zX1VONVFNc0ttNkw5TWZteWF0V3JFc3pWLThpMnZHSkVaMHFLRGpJaHVDbTR6QktjSlNHY3BkR3I0MHFGWVJxam9QUktz?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股本周3日半市 關注PCE物價指數等數據",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "【法興牛熊】納指100三連升 恒指重上兩萬二",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9naEF2OHpFTVdiYXpjZW9QS3YtWkVQVGU4QWs0M0Y2dW03dDNyZHJIUnVMUDVzQTRTYXZ5WEhGSl9iT1E4N2NCdENDUG91a0Q5dWdJdHpsb3d3Tm5WZEE4VFdGamM0eFF1bmNxZHpxRUdBTEVXZ01fRVJ3?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "一周市場回顧：中美元首高頻互訪；輝達風波未平；日本等地央行加息",
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNSHJ2Wmh0OTd1MUdoeFZyZFhTaERrZzJhQTlaSUxtNTZwY1ZiUV9jb3p5WW0tcFVUTHdEVDcyblJxQ2hPLVhRVDZuZ3gtN1FPaktQTERJMUJDZG9Qdm81QWVRdzFPWDRXdGExeGlBb0prNjhvTVVleFhGMmk3aE9Edjd1RnJRanR1enduU2VkU1otUlYzUDIxMG16cl9Qa09PV0x0OTJpazhPQlFueFdVaGY4R0FsaTBnV0pDS0IySkNabHBMZ2d0OW0xbHR4aXhYQjNtb3JVTlBNUXItSXpQU1RKOUpaUmluRW80LV9naVFoaHotRGhWZ1c4MERxekRIN0J2cG91Y1NTVW9HdXk4Wk5fa0RtRkROLWNLcUhpaGFJcWxPUjlfMElXeGNpR2NBVnBiYjI4MFM5RVNCZkFjU0dCOFZmVHhrVU1OcjVxXzRJQWJJaDVjemxfTjRpY3dmdS1LbjVoRjlNNzdsaURERGE2MTBTbEFLX2JUTnYwZlZZeE53T01aYW4tbDhiNEVhUnpEWkJVeDRXUVdZVWZNR2dzSnQtUQ?oc=5"
       },
       {
         "tag": "SEMI",
