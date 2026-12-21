@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 21, 2026 · 03:25 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 16:25 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 21, 2026 · 04:30 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 17:30 HKT",
   "qqq": {
-    "price": 677.9,
+    "price": 680.73,
     "close": 677.9,
-    "change_pct": 0.0,
-    "return_1m": 2.79,
+    "change_pct": 0.42,
+    "return_1m": 3.22,
     "ema50": 672.0,
     "ema100": 684.63,
     "ema200": 676.39,
@@ -36,10 +36,10 @@
     }
   },
   "tqqq": {
-    "price": 53.88,
+    "price": 54.83,
     "close": 53.88,
-    "change_pct": 0.0,
-    "return_1m": 2.75,
+    "change_pct": 1.76,
+    "return_1m": 4.56,
     "ema50": 55.95,
     "ema100": 61.3,
     "ema200": 62.17,
@@ -69,10 +69,10 @@
     }
   },
   "qqqe": {
-    "price": 115.85,
+    "price": 116.0,
     "close": 115.85,
-    "change_pct": 0.0,
-    "return_1m": 3.43,
+    "change_pct": 0.13,
+    "return_1m": 3.56,
     "ema50": 114.35,
     "ema100": 115.47,
     "ema200": 113.64,
@@ -102,10 +102,10 @@
     }
   },
   "iwm": {
-    "price": 266.81,
+    "price": 267.04,
     "close": 266.81,
-    "change_pct": 0.0,
-    "return_1m": -0.82,
+    "change_pct": 0.09,
+    "return_1m": -0.74,
     "ema50": 271.93,
     "ema100": 275.98,
     "ema200": 273.32,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28304.5,
+    "price": 28300.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.62
+    "change_pct": 0.6
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.17,
-    "zn_change_pct": -0.15,
+    "zn_price": 106.16,
+    "zn_change_pct": -0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.64,
-    "change_pct": 0.09,
+    "rate": 161.62,
+    "change_pct": 0.07,
     "regime": "CALM"
   },
   "vxn": {
@@ -156,8 +156,8 @@
     "change_pct": -13.21
   },
   "vix": {
-    "value": 17.39,
-    "change_pct": -14.67
+    "value": 17.7,
+    "change_pct": 1.78
   },
   "breadth": {
     "ema50": 50.0,
@@ -166,7 +166,7 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 40,
+    "score": 39,
     "rating": "fear"
   },
   "credit_stress": {
@@ -193,18 +193,18 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
@@ -212,7 +212,7 @@
       "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -517,14 +517,14 @@
         "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZUFDVHhCS3ZGRnRCSTdjdXk4RzVPRm10SDBHc28zaUY3SXZYVU04Y0NkbWY4LWlWQ29wSE9uaGxrWGNjbHYzYUNkS1B0WGdoOG5POS1CYkV4WnFMV3h6RDNwZDh5RklUWFp3bEhDblJjaXhjVGlPdWVVQko1U3BQMmJBOWJTOXR5SWxPYTlCcHhGaVg0MUJ3ZG9MSjVkM25XOTg3Z05zUXlCTGsxakJieHl6b1NEQjlSbG5NNFU0Q0ctdjNpQXFrVFJxT3dieTU2clNLYm5aekM5YXdYeUQ0QmtMdU82WWl6amdBOVlEWmhEaHB4UEVlUG1FakRsOXh5aVZLTjNTRW5SamM?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "財經HOY視野｜Anthropic納入納指100 聖誕周美股僅三日半市",
+        "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxPSWtqV3d5ZVY1aE9xbzYxcVIzbXJOY1BGWGZyb3MwQjZGeWx1eDg2eHBZcGZ4U0J2dEtuOVgyeFN3Y3MxcGlVYjZRTkpMMFBHd0taSVpqcEJQd2twT09ZU3JtRzNNbkpQOGV5SzR4Q011QlNMLWdqWlhKd0w2d2NkdmozbkMtTHVJWnZvTlhyaF8xbWV2ODZ1LVFjQkowWGFuN085VE1DMG9VcUVRa1Q2RmxiUkZuS3NsRWNlVGhkbUhuX21oQi1VNDkyQ1kxNlNyeldrazhNd1Q5RHJpT05nc3hiV1JOSU5oRU9tWlRrNU5YazRMeTJVZnVURjBwVWRHUUpSblBqSUtqS0ZQblo4RmphVjV1LUo0M2R5bTdBbUkzRWoxT3NkUWNlWnU3eEMxTkdWWDVQMG9VanBaSUI5ODJjWWtXYW1Nc1RZRnJfVy1idWMzejJJektTYzJsX0VXWEJ3X01R?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "【美國息口】特朗普再向聯儲局施壓 籲減息3厘稱10年慳20萬億美元 惟市場料明年續加息",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQ3U0Q2ZNX2lxcHB4MlNTQ013X1NnUVc2ZTlpR2JmZ0sxeERPM0ZDcU03cERfU0gxVGhwd0V1cGhBV3d5aE96VlN3cS1XR24yX2VzSEZnYkVwMERxckNwSGFwbFNvR3RXNzQySzM0TEdMVzRVSmpmZGdVc1piRG1oVTN4S2tqUzRTZFlCc1lNMklOcTkyM3c?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "【專家分析】美股今年出現「聖誕老人行情」機會微？",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTk1VVkFBRDAzcjdfeURjRHBuX280NWhMc1hoOEQyckRxMURTYjBCdk5zX1VONVFNc0ttNkw5TWZteWF0V3JFc3pWLThpMnZHSkVaMHFLRGpJaHVDbTR6QktjSlNHY3BkR3I0MHFGWVJxam9QUktz?oc=5"
       }
     ]
   }
