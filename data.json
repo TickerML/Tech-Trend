@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 21, 2026 · 12:51 AM ET",
-  "updated_hkt": "Dec 21, 2026 · 13:51 HKT",
+  "updated_et": "Dec 21, 2026 · 02:00 AM ET",
+  "updated_hkt": "Dec 21, 2026 · 15:00 HKT",
   "qqq": {
     "price": 677.9,
     "close": 677.9,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28254.75,
+    "price": 28264.0,
     "anchor_1600_et": 28130.0,
-    "change_pct": 0.44
+    "change_pct": 0.48
   },
   "us10y": {
     "yield_pct": 4.98,
     "change_bps": 0.8,
-    "zn_price": 106.2,
-    "zn_change_pct": -0.12,
+    "zn_price": 106.19,
+    "zn_change_pct": -0.13,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.84,
-    "change_pct": 0.21,
+    "rate": 161.87,
+    "change_pct": 0.23,
     "regime": "CALM"
   },
   "vxn": {
@@ -193,27 +193,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Corporate credit spreads remain well-behaved with no systemic stress.",
-      "zh": "企業信用利差維持正常區間，未見系統性流動性壓力。"
+      "en": "Benign IG/HY credit conditions provide a stable floor for equities.",
+      "zh": "投資級與高收益債利差平穩，為股市提供健康的信用底層支撐。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -498,8 +498,13 @@
     "zh": [
       {
         "tag": "SEMI",
-        "title": "輝達(NVDA.US)要求AI雲端供應商審查其客戶的客戶美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTzEyX0lpS3Q5THI2SjdOQ2UwUWJuNDlUZVZfdkpFMVMyU0xnN3VIVktpb1QzV3hLd2NxZVVsT291Szg2QlVqX2JYbXFuVnlNNW52S01DampWM2VIVUhTb3QxOHVhYk00SHdldVVwZEhZYnpFeVNGaVc2N1c5V1NVY1JvcEs4VzdRWlN3?oc=5"
+        "title": "黃仁勳答260次「不記得不知道」 英偉達法律總顧問卻盛讚好記性",
+        "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNTmx6SDNsWWNuVVlPZkJQUWJmR0drTk9MdXpVR1ZmNjV3S243MFloVEg1aGROTG1KX2RBSG1yNHNjNDJPWHNhdEthUERid1ZWZEFoTHN5OGhRQ05WbVUxblZoNlg2eGZoZ0NlVE5lc0I4SHRteFJrY0QxTHJra1lhdFNPTl8wMXF2M3E5Ym5ydWwwc2RhT1ZNUWdEVlZNN09GbnIzTjZVZHRWa3BEdHFHM0VJZkJlRTg3ZlB6Vk9ZNFNRWkUyUVhqdGVwXzFMendSVldMTTB1NDhRRk03VllvYVBhZGNSdVZ0VDExYkhCOXFweUZBa01vcGN3d3VKWkxuWVl1T2pUbzdWYmhMb1NwNjdGbTl6Nkw5SU53VGppSU9NcHhxajlpRzJEb3pwNFZBRUtGVk9ULWVsTm45STJvMUVVR3hCM2NFa2hxcVNGUTBjanhmMDhXWHlGVkdOdWRtVFVHQUdvcHZBTUVPTkNHRzlFeFlaa215d1BDLWZvLTROVHE1N0k0MVp6WnBGTTJKeWk3T2tLcE9lSWtxRTMzN2RDcU92S3ZF?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "《大行》里昂：美股明年下行風險提升市場將審視科技AI投資回報美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeHZlbXFFSzVnVS1qcXNkOUZja1pyNEJnb0wxYVN6d05NLTd4VU9OMGxQNzVlaGdkZ2dFLXdxOHZwR0pvMkxOTEdLM2NwU1RnWWVoalo3N2VtVnhIMGxRTFY3b190NkF5R3Z3VVBGdWhGRk5pVjMtX2tDb2ZyN2RXUnR4M2NORWdXa0pn?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -517,14 +522,9 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pTk1VVkFBRDAzcjdfeURjRHBuX280NWhMc1hoOEQyckRxMURTYjBCdk5zX1VONVFNc0ttNkw5TWZteWF0V3JFc3pWLThpMnZHSkVaMHFLRGpJaHVDbTR6QktjSlNHY3BkR3I0MHFGWVJxam9QUktz?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股本周3日半市 關注PCE物價指數等數據",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc19heEJ3TWx0LUN2dXB5bGx5cUlUR2JZLUhRTUg0Z1Q0LU9IZURUekpiWnpvYnJtblFrcTMtM0JhcjNKb0JEUGpjNk1rTkFqeldTYnJJSGJfNFFDWGV6U3RLZ29yeC01aXQtZ0kxNA?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "美參院通過晶片出口管制措施 英偉達再遭重擊 Anthropic突遭杯葛",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNUdJbS10bGV6RDVGTjhTRTVveDRrYnVxenFDYllzNkVIbUJiRHdYTXJSTl9NUDdPbWkxbVVJb1I4Y0Vabk5GeVFpeGJEMXgtRTl4ak81OGViRm9EYmFYU1g5WTZqWWxsN2E3WkFVbVFwMTFJdEZJTEV3eUItRzlDd2pjLVhjaE5qUEp5UTlkTXFUbUJrdTNLMVNncnZya3JoWFpFd0g3cUhNcXYtZ3lzRThfTFBMODF5Z3ZqMlhhN2E0VDdLOEJqZ3pWbnZzbXpDeGlHV0kzUWp1LVFpSUV1TW1oMUk3Y1F3YmYtN3pQTUVnQQ?oc=5"
+        "title": "輝達如何借合規捷徑和變通手段從中國大舉淘金",
+        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPcjN0dUNUek5PMVdyUUMzZ2hONFZjdVlib0hSSDhhVmw1M0hrUmpPVUtraUpxSEJqTGVjSmE1ZXpQRTNVcEdZWmFxTnlvWF9TMm1wUnF4WUVtZmRsMDZIM1owMkZsSkszSVoyN0hnOTE4ejJON3VNSk9EWU1WYi1YdE1aYUczOWhPaUpSMHhaU3U4UTFJNVhEdVo2ZVlRd05vMEk0NWpLZ1lxOGwtZ1FiSzdYMUUwalBLWnA2R0pxQTVVSjBwUmVfV2x5Rl9XU0Q4OExRekQ0ckFvYUhpejQ1THJJQnlnNktTdnVfaFVvSlBWMGJhNE1aNWQwQ3hWNFNNWnN3X1N3WGRLTXpqeXA5NkE5aEpQSEh3XzRlUGkxSUwwbHB4YThETXBNYU5OaWxNN3NuZFE2M0hTaHdPRHhOaVdEN01UYzFGcVE?oc=5"
       }
     ]
   }
