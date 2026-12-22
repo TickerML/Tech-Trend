@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 03:55 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 16:55 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 22, 2026 · 04:16 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 17:16 HKT",
   "qqq": {
-    "price": 677.99,
+    "price": 671.5,
     "close": 677.99,
-    "change_pct": 0.0,
-    "return_1m": 5.29,
+    "change_pct": -0.96,
+    "return_1m": 4.28,
     "ema50": 671.11,
     "ema100": 683.33,
     "ema200": 675.3,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 676.96,
-        "breakout_dist_pct": -0.15,
+        "breakout_dist_pct": 0.81,
         "breakdown_ll": 675.45,
-        "breakdown_dist_pct": -0.37,
+        "breakdown_dist_pct": 0.59,
         "bias": "TRANSITION_UP"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 681.6,
-        "breakout_dist_pct": 0.53,
+        "breakout_dist_pct": 1.5,
         "breakdown_ll": 672.93,
-        "breakdown_dist_pct": -0.75,
+        "breakdown_dist_pct": 0.21,
         "bias": "BULLISH"
       }
     }
   },
   "tqqq": {
-    "price": 54.19,
+    "price": 52.63,
     "close": 54.19,
-    "change_pct": 0.0,
-    "return_1m": 10.57,
+    "change_pct": -2.88,
+    "return_1m": 7.39,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 53.96,
-        "breakout_dist_pct": -0.42,
+        "breakout_dist_pct": 2.53,
         "breakdown_ll": 53.59,
-        "breakdown_dist_pct": -1.11,
+        "breakdown_dist_pct": 1.82,
         "bias": "TRANSITION_UP"
       },
       "tf1h": {
@@ -113,18 +113,18 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 55.06,
-        "breakout_dist_pct": 1.61,
+        "breakout_dist_pct": 4.62,
         "breakdown_ll": 52.99,
-        "breakdown_dist_pct": -2.21,
+        "breakdown_dist_pct": 0.68,
         "bias": "BULLISH"
       }
     }
   },
   "qqqe": {
-    "price": 115.76,
+    "price": 115.99,
     "close": 115.76,
-    "change_pct": 0.0,
-    "return_1m": 5.34,
+    "change_pct": 0.2,
+    "return_1m": 5.55,
     "ema50": 114.41,
     "ema100": 115.48,
     "ema200": 113.67,
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 267.59,
+    "price": 267.34,
     "close": 267.59,
-    "change_pct": 0.0,
-    "return_1m": 1.69,
+    "change_pct": -0.09,
+    "return_1m": 1.59,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27891.75,
+    "price": 27916.0,
     "anchor_1600_et": 28184.5,
-    "change_pct": -1.04
+    "change_pct": -0.95
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 106.0,
-    "zn_change_pct": -0.1,
+    "zn_price": 105.98,
+    "zn_change_pct": -0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.45,
-    "change_pct": -0.15,
+    "rate": 161.46,
+    "change_pct": -0.14,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -7.8
   },
   "vix": {
-    "value": 17.55,
-    "change_pct": 3.24
+    "value": 17.63,
+    "change_pct": 3.71
   },
   "breadth": {
     "ema50": 45.9,
@@ -285,17 +285,18 @@
     }
   },
   "overall_meter": {
-    "score": 51,
-    "delta": 0,
+    "score": 45,
+    "delta": -6,
     "prev_score": 51,
     "history": [
-      51
+      51,
+      45
     ],
     "regime": "CAUTIOUS",
     "direction": "NEUTRAL",
     "dir_source": "STRUCTURE_CHOP",
     "components": {
-      "trend": 58.0,
+      "trend": 38.0,
       "breadth": 47.4,
       "credit_macro": 45.0,
       "volatility": 51.8
@@ -304,14 +305,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -319,11 +320,11 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -608,14 +609,14 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
-      },
-      {
         "tag": "MACRO",
         "title": "大摩：美股牛市已重新啟動，標普500指數2027年有望上漲約19%至8700點",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdkcwRV9HdVBqRXN2aldmaHQ0MHVkaG82bmw1cVR3R3hoeGo5SkVqVHNLNVVoSlVrdzZCdFRXY29LdmplMlJjbk9zMUJoVDExQTlycm55UHU2M05QSnQxWWk4V2pOQmJDdzJob0tTRFc3UThLNENONTdackVvMmhlSDhqaWhoUnlPdlE?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
       },
       {
         "tag": "FED/RATES",
