@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 03:13 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 16:13 HKT",
+  "updated_et": "Dec 22, 2026 · 03:26 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 16:26 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27910.75,
+    "price": 27935.25,
     "anchor_1600_et": 28184.5,
-    "change_pct": -0.97
+    "change_pct": -0.88
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.98,
-    "zn_change_pct": -0.12,
+    "zn_price": 106.0,
+    "zn_change_pct": -0.1,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.57,
-    "change_pct": -0.08,
+    "rate": 161.51,
+    "change_pct": -0.12,
     "regime": "CALM"
   },
   "vxn": {
@@ -298,19 +298,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
@@ -319,7 +319,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -608,9 +608,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "三重利空砸盤！英偉達夜盤大跌近5%",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalhFczVOTVJsdjZ3X0dWbDZVRy0telNydWwzbzJIMElxRDdVZTh4MUlsdU5PZmhXNjZIUGk1VlhleTc3QVdURmtpdlFGSnh0alBiUlF4dHVhU3hINFFSazMwNlFYMWNtNDNtRlZTSGpXaGQ3UjRvYlEzdUFNTkZyQkVueVRxRDJuaHZCQ1E3Um1xZw?oc=5"
+        "tag": "MACRO",
+        "title": "大摩：美股牛市已重新啟動，標普500指數2027年有望上漲約19%至8700點",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdkcwRV9HdVBqRXN2aldmaHQ0MHVkaG82bmw1cVR3R3hoeGo5SkVqVHNLNVVoSlVrdzZCdFRXY29LdmplMlJjbk9zMUJoVDExQTlycm55UHU2M05QSnQxWWk4V2pOQmJDdzJob0tTRFc3UThLNENONTdackVvMmhlSDhqaWhoUnlPdlE?oc=5"
       },
       {
         "tag": "MACRO",
