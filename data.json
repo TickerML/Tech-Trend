@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 22, 2026 · 06:10 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 19:10 HKT",
+  "updated_et": "Dec 22, 2026 · 06:51 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 19:51 HKT",
   "qqq": {
-    "price": 670.8,
+    "price": 669.61,
     "close": 677.99,
-    "change_pct": -1.06,
-    "return_1m": 4.18,
+    "change_pct": -1.24,
+    "return_1m": 3.99,
     "ema50": 671.11,
     "ema100": 683.33,
     "ema200": 675.3,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 676.96,
-        "breakout_dist_pct": 0.92,
+        "breakout_dist_pct": 1.1,
         "breakdown_ll": 675.45,
-        "breakdown_dist_pct": 0.69,
+        "breakdown_dist_pct": 0.87,
         "bias": "TRANSITION_UP"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 681.6,
-        "breakout_dist_pct": 1.61,
+        "breakout_dist_pct": 1.79,
         "breakdown_ll": 672.93,
-        "breakdown_dist_pct": 0.32,
+        "breakdown_dist_pct": 0.5,
         "bias": "BULLISH"
       }
     }
   },
   "tqqq": {
-    "price": 52.43,
+    "price": 52.18,
     "close": 54.19,
-    "change_pct": -3.25,
-    "return_1m": 6.98,
+    "change_pct": -3.71,
+    "return_1m": 6.47,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 53.96,
-        "breakout_dist_pct": 2.92,
+        "breakout_dist_pct": 3.41,
         "breakdown_ll": 53.59,
-        "breakdown_dist_pct": 2.21,
+        "breakdown_dist_pct": 2.7,
         "bias": "TRANSITION_UP"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 55.06,
-        "breakout_dist_pct": 5.02,
+        "breakout_dist_pct": 5.52,
         "breakdown_ll": 52.99,
-        "breakdown_dist_pct": 1.07,
+        "breakdown_dist_pct": 1.55,
         "bias": "BULLISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 267.16,
+    "price": 266.9,
     "close": 267.59,
-    "change_pct": -0.16,
-    "return_1m": 1.52,
+    "change_pct": -0.26,
+    "return_1m": 1.42,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27889.25,
+    "price": 27846.0,
     "anchor_1600_et": 28184.0,
-    "change_pct": -1.05
+    "change_pct": -1.2
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.97,
-    "zn_change_pct": -0.13,
+    "zn_price": 105.91,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.58,
-    "change_pct": -0.07,
+    "rate": 161.66,
+    "change_pct": -0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -7.8
   },
   "vix": {
-    "value": 17.68,
-    "change_pct": 4.0
+    "value": 17.73,
+    "change_pct": 4.29
   },
   "vol_history": {
     "dates": [
@@ -1060,6 +1060,7 @@
       39,
       39,
       39,
+      39,
       39
     ],
     "regime": "CAUTIOUS",
@@ -1074,27 +1075,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1394,19 +1395,19 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "「過去幾周極其艱難」：黃仁勳年終信承認失望，誓言重獲員工信任",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS25yTEhGMGJLcEdyZ1RRX0Q4eVJyRVg2Z1ZDLS1aT19RaW1HWjd4cko5TjVqSXZ2amd4NUtVcFg5a2t1T0p3VG1yWS1VYjlOX0Z5NXJGU1UyNjMyZVRfOWVuX01HVHp3VU1wXzIzXzZxeW9KLXZFeHFxc3g3SmFpbXBIUmlKSnA5YnNyS3FlUjhTRzFraGUxTFdCcy14WE1xTGRKMDhqd1k0SWs1Rmx3YklmUHl1RUNDRTROU2VWTExkUkhQM3FIdkMzRzU5Vlp2OXBITTVBMGR0YXRqNkJyQW1GOW5zN2RjODltR1VDUkcwUUxiWmpSYi1venRvUlNWUWJFZnppZXpzY0V1dl8w0gGPAkFVX3lxTE91MEdQRURTUU1RUDBXMFpxSk9sM3U1X1hDSzQxTkxwSi1Tc2U5NWRPTFlSOWVtRzB1ZlVESmFhcGFlRm9JNlF3RklOYWxYTTEzTm5wNE5qRXhQT0Z0N0x2SFduelctYVVtX1A1aER5UlZhWC1QeE1fR2MyRVFPY3hsOEpjM3gtbVZFVXpMYUMtQm5iWldGM1RjVzF0QzNROEo3T1pRV1JvdGRXWE5hcTVjbE1aYjQtMFZvSm1mNGx0cDhpX2hMUTVDZElVUmVXNFlMbXdmZFZ4T2dCWWFMNXRpRGN3WVlZUlJONUxNSzYtU0laSzRoSEt4ampERHZsLUE1SUh5dnVmMzJiRjJ5THc?oc=5"
+      },
+      {
         "tag": "FED/RATES",
         "title": "2027年展望｜聯儲局大變革！議息會議減至7次，三大鷹派交棒，加息步伐會放慢嗎？",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVBvRDZuMjVkdFNUSHBrVE5PYVNPdVpPaVlFUEh6MEtDRHNJSzNOYkVwRkRxeDVoWmo5T1lsTXcyZUdEVE44VXcxQlhUSGhvb1VsR2gweG41b1lFQ3haWmY0YkJPUGlxeVdkT2pSbFB2LVFsVGRBUmR2TW5yY3JFa0Fn?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "金價因聯準會升息、美元堅挺，持穩於3,600美元下方的三週低點附近",
-        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdEMwdVVUSThtYlA3S3FfSjhUbjZ2U1BLVG9RUWt1QUZTV0xTcWZyNW83aW42WEdWZDVHdUtEeWZJb2lRY3JEUlZsNmVRNkJJQi1TV1k5dVQ2eEtyQUFDMTNJdnhpRm5KZWRLeWhVUk02QWYyMUxGXzZfbVNxdVF5U0NZekVCYzVXajdGY1cxZXUtdER6aWxjN2ZyZW9KeGdrTEFjNDNHMTJEX1dnY2Q4VmNWcFpFbmVRM0ZEZVVXRFBlUUVxRllRc3dTOHVvX1RWcmxXQWFEc2Nfa1I0TWc5Y2Flc1hmUnczcXdPalpIOC1SeDlWNG5VRWZ5aHBnTjBlWF83cXFlYkhuSXBZR1E?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股異動丨存儲股盤前集體下跌，SK海力士、閃迪跌超4%美股 US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcUtReHh0ZEdCd3BMdS1CVENaZi1nVjhnMThPX3Y0M01ETG40dERucUJtSktnbEpHNGk2YUF6T2NjYm90LW5QdHdOV3N0M3hvT2lfWHlBWmpXN0R1U3pYazl4SWJ6OXVkdVRVQmRoSUtNRUctR3V1ZjB5UkxkT1BvT0xvbXZQZk9JVGc?oc=5"
+        "tag": "SEMI",
+        "title": "趁機攝位｜傳阿里及騰訊等承諾採購逾200萬塊英特爾AI晶片 有望挑戰英偉達在華市場",
+        "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNalNFNnVQTGFMSEY2dXAyM2YyRFNzbHhkU3NXZ1JBRnRfa04ySTlwN0dxRjdpZ3NVVGI0TUVreEIyTFEzdGVrd0RKdkdzTUw4LUVQOGdaQzVkMzFFemtpd0ptOGVhTUpoLVRrM3RHU1VMRHJVdTh2ckt5bU1sWVZnb2NpTUhHdmZaVmVPRUppVjFEbkoxb3VyV2hwQm9XY2FVOFNFQmktTnB1bC1pbXhmOE1pUGZMeXltaVh2MVlSSF9WRUdON3JIRGNGal9yM29rUFF3SmFzcmlSbkNDT0JIdDV1Ujg2WTFFUEhlVWhnODJuQUVzQXhfbk1tLUdhNFo3Rk5FaDlyMWFFV2tNQ1NfakxtczVnUGp2NzlUclNmY2dMV3l6c3hxOGhFeWxJR1lEaXp1ck1xMmdpVmQ5OEpjUFYyeFpjUlhNZVVuWjBZVDBEcHpjUVVNMUJzNzdRanF3NkZSTEVxc3VRQnJLMHdwYVZvTTJNT3QxY2VQTFlObjJkREFQX1pLR0pydGdWcy02WlozUklpWlh1LTRRT0RPWTVrMEt6T3BKc1I3LXNxMzRQMFg3VlN0RUVxX1pKckw0VW1oczM1Y0lmX2RwS200TC1OSjlfenNNRW4xUnpXeWJOZ0haYVpETDlqUlNwU3JVUHg0MVhKMk4zeVNxbDdF?oc=5"
       }
     ]
   }
