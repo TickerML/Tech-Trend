@@ -775,10 +775,10 @@ def get_usdjpy_data() -> dict:
     return {"rate": None, "change_pct": 0.0, "regime": "CALM"}
 
 
-def get_vol_index(symbol: str, calc_5y_pct: bool = False) -> dict:
-    """Fetch daily close, % change, and optional 5-year percentile + 3-day slope."""
+def get_vol_index(symbol: str, calc_5y_pct: bool = False) -> tuple[dict, pd.Series]:
+    """Fetch daily close, % change, optional 5-year percentile + 3-day slope, and 1Y series."""
     try:
-        period = "5y" if calc_5y_pct else "10d"
+        period = "5y" if calc_5y_pct else "1y"
         df = yf.download(symbol, period=period, interval="1d", progress=False, auto_adjust=False)
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
@@ -792,10 +792,27 @@ def get_vol_index(symbol: str, calc_5y_pct: bool = False) -> dict:
             slope_3d = val - float(close.iloc[-4]) if len(close) >= 4 else 0.0
             out["pct_5y"] = round(pct_rank, 1)
             out["slope_3d"] = round(slope_3d, 2)
-        return out
+        return out, close.tail(252)
     except Exception as e:
         print(f"[WARN] Failed to fetch {symbol}: {e}")
-        return {"value": None, "change_pct": 0.0, "pct_5y": 50.0, "slope_3d": 0.0}
+        return {"value": None, "change_pct": 0.0, "pct_5y": 50.0, "slope_3d": 0.0}, pd.Series(dtype=float)
+
+
+def build_vol_history(vxn_series: pd.Series, vix_series: pd.Series) -> dict:
+    """Align last 252 trading days of VIX and VXN for the 1Y rolling dashboard chart."""
+    try:
+        if vxn_series.empty or vix_series.empty:
+            return {"dates": [], "vix": [], "vxn": []}
+        df_vol = pd.DataFrame({"vix": vix_series, "vxn": vxn_series}).dropna().tail(252)
+        dates = [d.strftime("%Y-%m-%d") for d in pd.to_datetime(df_vol.index)]
+        return {
+            "dates": dates,
+            "vix": [round(float(x), 2) for x in df_vol["vix"].values],
+            "vxn": [round(float(x), 2) for x in df_vol["vxn"].values],
+        }
+    except Exception as e:
+        print(f"[WARN] Failed to align vol history: {e}")
+        return {"dates": [], "vix": [], "vxn": []}
 
 
 def get_fear_and_greed() -> dict:
@@ -1324,8 +1341,9 @@ def main():
     nq_futures = get_nq_futures_aligned()
     us10y_data = get_us10y_data()
     usdjpy_data = get_usdjpy_data()
-    vxn_data = get_vol_index("^VXN", calc_5y_pct=True)
-    vix_data = get_vol_index("^VIX", calc_5y_pct=False)
+    vxn_data, vxn_series = get_vol_index("^VXN", calc_5y_pct=True)
+    vix_data, vix_series = get_vol_index("^VIX", calc_5y_pct=False)
+    vol_history = build_vol_history(vxn_series, vix_series)
     breadth_data = get_ndx_breadth(tickers)
     fg_data = get_fear_and_greed()
     credit_data = get_credit_stress_zscore()
@@ -1354,6 +1372,7 @@ def main():
         "usdjpy": usdjpy_data,
         "vxn": vxn_data,
         "vix": vix_data,
+        "vol_history": vol_history,
         "breadth": breadth_data,
         "fear_greed": fg_data,
         "credit_stress": credit_data,
