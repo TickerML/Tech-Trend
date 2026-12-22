@@ -1188,8 +1188,30 @@ def build_overall_meter(
         direction = "NEUTRAL"
         dir_source = "STRUCTURE_CHOP"
 
+    # Load previous history from existing data.json to track delta & sparkline
+    history = []
+    if os.path.exists("data.json"):
+        try:
+            with open("data.json", "r", encoding="utf-8") as f:
+                old_data = json.load(f)
+            old_hist = old_data.get("overall_meter", {}).get("history", [])
+            if isinstance(old_hist, list):
+                history = [int(x) for x in old_hist if isinstance(x, (int, float))]
+            elif "score" in old_data.get("overall_meter", {}):
+                history = [int(old_data["overall_meter"]["score"])]
+        except Exception:
+            history = []
+
+    prev_score = history[-1] if history else overall
+    delta = overall - prev_score
+    history.append(overall)
+    history = history[-24:]  # Keep last 24 readings (~6 hours at 15m cadence)
+
     return {
         "score": overall,
+        "delta": delta,
+        "prev_score": prev_score,
+        "history": history,
         "regime": regime,
         "direction": direction,
         "dir_source": dir_source,
