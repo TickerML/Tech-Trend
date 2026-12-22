@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 02:01 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 15:01 HKT",
+  "updated_et": "Dec 22, 2026 · 02:26 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 15:26 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28001.25,
-    "anchor_1600_et": 28184.5,
-    "change_pct": -0.65
+    "price": 27940.0,
+    "anchor_1600_et": 28184.0,
+    "change_pct": -0.87
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 106.02,
-    "zn_change_pct": -0.09,
+    "zn_price": 106.03,
+    "zn_change_pct": -0.07,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.53,
-    "change_pct": -0.1,
+    "rate": 161.57,
+    "change_pct": -0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -286,28 +286,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -606,9 +606,9 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW5tcjJIX1RLY215aHpNeEZIRXV1b1k4N0ZGdFBJZ29SREFsX0pzS2hNZkV4RkRXWEZNTlp6SVVkZzJIRVFpS2UzWUE2UV9Zc3k1Unp6QmdRekJZQWNnMzEyeldrV2FrMUhqMl9mOUVzaWpHNnFFZGIyVWtVbVZyMk5ZWDloQ3FrT1E?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股走勢丨大摩看好美股 標指年底見8000點",
-        "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSU02QlhEZ1huZ2tHSlJBM0Z6VHpLNW16WlcxS19vVkp5VmxuVjRTd1N6RzZpdnd1R1p0UVE3cFc5YURuRUthXzR2MUJpNk1BWFh6Q25pc1l1VGxSbGpQNi1lSXNaSHVDRExfU0NMaGpRUmpjQ2Y4OGs2ZE5CMjkwbFpCYVV1UzhPNFVsQzRzN3NmM2huVUNLOGE0UmNWVXIwbTl3c0x3d090RWhueGJMWDVyNGRTSWtzb3FsVW9GaVpseXN5bDJBaE0zOUg1LS1XWGhPb1RielBkUjRfRVl4YS1jTnAtSmV4RW00akFrSHBjdy03YVhhV0tXT2MwNVFpcm1DcDB0dDdiOHhIcGZiY01qTWRJV2Z5Zk5yMWl3VmM5VTEwVGQtbVBJckhBSVlSVnJjX0lrRTExSG00UlNsYlAtVjRXZzZGSW55bnVyOWktU2hBZ0VxNzhCaw?oc=5"
+        "tag": "FED/RATES",
+        "title": "理財有計｜借人民幣買美債套息",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcGpFZGsyVWdBbmxEVlhTLXBsMHlVTzUyQ1FjRjNWZjJGNHRMZjR5THp3b0QzdllEeUNrbFpEMVJJZFZmRUlfSDJJd0IweDVWakdvQVkwWUNZU0g5WWZyQ3pIaE1QVE05S1AtSkYzeDVuTjJmR2hWOXRWZUkwb1hrd3A1b1hMZTk2VV9wVnRGd0xhdTZLNkdjeXRmemx4bnR0cWJjLXQ4MTZnd0xlSU9IdkUxWFI2Z1FDdUlkcW5WQm0tZ3FWRWNpNzFnZlkzbjNEdHhFdUI0ZmY2Z0dYVTFWNEZPTQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -617,8 +617,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "【NVDA】OpenAI新模型GPT-Ada繞開英偉達「軟件護城河」 一句指令增芯片效能最多省72%硬件費",
-        "url": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQeVlDTGxJMloxR2szeWp6MUZYM1k5NHVlYVlzdG9MTVpUUWlWZHBvQURFOUV0S0FhYjdzd2x1ZFFZUzlGR0pyTWYwelpDVkV5cnN0dHpIeDg2MTlEdEhCUW1YM0IyOEN6c1lHZlQ5WXR3UU4zMmZSTHIxR3huZ1FDTDRualNia29vd2lIYURwNTYzem5hMEIzT1E3bThGaXFZNFZpbkVudFJsZHN2LW11eTJuaFUtd29rVC1BMmIzVzFhWWJxZ24xREdTcXlxb1pJdWxZcHBoS01DUWFGWHI4MW55eTc0SGRUbUZyQXJQNkEwMWdBa3c4M2FUY2s2YV9BVlFsZDF0VGhxU2s1WmRJVXFUaXQzRUlLLVRzZV9KRmlRRDNLU2VSQVdmVWZhX2NmV2I5clREUWxKVTBLNWV4Zm9qVHcxd0sxV1plUE8xdlVONkt1Z2I4VExVUVlYVkdkbVh4cXB4X3pNelJDSTlXS2Z5bGNqLWJEN1RUS092NWs2aGc0ejFaSmg1bTFWRUNJaUpINkFKX3BLYzJCS3FHV1MxRWdrQzg3SXNmSjI3NVA4UDFPM2FGc0dpQkNwc3hocUIzV01RMG42VTJRRTBNZFdWcUp0NFJTSk5Cei1YR3hUQUdrd2tuMjlEV18yYV9yWmgzZHhINA?oc=5"
+        "title": "【美股期貨】英偉達NVDA夜盤跌近4% 道指期貨升99點、納指期貨跌0.6%（不斷更新）",
+        "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQM1hiRWowTmZHOWpfYWhNRGRPNWMzOFJfOGc2R3dOZkV5VDR1V1pEbFhoNkE4VW5jT3laLURfel9EdzFyWWZtc1E1cG9NZmRkX3ZLQ255RVdxekhYTXRaMTFSZjI2QXVDNHFqOVpGQkc3Y2Z1UEdvSk5FZlZjVWV2VXBuNEdUT3Q3RDBQVDJNVng4NUV1UkoyaHRiNzV2My0tTTFVR1cwZnN2ZmQ0bXZidTg1UG9Ub3NpSkdYWUhUbEEwYmQ1ZDdTdHhZcUNYSWQ3VW03LVZJcllmRVl3bllxLU1yTmk4QVlDRHJVb3RaclhwNEtYLVlHcDFHNTBYUDliUE5FUFR3c1JjeHo4TmF5andqa1FiUGhkZTVlLXh0eEh5aWwzZGplWHdHQ3JGc2hqcXNMSFUxa2lkYTNyRlIzUG5OeVRaOFNvRjJvTjNuOFUzc3VzZFFuZVpRU0p6WkVWM2JCM2NXTHFiYmc3X0hwOFRpUVRiVGFPWGR1ZE91T3hRMVdIZDd2eUtmZklxc3ZmWEFwZVdqeC12U1BqTFhhUjZYMjJVOTVwbGVTTEtjVlE3Zll0dWQ4U3BNSmw5R3N2Yjc3ODcxbERsX2pYNkItano4UmE0STdpUklyRDQtNXg?oc=5"
       }
     ]
   }
