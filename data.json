@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 22, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 23, 2026 · 06:29 HKT",
+  "updated_et": "Dec 22, 2026 · 06:06 PM ET",
+  "updated_hkt": "Dec 23, 2026 · 07:06 HKT",
   "qqq": {
-    "price": 670.06,
+    "price": 671.03,
     "close": 669.19,
-    "change_pct": 0.13,
-    "return_1m": 10.32,
+    "change_pct": 0.27,
+    "return_1m": 10.48,
     "ema50": 671.03,
     "ema100": 683.05,
     "ema200": 675.24,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 668.68,
-        "breakout_dist_pct": -0.21,
+        "breakout_dist_pct": -0.35,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -1.0,
+        "breakdown_dist_pct": -1.14,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": 1.27,
+        "breakout_dist_pct": 1.13,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -1.0,
+        "breakdown_dist_pct": -1.14,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 52.34,
+    "price": 52.51,
     "close": 52.08,
-    "change_pct": 0.5,
-    "return_1m": 27.04,
+    "change_pct": 0.83,
+    "return_1m": 27.45,
     "ema50": 55.74,
     "ema100": 60.98,
     "ema200": 62.01,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 51.94,
-        "breakout_dist_pct": -0.76,
+        "breakout_dist_pct": -1.09,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -3.19,
+        "breakdown_dist_pct": -3.5,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 3.82,
+        "breakout_dist_pct": 3.49,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -3.19,
+        "breakdown_dist_pct": -3.5,
         "bias": "BEARISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 266.11,
+    "price": 265.79,
     "close": 265.58,
-    "change_pct": 0.2,
-    "return_1m": 4.12,
+    "change_pct": 0.08,
+    "return_1m": 4.0,
     "ema50": 271.52,
     "ema100": 275.61,
     "ema200": 273.2,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.62,
-    "change_pct": -0.04,
+    "rate": 161.61,
+    "change_pct": -0.05,
     "regime": "CALM"
   },
   "vxn": {
@@ -1077,6 +1077,7 @@
       37,
       37,
       37,
+      37,
       37
     ],
     "regime": "CAUTIOUS",
@@ -1091,15 +1092,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -1112,7 +1113,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1396,34 +1397,34 @@
     ],
     "zh": [
       {
+        "tag": "AI/TECH",
+        "title": "科技股大失血！美股四大指數收黑 費半重挫4.57%",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPclgzWlk4bUdsU3dTNHdQdDJBVUsySHd3c2Z0WUktRFlTOVh3c0dMbkgzQTdMYmlFeUdsTFkya1VuMlBFVnRZVW14WjcxcTZzLVBweWlQSF9KWVBaWDdjZ2ltZm9LazVmUUUzVVI0WXh4YnpjMjhyTVhIV3ZfRjlLMm12djZjWXVDQnlHNWZLX0dnTlRFRnZ2NmdWdWZCcDVuTE9IQmJ2aVJTZ3JvbXc5M1BfVnlvczVpa3EybElIWkVZMWVxY25ROVBBVjhDT1hwQkVSUXFZQzNxTzRMNjI1Sk9ZR3FjQTludEgwRWRfdkNUTDFKY21PeDBzdU1kN0lSM1l2MjQ5THFhMlBaRnlGbkN0QTBGSUxFYUF3YWkyWklvdGdJWnBpWVY1bVRqVWRzSkRMMm0ycUVrTTg?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "道指收市偏軟 納指跌逾1% 結束4日升勢",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ic3ZXcVBXY1JsNnk1NHNIVjBmSDBrMGEwM2Uya19ScUxYNV9ZQnVtcngxc3FJcUNUYU9HNkY2b1FvSmpra2dRUFJvVW1NdE9uUE9OdzkzQzl1b2ktOUQ5eEpVRzlIS1ZlUU1xZDJRWQ?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "隔夜美股 | 納指終結四連漲 費半跌超4% Anthropic(ANT.US)跌超7%",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUl6N0RsSVNrbVQ0LWdYN0ltU2JBaUxtc2NOSTV5WUFteFp6NUE1V3pyNUJBeTFWeW52dTNvSWpnYVBQWi01RHJTaW1BZl8xMzNmTzZxVGNseVJRUWQ0N1BialJBR2E2cUFQN2Q1QmtLMGFMZV9ZdFZCS2t5Q3YxSVdKazhPSS1JdHF0SjFsaDNfcGNzNTFmSWw1cG1PMmFJT05F?oc=5"
+      },
+      {
         "tag": "SEMI",
-        "title": "〈美股盤後〉輝達遭標普降評重挫4.6% 費半摔逾4% 那指終結連四紅",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXM2R2NOUXZMNXJxZlpVZkhOcWloclBjOTA1c0F2UHR1aFNTeDB1MTJpc3BELUhjX0otTXYtLUNVUmJubVBXVDlIX1JkYmdmakdUcFJ0WGxyRVFmVEdGYW9lX0JRcHEtcnFLS0NMckhYSEtmWjNWbkU4dmtqcWJvVFhON2ZhcEtL?oc=5"
+        "title": "輝達被標普全球下調信用評級至「AA-」",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVGgweVZjUDZkRzZuZFR4U2wwSWdDT3lXcXBiMWJVM0FFNE0tSU12UTFISUVKcngwTV9MdTJmUVY5bFdHZWtBR1NCX1NMbHBNMmZ1VzB2d293V3hhSU5HMUhZa3hEenotbmJaMGo3ekVRM3FZV3cxZVVMNndOZkl1cmwyQ05tUW1JSzNVMkFfSV9XYmVHb3F0ZUJOMW1SdzBRRnk4bjkyVmFmQkttZ0NNNjBlU0NaTGlQdHFJb3ZVTHU5MEd6cGU0dzRNT0hrMEduUHZwZFlSb2JHMlJoVjlZQTJ3SnVtNG1sLVRVQ0pGYzNaQQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【美股收市】英偉達遭標普降評級 股價挫4.6% Anthropic再瀉7.2% 納指跌1.1% 期油漲逾3%",
+        "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTjRGaW1JRHBSWUozOEcwZlJ5VkctSWNYd0RhSUFzQW0zSE9XN0NsYnEzYURmVnptb21sNTJsRkJEOF9sTWVDeFAzeUVaSlVMV0FLR0g2S2ROSTVsTW9HekpJNWpTTThYZGxUTVl4SkhsUHZlVUpwNkZweHlnUEFPTkFfcWJRR253ZG9qdmlVN2N2QWVuUDl5N0F4WnlrMEJ0UTZyU05vSkZ6cE1MV1hDVlVYVjlNOU4wSm9hS0dqOXZlYnFRb0R3YUo0RWVIX1NBN0VOd2Rhc1dESTB6M2RCSVJHNDlDc0FuUWk0cXhDc0QyYUQ1bkxFNnZjcWFQT080RHhDS3pqTDFnRW0xekxOaHNTM1NPZk9KQTNvODZoZWljdklWUmJnY0xXcExuQzBYTTJlU0xEcVZ1NklIaE1xZkJwdVJmSUdtRWZ4M0VRRGpydUJkUEh1X2laWVlJYWROV190TUNwUElxc0tSa1k4MHJoNmNjZDYwTFczLUxTOUVIQ21zbmJ6dlVzUmlMbl9XTlNRVHBMTlRGS2IyT1JIU2Jkb1BVenNlSGk1dmMzM3h4dkxKZmpYQW0zVktNQTloQjJva2dBNUpzQ3M?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美股收盘光模块/高速互联、半导体与存储普跌，Coherent跌超12%",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZ3gwV2NWMlVkdG94SUZDM3JSU2JhclFuRU9rYU1VQllfLTNsN21RMDNGUC1lTTR4c1EweXlSOUEwWkYwNTFrbVkxZ19oSk9fSTNoaUpUWlQ2SExTdmcyY3dxcUd2Zw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股早盤／晶片管制法案引擔憂！美股3跌1漲「費半重挫5%」 ASML跌5%、台積電ADR也跌4%",
-        "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQNEpVNDVxcWpud1dKNHowT0w2OGh4NUpKMjVpaVMyT1RnZ2RxZGk0Mm1jZk12aDlXTDA0eExubWswdGotT21Zcko2RGgyWEN6Q1VSVmF3TjA3akYzSzFlWVk1MkNnZmF4clVBekxoenF1emtxTnAwaFVKUnZqaFVuUVpPMzNPUkxjTXN2YUM5ckNoQkR3QV8xU3ZZS3BxYjE5b0EwWVJaeGRtNHIxM2tBbV8xRl9qWFZMQ2ZWNDZVcGx0d1RHSnh6ZnhxaDVpcWttS2hubXJLVWJ6Wi1hUTNsUUVsdnVocTJucldPNjRrQ0RoRkpfYXFsTTFPNWZ4SWpjNTNiRjBUVFNyakNxMk1MSlhjZkxCdU9oZHNBTGY0WmVKU1Q2S3V6V0d3LVNlak10bTlyT2hMcU5IWHRMa1VJelp3eWVZZV9lV2szaE1DU2lOa29IQ0UzZ29oY2Fnc0psYmFJX1YzLTBCYU1SSHpXdkZYWQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英特爾乘虛搶輝達內地客戶",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdklBYU8zOEdxUDZaYWd4SUZNZUdpRUl5RjRtRDNuQ2hVWlB0WGRkelp3cjhhQUNjalVnamlxSXRybGpHWVRkb04yZnk2cWN1ZjhCa1FRSXpUQXhPYUJOX0dmOTNscFJGMlRnZ1dXeGE4TTN0dHVBYlIwT3h6YWhjd1Z5SmJraEMwN2FweG14OXdtZjE1aER3S3Jqelo4emFZZnFtMV9EbDgyTlowTUxiZlZQbFlnWGZoU1BSX1hGcTRzVEdPUlJkdzN1VE53MjZXYnBuNWNCdWx3SkVGZ1FYSkdHVktlX2wtSE1iX3UybS1RT1J3U0x3?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股初段個別發展 納指跌逾1%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TX29rNER0cXhXb2sxSTVMM3dTaVc2NnlwTk1iSk1Oa1F4bzhZWTN3QXM1MEw2MDNNRjVfajlWaWJ4N1hOY1p6Skl1RUtmNGlXYWhRTDZ5WFJzZlZyZnJlOUpTTWZYNWh3YmFPdDNiWQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美國出口法案衝擊晶片製造商，納斯達克100指數下跌",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ053Q2JUUmFnR3lrTHlXSlFPSEx4eFhsd05Yb1lkMlJBY0dTT1duREtSTWNYeHFLV19EbzFKNUx0WG9mNEZHRTd4U2R6Nnprc2l0Q1lJVFVfWl82c2diODEwMGltRXEzcHI1amp6N2w4ckNtX0lTVDlESnJQM2J2bWxIVWVlckkweVNrMjdJODRSQ0YweUtBZ0FiTUttTW4zZTZtVXN3RnB1VzNJbFhUUl80TjFDTm5zS0dlcWdlWG92QQ?oc=5"
       }
     ]
   }
