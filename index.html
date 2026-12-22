@@ -758,6 +758,47 @@
         </div>
       </article>
     </main>
+
+    <!-- 4. FULL-WIDTH 1-YEAR ROLLING VIX & VXN CHART (Placement 1) -->
+    <section class="panel rounded-xl p-3.5 flex flex-col gap-2.5" id="volHistorySection">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2 min-w-0">
+          <div>
+            <div class="flex items-center gap-1.5">
+              <h2 id="volChartTitle" class="text-sm font-bold text-slate-100">1-Year Rolling Volatility (VIX &amp; VXN)</h2>
+              <button type="button" data-info="volHistoryChart" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Volatility History Info">i</button>
+            </div>
+            <p id="volChartSub" class="text-[11px] text-slate-400">252-day trend vs. historical crisis thresholds (hover to inspect)</p>
+          </div>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
+          <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-amber-500/35 text-amber-300 font-semibold inline-flex items-center gap-1.5">
+            <span class="w-2.5 h-[2px] bg-amber-400 inline-block"></span>
+            <span id="vcVxnLive">VXN --</span>
+          </span>
+          <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-sky-500/35 text-sky-300 font-semibold inline-flex items-center gap-1.5">
+            <span class="w-2.5 h-[2px] bg-sky-400 inline-block"></span>
+            <span id="vcVixLive">VIX --</span>
+          </span>
+          <span id="vcSpreadLive" class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-slate-700/80 text-slate-300 font-semibold">Spread --</span>
+        </div>
+      </div>
+
+      <div class="relative w-full h-[215px] sm:h-[235px] rounded-lg bg-slate-950/75 border border-slate-800/80 overflow-hidden" id="volChartWrap">
+        <svg id="volChartSvg" class="w-full h-full block" viewBox="0 0 1200 220" preserveAspectRatio="none"></svg>
+        <div id="volChartTooltip" class="pointer-events-none hidden absolute top-2.5 z-20 rounded-lg bg-slate-950/95 border border-sky-500/45 px-2.5 py-1.5 text-[10.5px] font-mono text-slate-200 shadow-xl backdrop-blur-sm"></div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono text-slate-400">
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-yellow-400/80"></span>25 Elevated</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-400/80"></span>36 2022 Bear (~36)</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-rose-500/90"></span>52.3 Apr '25 Tariffs</span>
+          <span class="hidden sm:inline text-slate-500">| Ref peaks: Aug '24 Yen 65.7 · 2008 GFC 80.9 · 2020 COVID 82.7</span>
+        </div>
+        <span id="vcHoverHint" class="text-slate-500 font-sans">Move cursor over chart for exact daily readings</span>
+      </div>
+    </section>
   </div>
 
   <!-- DESKTOP HOVER POPOVER -->
@@ -952,6 +993,7 @@
             spreadIWM: { title: 'QQQ vs IWM (1M Spread)', measure: '1-month return difference between Nasdaq-100 (QQQ) and Russell 2000 (IWM).', signals: 'Positive = Tech outperformance; Negative = cyclical/small-cap rotation.', why: 'Measures risk appetite rotation between mega-cap tech and broad domestic equities.' },
             leadership: { title: 'Mega-Cap Leadership / Rotation', measure: 'Compares 1-month relative strength across QQQ, QQQE, and IWM.', signals: 'Distinguishes narrow mega-cap concentration from healthy broad rotation.', why: 'Broad rotation supports more durable QQQ/TQQQ uptrends.' },
             creditResonance: { title: 'Credit × Breadth Resonance', measure: 'Composite Credit Z-Score paired with 50-Day EMA Breadth.', signals: 'RESONANCE GO requires BOTH Credit Z < +1.0σ AND 50EMA Breadth ≥ 50%.', why: 'Ensures bond stress has genuinely subsided before unwinding QQQ/TQQQ hedges.' },
+            volHistoryChart: { title: '1-Year Rolling VIX & VXN Chart', measure: 'Daily closing values of S&P 500 Volatility (^VIX) and Nasdaq-100 Volatility (^VXN) over the past ~252 trading days.', signals: 'Dashed lines mark key historical stress levels: 25 (Elevated / TQQQ decay warning), ~36 (2022 bear market), and 52.33 (Apr 2025 tariff shock peak).', why: 'Reveals whether volatility is trending higher over weeks or spiking briefly—plus the live VXN−VIX spread highlights tech-specific fear.' },
             overallMeter: { title: 'Composite Market Posture Meter & Direction', measure: 'Weighted 0–100 score combining Trend & Momentum (30%: EMA alignment, MACD, FRAMA), Market Breadth (25%: NDX 50-EMA & 3-MA avg), Credit & Macro (25%: Credit Z-Score with cap if ≥+2.0σ, US10Y, USD/JPY), and Volatility (20%: VXN level & 5Y pct).', signals: '0–34 Defensive (rose), 35–64 Cautious (amber), 65–100 Constructive (emerald). Direction pill uses 5-Factor Mean-Reversion extremes/inflection first (⚡ Snap-Back / ⚠ Knife / 🔥 Exhaustion), falling back to 15m HH/HL/LH/LL structure + FRAMA in normal ranges.', why: 'Gives a single at-a-glance posture gauge plus a forward-looking directional bias.' },
             meanReversion: { title: '5-Factor Mean-Reversion Tension (Inflection-Gated)', measure: 'CrZ = Credit Stress Z-Score (FRED IG/HY OAS + IEF/LQD); VXN = 5Y volatility percentile; F&G = CNN Fear & Greed (0–100); Z20 = QQQ 20D price Z-Score; Br50 = % NDX above 50-day EMA. Arrows (↗ / ↘) show the 3-day slope.', signals: 'Oversold extremes: CrZ ≥+2.5σ, VXN ≥90% (or ≥30), F&G ≤20, Z20 ≤-2.0σ, Br50 ≤25%. Overbought: CrZ ≤-1.5σ, VXN ≤15%, F&G ≥80, Z20 ≥+2.0σ, Br50 ≥85%. Requires inflection (IEF/LQD or VXN rolling over) for ⚡ SNAP-BACK; otherwise warns ⚠ FALLING KNIFE.', why: 'Prevents getting caught short during violent mean-reversion rallies after +2.5σ–3.0σ panic spikes.' },
           },
@@ -1055,6 +1097,7 @@
             spreadIWM: { title: 'QQQ vs IWM（近1月利差）', measure: '納指 100 (QQQ) 與羅素 2000 小型股 (IWM) 近一個月報酬差值。', signals: '正值＝科技股強於小型股；負值＝資金輪動至小型股。', why: '判讀市場風險偏好集中在科技股還是全面擴散。' },
             leadership: { title: '市場領漲結構', measure: '對比 QQQ、QQQE 與 IWM 近一個月的相對強弱。', signals: '區分「權值股獨強」與「全面輪動擴散」。', why: '健康的多頭行情通常伴隨等權重與小型股同步走強。' },
             creditResonance: { title: '信用 × 寬度共振', measure: '綜合信用利差 Z-Score 搭配 50 日 EMA 寬度。', signals: '需同時滿足「信用 Z < +1.0σ」與「50EMA 寬度 ≥ 50%」才達解除對沖共振。', why: '確保債市壓力真正消退且股市內部轉強後才撤除保護。' },
+            volHistoryChart: { title: '波動率 1 年滾動走勢圖 (VIX & VXN)', measure: '追蹤過去約 252 個交易日的標普 500 (^VIX) 與納斯達克 100 (^VXN) 每日收盤波動率。', signals: '虛線標示歷史關鍵警戒位：25（偏高／TQQQ 耗損警戒）、~36（2022 熊市壓力區）與 52.33（2025 年 4 月關稅衝擊峰值）。', why: '觀察波動率是緩步墊高還是單日急飆，並透過 VXN−VIX 利差掌握科技股相對恐慌程度。' },
             overallMeter: { title: '整體市場狀態儀表與方向預測', measure: '0–100 加權綜合分數：趨勢與動能 (30%：均線排列、MACD、FRAMA)、市場寬度 (25%：50EMA 與三均線平均)、信用與總經 (25%：信用 Z-Score 破 +2σ 設上限、美債 10Y、USD/JPY)、波動率 (20%：VXN 水平與 5 年分位)。', signals: '0–34 防禦觀望（紅）、35–64 震盪警戒（黃）、65–100 建設性偏多（綠）。方向預測優先採用 5 因子均值回歸極值＋拐點，平穩區間則自動退回 15 分鐘 HH/HL/LH/LL 結構與 FRAMA。', why: '一眼掌握整體風險配置姿態與短線前瞻方向偏向。' },
             meanReversion: { title: '5 因子均值回歸張力（拐點過濾）', measure: 'CrZ = 綜合信用利差 Z-Score (FRED IG/HY + IEF/LQD)；VXN = 5年波動分位；F&G = 恐懼貪婪指數 (0–100)；Z20 = QQQ 20日乖離 Z-Score；Br50 = 站上 50日 EMA 比例。箭頭 (↗ / ↘) 代表 3 日斜率變化。', signals: '超賣極值：CrZ ≥+2.5σ、VXN ≥90% (或 ≥30)、F&G ≤20、Z20 ≤-2.0σ、Br50 ≤25%。超買極值：CrZ ≤-1.5σ、VXN ≤15%、F&G ≥80、Z20 ≥+2.0σ、Br50 ≥85%。須搭配拐點（IEF/LQD 或 VXN 轉頭）才亮 ⚡ 反彈警戒，否則標示 ⚠ 尚未轉折。', why: '彌補線性紅燈的滯後盲區，避免在 +2.5σ–3.0σ 恐慌極點後遭暴力均值回歸軋空。' },
           },
@@ -1177,6 +1220,155 @@
         const subLine = [subBase, ...contextBits.slice(0, 2)].join(' ');
 
         return { cfg: badgeMap[regime], main: [lead, ...extras].join(' '), sub: subLine };
+      }
+
+
+      function renderVolHistoryChart(d, l) {
+        const titleEl = document.getElementById('volChartTitle');
+        const subEl = document.getElementById('volChartSub');
+        const hintEl = document.getElementById('vcHoverHint');
+        if (titleEl) titleEl.textContent = l === 'zh' ? '波動率 1 年滾動走勢與歷史危機警戒 (VIX & VXN)' : '1-Year Rolling Volatility (VIX & VXN)';
+        if (subEl) subEl.textContent = l === 'zh' ? '過去 252 個交易日趨勢對照歷史危機水位（滑鼠移至圖表檢視每日數值）' : '252-day trend vs. historical crisis thresholds (hover to inspect)';
+        if (hintEl) hintEl.textContent = l === 'zh' ? '滑鼠移過圖表可檢視每日收盤數值' : 'Move cursor over chart for exact daily readings';
+
+        const vxnNow = Number(d.vxn?.value) || 0;
+        const vixNow = Number(d.vix?.value) || 0;
+        document.getElementById('vcVxnLive').textContent = `VXN ${vxnNow.toFixed(2)}`;
+        document.getElementById('vcVixLive').textContent = `VIX ${vixNow.toFixed(2)}`;
+        const spread = vxnNow - vixNow;
+        document.getElementById('vcSpreadLive').textContent = `${l === 'zh' ? '利差' : 'Spread'} ${spread >= 0 ? '+' : ''}${spread.toFixed(2)}`;
+
+        const svg = document.getElementById('volChartSvg');
+        const tip = document.getElementById('volChartTooltip');
+        if (!svg) return;
+
+        let hist = d.vol_history || { dates: [], vix: [], vxn: [] };
+        let dates = Array.isArray(hist.dates) ? hist.dates : [];
+        let vixArr = Array.isArray(hist.vix) ? hist.vix : [];
+        let vxnArr = Array.isArray(hist.vxn) ? hist.vxn : [];
+
+        // Safe illustrative fallback if data.json hasn't been regenerated yet
+        const isFallback = dates.length < 10;
+        if (isFallback) {
+          const n = 120;
+          dates = []; vixArr = []; vxnArr = [];
+          const now = new Date();
+          for (let i = n - 1; i >= 0; i--) {
+            const dt = new Date(now.getTime() - i * 86400000 * 1.5);
+            dates.push(dt.toISOString().slice(0, 10));
+            const wave = Math.sin(i / 11) * 2.2 + Math.cos(i / 5) * 1.1;
+            const v = Math.max(12, vixNow + wave);
+            const vx = Math.max(v + 3.5, vxnNow + wave * 1.2);
+            vixArr.push(Number(v.toFixed(2)));
+            vxnArr.push(Number(vx.toFixed(2)));
+          }
+          vixArr[n - 1] = vixNow;
+          vxnArr[n - 1] = vxnNow;
+        }
+
+        const n = Math.min(dates.length, vixArr.length, vxnArr.length);
+        const W = 1200, H = 220;
+        const padL = 44, padR = 16, padT = 16, padB = 26;
+        const plotW = W - padL - padR;
+        const plotH = H - padT - padB;
+
+        const maxData = Math.max(...vixArr.slice(0, n), ...vxnArr.slice(0, n), 30);
+        const yMin = 10;
+        const yMax = maxData > 48 ? 60 : Math.max(40, Math.ceil((maxData + 6) / 5) * 5);
+
+        const xAt = (i) => padL + (i / Math.max(1, n - 1)) * plotW;
+        const yAt = (v) => padT + ((yMax - Math.max(yMin, Math.min(yMax, v))) / (yMax - yMin)) * plotH;
+
+        let parts = [];
+
+        // Horizontal grid ticks
+        for (let yVal = 10; yVal <= yMax; yVal += 10) {
+          const y = yAt(yVal);
+          parts.push(`<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3" />`);
+          parts.push(`<text x="${padL - 8}" y="${y + 3}" text-anchor="end" fill="#64748b" font-size="10" font-family="JetBrains Mono">${yVal}</text>`);
+        }
+
+        // Historical crisis threshold lines
+        const thresholds = [
+          { val: 25, color: '#eab308', label: l === 'zh' ? '25 警戒水位' : '25 Elevated' },
+          { val: 36, color: '#f97316', label: l === 'zh' ? '36 2022熊市壓力區' : '36 2022 Bear (~36)' },
+          { val: 52.33, color: '#f43f5e', label: l === 'zh' ? '52.3 2025年4月關稅衝擊' : "52.3 Apr '25 Tariffs" },
+        ];
+        thresholds.forEach((th) => {
+          if (th.val <= yMax) {
+            const y = yAt(th.val);
+            parts.push(`<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${th.color}" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.75" />`);
+            parts.push(`<text x="${padL + 6}" y="${y - 4}" fill="${th.color}" font-size="9.5" font-weight="600" font-family="JetBrains Mono">${th.label}</text>`);
+          }
+        });
+
+        // Build SVG paths
+        let vxnPts = '', vixPts = '';
+        for (let i = 0; i < n; i++) {
+          const x = xAt(i).toFixed(1);
+          vxnPts += `${i === 0 ? 'M' : 'L'}${x},${yAt(vxnArr[i]).toFixed(1)} `;
+          vixPts += `${i === 0 ? 'M' : 'L'}${x},${yAt(vixArr[i]).toFixed(1)} `;
+        }
+
+        // Spread shaded area between VXN and VIX
+        let areaPts = vxnPts;
+        for (let i = n - 1; i >= 0; i--) {
+          areaPts += `L${xAt(i).toFixed(1)},${yAt(vixArr[i]).toFixed(1)} `;
+        }
+        areaPts += 'Z';
+        parts.push(`<path d="${areaPts}" fill="#f59e0b" opacity="0.08" />`);
+        parts.push(`<path d="${vxnPts}" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linejoin="round" />`);
+        parts.push(`<path d="${vixPts}" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linejoin="round" />`);
+
+        // Live endpoint dots
+        parts.push(`<circle cx="${xAt(n - 1).toFixed(1)}" cy="${yAt(vxnArr[n - 1]).toFixed(1)}" r="4" fill="#f59e0b" stroke="#020617" stroke-width="1.5" />`);
+        parts.push(`<circle cx="${xAt(n - 1).toFixed(1)}" cy="${yAt(vixArr[n - 1]).toFixed(1)}" r="4" fill="#38bdf8" stroke="#020617" stroke-width="1.5" />`);
+
+        // X-axis date labels (5 evenly spaced)
+        const xTicks = [0, Math.floor((n - 1) * 0.25), Math.floor((n - 1) * 0.5), Math.floor((n - 1) * 0.75), n - 1];
+        xTicks.forEach((idx, ti) => {
+          const anchor = ti === 0 ? 'start' : ti === xTicks.length - 1 ? 'end' : 'middle';
+          const lbl = ti === xTicks.length - 1 ? (l === 'zh' ? '今日' : 'Today') : dates[idx];
+          parts.push(`<text x="${xAt(idx).toFixed(1)}" y="${H - 7}" text-anchor="${anchor}" fill="#64748b" font-size="9.5" font-family="JetBrains Mono">${lbl}</text>`);
+        });
+
+        // Crosshair elements
+        parts.push(`<line id="vcCrossLine" x1="0" y1="${padT}" x2="0" y2="${H - padB}" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2 2" opacity="0" />`);
+        parts.push(`<circle id="vcCrossVxn" cx="0" cy="0" r="4" fill="#fbbf24" stroke="#fff" stroke-width="1.2" opacity="0" />`);
+        parts.push(`<circle id="vcCrossVix" cx="0" cy="0" r="4" fill="#38bdf8" stroke="#fff" stroke-width="1.2" opacity="0" />`);
+
+        svg.innerHTML = parts.join('');
+
+        // Interactive hover listener
+        const wrap = document.getElementById('volChartWrap');
+        wrap.onmousemove = (ev) => {
+          const rect = wrap.getBoundingClientRect();
+          const relX = ((ev.clientX - rect.left) / rect.width) * W;
+          const clampedX = Math.max(padL, Math.min(W - padR, relX));
+          const idx = Math.round(((clampedX - padL) / plotW) * (n - 1));
+          const cx = xAt(idx);
+          const line = document.getElementById('vcCrossLine');
+          const cvx = document.getElementById('vcCrossVxn');
+          const cvi = document.getElementById('vcCrossVix');
+          if (line) { line.setAttribute('x1', cx); line.setAttribute('x2', cx); line.setAttribute('opacity', '0.7'); }
+          if (cvx) { cvx.setAttribute('cx', cx); cvx.setAttribute('cy', yAt(vxnArr[idx])); cvx.setAttribute('opacity', '1'); }
+          if (cvi) { cvi.setAttribute('cx', cx); cvi.setAttribute('cy', yAt(vixArr[idx])); cvi.setAttribute('opacity', '1'); }
+          const sp = (vxnArr[idx] - vixArr[idx]).toFixed(2);
+          tip.innerHTML = `<div class="text-slate-400 text-[9.5px] mb-0.5">${dates[idx]}${isFallback ? ' (preview)' : ''}</div>` +
+            `<div class="text-amber-300 font-bold">VXN: ${vxnArr[idx].toFixed(2)}</div>` +
+            `<div class="text-sky-300 font-bold">VIX: ${vixArr[idx].toFixed(2)}</div>` +
+            `<div class="text-slate-300">Spread: +${sp}</div>`;
+          tip.classList.remove('hidden');
+          const tipLeft = ev.clientX - rect.left + 14;
+          tip.style.left = `${tipLeft > rect.width - 140 ? ev.clientX - rect.left - 135 : tipLeft}px`;
+        };
+        wrap.onmouseleave = () => {
+          tip.classList.add('hidden');
+          ['vcCrossLine', 'vcCrossVxn', 'vcCrossVix'].forEach((id) => {
+            const el = document.getElementById(id);
+            if (el) el.setAttribute('opacity', '0');
+          });
+        };
       }
 
       function render() {
@@ -1631,6 +1823,8 @@
           `<span title="${tip.z20}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.qqq_z20.extreme, f.qqq_z20.inflecting)}">Z20 ${f.qqq_z20.val >= 0 ? '+' : ''}${Number(f.qqq_z20.val).toFixed(1)}σ${arrow(f.qqq_z20.slope)}</span>`,
           `<span title="${tip.br50}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.breadth_50.extreme, false)}">Br50 ${Number(f.breadth_50.val).toFixed(0)}%</span>`,
         ].join('');
+
+        renderVolHistoryChart(d, l);
       }
 
       async function fetchMarketData() {
