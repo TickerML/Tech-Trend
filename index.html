@@ -537,7 +537,7 @@
         </div>
       </article>
 
-      <!-- COLUMN 2: NASDAQ-100 MARKET BREADTH & SENTIMENT -->
+      <!-- COLUMN 2: NASDAQ-100 MARKET BREADTH & SENTIMENT (Choice 2: Advanced Insights) -->
       <article class="panel rounded-xl p-3 flex flex-col justify-between gap-2.5">
         <div class="flex items-start justify-between gap-2">
           <div>
@@ -550,70 +550,119 @@
           <span id="breadthCountPill" class="px-2 py-1 rounded-lg text-[10px] font-bold font-mono border">--</span>
         </div>
 
-        <div class="subpanel rounded-xl p-3 flex items-center justify-between gap-2">
-          <div>
-            <div class="flex items-center gap-1.5">
-              <span id="breadthHealthLbl" class="text-[11px] text-slate-400 font-medium">Breadth Health</span>
-              <button type="button" data-info="breadthHealth" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Breadth Health Info">i</button>
+        <!-- Choice 2 Breadth Health Mini-Gauge + 4 EMA Bars (20/50/100/200) -->
+        <div class="subpanel rounded-xl p-2.5 flex flex-col sm:flex-row items-center gap-3">
+          <div class="w-[106px] shrink-0 text-center">
+            <svg viewBox="0 0 120 72" class="w-full h-auto overflow-visible">
+              <defs>
+                <linearGradient id="brGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#f43f5e" />
+                  <stop offset="50%" stop-color="#f59e0b" />
+                  <stop offset="100%" stop-color="#10b981" />
+                </linearGradient>
+              </defs>
+              <path d="M 12 62 A 48 48 0 0 1 108 62" fill="none" stroke="#1e293b" stroke-width="10" stroke-linecap="round" />
+              <path d="M 12 62 A 48 48 0 0 1 108 62" fill="none" stroke="url(#brGrad)" stroke-width="8" stroke-linecap="round" />
+              <g id="brNeedleGroup" transform="rotate(0 60 62)" style="transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);">
+                <line x1="60" y1="62" x2="60" y2="20" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="60" cy="62" r="4.2" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8" />
+              </g>
+            </svg>
+            <div class="-mt-1">
+              <span id="breadthAvgNum" class="text-lg font-extrabold font-mono text-white">--</span>
+              <span class="text-[10px] text-slate-400">%</span>
             </div>
-            <div id="breadthHealthStatus" class="text-base font-extrabold mt-0.5">--</div>
+            <div id="breadthHealthStatus" class="text-[10px] font-bold leading-tight">--</div>
           </div>
-          <div class="text-right font-mono">
-            <div id="breadthAvgVal" class="text-sm font-bold text-slate-100">--% Avg</div>
-            <div id="breadthAboveHalf" class="text-[10.5px] text-slate-400">--/3 &ge; 50%</div>
+
+          <div class="flex-1 w-full space-y-1.5">
+            <div class="space-y-0.5">
+              <div class="flex items-center justify-between text-[10.5px]">
+                <span id="b20Lbl" class="font-semibold text-slate-200">20-Day EMA</span>
+                <span id="b20Val" class="font-mono font-bold">--%</span>
+              </div>
+              <div class="relative h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
+                <div id="b20Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="space-y-0.5">
+              <div class="flex items-center justify-between text-[10.5px]">
+                <span id="b50Lbl" class="font-semibold text-slate-200">50-Day EMA</span>
+                <span id="b50Val" class="font-mono font-bold">--%</span>
+              </div>
+              <div class="relative h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
+                <div id="b50Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="space-y-0.5">
+              <div class="flex items-center justify-between text-[10.5px]">
+                <span id="b100Lbl" class="font-semibold text-slate-200">100-Day EMA</span>
+                <span id="b100Val" class="font-mono font-bold">--%</span>
+              </div>
+              <div class="relative h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
+                <div id="b100Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <div class="space-y-0.5">
+              <div class="flex items-center justify-between text-[10.5px]">
+                <span id="b200Lbl" class="font-semibold text-slate-200">200-Day EMA</span>
+                <span id="b200Val" class="font-mono font-bold">--%</span>
+              </div>
+              <div class="relative h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
+                <div id="b200Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div class="space-y-2.5">
-          <div class="subpanel rounded-lg p-2.5 space-y-1.5">
-            <div class="flex items-center justify-between text-xs">
-              <span id="b50Lbl" class="font-semibold text-slate-200">Above 50-Day EMA</span>
-              <span id="b50Val" class="font-mono font-bold">--%</span>
-            </div>
-            <div class="relative h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
-              <div id="b50Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
-            </div>
+        <!-- Choice 2: Key Real-Time Breadth Metrics (A/D, 52W H-L, McClellan, 20D Highs) -->
+        <div class="subpanel rounded-xl p-2.5 space-y-1.5">
+          <div class="flex items-center justify-between text-[10.5px]">
+            <span id="brMetricsTitle" class="font-bold text-slate-300">Key Breadth Metrics</span>
+            <button type="button" data-info="breadthHealth" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Breadth Metrics Info">i</button>
           </div>
-
-          <div class="subpanel rounded-lg p-2.5 space-y-1.5">
-            <div class="flex items-center justify-between text-xs">
-              <span id="b100Lbl" class="font-semibold text-slate-200">Above 100-Day EMA</span>
-              <span id="b100Val" class="font-mono font-bold">--%</span>
+          <div class="grid grid-cols-2 gap-1.5 font-mono text-[10px]">
+            <div class="rounded-lg bg-slate-950/60 border border-slate-800/70 px-2 py-1.5">
+              <div id="bmAdLbl" class="font-sans text-[9.5px] text-slate-400">Adv / Dec (A/D)</div>
+              <div id="bmAdVal" class="font-bold text-slate-100 mt-0.5">-- ▲ / -- ▼</div>
             </div>
-            <div class="relative h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
-              <div id="b100Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+            <div class="rounded-lg bg-slate-950/60 border border-slate-800/70 px-2 py-1.5">
+              <div id="bmMccLbl" class="font-sans text-[9.5px] text-slate-400">McClellan Osc</div>
+              <div id="bmMccVal" class="font-bold text-slate-100 mt-0.5">--</div>
             </div>
-          </div>
-
-          <div class="subpanel rounded-lg p-2.5 space-y-1.5">
-            <div class="flex items-center justify-between text-xs">
-              <span id="b200Lbl" class="font-semibold text-slate-200">Above 200-Day EMA</span>
-              <span id="b200Val" class="font-mono font-bold">--%</span>
+            <div class="rounded-lg bg-slate-950/60 border border-slate-800/70 px-2 py-1.5">
+              <div id="bmHlLbl" class="font-sans text-[9.5px] text-slate-400">52W High − Low</div>
+              <div id="bmHlVal" class="font-bold text-slate-100 mt-0.5">--</div>
             </div>
-            <div class="relative h-2 rounded-full bg-slate-800 overflow-hidden">
-              <div class="absolute top-0 bottom-0 left-1/2 w-px bg-slate-400/50 z-10"></div>
-              <div id="b200Bar" class="h-full rounded-full transition-all duration-500" style="width: 0%"></div>
+            <div class="rounded-lg bg-slate-950/60 border border-slate-800/70 px-2 py-1.5">
+              <div id="bmH20Lbl" class="font-sans text-[9.5px] text-slate-400">20D New Highs</div>
+              <div id="bmH20Val" class="font-bold text-slate-100 mt-0.5">--%</div>
             </div>
           </div>
         </div>
 
         <!-- CNN Fear & Greed SVG Gauge Card -->
-        <div class="subpanel rounded-xl p-3 flex items-center justify-between gap-3">
-          <div class="space-y-1">
+        <div class="subpanel rounded-xl p-2.5 flex items-center justify-between gap-3">
+          <div class="space-y-0.5">
             <div class="flex items-center gap-1.5">
               <span id="fgTitle" class="text-xs font-bold text-slate-200">CNN Fear &amp; Greed Index</span>
               <button type="button" data-info="fearGreed" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Fear & Greed Info">i</button>
             </div>
             <div class="flex items-center gap-2">
               <span id="fgScore" class="text-2xl font-extrabold font-mono text-white">--</span>
-              <span id="fgRatingPill" class="px-2 py-0.5 rounded-md text-[11px] font-bold border">--</span>
+              <span id="fgRatingPill" class="px-2 py-0.5 rounded-md text-[10.5px] font-bold border">--</span>
             </div>
-            <p id="fgSub" class="text-[10.5px] text-slate-400">CNN Market Sentiment (0-100)</p>
+            <p id="fgSub" class="text-[10px] text-slate-400">CNN Market Sentiment (0-100)</p>
           </div>
 
-          <div class="w-32 sm:w-36 shrink-0">
+          <div class="w-28 sm:w-32 shrink-0">
             <svg viewBox="0 0 160 95" class="w-full h-auto overflow-visible">
               <defs>
                 <linearGradient id="fgGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -759,46 +808,75 @@
       </article>
     </main>
 
-    <!-- 4. FULL-WIDTH 1-YEAR ROLLING VIX & VXN CHART (Placement 1) -->
-    <section class="panel rounded-xl p-3.5 flex flex-col gap-2.5" id="volHistorySection">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2 min-w-0">
-          <div>
-            <div class="flex items-center gap-1.5">
-              <h2 id="volChartTitle" class="text-sm font-bold text-slate-100">1-Year Rolling Volatility (VIX &amp; VXN)</h2>
+    <!-- 4. BOTTOM ROW: 2/3 1-YEAR ROLLING VIX & VXN CHART + 1/3 HISTORICAL CRISIS BENCHMARKS -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-stretch" id="volHistorySection">
+      <!-- LEFT 2/3: 1-YEAR ROLLING VIX & VXN CHART -->
+      <section class="lg:col-span-2 panel rounded-xl p-3.5 flex flex-col justify-between gap-2.5">
+        <div class="flex flex-wrap items-start justify-between gap-2.5">
+          <div class="min-w-0 space-y-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <h2 id="volChartTitle" class="text-sm font-bold text-slate-100">波動率 1 年滾動走勢與歷史危機警戒 (VIX &amp; VXN)</h2>
               <button type="button" data-info="volHistoryChart" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Volatility History Info">i</button>
+              <span id="vcSpreadStatusBadge" class="px-2 py-0.5 rounded-md text-[10.5px] font-bold border inline-flex items-center gap-1">--</span>
             </div>
             <p id="volChartSub" class="text-[11px] text-slate-400">252-day trend vs. historical crisis thresholds (hover to inspect)</p>
           </div>
-        </div>
-        <div class="flex flex-wrap items-center gap-2 font-mono text-[11px]">
-          <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-amber-500/35 text-amber-300 font-semibold inline-flex items-center gap-1.5">
-            <span class="w-2.5 h-[2px] bg-amber-400 inline-block"></span>
-            <span id="vcVxnLive">VXN --</span>
-          </span>
-          <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-sky-500/35 text-sky-300 font-semibold inline-flex items-center gap-1.5">
-            <span class="w-2.5 h-[2px] bg-sky-400 inline-block"></span>
-            <span id="vcVixLive">VIX --</span>
-          </span>
-          <span id="vcSpreadLive" class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-slate-700/80 text-slate-300 font-semibold">Spread --</span>
-        </div>
-      </div>
 
-      <div class="relative w-full h-[215px] sm:h-[235px] rounded-lg bg-slate-950/75 border border-slate-800/80 overflow-hidden" id="volChartWrap">
-        <svg id="volChartSvg" class="w-full h-full block" viewBox="0 0 1200 220" preserveAspectRatio="none"></svg>
-        <div id="volChartTooltip" class="pointer-events-none hidden absolute top-2.5 z-20 rounded-lg bg-slate-950/95 border border-sky-500/45 px-2.5 py-1.5 text-[10.5px] font-mono text-slate-200 shadow-xl backdrop-blur-sm"></div>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-between gap-2 text-[10px] font-mono text-slate-400">
-        <div class="flex flex-wrap items-center gap-3">
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-yellow-400/80"></span>25 Elevated</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-400/80"></span>36 2022 Bear (~36)</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-rose-500/90"></span>52.3 Apr '25 Tariffs</span>
-          <span class="hidden sm:inline text-slate-500">| Ref peaks: Aug '24 Yen 65.7 · 2008 GFC 80.9 · 2020 COVID 82.7</span>
+          <!-- Choice 2: Right-side 3-tier reference chips + live readouts -->
+          <div class="flex flex-wrap items-center gap-1.5 font-mono text-[10.5px]">
+            <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-amber-500/35 text-amber-300 font-semibold inline-flex items-center gap-1.5">
+              <span class="w-2.5 h-[2px] bg-amber-400 inline-block"></span>
+              <span id="vcVxnLive">VXN --</span>
+            </span>
+            <span class="px-2 py-0.5 rounded-md bg-slate-900/90 border border-sky-500/35 text-sky-300 font-semibold inline-flex items-center gap-1.5">
+              <span class="w-2.5 h-[2px] bg-sky-400 inline-block"></span>
+              <span id="vcVixLive">VIX --</span>
+            </span>
+            <span id="vcSpreadRefNormal" class="px-1.5 py-0.5 rounded border border-emerald-500/30 bg-emerald-500/10 text-emerald-300 text-[9.5px] font-sans font-semibold">4.0–8.0 Normal</span>
+            <span id="vcSpreadRefWarn" class="px-1.5 py-0.5 rounded border border-amber-500/35 bg-amber-500/10 text-amber-300 text-[9.5px] font-sans font-semibold">≥10 Tech Warn</span>
+            <span id="vcSpreadRefComp" class="px-1.5 py-0.5 rounded border border-cyan-500/30 bg-cyan-500/10 text-cyan-300 text-[9.5px] font-sans font-semibold">&lt;3 Compressed</span>
+          </div>
         </div>
-        <span id="vcHoverHint" class="text-slate-500 font-sans">Move cursor over chart for exact daily readings</span>
-      </div>
-    </section>
+
+        <div class="relative w-full h-[225px] sm:h-[250px] rounded-lg bg-slate-950/75 border border-slate-800/80 overflow-hidden" id="volChartWrap">
+          <svg id="volChartSvg" class="w-full h-full block" viewBox="0 0 1200 225" preserveAspectRatio="none"></svg>
+          <div id="volChartTooltip" class="pointer-events-none hidden absolute top-2.5 z-20 rounded-lg bg-slate-950/95 border border-sky-500/45 px-2.5 py-1.5 text-[10.5px] font-mono text-slate-200 shadow-xl backdrop-blur-sm"></div>
+        </div>
+
+        <!-- Bottom Row: Historical Crisis Warning Legend + Compact Spread Meter (0 - 15) -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-0.5 text-[10px] font-mono text-slate-400">
+          <div class="flex flex-wrap items-center gap-3">
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-yellow-400/90"></span><span id="vcLeg25">25 Elevated</span></span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-orange-400/90"></span><span id="vcLeg36">36 2022 Bear (~36)</span></span>
+            <span class="inline-flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-rose-500/90"></span><span id="vcLeg52">52.3 Apr '25 Tariffs</span></span>
+            <span class="hidden xl:inline text-slate-500" id="vcLegRef">| Ref peaks: Aug '24 Yen 65.7 · 2008 GFC 80.9 · 2020 COVID 82.7</span>
+          </div>
+
+          <!-- Spread Mini Gauge Bar (0 to 15 pts) -->
+          <div class="flex items-center gap-2 shrink-0">
+            <span id="vcSpreadMeterLbl" class="font-sans text-[10px] text-slate-400 font-semibold">VXN−VIX Spread:</span>
+            <div class="relative w-32 h-2 rounded-full bg-gradient-to-r from-cyan-500/40 via-emerald-500/45 to-amber-500/60 overflow-visible border border-slate-700/70">
+              <div class="absolute top-0 bottom-0 left-[26.7%] w-px bg-slate-200/40"></div>
+              <div class="absolute top-0 bottom-0 left-[66.7%] w-px bg-amber-300/80"></div>
+              <div id="vcSpreadMarker" class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-2.5 h-2.5 rounded-full bg-white border border-slate-950 shadow transition-all duration-500" style="left: 38%"></div>
+            </div>
+            <span id="vcSpreadValRight" class="text-[10px] font-bold text-emerald-300 w-10 text-right">+--</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT 1/3: HISTORICAL CRISIS BENCHMARKS REFERENCE CARD -->
+      <aside class="lg:col-span-1 panel rounded-xl p-3.5 flex flex-col justify-between gap-2.5" id="crisisBenchmarksCard">
+        <div>
+          <h3 id="cbTitle" class="text-sm font-bold text-slate-100">歷史危機參考標竿</h3>
+          <p id="cbSub" class="text-[11px] text-slate-400">(Historical Crisis Benchmarks)</p>
+        </div>
+
+        <div id="cbList" class="relative flex-1 flex flex-col justify-between py-0.5">
+          <!-- Populated dynamically by renderCrisisBenchmarks(d, l) -->
+        </div>
+      </aside>
+    </div>
   </div>
 
   <!-- DESKTOP HOVER POPOVER -->
@@ -1236,7 +1314,35 @@
         document.getElementById('vcVxnLive').textContent = `VXN ${vxnNow.toFixed(2)}`;
         document.getElementById('vcVixLive').textContent = `VIX ${vixNow.toFixed(2)}`;
         const spread = vxnNow - vixNow;
-        document.getElementById('vcSpreadLive').textContent = `${l === 'zh' ? '利差' : 'Spread'} ${spread >= 0 ? '+' : ''}${spread.toFixed(2)}`;
+        const spBadge = document.getElementById('vcSpreadStatusBadge');
+        if (spBadge) {
+          if (spread >= 10) {
+            spBadge.textContent = l === 'zh' ? `⚠ 利差 +${spread.toFixed(2)} · 科技股偏高警戒` : `⚠ Spread +${spread.toFixed(2)} · Tech Warning`;
+            spBadge.className = 'px-2 py-0.5 rounded-md text-[10.5px] font-bold border inline-flex items-center gap-1 bg-amber-500/15 text-amber-300 border-amber-500/40';
+          } else if (spread < 3) {
+            spBadge.textContent = l === 'zh' ? `• 利差 ${spread >= 0 ? '+' : ''}${spread.toFixed(2)} · 利差壓縮` : `• Spread ${spread >= 0 ? '+' : ''}${spread.toFixed(2)} · Compressed`;
+            spBadge.className = 'px-2 py-0.5 rounded-md text-[10.5px] font-bold border inline-flex items-center gap-1 bg-cyan-500/15 text-cyan-300 border-cyan-500/40';
+          } else {
+            spBadge.textContent = l === 'zh' ? `✓ 利差 +${spread.toFixed(2)} 正常 (4.0–8.0)` : `✓ Spread +${spread.toFixed(2)} Normal (4.0–8.0)`;
+            spBadge.className = 'px-2 py-0.5 rounded-md text-[10.5px] font-bold border inline-flex items-center gap-1 bg-emerald-500/15 text-emerald-300 border-emerald-500/40';
+          }
+        }
+        const spMarker = document.getElementById('vcSpreadMarker');
+        if (spMarker) spMarker.style.left = `${Math.max(0, Math.min(100, (spread / 15) * 100)).toFixed(1)}%`;
+        const spValRight = document.getElementById('vcSpreadValRight');
+        if (spValRight) {
+          spValRight.textContent = `${spread >= 0 ? '+' : ''}${spread.toFixed(2)}`;
+          spValRight.className = `text-[10px] font-bold w-10 text-right ${spread >= 10 ? 'text-amber-300' : spread < 3 ? 'text-cyan-300' : 'text-emerald-300'}`;
+        }
+        const spLbl = document.getElementById('vcSpreadMeterLbl');
+        if (spLbl) spLbl.textContent = l === 'zh' ? 'VXN−VIX 利差:' : 'VXN−VIX Spread:';
+        document.getElementById('vcSpreadRefNormal').textContent = l === 'zh' ? '4.0–8.0 正常' : '4.0–8.0 Normal';
+        document.getElementById('vcSpreadRefWarn').textContent = l === 'zh' ? '≥10 科技警示' : '≥10 Tech Warn';
+        document.getElementById('vcSpreadRefComp').textContent = l === 'zh' ? '<3 壓縮' : '<3 Compressed';
+        document.getElementById('vcLeg25').textContent = l === 'zh' ? '25 警戒水位' : '25 Elevated';
+        document.getElementById('vcLeg36').textContent = l === 'zh' ? '36 2022熊市 (~36)' : '36 2022 Bear (~36)';
+        document.getElementById('vcLeg52').textContent = l === 'zh' ? '52.3 2025關稅衝擊' : "52.3 Apr '25 Tariffs";
+        document.getElementById('vcLegRef').textContent = l === 'zh' ? '| 歷史峰值：24年8月日圓 65.7 · 08金融海嘯 80.9 · 20年COVID 82.7' : "| Ref peaks: Aug '24 Yen 65.7 · 2008 GFC 80.9 · 2020 COVID 82.7";
 
         const svg = document.getElementById('volChartSvg');
         const tip = document.getElementById('volChartTooltip');
@@ -1369,6 +1475,78 @@
             if (el) el.setAttribute('opacity', '0');
           });
         };
+      }
+
+      function renderCrisisBenchmarks(d, l) {
+        const titleEl = document.getElementById('cbTitle');
+        const subEl = document.getElementById('cbSub');
+        const listEl = document.getElementById('cbList');
+        if (!listEl) return;
+
+        if (titleEl) titleEl.textContent = l === 'zh' ? '歷史危機參考標竿' : 'Historical Crisis Benchmarks';
+        if (subEl) subEl.textContent = l === 'zh' ? '(Historical Crisis Benchmarks)' : 'Major VIX stress peaks vs. live level';
+
+        const vixNow = Number(d.vix?.value) || 0;
+        const vxnNow = Number(d.vxn?.value) || 0;
+
+        const items = [
+          {
+            dot: 'bg-rose-500',
+            badge: l === 'zh' ? '紅' : 'RED',
+            badgeCls: 'bg-rose-500/90 text-white border-rose-400/50',
+            title: l === 'zh' ? '2020 COVID 股災' : '2020 COVID Crash',
+            sub: 'VIX 82.69',
+          },
+          {
+            dot: 'bg-orange-400',
+            badge: l === 'zh' ? '紅' : 'RED',
+            badgeCls: 'bg-rose-500/90 text-white border-rose-400/50',
+            title: l === 'zh' ? '2008 全球金融海嘯' : '2008 Global Financial Crisis',
+            sub: 'VIX 80.86',
+          },
+          {
+            dot: 'bg-orange-400',
+            badge: l === 'zh' ? '橙' : 'ORG',
+            badgeCls: 'bg-orange-500/90 text-white border-orange-400/50',
+            title: l === 'zh' ? '2024 年 8 月日圓套利平倉' : 'Aug 2024 Yen Carry Unwind',
+            sub: 'VIX 65.73',
+          },
+          {
+            dot: 'bg-amber-400',
+            badge: l === 'zh' ? '黃' : 'YEL',
+            badgeCls: 'bg-amber-400/90 text-slate-950 border-amber-300/60',
+            title: l === 'zh' ? '2025 年 4 月關稅衝擊' : 'Apr 2025 Tariff Shock',
+            sub: 'VIX 52.33',
+          },
+          {
+            dot: 'bg-emerald-400',
+            badge: l === 'zh' ? '綠' : 'GRN',
+            badgeCls: 'bg-emerald-500/90 text-slate-950 border-emerald-400/60',
+            title: l === 'zh' ? '2022 熊市高點' : '2022 Bear Market Peak',
+            sub: 'VIX ~36.0',
+          },
+          {
+            dot: 'bg-yellow-400',
+            badge: vixNow >= 25 ? (l === 'zh' ? '警' : 'HIGH') : (l === 'zh' ? '現' : 'NOW'),
+            badgeCls: vixNow >= 25 ? 'bg-amber-400/20 text-amber-300 border-amber-400/50' : 'bg-sky-500/20 text-sky-300 border-sky-400/50',
+            title: l === 'zh' ? `25.0 警戒水位 / ${vixNow.toFixed(1)} 當前水位` : `25.0 Alert / ${vixNow.toFixed(1)} Current`,
+            sub: `VIX ${vixNow.toFixed(2)} / VXN ${vxnNow.toFixed(2)}`,
+          },
+        ];
+
+        listEl.innerHTML = items.map((it, idx) => `
+          <div class="relative flex items-start justify-between gap-2.5 ${idx < items.length - 1 ? 'pb-2.5' : ''}">
+            ${idx < items.length - 1 ? '<span class="absolute left-[4.5px] top-3 bottom-0 w-px bg-slate-700/80"></span>' : ''}
+            <div class="flex items-start gap-2.5 min-w-0">
+              <span class="relative z-10 mt-1.5 w-2.5 h-2.5 rounded-full shrink-0 ${it.dot}"></span>
+              <div class="min-w-0">
+                <div class="text-xs font-bold text-slate-100 leading-snug">${it.title}</div>
+                <div class="text-[10.5px] font-mono text-slate-400 leading-tight mt-0.5">${it.sub}</div>
+              </div>
+            </div>
+            <span class="shrink-0 mt-0.5 px-2 py-0.5 rounded text-[10px] font-bold border leading-tight ${it.badgeCls}">${it.badge}</span>
+          </div>
+        `).join('');
       }
 
       function render() {
@@ -1698,30 +1876,64 @@
         document.getElementById('bannerTrigHH').textContent = `HH > $${fmtPrice(s15.breakout_hh)} (${fmtPct(s15.breakout_dist_pct)})`;
         document.getElementById('bannerTrigLL').textContent = `LL < $${fmtPrice(s15.breakdown_ll)} (${fmtPct(s15.breakdown_dist_pct)})`;
 
-        // COLUMN 2
-        const b = d.breadth, b50 = Number(b.ema50) || 0, b100 = Number(b.ema100) || 0, b200 = Number(b.ema200) || 0;
-        const aboveHalfCnt = (b50 >= 50 ? 1 : 0) + (b100 >= 50 ? 1 : 0) + (b200 >= 50 ? 1 : 0);
+        // COLUMN 2 (Choice 2: Advanced Insights)
+        const b = d.breadth;
+        const b20 = Number(b.ema20 ?? b.ema50) || 0, b50 = Number(b.ema50) || 0, b100 = Number(b.ema100) || 0, b200 = Number(b.ema200) || 0;
+        const bSample = Number(b.sample_size) || 100;
+        const aboveHalfCnt = (b20 >= 50 ? 1 : 0) + (b50 >= 50 ? 1 : 0) + (b100 >= 50 ? 1 : 0) + (b200 >= 50 ? 1 : 0);
         document.getElementById('col2Title').textContent = dict.col2Title;
         document.getElementById('col2Sub').textContent = dict.col2Sub;
-        document.getElementById('breadthHealthLbl').textContent = dict.breadthHealthLbl;
-        document.getElementById('breadthAvgVal').textContent = `${bAvg.toFixed(1)}% Avg`;
-        document.getElementById('breadthAboveHalf').textContent = `${aboveHalfCnt}/3 ≥ 50%`;
         const bPill = document.getElementById('breadthCountPill');
-        bPill.textContent = `${aboveHalfCnt}/3 ≥ 50%`;
-        bPill.className = `px-2 py-1 rounded-lg text-[10px] font-bold font-mono border ${aboveHalfCnt === 3 ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35' : aboveHalfCnt === 0 ? 'bg-rose-500/15 text-rose-300 border-rose-500/35' : 'bg-amber-500/15 text-amber-300 border-amber-500/35'}`;
+        bPill.textContent = `${aboveHalfCnt}/4 ≥ 50%`;
+        bPill.className = `px-2 py-1 rounded-lg text-[10px] font-bold font-mono border ${aboveHalfCnt >= 3 ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35' : aboveHalfCnt === 0 ? 'bg-rose-500/15 text-rose-300 border-rose-500/35' : 'bg-amber-500/15 text-amber-300 border-amber-500/35'}`;
+
+        document.getElementById('breadthAvgNum').textContent = Math.round(bAvg);
+        document.getElementById('brNeedleGroup').setAttribute('transform', `rotate(${(-90 + (Math.max(0, Math.min(100, bAvg)) / 100) * 180).toFixed(1)} 60 62)`);
         const bHealthEl = document.getElementById('breadthHealthStatus');
         bHealthEl.textContent = bAvg >= 60 ? dict.healthHealthy : bAvg >= 45 ? dict.healthNeutral : dict.healthWeak;
-        bHealthEl.className = `text-base font-extrabold mt-0.5 ${bAvg >= 60 ? 'text-emerald-400' : bAvg >= 45 ? 'text-amber-300' : 'text-rose-400'}`;
+        bHealthEl.className = `text-[10px] font-bold leading-tight ${bAvg >= 60 ? 'text-emerald-400' : bAvg >= 45 ? 'text-amber-300' : 'text-rose-400'}`;
 
-        [{ id: 'b50', lbl: dict.b50Lbl, val: b50 }, { id: 'b100', lbl: dict.b100Lbl, val: b100 }, { id: 'b200', lbl: dict.b200Lbl, val: b200 }].forEach((row) => {
+        [
+          { id: 'b20', lbl: l === 'zh' ? '20 日 EMA (短線)' : '20-Day EMA (Fast)', val: b20, cnt: b.above20_cnt },
+          { id: 'b50', lbl: l === 'zh' ? '50 日 EMA (中期)' : '50-Day EMA (Mid)', val: b50, cnt: b.above50_cnt },
+          { id: 'b100', lbl: l === 'zh' ? '100 日 EMA (中長)' : '100-Day EMA', val: b100, cnt: b.above100_cnt },
+          { id: 'b200', lbl: l === 'zh' ? '200 日 EMA (牛熊)' : '200-Day EMA (Sec)', val: b200, cnt: b.above200_cnt },
+        ].forEach((row) => {
           document.getElementById(`${row.id}Lbl`).textContent = row.lbl;
           const valEl = document.getElementById(`${row.id}Val`);
-          valEl.textContent = `${row.val.toFixed(1)}%`;
+          valEl.textContent = row.cnt != null ? `${row.val.toFixed(0)}% (${row.cnt}/${bSample})` : `${row.val.toFixed(1)}%`;
           valEl.className = `font-mono font-bold ${row.val >= 55 ? 'text-emerald-400' : row.val >= 40 ? 'text-amber-300' : 'text-rose-400'}`;
           const barEl = document.getElementById(`${row.id}Bar`);
           barEl.style.width = `${Math.min(100, Math.max(0, row.val))}%`;
           barEl.className = `h-full rounded-full transition-all duration-500 ${row.val >= 55 ? 'bg-emerald-400' : row.val >= 40 ? 'bg-amber-400' : 'bg-rose-500'}`;
         });
+
+        // Choice 2 Key Breadth Metrics
+        document.getElementById('brMetricsTitle').textContent = l === 'zh' ? '關鍵寬度即時指標 (Breadth Metrics)' : 'Key Breadth Metrics';
+        document.getElementById('bmAdLbl').textContent = l === 'zh' ? '漲跌家數 (A/D)' : 'Adv / Dec (A/D)';
+        document.getElementById('bmMccLbl').textContent = l === 'zh' ? '麥克連擺盪 (McClellan)' : 'McClellan Osc';
+        document.getElementById('bmHlLbl').textContent = l === 'zh' ? '52週新高−新低' : '52W High − Low';
+        document.getElementById('bmH20Lbl').textContent = l === 'zh' ? '20日新高比例' : '20D New Highs';
+
+        const adv = b.adv ?? '--', dec = b.dec ?? '--';
+        document.getElementById('bmAdVal').innerHTML = `<span class="text-emerald-400">${adv}▲</span> / <span class="text-rose-400">${dec}▼</span>`;
+        const mcc = Number(b.mcclellan);
+        const mccEl = document.getElementById('bmMccVal');
+        if (Number.isFinite(mcc)) {
+          mccEl.textContent = `${mcc >= 0 ? '+' : ''}${mcc.toFixed(1)}`;
+          mccEl.className = `font-bold mt-0.5 ${mcc >= 60 ? 'text-emerald-300' : mcc <= -60 ? 'text-cyan-300' : mcc >= 0 ? 'text-emerald-400' : 'text-rose-400'}`;
+        } else { mccEl.textContent = '--'; }
+
+        const netHl = Number(b.net_hl_52w);
+        const hlEl = document.getElementById('bmHlVal');
+        if (Number.isFinite(netHl)) {
+          hlEl.textContent = `${netHl >= 0 ? '+' : ''}${netHl} (${b.high_52w ?? 0}/${b.low_52w ?? 0})`;
+          hlEl.className = `font-bold mt-0.5 ${netHl > 0 ? 'text-emerald-400' : netHl < -5 ? 'text-rose-400' : 'text-amber-300'}`;
+        } else { hlEl.textContent = '--'; }
+
+        const h20 = Number(b.high_20d_pct);
+        const h20El = document.getElementById('bmH20Val');
+        h20El.textContent = Number.isFinite(h20) ? `${h20.toFixed(1)}%` : '--%';
 
         const fg = d.fear_greed || { score: 50, rating: 'neutral' };
         const fgScore = Math.min(100, Math.max(0, Number(fg.score) || 50));
@@ -1825,6 +2037,7 @@
         ].join('');
 
         renderVolHistoryChart(d, l);
+        renderCrisisBenchmarks(d, l);
       }
 
       async function fetchMarketData() {
