@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 03:26 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 16:26 HKT",
+  "updated_et": "Dec 22, 2026 · 03:55 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 16:55 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,9 +191,9 @@
     }
   },
   "nq_futures": {
-    "price": 27935.25,
+    "price": 27891.75,
     "anchor_1600_et": 28184.5,
-    "change_pct": -0.88
+    "change_pct": -1.04
   },
   "us10y": {
     "yield_pct": 5.01,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.51,
-    "change_pct": -0.12,
+    "rate": 161.45,
+    "change_pct": -0.15,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -7.8
   },
   "vix": {
-    "value": 17.0,
-    "change_pct": -2.24
+    "value": 17.55,
+    "change_pct": 3.24
   },
   "breadth": {
     "ema50": 45.9,
@@ -224,8 +224,8 @@
     "sample_size": 98
   },
   "fear_greed": {
-    "score": 40,
-    "rating": "fear"
+    "score": 54,
+    "rating": "neutral"
   },
   "credit_stress": {
     "ig_oas": 0.97,
@@ -269,7 +269,7 @@
         "inflecting": false
       },
       "fg": {
-        "val": 40.0,
+        "val": 54.0,
         "extreme": "NONE"
       },
       "qqq_z20": {
@@ -286,6 +286,11 @@
   },
   "overall_meter": {
     "score": 51,
+    "delta": 0,
+    "prev_score": 51,
+    "history": [
+      51
+    ],
     "regime": "CAUTIOUS",
     "direction": "NEUTRAL",
     "dir_source": "STRUCTURE_CHOP",
@@ -298,16 +303,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -315,7 +320,7 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -572,7 +577,7 @@
     "en": [
       {
         "tag": "SEMI",
-        "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+        "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
         "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
       },
       {
@@ -613,9 +618,14 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdkcwRV9HdVBqRXN2aldmaHQ0MHVkaG82bmw1cVR3R3hoeGo5SkVqVHNLNVVoSlVrdzZCdFRXY29LdmplMlJjbk9zMUJoVDExQTlycm55UHU2M05QSnQxWWk4V2pOQmJDdzJob0tTRFc3UThLNENONTdackVvMmhlSDhqaWhoUnlPdlE?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
-        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
+        "tag": "FED/RATES",
+        "title": "2027年展望｜聯儲局大變革！議息會議減至7次，三大鷹派交棒，加息步伐會放慢嗎？",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOVBvRDZuMjVkdFNUSHBrVE5PYVNPdVpPaVlFUEh6MEtDRHNJSzNOYkVwRkRxeDVoWmo5T1lsTXcyZUdEVE44VXcxQlhUSGhvb1VsR2gweG41b1lFQ3haWmY0YkJPUGlxeVdkT2pSbFB2LVFsVGRBUmR2TW5yY3JFa0Fn?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳再致歉 大空頭Burry清倉英偉達 331票對0票通過晶片管制",
+        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQSGJFOGJqd1NiQUZsV01UZl9UYllINWlTcFpQUlYyMTdUWVZHX2xBQVBlSmdpX01XcFZRUnRPYmduWkhmUHFteXpIVHZncjBJbFdYN0FMcFZCbzB2TThWQnBtT1pXX3ZzajVWTVFMZmpvN0dUWm82Q0hWWkY2SzlMYi11U19LMTZDeEZUVkdBN1o4QzhKTGJfSEkxb183YjBTUmhZc3J0YmFKTVl4Q0ZHd2lvZXBwaTZHZkZCeXVLT3A5MjRqYnJWaXpzaUFjcXg3X3ZGQXJKZE1YRnIyeFhvRlUtNmpYNldmYXQyMDh5R2RhakkwOVhtbDRMUzJsdWwtTzdFdDBMR25IbzlEbWRIU0h4LUd4Zm03MTBza285N19NemdsY1psZ2htblctSXRHQ1FZVjNlTk10SXQ5Q2R4Wg?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -623,14 +633,9 @@
         "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcGpFZGsyVWdBbmxEVlhTLXBsMHlVTzUyQ1FjRjNWZjJGNHRMZjR5THp3b0QzdllEeUNrbFpEMVJJZFZmRUlfSDJJd0IweDVWakdvQVkwWUNZU0g5WWZyQ3pIaE1QVE05S1AtSkYzeDVuTjJmR2hWOXRWZUkwb1hrd3A1b1hMZTk2VV9wVnRGd0xhdTZLNkdjeXRmemx4bnR0cWJjLXQ4MTZnd0xlSU9IdkUxWFI2Z1FDdUlkcW5WQm0tZ3FWRWNpNzFnZlkzbjNEdHhFdUI0ZmY2Z0dYVTFWNEZPTQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "期權掃描 | 字母股成交量翻倍；英偉達以508萬份合約居首",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3V0YndHXy1Uam1sSXkwT1ZmcjZFdzR2WkR6NFZlWGRYMDNLM0pRa19MN2FQbUg3MzVmc0lDMVpDNW94M0llZm1ISkNnTHI0aGhFLVVWb1JZbHlac0NwX3ctNy0tMi1YT2R4d1hYUGRoUlZzVm02cWw5WEFPVUZjd1VFckliLWFseUxkMV9GN3gxa3lxalM0OVctc2oxUXd0WmhZUFlxc3ZVVWQ1S2hMdGQtdm9UdGd6OHc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
+        "tag": "MACRO",
+        "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
+        "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
       }
     ]
   }
