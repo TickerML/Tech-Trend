@@ -242,14 +242,25 @@
     </header>
 
     <!-- 2. DYNAMIC ROTATING BILINGUAL TREND BANNER -->
-    <section id="trendBanner" class="rounded-xl px-3.5 py-2.5 border flex flex-col sm:flex-row sm:items-center gap-2.5">
-      <div class="flex items-center gap-2 shrink-0">
-        <span id="bannerRegimeBadge" class="px-2.5 py-1 rounded-lg text-xs font-extrabold tracking-wide border inline-flex items-center gap-1.5">--</span>
-        <button type="button" data-info="trendBanner" class="info-trigger w-4 h-4 rounded-full border border-slate-500/70 bg-slate-950/60 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Trend Regime Info">i</button>
+    <section id="trendBanner" class="rounded-xl px-3.5 py-2.5 border-2 border-l-4 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-2.5 min-w-0 flex-1">
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="bannerRegimeBadge" class="px-2.5 py-1 rounded-lg text-xs font-extrabold tracking-wide border inline-flex items-center gap-1.5">--</span>
+          <button type="button" data-info="trendBanner" class="info-trigger w-4 h-4 rounded-full border border-slate-500/70 bg-slate-950/60 hover:bg-sky-500/25 hover:border-sky-400 text-slate-300 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Trend Regime Info">i</button>
+        </div>
+        <div class="min-w-0 flex-1 space-y-0.5">
+          <p id="bannerMainText" class="text-xs sm:text-[13px] font-medium text-slate-100 leading-snug">--</p>
+          <p id="bannerSubText" class="text-[11px] text-slate-300/90 leading-snug">--</p>
+        </div>
       </div>
-      <div class="min-w-0 flex-1 space-y-0.5">
-        <p id="bannerMainText" class="text-xs sm:text-[13px] font-medium text-slate-100 leading-snug">--</p>
-        <p id="bannerSubText" class="text-[11px] text-slate-300/90 leading-snug">--</p>
+      <!-- Live Next-Trigger Strip (Follows active QQQ / TQQQ toggle) -->
+      <div id="bannerTriggerBox" class="shrink-0 rounded-lg bg-slate-950/75 border border-slate-700/70 px-3 py-1.5 flex flex-wrap items-center gap-2 font-mono text-[11px]">
+        <span id="bannerTrigSym" class="font-sans font-bold text-sky-300">QQQ 15m</span>
+        <span id="bannerTrigPivot" class="px-1.5 py-0.5 rounded text-[10px] font-bold border">--</span>
+        <span class="text-slate-600">|</span>
+        <span id="bannerTrigHH" class="text-emerald-300 font-semibold">HH &gt; $--</span>
+        <span class="text-slate-600">|</span>
+        <span id="bannerTrigLL" class="text-rose-300 font-semibold">LL &lt; $--</span>
       </div>
     </section>
 
@@ -894,7 +905,7 @@
             spreadIWM: { title: 'QQQ vs IWM (1M Spread)', measure: '1-month return difference between Nasdaq-100 (QQQ) and Russell 2000 (IWM).', signals: 'Positive = Tech outperformance; Negative = cyclical/small-cap rotation.', why: 'Measures risk appetite rotation between mega-cap tech and broad domestic equities.' },
             leadership: { title: 'Mega-Cap Leadership / Rotation', measure: 'Compares 1-month relative strength across QQQ, QQQE, and IWM.', signals: 'Distinguishes narrow mega-cap concentration from healthy broad rotation.', why: 'Broad rotation supports more durable QQQ/TQQQ uptrends.' },
             creditResonance: { title: 'Credit × Breadth Resonance', measure: 'Composite Credit Z-Score paired with 50-Day EMA Breadth.', signals: 'RESONANCE GO requires BOTH Credit Z < +1.0σ AND 50EMA Breadth ≥ 50%.', why: 'Ensures bond stress has genuinely subsided before unwinding QQQ/TQQQ hedges.' },
-            meanReversion: { title: '5-Factor Mean-Reversion Tension (Inflection-Gated)', measure: 'Tracks 5 historical extremes: Credit Z (≥+2.5σ), VXN 5Y Pct (≥90%), Fear & Greed (≤20), QQQ 20D Z-Score (≤-2.0σ), and 50EMA Breadth (≤25%).', signals: 'Requires INFLECTION (real-time IEF/LQD proxy or VXN rolling over) to flag ⚡ SNAP-BACK; without inflection it warns ⚠ FALLING KNIFE.', why: 'Prevents getting caught short during violent mean-reversion rallies after +2.5σ–3.0σ panic spikes.' },
+            meanReversion: { title: '5-Factor Mean-Reversion Tension (Inflection-Gated)', measure: 'CrZ = Credit Stress Z-Score (FRED IG/HY OAS + IEF/LQD); VXN = 5Y volatility percentile; F&G = CNN Fear & Greed (0–100); Z20 = QQQ 20D price Z-Score; Br50 = % NDX above 50-day EMA. Arrows (↗ / ↘) show the 3-day slope.', signals: 'Oversold extremes: CrZ ≥+2.5σ, VXN ≥90% (or ≥30), F&G ≤20, Z20 ≤-2.0σ, Br50 ≤25%. Overbought: CrZ ≤-1.5σ, VXN ≤15%, F&G ≥80, Z20 ≥+2.0σ, Br50 ≥85%. Requires inflection (IEF/LQD or VXN rolling over) for ⚡ SNAP-BACK; otherwise warns ⚠ FALLING KNIFE.', why: 'Prevents getting caught short during violent mean-reversion rallies after +2.5σ–3.0σ panic spikes.' },
           },
         },
         zh: {
@@ -996,7 +1007,7 @@
             spreadIWM: { title: 'QQQ vs IWM（近1月利差）', measure: '納指 100 (QQQ) 與羅素 2000 小型股 (IWM) 近一個月報酬差值。', signals: '正值＝科技股強於小型股；負值＝資金輪動至小型股。', why: '判讀市場風險偏好集中在科技股還是全面擴散。' },
             leadership: { title: '市場領漲結構', measure: '對比 QQQ、QQQE 與 IWM 近一個月的相對強弱。', signals: '區分「權值股獨強」與「全面輪動擴散」。', why: '健康的多頭行情通常伴隨等權重與小型股同步走強。' },
             creditResonance: { title: '信用 × 寬度共振', measure: '綜合信用利差 Z-Score 搭配 50 日 EMA 寬度。', signals: '需同時滿足「信用 Z < +1.0σ」與「50EMA 寬度 ≥ 50%」才達解除對沖共振。', why: '確保債市壓力真正消退且股市內部轉強後才撤除保護。' },
-            meanReversion: { title: '5 因子均值回歸張力（拐點過濾）', measure: '監控 5 項歷史極值：信用 Z (≥+2.5σ)、VXN 五年分位 (≥90%)、恐懼貪婪 (≤20)、QQQ 20日乖離 Z (≤-2.0σ)、50EMA 寬度 (≤25%)。', signals: '必須搭配「拐點（即時 IEF/LQD 代理或 VXN 轉頭降溫）」才觸發 ⚡ 反彈警戒；若仍在惡化則標示 ⚠ 尚未轉折（防接飛刀）。', why: '彌補線性紅燈的滯後盲區，避免在 +2.5σ–3.0σ 恐慌極點後遭暴力均值回歸軋空。' },
+            meanReversion: { title: '5 因子均值回歸張力（拐點過濾）', measure: 'CrZ = 綜合信用利差 Z-Score (FRED IG/HY + IEF/LQD)；VXN = 5年波動分位；F&G = 恐懼貪婪指數 (0–100)；Z20 = QQQ 20日乖離 Z-Score；Br50 = 站上 50日 EMA 比例。箭頭 (↗ / ↘) 代表 3 日斜率變化。', signals: '超賣極值：CrZ ≥+2.5σ、VXN ≥90% (或 ≥30)、F&G ≤20、Z20 ≤-2.0σ、Br50 ≤25%。超買極值：CrZ ≤-1.5σ、VXN ≤15%、F&G ≥80、Z20 ≥+2.0σ、Br50 ≥85%。須搭配拐點（IEF/LQD 或 VXN 轉頭）才亮 ⚡ 反彈警戒，否則標示 ⚠ 尚未轉折。', why: '彌補線性紅燈的滯後盲區，避免在 +2.5σ–3.0σ 恐慌極點後遭暴力均值回歸軋空。' },
           },
         },
       };
@@ -1056,15 +1067,30 @@
         const emaCount = countAboveEmas(q);
         const b50 = Number(b.ema50) || 0;
         const mrRegime = d.mean_reversion?.regime || 'NORMAL';
+        const narr = d.active_narratives || {};
 
         let regime = 'MIXED';
         if (alert2s || emaCount === 0) regime = 'BEAR';
         else if (emaCount === 3 && b50 >= 55 && compZ < 1.0) regime = 'BULL';
 
+        // Thicker high-contrast border + left accent bar on dark translucent background
         const badgeMap = {
-          BULL: { en: 'HEALTHY UPTREND', zh: '健康多頭趨勢', badgeCls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/40', bannerCls: 'bg-emerald-950/30 border-emerald-500/35' },
-          MIXED: { en: 'MIXED / FRAGILE REGIME', zh: '震盪分歧 / 警戒體制', badgeCls: 'bg-amber-500/20 text-amber-300 border-amber-500/40', bannerCls: 'bg-amber-950/25 border-amber-500/35' },
-          BEAR: { en: q.change_pct > 0 ? 'DOWNTREND / OVERSOLD BOUNCE' : 'DOWNTREND / DEFENSIVE', zh: q.change_pct > 0 ? '下跌趨勢 / 跌深反彈' : '空頭防禦體制', badgeCls: 'bg-rose-500/20 text-rose-300 border-rose-500/40', bannerCls: 'bg-rose-950/35 border-rose-500/40' },
+          BULL: {
+            en: 'HEALTHY UPTREND', zh: '健康多頭趨勢',
+            badgeCls: 'bg-emerald-500/20 text-emerald-300 border-emerald-500/50',
+            bannerCls: 'bg-slate-900/90 border-emerald-500/70 border-l-emerald-400 shadow-[0_0_20px_-8px_rgba(16,185,129,0.35)]',
+          },
+          MIXED: {
+            en: 'MIXED / FRAGILE REGIME', zh: '震盪分歧 / 警戒體制',
+            badgeCls: 'bg-amber-500/20 text-amber-300 border-amber-500/50',
+            bannerCls: 'bg-slate-900/90 border-amber-400/70 border-l-amber-400 shadow-[0_0_20px_-8px_rgba(251,191,36,0.28)]',
+          },
+          BEAR: {
+            en: q.change_pct > 0 ? 'DOWNTREND / OVERSOLD BOUNCE' : 'DOWNTREND / DEFENSIVE',
+            zh: q.change_pct > 0 ? '下跌趨勢 / 跌深反彈' : '空頭防禦體制',
+            badgeCls: 'bg-rose-500/20 text-rose-300 border-rose-500/55',
+            bannerCls: 'bg-slate-900/90 border-rose-500/85 border-l-rose-500 shadow-[0_0_24px_-6px_rgba(244,63,94,0.45)]',
+          },
         };
 
         const lead = l === 'zh'
@@ -1083,9 +1109,23 @@
           extras.push(l === 'zh' ? `信用利差 ${compZ >= 0 ? '+' : ''}${compZ.toFixed(2)}σ（> +2σ 警戒）。` : `Credit Z-Score at ${compZ >= 0 ? '+' : ''}${compZ.toFixed(2)}σ (> +2σ stress).`);
         }
 
-        const subLine = l === 'zh'
-          ? `TQQQ 3倍報 $${fmtPrice(t.price)}（${fmtPct(t.change_pct)}，近1月 ${fmtPct(t.return_1m)}）。VXN 位於 ${vxn.toFixed(2)}，${vxn >= 25 ? '高波動環境加速 3 倍槓桿耗損風險。' : '波動率處於可控區間。'}`
-          : `TQQQ (3x) prints $${fmtPrice(t.price)} (${fmtPct(t.change_pct)}, 1M ${fmtPct(t.return_1m)}). VXN at ${vxn.toFixed(2)} ${vxn >= 25 ? 'elevates 3x daily volatility decay risk.' : 'keeps leverage decay contained.'}`;
+        // Pull active_narratives (FRAMA / MACD / US10Y) from WORDING_BANK so calm days still give tactical context
+        const framaNarr = narr.frama?.[l];
+        const macdNarr = narr.macd?.[l];
+        const ratesNarr = narr.us10y?.[l];
+        const contextBits = [];
+        if (framaNarr) contextBits.push(framaNarr);
+        else if (macdNarr) contextBits.push(macdNarr);
+        if (ratesNarr && d.us10y?.regime && d.us10y.regime !== 'CALM' && d.us10y.regime !== 'RATES_CALM') {
+          contextBits.push(ratesNarr);
+        } else if (macdNarr && framaNarr) {
+          contextBits.push(macdNarr);
+        }
+
+        const subBase = l === 'zh'
+          ? `TQQQ 3倍報 $${fmtPrice(t.price)}（${fmtPct(t.change_pct)}，近1月 ${fmtPct(t.return_1m)}）· VXN ${vxn.toFixed(2)}。`
+          : `TQQQ (3x) $${fmtPrice(t.price)} (${fmtPct(t.change_pct)}, 1M ${fmtPct(t.return_1m)}) · VXN ${vxn.toFixed(2)}.`;
+        const subLine = [subBase, ...contextBits.slice(0, 2)].join(' ');
 
         return { cfg: badgeMap[regime], main: [lead, ...extras].join(' '), sub: subLine };
       }
@@ -1181,7 +1221,7 @@
 
         // Banner
         const banner = buildTrendBanner(d, l);
-        document.getElementById('trendBanner').className = `rounded-xl px-3.5 py-2.5 border flex flex-col sm:flex-row sm:items-center gap-2.5 ${banner.cfg.bannerCls}`;
+        document.getElementById('trendBanner').className = `rounded-xl px-3.5 py-2.5 border-2 border-l-4 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5 transition-colors ${banner.cfg.bannerCls}`;
         const bBadge = document.getElementById('bannerRegimeBadge');
         bBadge.textContent = banner.cfg[l];
         bBadge.className = `px-2.5 py-1 rounded-lg text-xs font-extrabold tracking-wide border inline-flex items-center gap-1.5 ${banner.cfg.badgeCls}`;
@@ -1324,6 +1364,14 @@
         document.getElementById('st1hHH').textContent = `HH > $${fmtPrice(s1h.breakout_hh)} (${fmtPct(s1h.breakout_dist_pct)})`;
         document.getElementById('st1hLL').textContent = `LL < $${fmtPrice(s1h.breakdown_ll)} (${fmtPct(s1h.breakdown_dist_pct)})`;
 
+        // Sync Banner Live Trigger Strip with active symbol (QQQ / TQQQ)
+        document.getElementById('bannerTrigSym').textContent = `${isQQQ ? 'QQQ' : 'TQQQ'} 15m`;
+        const btPivot = document.getElementById('bannerTrigPivot');
+        btPivot.textContent = `${s15.latest_pivot} $${fmtPrice(s15.latest_pivot_price)}`;
+        btPivot.className = `px-1.5 py-0.5 rounded text-[10px] font-bold border ${pivotCls(s15.latest_pivot)}`;
+        document.getElementById('bannerTrigHH').textContent = `HH > $${fmtPrice(s15.breakout_hh)} (${fmtPct(s15.breakout_dist_pct)})`;
+        document.getElementById('bannerTrigLL').textContent = `LL < $${fmtPrice(s15.breakdown_ll)} (${fmtPct(s15.breakdown_dist_pct)})`;
+
         // COLUMN 2
         const b = d.breadth, b50 = Number(b.ema50) || 0, b100 = Number(b.ema100) || 0, b200 = Number(b.ema200) || 0;
         const aboveHalfCnt = (b50 >= 50 ? 1 : 0) + (b100 >= 50 ? 1 : 0) + (b200 >= 50 ? 1 : 0);
@@ -1427,12 +1475,27 @@
           return 'bg-slate-900/80 border-slate-700/70 text-slate-400';
         };
         const arrow = (slope) => (slope < 0 ? '↘' : slope > 0 ? '↗' : '');
+        const tip = l === 'zh'
+          ? {
+              crz: 'CrZ：綜合信用利差 Z-Score（≥ +2.5σ 超賣恐慌 / ≤ -1.5σ 過熱）；箭頭為 3 日斜率',
+              vxn: 'VXN：納指波動率 5 年分位（≥ 90% 恐慌 / ≤ 15% 低波警戒）；箭頭為 3 日斜率',
+              fg: 'F&G：CNN 恐懼與貪婪指數（≤ 20 極度恐懼 / ≥ 80 極度貪婪）',
+              z20: 'Z20：QQQ 20 日均線乖離 Z-Score（≤ -2.0σ 超賣 / ≥ +2.0σ 超買）；箭頭為 3 日斜率',
+              br50: 'Br50：納指 100 站上 50 日 EMA 比例（≤ 25% 冰點 / ≥ 85% 過熱）',
+            }
+          : {
+              crz: 'CrZ: Composite Credit Stress Z-Score (≥+2.5σ panic / ≤-1.5σ complacent); arrow = 3D slope',
+              vxn: 'VXN: Nasdaq-100 volatility 5Y percentile (≥90% panic / ≤15% complacent); arrow = 3D slope',
+              fg: 'F&G: CNN Fear & Greed Index (≤20 extreme fear / ≥80 extreme greed)',
+              z20: 'Z20: QQQ 20-day price Z-Score (≤-2.0σ oversold / ≥+2.0σ overbought); arrow = 3D slope',
+              br50: 'Br50: % of Nasdaq-100 above 50-day EMA (≤25% washout / ≥85% overheated)',
+            };
         document.getElementById('mrChips').innerHTML = [
-          `<span class="px-1.5 py-0.5 rounded border ${chipCls(f.credit_z.extreme, f.credit_z.inflecting)}">CrZ ${f.credit_z.val >= 0 ? '+' : ''}${Number(f.credit_z.val).toFixed(2)}σ${arrow(f.credit_z.slope)}</span>`,
-          `<span class="px-1.5 py-0.5 rounded border ${chipCls(f.vxn_pct.extreme, f.vxn_pct.inflecting)}">VXN ${Number(f.vxn_pct.val).toFixed(0)}%${arrow(f.vxn_pct.slope)}</span>`,
-          `<span class="px-1.5 py-0.5 rounded border ${chipCls(f.fg.extreme, false)}">F&G ${Math.round(f.fg.val)}</span>`,
-          `<span class="px-1.5 py-0.5 rounded border ${chipCls(f.qqq_z20.extreme, f.qqq_z20.inflecting)}">Z20 ${f.qqq_z20.val >= 0 ? '+' : ''}${Number(f.qqq_z20.val).toFixed(1)}σ${arrow(f.qqq_z20.slope)}</span>`,
-          `<span class="px-1.5 py-0.5 rounded border ${chipCls(f.breadth_50.extreme, false)}">Br50 ${Number(f.breadth_50.val).toFixed(0)}%</span>`,
+          `<span title="${tip.crz}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.credit_z.extreme, f.credit_z.inflecting)}">CrZ ${f.credit_z.val >= 0 ? '+' : ''}${Number(f.credit_z.val).toFixed(2)}σ${arrow(f.credit_z.slope)}</span>`,
+          `<span title="${tip.vxn}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.vxn_pct.extreme, f.vxn_pct.inflecting)}">VXN ${Number(f.vxn_pct.val).toFixed(0)}%${arrow(f.vxn_pct.slope)}</span>`,
+          `<span title="${tip.fg}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.fg.extreme, false)}">F&G ${Math.round(f.fg.val)}</span>`,
+          `<span title="${tip.z20}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.qqq_z20.extreme, f.qqq_z20.inflecting)}">Z20 ${f.qqq_z20.val >= 0 ? '+' : ''}${Number(f.qqq_z20.val).toFixed(1)}σ${arrow(f.qqq_z20.slope)}</span>`,
+          `<span title="${tip.br50}" class="cursor-help px-1.5 py-0.5 rounded border ${chipCls(f.breadth_50.extreme, false)}">Br50 ${Number(f.breadth_50.val).toFixed(0)}%</span>`,
         ].join('');
       }
 
