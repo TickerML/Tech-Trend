@@ -1077,6 +1077,131 @@ def build_mean_reversion_engine(
     }
 
 
+
+def build_overall_meter(
+    qqq: dict, breadth: dict, credit: dict, us10y: dict, usdjpy: dict, vxn: dict, mean_reversion: dict
+) -> dict:
+    """
+    Compute the 0-100 Composite Market Posture Meter across 4 weighted pillars:
+    - Trend & Momentum (30%): QQQ EMA alignment (0-3), MACD regime, FRAMA trend
+    - Market Breadth (25%): NDX % above 50-day EMA & 3-MA average
+    - Credit & Macro (25%): Credit Z-Score (with cap if >= +2.0 sigma), US10Y, USD/JPY
+    - Volatility (20%): VXN level & 5Y percentile
+    Plus a 3-state Predicted Direction pill driven by Mean-Reversion extremes/inflection
+    first, falling back to 15m structure + FRAMA/MACD in normal ranges.
+    """
+    # 1. Trend & Momentum (0-100)
+    ema_cnt = sum(
+        1 for k in ("ema50", "ema100", "ema200")
+        if qqq.get("price", 0) > qqq.get(k, float("inf"))
+    )
+    trend_score = (ema_cnt / 3.0) * 60.0
+    macd_reg = qqq.get("macd_regime", "ALIGNED_BEAR")
+    if macd_reg == "ALIGNED_BULL":
+        trend_score += 20.0
+    elif macd_reg == "PULLBACK":
+        trend_score += 12.0
+    elif macd_reg == "COUNTER_RALLY":
+        trend_score += 8.0
+    frama_trend = qqq.get("frama", {}).get("trend", "CHOP")
+    if frama_trend == "BULL":
+        trend_score += 20.0
+    elif frama_trend in ("CHOP", "TRANSITION"):
+        trend_score += 10.0
+
+    # 2. Market Breadth (0-100)
+    b50 = float(breadth.get("ema50", 50.0))
+    b100 = float(breadth.get("ema100", 50.0))
+    b200 = float(breadth.get("ema200", 50.0))
+    b_avg = (b50 + b100 + b200) / 3.0
+    breadth_score = float(np.clip(0.6 * b50 + 0.4 * b_avg, 0.0, 100.0))
+
+    # 3. Credit & Macro (0-100)
+    comp_z = float(credit.get("composite_z", 0.0))
+    if comp_z >= 2.0:
+        credit_score = 15.0
+    elif comp_z >= 1.0:
+        credit_score = 45.0
+    elif comp_z >= 0.0:
+        credit_score = 72.0
+    else:
+        credit_score = 88.0
+
+    u10_reg = us10y.get("regime", "CALM")
+    if u10_reg == "HEADWIND":
+        credit_score -= 15.0
+    elif u10_reg == "TAILWIND":
+        credit_score += 10.0
+
+    fx_reg = usdjpy.get("regime", "CALM")
+    if fx_reg == "UNWIND":
+        credit_score -= 20.0
+    elif fx_reg == "WATCH":
+        credit_score -= 8.0
+    credit_score = float(np.clip(credit_score, 0.0, 100.0))
+
+    # 4. Volatility (0-100)
+    vxn_val = float(vxn.get("value") or 20.0)
+    vxn_pct = float(vxn.get("pct_5y", 50.0))
+    vol_level_score = float(np.clip(100.0 - ((vxn_val - 12.0) / 23.0) * 100.0, 0.0, 100.0))
+    vol_pct_score = float(np.clip(100.0 - vxn_pct, 0.0, 100.0))
+    vol_score = 0.6 * vol_level_score + 0.4 * vol_pct_score
+
+    overall = round(
+        0.30 * trend_score + 0.25 * breadth_score + 0.25 * credit_score + 0.20 * vol_score
+    )
+    overall = int(np.clip(overall, 0, 100))
+
+    if comp_z >= 2.0 and overall > 42:
+        overall = 42  # Soft cap under +2 sigma credit stress
+
+    if overall >= 65:
+        regime = "CONSTRUCTIVE"
+    elif overall >= 35:
+        regime = "CAUTIOUS"
+    else:
+        regime = "DEFENSIVE"
+
+    # Predicted Direction (Mean-Reversion extremes/inflection first, then 15m structure + trend)
+    mr_reg = mean_reversion.get("regime", "NORMAL")
+    ms15_bias = qqq.get("market_structure", {}).get("tf15m", {}).get("bias", "TRANSITION_UP")
+
+    if mr_reg == "SNAPBACK_INFLECTING":
+        direction = "UP"
+        dir_source = "MR_INFLECTION"
+    elif mr_reg == "EXTREME_FALLING_KNIFE":
+        direction = "DOWN"
+        dir_source = "MR_KNIFE"
+    elif mr_reg == "EXHAUSTION_INFLECTING":
+        direction = "DOWN"
+        dir_source = "MR_EXHAUSTION"
+    elif mr_reg == "EXTREME_EUPHORIA":
+        direction = "NEUTRAL"
+        dir_source = "MR_OVERHEATED"
+    elif ms15_bias == "BULLISH" and frama_trend == "BULL":
+        direction = "UP"
+        dir_source = "STRUCTURE_TREND"
+    elif ms15_bias == "BEARISH" or frama_trend == "BEAR":
+        direction = "DOWN"
+        dir_source = "STRUCTURE_TREND"
+    else:
+        direction = "NEUTRAL"
+        dir_source = "STRUCTURE_CHOP"
+
+    return {
+        "score": overall,
+        "regime": regime,
+        "direction": direction,
+        "dir_source": dir_source,
+        "components": {
+            "trend": round(trend_score, 1),
+            "breadth": round(breadth_score, 1),
+            "credit_macro": round(credit_score, 1),
+            "volatility": round(vol_score, 1),
+        },
+    }
+
+
 def pick_active_narratives(
     qqq: dict, credit: dict, strategy: dict, us10y: dict, usdjpy: dict
 ) -> dict:
@@ -1186,6 +1311,9 @@ def main():
     mean_reversion_data = build_mean_reversion_engine(
         qqq_data, vxn_data, fg_data, breadth_data, credit_data
     )
+    overall_meter_data = build_overall_meter(
+        qqq_data, breadth_data, credit_data, us10y_data, usdjpy_data, vxn_data, mean_reversion_data
+    )
     active_narratives = pick_active_narratives(
         qqq_data, credit_data, strategy_data, us10y_data, usdjpy_data
     )
@@ -1209,6 +1337,7 @@ def main():
         "credit_stress": credit_data,
         "strategy_signals": strategy_data,
         "mean_reversion": mean_reversion_data,
+        "overall_meter": overall_meter_data,
         "active_narratives": active_narratives,
         "wording_bank": WORDING_BANK,
         "breaking_news": breaking_news,
