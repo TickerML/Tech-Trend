@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 12:19 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 13:19 HKT",
+  "updated_et": "Dec 22, 2026 · 01:13 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 14:13 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -135,20 +135,20 @@
     }
   },
   "nq_futures": {
-    "price": 28067.5,
+    "price": 28022.0,
     "anchor_1600_et": 28184.5,
-    "change_pct": -0.42
+    "change_pct": -0.58
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.94,
-    "zn_change_pct": -0.16,
+    "zn_price": 106.0,
+    "zn_change_pct": -0.1,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.66,
-    "change_pct": -0.02,
+    "rate": 161.56,
+    "change_pct": -0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -192,24 +192,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -497,19 +497,19 @@
     ],
     "zh": [
       {
+        "tag": "FED/RATES",
+        "title": "聯儲局對取消前瞻指引分歧大 分析料不會造成市場衝擊",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
         "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達股東推動降低董事罷免門檻美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa29KOWJNUmgyclpBQXJ3VUFiYVppX1l5S2hybDQ0QjJkUEhaTlFVVTBCN19GZXowQnBlMXJuYWFRMGFnR1JSaThudjU3LXFpanl6cV9BektULXBtajdxWGxxZXp1dk1iY1FHbFk4QlVRbWxPZHQwZ0tDNUtEUjM2R3ZTSncwXzIwVmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
+        "title": "機構：OpenAI借GPT-Ada自主編寫軟件棧繞開英偉達“軟件護城河” GB300性能反超Rubin",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW5tcjJIX1RLY215aHpNeEZIRXV1b1k4N0ZGdFBJZ29SREFsX0pzS2hNZkV4RkRXWEZNTlp6SVVkZzJIRVFpS2UzWUE2UV9Zc3k1Unp6QmdRekJZQWNnMzEyeldrV2FrMUhqMl9mOUVzaWpHNnFFZGIyVWtVbVZyMk5ZWDloQ3FrT1E?oc=5"
       },
       {
         "tag": "MACRO",
@@ -517,9 +517,9 @@
         "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQSU02QlhEZ1huZ2tHSlJBM0Z6VHpLNW16WlcxS19vVkp5VmxuVjRTd1N6RzZpdnd1R1p0UVE3cFc5YURuRUthXzR2MUJpNk1BWFh6Q25pc1l1VGxSbGpQNi1lSXNaSHVDRExfU0NMaGpRUmpjQ2Y4OGs2ZE5CMjkwbFpCYVV1UzhPNFVsQzRzN3NmM2huVUNLOGE0UmNWVXIwbTl3c0x3d090RWhueGJMWDVyNGRTSWtzb3FsVW9GaVpseXN5bDJBaE0zOUg1LS1XWGhPb1RielBkUjRfRVl4YS1jTnAtSmV4RW00akFrSHBjdy03YVhhV0tXT2MwNVFpcm1DcDB0dDdiOHhIcGZiY01qTWRJV2Z5Zk5yMWl3VmM5VTEwVGQtbVBJckhBSVlSVnJjX0lrRTExSG00UlNsYlAtVjRXZzZGSW55bnVyOWktU2hBZ0VxNzhCaw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "美股連升4日 道指高收225點 納指重上25000點",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3RCUndaM3FFaVBRUEJKakFGZ1RfUnNpUVNjRVp3QmROQ3FRODY3eXVWeGpwb3ZPbUpkSXhTV212eXUzeTN4UldGSlRuaFlKZFFUQ1BaZWV4Rl9yX19aQWpzN1daN2dDMWRpOWc2VQ?oc=5"
+        "tag": "SEMI",
+        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
       },
       {
         "tag": "FED/RATES",
