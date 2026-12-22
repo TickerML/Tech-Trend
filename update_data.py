@@ -287,11 +287,11 @@ def detect_market_session(now_et: datetime) -> str:
     wd = now_et.weekday()  # 0=Mon ... 4=Fri, 5=Sat, 6=Sun
     mins = now_et.hour * 60 + now_et.minute
 
-    if wd == 5:  # Saturday
+    if wd == 5:
         return "closed"
-    if wd == 6:  # Sunday (CME Globex opens 18:00 ET)
+    if wd == 6:
         return "overnight" if mins >= 18 * 60 else "closed"
-    if wd == 4 and mins >= 20 * 60:  # Friday after 20:00 ET
+    if wd == 4 and mins >= 20 * 60:
         return "closed"
 
     if 4 * 60 <= mins < 9 * 60 + 30:
@@ -348,6 +348,20 @@ def calc_hv30(series: pd.Series) -> float:
         return 0.0
     hv30 = float(log_ret.tail(30).std() * np.sqrt(252) * 100.0)
     return round(hv30, 2)
+
+
+def calc_price_zscore(series: pd.Series, window: int = 20) -> tuple[float, float]:
+    """Return (latest_zscore, 3-day_slope) of price relative to its 20-day mean."""
+    if len(series) < window + 4:
+        return 0.0, 0.0
+    mean = series.rolling(window=window).mean()
+    std = series.rolling(window=window).std().replace(0, np.nan)
+    z = ((series - mean) / std).dropna()
+    if len(z) < 4:
+        return 0.0, 0.0
+    latest = float(z.iloc[-1])
+    prev3 = float(z.iloc[-4])
+    return round(latest, 2), round(latest - prev3, 2)
 
 
 def calc_macd(series: pd.Series, fast: int = 12, slow: int = 26, signal: int = 9) -> dict:
@@ -471,6 +485,97 @@ def calc_frama(df: pd.DataFrame, period: int = 26, band_mult: float = 1.5) -> di
     }
 
 
+def _detect_pivots_for_tf(symbol: str, period: str, interval: str, left: int, right: int, curr_price: float) -> dict:
+    """Detect HH/HL/LH/LL swing structure and forward breakout/breakdown triggers."""
+    fallback = {
+        "latest_pivot": "HL",
+        "latest_pivot_price": curr_price,
+        "high_state": "LH",
+        "low_state": "HL",
+        "breakout_hh": curr_price,
+        "breakout_dist_pct": 0.0,
+        "breakdown_ll": curr_price,
+        "breakdown_dist_pct": 0.0,
+        "bias": "TRANSITION_UP",
+    }
+    try:
+        df = yf.download(
+            symbol, period=period, interval=interval, prepost=False, progress=False, auto_adjust=True
+        )
+        if isinstance(df.columns, pd.MultiIndex):
+            df.columns = df.columns.get_level_values(0)
+        df = df[["High", "Low", "Close"]].dropna()
+        if len(df) < left + right + 10:
+            return fallback
+
+        highs = df["High"].values.astype(float)
+        lows = df["Low"].values.astype(float)
+        n = len(df)
+
+        swing_highs = []
+        swing_lows = []
+        for i in range(left, n - right):
+            h_win = highs[i - left : i + right + 1]
+            l_win = lows[i - left : i + right + 1]
+            if highs[i] == np.max(h_win):
+                swing_highs.append((i, float(highs[i])))
+            if lows[i] == np.min(l_win):
+                swing_lows.append((i, float(lows[i])))
+
+        if len(swing_highs) < 2 or len(swing_lows) < 2:
+            return fallback
+
+        h_prev_idx, h_prev = swing_highs[-2]
+        h_last_idx, h_last = swing_highs[-1]
+        l_prev_idx, l_prev = swing_lows[-2]
+        l_last_idx, l_last = swing_lows[-1]
+
+        high_state = "HH" if h_last > h_prev else "LH"
+        low_state = "HL" if l_last > l_prev else "LL"
+
+        if h_last_idx >= l_last_idx:
+            latest_pivot = high_state
+            latest_pivot_price = h_last
+        else:
+            latest_pivot = low_state
+            latest_pivot_price = l_last
+
+        if high_state == "HH" and low_state == "HL":
+            bias = "BULLISH"
+        elif high_state == "LH" and low_state == "LL":
+            bias = "BEARISH"
+        elif low_state == "HL" and high_state == "LH":
+            bias = "TRANSITION_UP"
+        else:
+            bias = "TRANSITION_DOWN"
+
+        bo_dist = ((h_last - curr_price) / curr_price) * 100.0 if curr_price > 0 else 0.0
+        bd_dist = ((l_last - curr_price) / curr_price) * 100.0 if curr_price > 0 else 0.0
+
+        return {
+            "latest_pivot": latest_pivot,
+            "latest_pivot_price": round(latest_pivot_price, 2),
+            "high_state": high_state,
+            "low_state": low_state,
+            "breakout_hh": round(h_last, 2),
+            "breakout_dist_pct": round(bo_dist, 2),
+            "breakdown_ll": round(l_last, 2),
+            "breakdown_dist_pct": round(bd_dist, 2),
+            "bias": bias,
+        }
+    except Exception as e:
+        print(f"[WARN] Structure pivot detection failed for {symbol} ({interval}): {e}")
+        return fallback
+
+
+def get_market_structure(symbol: str, curr_price: float) -> dict:
+    """Compute 15m and 1h HH/HL/LH/LL structure triggers."""
+    return {
+        "tf15m": _detect_pivots_for_tf(symbol, period="5d", interval="15m", left=4, right=4, curr_price=curr_price),
+        "tf1h": _detect_pivots_for_tf(symbol, period="30d", interval="1h", left=3, right=3, curr_price=curr_price),
+    }
+
+
 def get_latest_extended_price(symbol: str) -> float | None:
     """Fetch latest 5m price including pre-market and after-hours."""
     try:
@@ -487,7 +592,7 @@ def get_latest_extended_price(symbol: str) -> float | None:
     return None
 
 
-def get_etf_metrics(symbol: str, session_type: str) -> dict:
+def get_etf_metrics(symbol: str, session_type: str, include_structure: bool = False) -> dict:
     df = yf.download(symbol, period="2y", interval="1d", progress=False, auto_adjust=True)
     if isinstance(df.columns, pd.MultiIndex):
         df.columns = df.columns.get_level_values(0)
@@ -520,8 +625,9 @@ def get_etf_metrics(symbol: str, session_type: str) -> dict:
         macd_regime = "ALIGNED_BEAR"
 
     frama_data = calc_frama(df, period=26, band_mult=1.5)
+    z20, z20_slope = calc_price_zscore(close, window=20)
 
-    return {
+    out = {
         "price": round(display_price, 2),
         "close": round(last_close, 2),
         "change_pct": round(day_chg_pct, 2),
@@ -531,18 +637,22 @@ def get_etf_metrics(symbol: str, session_type: str) -> dict:
         "ema200": round(calc_ema(close, 200), 2),
         "rsi14": calc_wilder_rsi(close, 14),
         "hv30": calc_hv30(close),
+        "zscore_20d": z20,
+        "zscore_20d_slope": z20_slope,
         "macd_daily": macd_daily,
         "macd_monthly": macd_monthly,
         "macd_regime": macd_regime,
         "frama": frama_data,
     }
+    if include_structure:
+        out["market_structure"] = get_market_structure(symbol, round(display_price, 2))
+    return out
 
 
 def get_nq_futures_aligned() -> dict:
     """
     Fetch E-mini Nasdaq-100 futures (NQ=F) 5m data and anchor % change
-    to QQQ's actual last regular-session bar (handles both 16:00 ET closes
-    and 13:00 ET holiday early closes automatically).
+    to QQQ's actual last regular-session bar.
     """
     try:
         qqq_reg = yf.download("QQQ", period="5d", interval="5m", prepost=False, progress=False)
@@ -587,10 +697,7 @@ def get_nq_futures_aligned() -> dict:
 
 
 def get_us10y_data() -> dict:
-    """
-    Fetch US 10-Year Treasury Yield (^TNX, quoted in %) and 10Y Note Futures (ZN=F).
-    Classifies rates impact on Nasdaq-100 as HEADWIND, TAILWIND, or CALM.
-    """
+    """Fetch US 10-Year Treasury Yield (^TNX) and 10Y Note Futures (ZN=F)."""
     yield_pct = None
     change_bps = 0.0
     zn_price = None
@@ -622,7 +729,6 @@ def get_us10y_data() -> dict:
     except Exception as e:
         print(f"[WARN] Failed to fetch ZN=F: {e}")
 
-    # Higher yields / lower ZN=F = HEADWIND for long-duration tech
     if change_bps >= 6.0 or zn_change_pct <= -0.40:
         regime = "HEADWIND"
     elif change_bps <= -6.0 or zn_change_pct >= 0.40:
@@ -640,10 +746,7 @@ def get_us10y_data() -> dict:
 
 
 def get_usdjpy_data() -> dict:
-    """
-    Fetch USD/JPY (JPY=X) 24/5 rate and 1-day % change to monitor Yen carry-trade risk.
-    Sharp drops (<= -1.0%) flag UNWIND; moderate drops (<= -0.5%) flag WATCH.
-    """
+    """Fetch USD/JPY (JPY=X) 24/5 rate and 1-day % change."""
     try:
         fx = yf.download("JPY=X", period="10d", interval="1d", progress=False, auto_adjust=False)
         if isinstance(fx.columns, pd.MultiIndex):
@@ -672,20 +775,27 @@ def get_usdjpy_data() -> dict:
     return {"rate": None, "change_pct": 0.0, "regime": "CALM"}
 
 
-def get_vol_index(symbol: str) -> dict:
-    """Fetch daily close & daily % change for ^VXN or ^VIX."""
+def get_vol_index(symbol: str, calc_5y_pct: bool = False) -> dict:
+    """Fetch daily close, % change, and optional 5-year percentile + 3-day slope."""
     try:
-        df = yf.download(symbol, period="10d", interval="1d", progress=False, auto_adjust=False)
+        period = "5y" if calc_5y_pct else "10d"
+        df = yf.download(symbol, period=period, interval="1d", progress=False, auto_adjust=False)
         if isinstance(df.columns, pd.MultiIndex):
             df.columns = df.columns.get_level_values(0)
         close = df["Close"].dropna()
         val = float(close.iloc[-1])
         prev = float(close.iloc[-2])
         chg_pct = ((val - prev) / prev) * 100.0
-        return {"value": round(val, 2), "change_pct": round(chg_pct, 2)}
+        out = {"value": round(val, 2), "change_pct": round(chg_pct, 2)}
+        if calc_5y_pct and len(close) >= 20:
+            pct_rank = float((close <= val).mean() * 100.0)
+            slope_3d = val - float(close.iloc[-4]) if len(close) >= 4 else 0.0
+            out["pct_5y"] = round(pct_rank, 1)
+            out["slope_3d"] = round(slope_3d, 2)
+        return out
     except Exception as e:
         print(f"[WARN] Failed to fetch {symbol}: {e}")
-        return {"value": None, "change_pct": 0.0}
+        return {"value": None, "change_pct": 0.0, "pct_5y": 50.0, "slope_3d": 0.0}
 
 
 def get_fear_and_greed() -> dict:
@@ -776,19 +886,21 @@ def fetch_fred_series(series_id: str) -> pd.Series:
     return df["value"]
 
 
-def calc_rolling_zscore(series: pd.Series, window: int = 252) -> tuple[float, float]:
-    """Return (latest_value, rolling_zscore) over a 252-day window."""
+def calc_rolling_zscore(series: pd.Series, window: int = 252) -> tuple[float, float, float]:
+    """Return (latest_value, rolling_zscore, 3-day_z_slope) over a 252-day window."""
     if len(series) < window:
         window = max(20, len(series))
-    rolling_mean = float(series.rolling(window=window).mean().iloc[-1])
-    rolling_std = float(series.rolling(window=window).std().iloc[-1])
+    rolling_mean = series.rolling(window=window).mean()
+    rolling_std = series.rolling(window=window).std().replace(0, np.nan)
+    z_series = ((series - rolling_mean) / rolling_std).dropna()
     latest = float(series.iloc[-1])
-    z = (latest - rolling_mean) / rolling_std if rolling_std > 0 else 0.0
-    return round(latest, 4), round(z, 2)
+    z_latest = float(z_series.iloc[-1]) if len(z_series) >= 1 else 0.0
+    z_prev3 = float(z_series.iloc[-4]) if len(z_series) >= 4 else z_latest
+    return round(latest, 4), round(z_latest, 2), round(z_latest - z_prev3, 2)
 
 
 def get_credit_stress_zscore() -> dict:
-    """Combine FRED IG/HY OAS with yfinance IEF/LQD ratio into a composite Z-Score."""
+    """Combine FRED IG/HY OAS with real-time yfinance IEF/LQD ratio into composite Z-Score + inflection."""
     result = {
         "ig_oas": None,
         "ig_oas_z": 0.0,
@@ -796,6 +908,7 @@ def get_credit_stress_zscore() -> dict:
         "hy_oas_z": 0.0,
         "ig_proxy_ratio": None,
         "ig_proxy_z": 0.0,
+        "ig_proxy_z_slope_3d": 0.0,
         "composite_z": 0.0,
         "regime": "NORMAL",
         "alert_2sigma": False,
@@ -804,8 +917,8 @@ def get_credit_stress_zscore() -> dict:
     try:
         ig_s = fetch_fred_series("BAMLC0A0CM")
         hy_s = fetch_fred_series("BAMLH0A0HYM2")
-        result["ig_oas"], result["ig_oas_z"] = calc_rolling_zscore(ig_s, 252)
-        result["hy_oas"], result["hy_oas_z"] = calc_rolling_zscore(hy_s, 252)
+        result["ig_oas"], result["ig_oas_z"], _ = calc_rolling_zscore(ig_s, 252)
+        result["hy_oas"], result["hy_oas_z"], _ = calc_rolling_zscore(hy_s, 252)
     except Exception as e:
         print(f"[WARN] FRED credit OAS fetch failed: {e}")
 
@@ -814,7 +927,7 @@ def get_credit_stress_zscore() -> dict:
             ["IEF", "LQD"], period="2y", interval="1d", progress=False, auto_adjust=True
         )["Close"].dropna()
         ratio = df["IEF"] / df["LQD"]
-        result["ig_proxy_ratio"], result["ig_proxy_z"] = calc_rolling_zscore(ratio, 252)
+        result["ig_proxy_ratio"], result["ig_proxy_z"], result["ig_proxy_z_slope_3d"] = calc_rolling_zscore(ratio, 252)
     except Exception as e:
         print(f"[WARN] yfinance IEF/LQD credit proxy failed: {e}")
 
@@ -875,6 +988,95 @@ def build_strategy_signals(qqq: dict, vxn: dict, breadth: dict, credit: dict) ->
     }
 
 
+def build_mean_reversion_engine(
+    qqq: dict, vxn: dict, fg: dict, breadth: dict, credit: dict
+) -> dict:
+    """
+    5-Factor Mean-Reversion Tension Engine with Inflection Gating.
+    Separates 'Extreme & Still Worsening (Falling Knife)' from
+    'Extreme & Inflecting (Snap-Back Risk)' using real-time 3-day slopes.
+    """
+    comp_z = float(credit.get("composite_z", 0.0))
+    credit_slope = float(credit.get("ig_proxy_z_slope_3d", 0.0))
+    vxn_val = float(vxn.get("value") or 0.0)
+    vxn_pct = float(vxn.get("pct_5y", 50.0))
+    vxn_slope = float(vxn.get("slope_3d", 0.0))
+    fg_score = float(fg.get("score", 50.0))
+    qqq_z = float(qqq.get("zscore_20d", 0.0))
+    qqq_z_slope = float(qqq.get("zscore_20d_slope", 0.0))
+    b50 = float(breadth.get("ema50", 50.0))
+
+    os_credit = comp_z >= 2.5
+    os_vxn = (vxn_pct >= 90.0) or (vxn_val >= 30.0)
+    os_fg = fg_score <= 20.0
+    os_qqq = qqq_z <= -2.0
+    os_breadth = b50 <= 25.0
+
+    oversold_count = sum([os_credit, os_vxn, os_fg, os_qqq, os_breadth])
+    os_inflecting = (
+        (os_credit and credit_slope < 0)
+        or (os_vxn and vxn_slope < 0)
+        or (os_qqq and qqq_z_slope > 0)
+        or (credit_slope < -0.15 and vxn_slope < -0.5)
+    )
+
+    ob_credit = comp_z <= -1.5
+    ob_vxn = vxn_pct <= 15.0
+    ob_fg = fg_score >= 80.0
+    ob_qqq = qqq_z >= 2.0
+    ob_breadth = b50 >= 85.0
+
+    overbought_count = sum([ob_credit, ob_vxn, ob_fg, ob_qqq, ob_breadth])
+    ob_inflecting = (
+        (ob_vxn and vxn_slope > 0)
+        or (ob_qqq and qqq_z_slope < 0)
+        or (credit_slope > 0.15 and vxn_slope > 0.5)
+    )
+
+    if oversold_count >= 2:
+        regime = "SNAPBACK_INFLECTING" if os_inflecting else "EXTREME_FALLING_KNIFE"
+    elif overbought_count >= 2:
+        regime = "EXHAUSTION_INFLECTING" if ob_inflecting else "EXTREME_EUPHORIA"
+    else:
+        regime = "NORMAL"
+
+    return {
+        "regime": regime,
+        "oversold_count": oversold_count,
+        "overbought_count": overbought_count,
+        "os_inflecting": os_inflecting,
+        "ob_inflecting": ob_inflecting,
+        "factors": {
+            "credit_z": {
+                "val": comp_z,
+                "slope": credit_slope,
+                "extreme": "OS" if os_credit else ("OB" if ob_credit else "NONE"),
+                "inflecting": (os_credit and credit_slope < 0) or (ob_credit and credit_slope > 0),
+            },
+            "vxn_pct": {
+                "val": vxn_pct,
+                "slope": vxn_slope,
+                "extreme": "OS" if os_vxn else ("OB" if ob_vxn else "NONE"),
+                "inflecting": (os_vxn and vxn_slope < 0) or (ob_vxn and vxn_slope > 0),
+            },
+            "fg": {
+                "val": fg_score,
+                "extreme": "OS" if os_fg else ("OB" if ob_fg else "NONE"),
+            },
+            "qqq_z20": {
+                "val": qqq_z,
+                "slope": qqq_z_slope,
+                "extreme": "OS" if os_qqq else ("OB" if ob_qqq else "NONE"),
+                "inflecting": (os_qqq and qqq_z_slope > 0) or (ob_qqq and qqq_z_slope < 0),
+            },
+            "breadth_50": {
+                "val": b50,
+                "extreme": "OS" if os_breadth else ("OB" if ob_breadth else "NONE"),
+            },
+        },
+    }
+
+
 def pick_active_narratives(
     qqq: dict, credit: dict, strategy: dict, us10y: dict, usdjpy: dict
 ) -> dict:
@@ -915,10 +1117,9 @@ def get_breaking_news() -> dict:
     """Fetch EN (CNBC/Yahoo) and ZH (Google News HK) tech/macro RSS headlines with no API key."""
     headers = {"User-Agent": "Mozilla/5.0"}
 
-    # 1. English RSS (CNBC Tech/Finance + Yahoo Finance)
     en_feeds = [
-        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",  # CNBC Tech
-        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",  # CNBC Finance
+        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910",
+        "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664",
         "https://feeds.finance.yahoo.com/rss/2.0/headline?s=QQQ,NVDA,^TNX&region=US&lang=en-US",
     ]
     en_keywords = (
@@ -941,7 +1142,6 @@ def get_breaking_news() -> dict:
         except Exception as e:
             print(f"[WARN] EN RSS fetch failed ({url}): {e}")
 
-    # 2. Traditional Chinese RSS (Google News HK, past 24h)
     zh_query = quote("(美股 OR 納斯達克 OR 納指 OR 輝達 OR 英偉達 OR 聯儲局 OR 聯準會 OR 美債) when:1d", safe="")
     zh_url = f"https://news.google.com/rss/search?q={zh_query}&hl=zh-HK&gl=HK&ceid=HK:zh-Hant"
     zh_items, seen_zh = [], set()
@@ -970,19 +1170,22 @@ def main():
     print(f"[INFO] Running update ({session_type}) at {now_hkt.strftime('%Y-%m-%d %H:%M HKT')}")
 
     tickers = get_ndx_tickers()
-    qqq_data = get_etf_metrics("QQQ", session_type=session_type)
-    tqqq_data = get_etf_metrics("TQQQ", session_type=session_type)
-    qqqe_data = get_etf_metrics("QQQE", session_type=session_type)
-    iwm_data = get_etf_metrics("IWM", session_type=session_type)
+    qqq_data = get_etf_metrics("QQQ", session_type=session_type, include_structure=True)
+    tqqq_data = get_etf_metrics("TQQQ", session_type=session_type, include_structure=True)
+    qqqe_data = get_etf_metrics("QQQE", session_type=session_type, include_structure=False)
+    iwm_data = get_etf_metrics("IWM", session_type=session_type, include_structure=False)
     nq_futures = get_nq_futures_aligned()
     us10y_data = get_us10y_data()
     usdjpy_data = get_usdjpy_data()
-    vxn_data = get_vol_index("^VXN")
-    vix_data = get_vol_index("^VIX")
+    vxn_data = get_vol_index("^VXN", calc_5y_pct=True)
+    vix_data = get_vol_index("^VIX", calc_5y_pct=False)
     breadth_data = get_ndx_breadth(tickers)
     fg_data = get_fear_and_greed()
     credit_data = get_credit_stress_zscore()
     strategy_data = build_strategy_signals(qqq_data, vxn_data, breadth_data, credit_data)
+    mean_reversion_data = build_mean_reversion_engine(
+        qqq_data, vxn_data, fg_data, breadth_data, credit_data
+    )
     active_narratives = pick_active_narratives(
         qqq_data, credit_data, strategy_data, us10y_data, usdjpy_data
     )
@@ -1005,6 +1208,7 @@ def main():
         "fear_greed": fg_data,
         "credit_stress": credit_data,
         "strategy_signals": strategy_data,
+        "mean_reversion": mean_reversion_data,
         "active_narratives": active_narratives,
         "wording_bank": WORDING_BANK,
         "breaking_news": breaking_news,
