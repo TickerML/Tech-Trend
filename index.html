@@ -265,6 +265,8 @@
             <text x="53" y="72" fill="#64748b" font-size="8" font-family="JetBrains Mono">50</text>
             <text x="96" y="72" fill="#64748b" font-size="8" font-family="JetBrains Mono">100</text>
           </svg>
+          <!-- Mini History Sparkline Bars (last 12 readings) -->
+          <div id="ovSparkline" class="mt-1 h-3 flex items-end justify-center gap-[2px] px-1" title="Recent posture trend"></div>
         </div>
 
         <!-- Score, Regime Label & Predicted Direction -->
@@ -273,8 +275,9 @@
             <span id="ovTitle" class="text-[10.5px] font-bold text-slate-400 tracking-wide truncate">Overall Posture</span>
             <button type="button" data-info="overallMeter" class="info-trigger w-4 h-4 rounded-full border border-slate-600 bg-slate-900 hover:bg-sky-500/25 hover:border-sky-400 text-slate-400 hover:text-sky-200 text-[9px] font-mono font-bold inline-flex items-center justify-center cursor-help shrink-0" aria-label="Overall Meter Info">i</button>
           </div>
-          <div class="flex items-baseline gap-2">
+          <div class="flex items-baseline gap-1.5 flex-wrap">
             <span id="ovScore" class="text-2xl font-extrabold font-mono text-white leading-none">--</span>
+            <span id="ovDeltaBadge" class="text-[10px] font-mono font-bold leading-none">--</span>
             <span id="ovRegimePill" class="px-1.5 py-0.5 rounded text-[10px] font-bold border leading-none">--</span>
           </div>
           <div class="pt-0.5 flex flex-wrap items-center gap-1.5">
@@ -1223,8 +1226,29 @@
         };
         const ov = d.overall_meter || computeFallbackMeter();
         const ovScore = Math.max(0, Math.min(100, Number(ov.score) || 50));
+        const ovDelta = Number(ov.delta) || 0;
         document.getElementById('ovTitle').textContent = l === 'zh' ? '整體市場儀表' : 'Overall Posture';
         document.getElementById('ovScore').textContent = Math.round(ovScore);
+        const ovDeltaEl = document.getElementById('ovDeltaBadge');
+        if (ovDelta > 0) {
+          ovDeltaEl.textContent = `▲ +${ovDelta}`;
+          ovDeltaEl.className = 'text-[10px] font-mono font-bold leading-none text-emerald-400';
+        } else if (ovDelta < 0) {
+          ovDeltaEl.textContent = `▼ ${ovDelta}`;
+          ovDeltaEl.className = 'text-[10px] font-mono font-bold leading-none text-rose-400';
+        } else {
+          ovDeltaEl.textContent = '• 0';
+          ovDeltaEl.className = 'text-[10px] font-mono font-bold leading-none text-slate-400';
+        }
+        // Render mini sparkline from last 12 history readings
+        const ovHist = Array.isArray(ov.history) && ov.history.length ? ov.history.slice(-12) : [ovScore];
+        document.getElementById('ovSparkline').innerHTML = ovHist.map((val, idx) => {
+          const v = Math.max(0, Math.min(100, Number(val) || 50));
+          const hPct = Math.max(18, v);
+          const col = v >= 65 ? 'bg-emerald-400' : v >= 35 ? 'bg-amber-400' : 'bg-rose-400';
+          const op = idx === ovHist.length - 1 ? 'opacity-100' : 'opacity-55';
+          return `<span title="${v}" class="w-[5px] rounded-t-[1px] ${col} ${op}" style="height:${hPct}%"></span>`;
+        }).join('');
         document.getElementById('ovNeedleGroup').setAttribute('transform', `rotate(${(-90 + (ovScore / 100) * 180).toFixed(1)} 60 62)`);
         const ovRegMap = l === 'zh'
           ? { CONSTRUCTIVE: ['建設性偏多', 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35'], CAUTIOUS: ['震盪警戒', 'bg-amber-500/15 text-amber-300 border-amber-500/35'], DEFENSIVE: ['防禦觀望', 'bg-rose-500/15 text-rose-300 border-rose-500/35'] }
