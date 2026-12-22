@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 02:26 AM ET",
-  "updated_hkt": "Dec 22, 2026 · 15:26 HKT",
+  "updated_et": "Dec 22, 2026 · 03:13 AM ET",
+  "updated_hkt": "Dec 22, 2026 · 16:13 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,15 +191,15 @@
     }
   },
   "nq_futures": {
-    "price": 27940.0,
-    "anchor_1600_et": 28184.0,
-    "change_pct": -0.87
+    "price": 27910.75,
+    "anchor_1600_et": 28184.5,
+    "change_pct": -0.97
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 106.03,
-    "zn_change_pct": -0.07,
+    "zn_price": 105.98,
+    "zn_change_pct": -0.12,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -284,29 +284,41 @@
       }
     }
   },
+  "overall_meter": {
+    "score": 51,
+    "regime": "CAUTIOUS",
+    "direction": "NEUTRAL",
+    "dir_source": "STRUCTURE_CHOP",
+    "components": {
+      "trend": 58.0,
+      "breadth": 47.4,
+      "credit_macro": 45.0,
+      "volatility": 51.8
+    }
+  },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -559,6 +571,16 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "SEMI",
+        "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+        "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+        "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html"
+      },
+      {
         "tag": "MACRO",
         "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
         "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
@@ -577,16 +599,6 @@
         "tag": "SEMI",
         "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
         "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
-        "url": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-        "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
       }
     ],
     "zh": [
@@ -596,14 +608,14 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZNEg0Wm93VkxFUnh0aUxSalNOQmJiVlhRSmdibU8wdUs3SF9XMWtVV1E0TTB5akdIbnR5VHUxZHBEdnAxY1E2MUZrWnJFY1I0QUdyNUVpODFLQ05OWVlRVV9zTFRQU0gwaU0tSEY5Zw?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "三重利空砸盤！英偉達夜盤大跌近5%",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQalhFczVOTVJsdjZ3X0dWbDZVRy0telNydWwzbzJIMElxRDdVZTh4MUlsdU5PZmhXNjZIUGk1VlhleTc3QVdURmtpdlFGSnh0alBiUlF4dHVhU3hINFFSazMwNlFYMWNtNDNtRlZTSGpXaGQ3UjRvYlEzdUFNTkZyQkVueVRxRDJuaHZCQ1E3Um1xZw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "摩根士丹利策略師看好美股 認為標普500指數強勁上漲路徑清晰",
         "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxQWDh3NHhzcU55RnNlRlhIWXVoTDV0ZlU1eng2Z1ZWeUhkSjdsT1VkQmMtLTRPNjBTdVdSRHRsamhaU2phWWxqNVBnRzAyazZobTNQbjVpekxYM0x1T3lyRFJ2ZnQ4SUYxNUpFM0dKdmFqT2MwY1RvUWNiTV9uY1RTN05JTkZncVpqc25manp0SDluWGtveVhNdEFrdVVURXppNkdFN1h4ZWgtVkJrZ1hHMWd0VXd2MEkxNFhId3NiQy1KWlVlYlFObEFmVnRnNDlINlBKVjN3ZndhVUxwY3JQcERWM0FaeXJoMnNDZzlBQVowa0MtU2QtSWN4bVRWSFhvcjNlOUQ1R2NnQmVNb3NFcDh3NTd6dENRNjQ0Z2kwaTZteExwNkI5Nk1MSE1keG50NkduR0xUbTJkQXBJdVY5LXJHQVlFWUdabEtPRGs0UUdQMG9KSkpZTkkzaWd6akdNQVh2VUU5VUxPSnU0cXo0X2RvbHQ1VWJsMGZaYVNPb2VtZlJxZFpxQ2tiXzd4V1pMSzNJY2ZhZ1cyZE0?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "機構：OpenAI借GPT-Ada自主編寫軟件棧繞開英偉達“軟件護城河” GB300性能反超Rubin",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW5tcjJIX1RLY215aHpNeEZIRXV1b1k4N0ZGdFBJZ29SREFsX0pzS2hNZkV4RkRXWEZNTlp6SVVkZzJIRVFpS2UzWUE2UV9Zc3k1Unp6QmdRekJZQWNnMzEyeldrV2FrMUhqMl9mOUVzaWpHNnFFZGIyVWtVbVZyMk5ZWDloQ3FrT1E?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -612,13 +624,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
+        "title": "期權掃描 | 字母股成交量翻倍；英偉達以508萬份合約居首",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3V0YndHXy1Uam1sSXkwT1ZmcjZFdzR2WkR6NFZlWGRYMDNLM0pRa19MN2FQbUg3MzVmc0lDMVpDNW94M0llZm1ISkNnTHI0aGhFLVVWb1JZbHlac0NwX3ctNy0tMi1YT2R4d1hYUGRoUlZzVm02cWw5WEFPVUZjd1VFckliLWFseUxkMV9GN3gxa3lxalM0OVctc2oxUXd0WmhZUFlxc3ZVVWQ1S2hMdGQtdm9UdGd6OHc?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "【美股期貨】英偉達NVDA夜盤跌近4% 道指期貨升99點、納指期貨跌0.6%（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQM1hiRWowTmZHOWpfYWhNRGRPNWMzOFJfOGc2R3dOZkV5VDR1V1pEbFhoNkE4VW5jT3laLURfel9EdzFyWWZtc1E1cG9NZmRkX3ZLQ255RVdxekhYTXRaMTFSZjI2QXVDNHFqOVpGQkc3Y2Z1UEdvSk5FZlZjVWV2VXBuNEdUT3Q3RDBQVDJNVng4NUV1UkoyaHRiNzV2My0tTTFVR1cwZnN2ZmQ0bXZidTg1UG9Ub3NpSkdYWUhUbEEwYmQ1ZDdTdHhZcUNYSWQ3VW03LVZJcllmRVl3bllxLU1yTmk4QVlDRHJVb3RaclhwNEtYLVlHcDFHNTBYUDliUE5FUFR3c1JjeHo4TmF5andqa1FiUGhkZTVlLXh0eEh5aWwzZGplWHdHQ3JGc2hqcXNMSFUxa2lkYTNyRlIzUG5OeVRaOFNvRjJvTjNuOFUzc3VzZFFuZVpRU0p6WkVWM2JCM2NXTHFiYmc3X0hwOFRpUVRiVGFPWGR1ZE91T3hRMVdIZDd2eUtmZklxc3ZmWEFwZVdqeC12U1BqTFhhUjZYMjJVOTVwbGVTTEtjVlE3Zll0dWQ4U3BNSmw5R3N2Yjc3ODcxbERsX2pYNkItano4UmE0STdpUklyRDQtNXg?oc=5"
+        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
+        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
       }
     ]
   }
