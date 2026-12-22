@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 21, 2026 · 09:30 PM ET",
-  "updated_hkt": "Dec 22, 2026 · 10:30 HKT",
+  "updated_et": "Dec 21, 2026 · 10:21 PM ET",
+  "updated_hkt": "Dec 22, 2026 · 11:21 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -135,15 +135,15 @@
     }
   },
   "nq_futures": {
-    "price": 28156.0,
+    "price": 28160.25,
     "anchor_1600_et": 28184.0,
-    "change_pct": -0.1
+    "change_pct": -0.08
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.92,
-    "zn_change_pct": -0.38,
+    "zn_price": 105.94,
+    "zn_change_pct": -0.37,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -192,27 +192,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -495,37 +495,6 @@
         "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "SEMI",
-        "title": "英偉達股東推動降低董事罷免門檻美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa29KOWJNUmgyclpBQXJ3VUFiYVppX1l5S2hybDQ0QjJkUEhaTlFVVTBCN19GZXowQnBlMXJuYWFRMGFnR1JSaThudjU3LXFpanl6cV9BektULXBtajdxWGxxZXp1dk1iY1FHbFk4QlVRbWxPZHQwZ0tDNUtEUjM2R3ZTSncwXzIwVmc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳年尾信再向英偉達員工致歉：我辜負了大家 將盡力贏回信任",
-        "url": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPd0ZDSUJYd0JSLUo0RmhJQkw3QVRUbnRCd0FMUnJFVFA3ZE8yUGNZZVRmVC03eDBxRlp1UEFKdjRVa2xNZWpvTDJ0WENUbExmSkgzNWdpUE82aDdaYWdNbjdzbUpqSFB0c1ZRc01GMTZqeUxDQVNfQk8zdHU0amdidGNVS0dRX1lnbWhjdHVaRk1fRTdUYndEVnNrWElBREliZ1FrX0FYSzdza0lnTTNhUmFPa0RGNlhLSzhEd0RxM3BmRDdzbVJLdHBqMDFMVnhpZXRraW1HZGRmZ3VzMzRVeTBtSWRVZF84aEVRQmdCX1QyTkVWQ2w4SWVCSjF6bkFDOG5QWVdvVWVYQW5EOF8tVUpJUENFaGNwREd0TW5tQlp1bVBCOUVSZFZiZk13dUR3d0xSUVN6RmVCSkhGbXZHczNKaW43QUktSUI4NHVCam8wU0FzQUc3clI4cDVuQXpGdVY5UVRpaHlUTy1GM2VuSUdXcVRPSWNyc01DVWhybVJaUGk3Qy1jZm41Uld0ZTNWNGRyVGROQW1BbE9SNHY1bzJ3eHlNTC0wUUxYbGJnVG9nZ0dyWWdHSjFmeTN2NE9uUzh6cVhxMnc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "今日我咁睇｜美股連升港股反低開 晶片管制法案添壓 恒指仍要跌｜小編苟豪",
-        "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQMEFvY1pYZXVXbDlpZUJPUUsxakwyRFYyM0ppajJlazh6S3pPbm9KRXA4WWhHQlVIUENiZ0JxT1pONzVERFNJNFQzU292VVExc28ycWQ1MWVESDZHU0dLTHpMSzBSbTRUTzFuMUpXczQ2Mjl0clF6cWV4UXNmdDhrdTJnbHE3ZktlTXBlUE1DYjF0dWoxUFZ6ckVhQmtfSndyNFlHMWl6UmZzY0xFbkhaWW5UMS16aFktRFFpdWRDc2FOQWozaWctZDlRWE9uSURONUVFMk5nVEVkN2Fsd3l3WUZBOW56SjZsbm5sYy1xVFRsNGpBSDJSd2pTc0xNc2llWHM2VVU1cmg3aHhTRHNVZUV2M3RmY0h3eVB0UUpQanRUbVpaOHZybUdyQ1U4RDZ6NnF5MmNtcHFLQXI4akZTb24tWncwaV9EM0RhV1RGbWFNWk52V3ljZ0VnRzUwbF9IRkFRZkRlTjk0NW1wanRvQVRjc0wwRm1pZm9vdEtUazkxWjhUUXVhUXJ1Q28xRGZNTnc2eWtVLS02ekMtRUV0Q3hBb0k4alo2NGpQNm9nWWxBREdCWHA0VXdVZFl4b0d2NlR4MUVBc2xyUVVtaWFzWk1lN2l5RVE?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股連升4日 道指高收225點 納指重上25000點",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3RCUndaM3FFaVBRUEJKakFGZ1RfUnNpUVNjRVp3QmROQ3FRODY3eXVWeGpwb3ZPbUpkSXhTV212eXUzeTN4UldGSlRuaFlKZFFUQ1BaZWV4Rl9yX19aQWpzN1daN2dDMWRpOWc2VQ?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "投資無疆界(22/12/2026) 科技股領軍美股四連升 納指重上25000點",
-        "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOUDZQOXhvTWdBeFAwTGZOVHFfV0tmNmdhVlptRmJVTnc3ZVA5TEFtMGViams3Wi03N1RGd29hVjJfZ2xFWmVMNElpTkdWZUtsWVVJdWVvZWlVcGllNFljWnBTZ3M5cmx5S1N6MkNXZm9MWDRNUk91OTRDTEVXN1NWcjNxbHo3empMWGswWm9Bc0M2Xy1HM0ZCeW9XQ2hjU25md1pXMUd6anA2N1BSMU9QNHNVTHJDRTJSNDZUTUVqbVlERVF5XzFRUmMxN090MkxyLVJHeGw0c2NORlRocGNxYllHMm1xMFRCdmZ3ZnB1S0xxVzdwQ09jYV95cURrLWdCWEtUYV83dUpIc2Q2RjBGU1R2SnJJRVBuQ05SS0M1dHdtZmk2SElhRUxlY3BReEdIV0xCYm9oMzBZU2Q1WnU1WnVvelN6SlF5M1pCLThvb1dNb3VscldIUWhhRnlWdkUyWmdFWndQNWlHTDBYN19vYUdLeWNZczFnM2ppb2tn?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳致函英偉達(NVDA.US)員工致歉 承諾將努力不懈贏回信任",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcDNDbmhXOU9RdDdPekNScmhlZ2lZOUpnZ0pwZUFfa2JGVDUyXzNQakJOWmlfTFYzd1dBalVoajlqYUlKSUh3WThOcUY5aDNVSzdocjhBN1cwc2tzTUZhR1Q1RHAtOUZ1ZWhpekpDSjJhX0xMMXhnV2pfNHUtZ0xtTjBhcWdVTTVkeDJ3?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
