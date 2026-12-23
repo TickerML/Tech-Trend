@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 23, 2026 · 05:16 AM ET",
-  "updated_hkt": "Dec 23, 2026 · 18:16 HKT",
+  "updated_et": "Dec 23, 2026 · 06:11 AM ET",
+  "updated_hkt": "Dec 23, 2026 · 19:11 HKT",
   "qqq": {
     "price": 669.74,
     "close": 677.99,
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 266.15,
+    "price": 266.25,
     "close": 267.59,
-    "change_pct": -0.54,
-    "return_1m": 1.14,
+    "change_pct": -0.5,
+    "return_1m": 1.18,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27821.5,
+    "price": 27848.75,
     "anchor_1600_et": 27822.75,
-    "change_pct": -0.0
+    "change_pct": 0.09
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 3.1,
-    "zn_price": 105.97,
-    "zn_change_pct": -0.01,
+    "zn_price": 105.95,
+    "zn_change_pct": -0.03,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.76,
-    "change_pct": 0.04,
+    "rate": 161.73,
+    "change_pct": 0.03,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -7.8
   },
   "vix": {
-    "value": 17.26,
-    "change_pct": 1.53
+    "value": 17.21,
+    "change_pct": 1.24
   },
   "vol_history": {
     "dates": [
@@ -1057,7 +1057,6 @@
     "history": [
       37,
       37,
-      37,
       36,
       37,
       37,
@@ -1078,6 +1077,7 @@
       51,
       51,
       39,
+      39,
       39
     ],
     "regime": "CAUTIOUS",
@@ -1093,23 +1093,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1366,7 +1366,7 @@
     "en": [
       {
         "tag": "SEMI",
-        "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
+        "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
         "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
       },
       {
@@ -1395,37 +1395,6 @@
         "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "SEMI",
-        "title": "輝達(NVDA.US)於2026年展開700億美元投資狂潮",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRk04eWFvQ3ZaYllUMi1pc25GTW1wRFh3VDJQYm51ZU9jb3NLV2NmOUYtQV9hMjZRX1lEX3Boa1dMMW1HdFhlZ3l6RFR3b1VEd0UtZV9wZjBlUGxPR1ZnaWI1c2hYSHFZN0pJUHlHUUZWcXFzXzBNWlBSU3MyTmQwdjd6NzY0MzFqZEc0?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "Nuveen：2027全球經濟增長保持穩健看好美股- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWT0RDUkVJNmlsOC1oRVpNekZtdTRGcjRXNEVYN284dHVzUFFUSUtjQk9BNUV5Z3YxUGs5U1ZNNkJxT05TTDc3a3NIRHV1UGxJSjl6bzRNQW5TSlJKSkdaa0M1aEZzajd0YjFWeHl0cTZkYkhpX2tz?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳首受訪曝英偉達成立臨時團隊 制定接班計劃防意外",
-        "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNNzFQRE9UY0U2cUtrU25yQ25qMHZ2djNXQ0w4bW93alJhYXFaeG1JRVRMMG55VVloa0hmakFaTGZaREgzSWdUMjU2SHY1T2dIM2V4U3JkR1VfTkhnaEdGRGhQa2FOYXkzc2RhbWJSZE5qWTFzelRTcmFDUmUtMjlLT1k1RVVhRFJsV2tNbnoxZEdSX1gxMTlmUFRudkl3MFo1MGJzX0NpMWNrRGlTU1hOME9Zb2FYVjZXWG1yQ1BQWmtuYkdCQjljWG1faWZCdWZxcDAweGxxb21VRUpBU1hiYXhJVlFLeUVtREVRdWpzZXZvbU5rUF9jeTJtWDY2VnA2Z2tSM0xGUEJLblphdFo0REEySnNQbHhOYWktWGZ0UHNaS1BsWXNNQWlUWGs4X3JEWmwyR3B1TGJwX25XRzYyNVR5ZG1udkUxNmFEcFVTSzh4MU5ZRTg5VE5xQU9hV1IwSWI0TnVnWUxWUW9zQUFsRTdmSHVpb21FVTVuSnd0cGptX0lmeHVZZmViT2MwQWVjZktLTm11T0xnZUpUYi1vcmhkTQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "「這不是商務部長的工作」：盧特尼克為輝達晶片案怪罪誰？｜Whatsnew",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVNzYzVnLXJxVG1fUDl2VkRiVmd4ZEhCVEZ5eVItZzNxc1JBWldpdFF3UlkyMHBsSGJSZGV5Ymd4MURENUdXeXl2TC1GUkJuNkx4ZGdpX0VXaVdmSTVDMFppUi0zOE9FMW9nVjYwRVJBaUpSeE9IYTlqYVRSRUJkcVdwWkxCZUtuVGpV?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股回檔恐迎熊市 逆向投資策略逢低尋找安全邊際",
-        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSFpIdVdUUDc3NzZSMzF6bklPQWZqb1hVZnFDdV9fMlM3N1Y2dmFzajB5cnhhVU15blp1UnhzTXFHaGprWUFmaDJWYUgxcnRWZGtyck91SGp0RWlvcG9uQ0EycVBLZWN5cGJCeTNKY3duODJnSTM2N3A3N2tBblloYnJWVnBUZkFoYmlqanIwZ216T2RHYmlBb1dZNlQ1WGhqT1B1TF84dFViMDVOWjZtZ3FKNVdMcU9Dem5kcVpRdHVpT3ZySElORXlUX2x4ZHk4LTdoYThwSS00Vlo5YzRkQ1djOXMxaTk4bjl2ZDJqam92d1NvcVdMTEtXQ05xd2lRQWR0Tnd0Sk5SRWl1TmtHTWZ1dGlubnhfOUtZN3JVSDZKV1lIc3Q3Y2xYbEZ6SjJxUzhfZ3hzUUtIZ3lRd1F1QUFpUE4zQ2EzNEN6bnowR2Q2U0hnTGluU3hWaDFMMGxkUmFEOA?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達2026年AI投資700億美元分析師稱2027年或踩剎車",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1JIc1RRRFFjbm5pdHZaT2hFVVZRVWRQUVprb1gxTk9UakhfM2lQUUc1UV9Uc2VRSV9JUkpIU3Fjc05nNkx2enR2TEdoTkphNDJNRENPektNVHBOVDdGUjJHaVBpN242M1plclNGTzhnTXdUeVViel85Z2VzakVRSE4ydGJYcm9WVFE?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
