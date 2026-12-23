@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 22, 2026 · 06:44 PM ET",
-  "updated_hkt": "Dec 23, 2026 · 07:44 HKT",
+  "updated_et": "Dec 22, 2026 · 07:17 PM ET",
+  "updated_hkt": "Dec 23, 2026 · 08:17 HKT",
   "qqq": {
-    "price": 670.61,
+    "price": 669.75,
     "close": 669.19,
-    "change_pct": 0.21,
-    "return_1m": 10.41,
+    "change_pct": 0.08,
+    "return_1m": 10.27,
     "ema50": 671.03,
     "ema100": 683.05,
     "ema200": 675.24,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 668.68,
-        "breakout_dist_pct": -0.29,
+        "breakout_dist_pct": -0.16,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -1.08,
+        "breakdown_dist_pct": -0.95,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": 1.19,
+        "breakout_dist_pct": 1.32,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -1.08,
+        "breakdown_dist_pct": -0.95,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 52.42,
+    "price": 52.26,
     "close": 52.08,
-    "change_pct": 0.65,
-    "return_1m": 27.23,
+    "change_pct": 0.35,
+    "return_1m": 26.84,
     "ema50": 55.74,
     "ema100": 60.98,
     "ema200": 62.01,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 51.94,
-        "breakout_dist_pct": -0.92,
+        "breakout_dist_pct": -0.61,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -3.34,
+        "breakdown_dist_pct": -3.04,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 3.66,
+        "breakout_dist_pct": 3.98,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -3.34,
+        "breakdown_dist_pct": -3.04,
         "bias": "BEARISH"
       }
     }
@@ -191,27 +191,27 @@
     }
   },
   "nq_futures": {
-    "price": 27865.5,
+    "price": 27910.25,
     "anchor_1600_et": 27822.75,
-    "change_pct": 0.15
+    "change_pct": 0.31
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 0.1,
-    "zn_price": 105.94,
-    "zn_change_pct": -0.16,
+    "zn_price": 105.91,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.62,
-    "change_pct": -0.04,
+    "rate": 161.53,
+    "change_pct": -0.1,
     "regime": "CALM"
   },
   "vxn": {
-    "value": 23.72,
-    "change_pct": 4.49,
-    "pct_5y": 56.9,
-    "slope_3d": -3.39
+    "value": 22.7,
+    "change_pct": -3.53,
+    "pct_5y": 50.8,
+    "slope_3d": -7.8
   },
   "vix": {
     "value": 17.35,
@@ -466,8 +466,7 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21",
-      "2026-12-22"
+      "2026-12-21"
     ],
     "vix": [
       13.6,
@@ -717,8 +716,7 @@
       23.77,
       20.38,
       17.39,
-      17.0,
-      17.35
+      17.0
     ],
     "vxn": [
       17.38,
@@ -968,8 +966,7 @@
       30.5,
       27.11,
       23.53,
-      22.7,
-      23.72
+      22.7
     ]
   },
   "breadth": {
@@ -1009,9 +1006,9 @@
     "alert_2sigma": false
   },
   "strategy_signals": {
-    "iv_val": 23.72,
+    "iv_val": 22.7,
     "hv30": 38.4,
-    "iv_hv_spread": -14.68,
+    "iv_hv_spread": -15.7,
     "vol_regime": "CHEAP_IV",
     "credit_z": 1.71,
     "credit_ok": false,
@@ -1032,8 +1029,8 @@
         "inflecting": false
       },
       "vxn_pct": {
-        "val": 56.9,
-        "slope": -3.39,
+        "val": 50.8,
+        "slope": -7.8,
         "extreme": "NONE",
         "inflecting": false
       },
@@ -1054,8 +1051,8 @@
     }
   },
   "overall_meter": {
-    "score": 37,
-    "delta": 0,
+    "score": 38,
+    "delta": 1,
     "prev_score": 37,
     "history": [
       51,
@@ -1079,7 +1076,8 @@
       37,
       37,
       37,
-      37
+      37,
+      38
     ],
     "regime": "CAUTIOUS",
     "direction": "DOWN",
@@ -1088,24 +1086,24 @@
       "trend": 18.0,
       "breadth": 45.9,
       "credit_macro": 45.0,
-      "volatility": 46.7
+      "volatility": 51.8
     }
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -1113,8 +1111,8 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1366,6 +1364,11 @@
   "breaking_news": {
     "en": [
       {
+        "tag": "MACRO",
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html"
+      },
+      {
         "tag": "SEMI",
         "title": "Trump leaves open whether he’ll sign AI chip export control bill",
         "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
@@ -1389,18 +1392,13 @@
         "tag": "MACRO",
         "title": "‘Two birds, one stone’ — Cramer says these 2 networking stocks double as cyber plays",
         "url": "https://www.cnbc.com/2026/12/21/jim-cramer-says-these-2-networking-stocks-double-as-cyber-plays.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-        "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
       }
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "科技股大失血！美股四大指數收黑 費半重挫4.57%",
-        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPclgzWlk4bUdsU3dTNHdQdDJBVUsySHd3c2Z0WUktRFlTOVh3c0dMbkgzQTdMYmlFeUdsTFkya1VuMlBFVnRZVW14WjcxcTZzLVBweWlQSF9KWVBaWDdjZ2ltZm9LazVmUUUzVVI0WXh4YnpjMjhyTVhIV3ZfRjlLMm12djZjWXVDQnlHNWZLX0dnTlRFRnZ2NmdWdWZCcDVuTE9IQmJ2aVJTZ3JvbXc5M1BfVnlvczVpa3EybElIWkVZMWVxY25ROVBBVjhDT1hwQkVSUXFZQzNxTzRMNjI1Sk9ZR3FjQTludEgwRWRfdkNUTDFKY21PeDBzdU1kN0lSM1l2MjQ5THFhMlBaRnlGbkN0QTBGSUxFYUF3YWkyWklvdGdJWnBpWVY1bVRqVWRzSkRMMm0ycUVrTTg?oc=5"
+        "tag": "MACRO",
+        "title": "美股回檔恐迎熊市 逆向投資策略逢低尋找安全邊際",
+        "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSFpIdVdUUDc3NzZSMzF6bklPQWZqb1hVZnFDdV9fMlM3N1Y2dmFzajB5cnhhVU15blp1UnhzTXFHaGprWUFmaDJWYUgxcnRWZGtyck91SGp0RWlvcG9uQ0EycVBLZWN5cGJCeTNKY3duODJnSTM2N3A3N2tBblloYnJWVnBUZkFoYmlqanIwZ216T2RHYmlBb1dZNlQ1WGhqT1B1TF84dFViMDVOWjZtZ3FKNVdMcU9Dem5kcVpRdHVpT3ZySElORXlUX2x4ZHk4LTdoYThwSS00Vlo5YzRkQ1djOXMxaTk4bjl2ZDJqam92d1NvcVdMTEtXQ05xd2lRQWR0Tnd0Sk5SRWl1TmtHTWZ1dGlubnhfOUtZN3JVSDZKV1lIc3Q3Y2xYbEZ6SjJxUzhfZ3hzUUtIZ3lRd1F1QUFpUE4zQ2EzNEN6bnowR2Q2U0hnTGluU3hWaDFMMGxkUmFEOA?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -1408,9 +1406,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ic3ZXcVBXY1JsNnk1NHNIVjBmSDBrMGEwM2Uya19ScUxYNV9ZQnVtcngxc3FJcUNUYU9HNkY2b1FvSmpra2dRUFJvVW1NdE9uUE9OdzkzQzl1b2ktOUQ5eEpVRzlIS1ZlUU1xZDJRWQ?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "隔夜美股 | 納指終結四連漲 費半跌超4% Anthropic(ANT.US)跌超7%",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaUl6N0RsSVNrbVQ0LWdYN0ltU2JBaUxtc2NOSTV5WUFteFp6NUE1V3pyNUJBeTFWeW52dTNvSWpnYVBQWi01RHJTaW1BZl8xMzNmTzZxVGNseVJRUWQ0N1BialJBR2E2cUFQN2Q1QmtLMGFMZV9ZdFZCS2t5Q3YxSVdKazhPSS1JdHF0SjFsaDNfcGNzNTFmSWw1cG1PMmFJT05F?oc=5"
+        "tag": "MACRO",
+        "title": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR3N5NW9OMjM2WVUydUV0YkJlcUlMT1Y4c3Z4c3BlUWNibUxldFBNLVhTNFFnVkdFb0VNanJScmF5VUw3VXNjc2pxMjNjeExWVDNzYUl2WEkwZmw2QnJoWjJuaWw4bDA0SzU0d3VyX25hRmhWa1Z5b05Dd0luQXhYY0RqTGlXbE40TXc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1423,9 +1421,9 @@
         "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNTjRGaW1JRHBSWUozOEcwZlJ5VkctSWNYd0RhSUFzQW0zSE9XN0NsYnEzYURmVnptb21sNTJsRkJEOF9sTWVDeFAzeUVaSlVMV0FLR0g2S2ROSTVsTW9HekpJNWpTTThYZGxUTVl4SkhsUHZlVUpwNkZweHlnUEFPTkFfcWJRR253ZG9qdmlVN2N2QWVuUDl5N0F4WnlrMEJ0UTZyU05vSkZ6cE1MV1hDVlVYVjlNOU4wSm9hS0dqOXZlYnFRb0R3YUo0RWVIX1NBN0VOd2Rhc1dESTB6M2RCSVJHNDlDc0FuUWk0cXhDc0QyYUQ1bkxFNnZjcWFQT080RHhDS3pqTDFnRW0xekxOaHNTM1NPZk9KQTNvODZoZWljdklWUmJnY0xXcExuQzBYTTJlU0xEcVZ1NklIaE1xZkJwdVJmSUdtRWZ4M0VRRGpydUJkUEh1X2laWVlJYWROV190TUNwUElxc0tSa1k4MHJoNmNjZDYwTFczLUxTOUVIQ21zbmJ6dlVzUmlMbl9XTlNRVHBMTlRGS2IyT1JIU2Jkb1BVenNlSGk1dmMzM3h4dkxKZmpYQW0zVktNQTloQjJva2dBNUpzQ3M?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股收盘光模块/高速互联、半导体与存储普跌，Coherent跌超12%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1EZ3gwV2NWMlVkdG94SUZDM3JSU2JhclFuRU9rYU1VQllfLTNsN21RMDNGUC1lTTR4c1EweXlSOUEwWkYwNTFrbVkxZ19oSk9fSTNoaUpUWlQ2SExTdmcyY3dxcUd2Zw?oc=5"
+        "tag": "SEMI",
+        "title": "美股結束4連升 晶片股拖累納指跌約1%(曾惠琪報道)",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xalBfQ3FPNW9NNEl5NkhMNlBfOUREYXhQWkx4amVQSTRwaVdMSDE4MHo3Y1U4RWI3SEhiX0l5czNyMndFeGoxenVuWXZpdUlPbjNiZTNHdXNWZ2ZSTjR5eERVZE8tcFE?oc=5"
       }
     ]
   }
