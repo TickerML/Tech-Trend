@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 08:38 PM ET",
-  "updated_hkt": "Dec 23, 2026 · 09:38 HKT",
+  "updated_et": "Dec 22, 2026 · 09:28 PM ET",
+  "updated_hkt": "Dec 23, 2026 · 10:28 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27805.5,
+    "price": 27664.75,
     "anchor_1600_et": 27822.75,
-    "change_pct": -0.06
+    "change_pct": -0.57
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 0.1,
-    "zn_price": 105.91,
-    "zn_change_pct": -0.19,
+    "zn_price": 105.92,
+    "zn_change_pct": -0.18,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.66,
-    "change_pct": -0.02,
+    "rate": 161.63,
+    "change_pct": -0.04,
     "regime": "CALM"
   },
   "vxn": {
@@ -1055,10 +1055,9 @@
   },
   "overall_meter": {
     "score": 50,
-    "delta": 12,
-    "prev_score": 38,
+    "delta": 0,
+    "prev_score": 50,
     "history": [
-      51,
       45,
       39,
       39,
@@ -1081,6 +1080,7 @@
       37,
       37,
       38,
+      50,
       50
     ],
     "regime": "CAUTIOUS",
@@ -1095,27 +1095,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1416,18 +1416,18 @@
       },
       {
         "tag": "SEMI",
-        "title": "黃仁勳：英偉達已制定緊急接班方案 但自己距離卸任尚早",
-        "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPV1VkZGRSelVNWFhfNkdkdWh4QkZRVHhxUzVtQzRJVVo5QllWaExxRWxDWGpjeEdyYzl2a3M1WlF2TGVrdkt6M3JhNE9yb2ZHN0JwNUdQNTNwZmxfenlYWm45aFQ5MTVtczBJTklGWlFXZk5rRFZUZlc4Skl0X1hxSkJGZHk4OWliWEN6ZkNuOE5hV0x2T1YtUFhCX05TSW9nZEV2WWM2NVA4M05kNzRzSjRHS0MyN1NUQUZpbE55S1RIVGRsUkNtQ2lTOXhBLUR0QVV1V0M5a0I3UDJTYlFzTU9oc0l0UHJzNmtfWmE2NjRvQ1hLTVAwN2Q0TFVrVE9ad2RJNFU4TUNzSGJGelBoV2hNd0lfcmlaWFNXUjNwM0g0U2lrWVB4Z2dEakFmTU1qYXlaN3hSSU1tNVJxUEEzajFQTThIejdwem9pZHVhVWlsMHBIVWFEaEI5dFhHUWhaaktHaGpMbl80TG5ZZEQ3OGRENUJKaVhlZEhXUzJHV3BqdUVpc25fejQwR3cxSlVTRk9qVXRaQ1Y?oc=5"
+        "title": "黃仁勳曝英偉達設緊急接班團隊 防意外自嘲「最近像被巴士撞」",
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNRWhCbE92QmNuLUpoNm5ETjlZczdzaFZDb3RjMm9qX3p1QWdINkZvRHI5WHNCX3VtS2lOSEJJdGFPRDVlZE5rR0NCOUFfMkZwRFFtekFVQmtRY1ZwaFhyT211WDRQY0ZxNG1CT3BMbUN0Q296bXJCaWp4bDkwMDVjV2R4NDc3ZFh3ZEM2NlBsdVBFdFAwN2Y4cHp2d3RkTDVLYmloUDlUNG9ZM3ZmcnE0WFQyMGlHYXdpS2tYbHdpOUx6SVlybXcwcjRHemJNN2MtVVRNTTRpMk9ialpUNDJFQlNxOGVGMGFkeGxWcW1zcGRFc1g1QzRubzRaZktBenloZl9zNFllOHdNMVAzRXVpWGJNS1o0VmNDb0wwZUM1OE5wMDMyeDdqT0NGbkFGZ3V3NVNjcDRCd0g5ZXJHM2JqcFl3b2lHMndULXl0cHY5NjVvM3dVMHU2b3dRLWo3Mko5ZjhIRkRwZjJ2T3NqeUlIZ1cyY1QwU2xXc0daZlpxYkdvV0sxQkJYaVRVU29aNnVKaVpvM2swcTZqVnRtR2czU2NhUU56VlNPLUI5VnpmZ3k?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "輝達被標普全球下調信用評級至「AA-」",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVGgweVZjUDZkRzZuZFR4U2wwSWdDT3lXcXBiMWJVM0FFNE0tSU12UTFISUVKcngwTV9MdTJmUVY5bFdHZWtBR1NCX1NMbHBNMmZ1VzB2d293V3hhSU5HMUhZa3hEenotbmJaMGo3ekVRM3FZV3cxZVVMNndOZkl1cmwyQ05tUW1JSzNVMkFfSV9XYmVHb3F0ZUJOMW1SdzBRRnk4bjkyVmFmQkttZ0NNNjBlU0NaTGlQdHFJb3ZVTHU5MEd6cGU0dzRNT0hrMEduUHZwZFlSb2JHMlJoVjlZQTJ3SnVtNG1sLVRVQ0pGYzNaQQ?oc=5"
+        "title": "輝達遭標普降信用評級 股價瀉逾5%",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3NXR1M3J3enI5WUJnRDUzdHdEelpJcUxMY3hvWWJFcmNDNHEzbEdiNUJObDI2cEF0MlJ1ZG9STVFIVzlVRDVkOFQtOThjdzFvaFh0MmZnbC1ETGRiS2I0?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股走勢丨納指收市跌1.08% 輝達Anthropic捱沽",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IRkR0dmVQeF91UVJXTVZaR1p5cHJxRkd0MTZDQk1XYUdHMU41d1MteE9KeFAwYXJIOHlkOFJVX0ZUaktqWG9jX1FhYU9jaThabi1QdzlYaldvS3hqNHhB?oc=5"
+        "title": "標普下調輝達信用評級",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWZUVTlGZDQ2UDQ5RTNQSC1OV0RvTXhZdnNLNHpxcmRYUDk4TFFqV2I1MjhhU0NFaWc2bS0wQ2YyaEI1a2FvbVBMU3BZY0IyazgteFNrMFplbW5aWkJKdi0xZU12MzR5a1NteldEdm5abFVTVng3ZVhaQnIwZ0tXS2t1a2lsR2Vsc28yeXM0Y242Szd2bFRDaEJPOGIxemNUOE9NUHpnbThZcW5KUW1RVDVuOWhhempCXzlPT2kwZ0FRQjBDWlE?oc=5"
       }
     ]
   }
