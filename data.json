@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 09:28 PM ET",
-  "updated_hkt": "Dec 23, 2026 · 10:28 HKT",
+  "updated_et": "Dec 22, 2026 · 10:12 PM ET",
+  "updated_hkt": "Dec 23, 2026 · 11:12 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,9 +191,9 @@
     }
   },
   "nq_futures": {
-    "price": 27664.75,
+    "price": 27645.25,
     "anchor_1600_et": 27822.75,
-    "change_pct": -0.57
+    "change_pct": -0.64
   },
   "us10y": {
     "yield_pct": 5.01,
@@ -993,8 +993,8 @@
     "mcclellan": 3.1
   },
   "fear_greed": {
-    "score": 54,
-    "rating": "neutral"
+    "score": 44,
+    "rating": "fear"
   },
   "credit_stress": {
     "ig_oas": 0.96,
@@ -1038,7 +1038,7 @@
         "inflecting": false
       },
       "fg": {
-        "val": 54.0,
+        "val": 44.0,
         "extreme": "NONE"
       },
       "qqq_z20": {
@@ -1058,7 +1058,6 @@
     "delta": 0,
     "prev_score": 50,
     "history": [
-      45,
       39,
       39,
       39,
@@ -1081,6 +1080,7 @@
       37,
       38,
       50,
+      50,
       50
     ],
     "regime": "CAUTIOUS",
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
@@ -1405,24 +1405,24 @@
         "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxQSFpIdVdUUDc3NzZSMzF6bklPQWZqb1hVZnFDdV9fMlM3N1Y2dmFzajB5cnhhVU15blp1UnhzTXFHaGprWUFmaDJWYUgxcnRWZGtyck91SGp0RWlvcG9uQ0EycVBLZWN5cGJCeTNKY3duODJnSTM2N3A3N2tBblloYnJWVnBUZkFoYmlqanIwZ216T2RHYmlBb1dZNlQ1WGhqT1B1TF84dFViMDVOWjZtZ3FKNVdMcU9Dem5kcVpRdHVpT3ZySElORXlUX2x4ZHk4LTdoYThwSS00Vlo5YzRkQ1djOXMxaTk4bjl2ZDJqam92d1NvcVdMTEtXQ05xd2lRQWR0Tnd0Sk5SRWl1TmtHTWZ1dGlubnhfOUtZN3JVSDZKV1lIc3Q3Y2xYbEZ6SjJxUzhfZ3hzUUtIZ3lRd1F1QUFpUE4zQ2EzNEN6bnowR2Q2U0hnTGluU3hWaDFMMGxkUmFEOA?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "黃仁勳年終信揭2027兩大計劃 英偉達將「從地球AI工廠走向太空」",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQOW1VOWhXczl2S3Y1NkJ4X0J2N3ZGWmZaTEdSeXVnWGJBZWpyY3RBaThiUTJYcS1HNjJ1QnBqSlpDc1hHenZQUm91WjVmeHFNSWp5NTZmdEhFZVlGQ2liOVFhWmlkV3BzVzRhc3RlT2NhdEdockxVSmhuNEV6Yjd6ZWRKMlZ5bGtEcVZMSUdjUEpLRUEtYUhkNWNNMU1fRnpXWEtWSEpQaE1zaTBONFhOMFRtNm41QmFRVHpkZFdxY3N1X2Uydk1haUNFWDZPMWtJaElFcV9lVW1aQ1ZzLVZiRmV2YlViSkxZeXdLcXhKZ1ZaY04wNnQ5TE9PazcwMndwRHVPem5VaFNfR3dxRzZRcE1mWGdEOUxtbHVHZG82ZGV3aVFYZHVsYVZMbkJnYlB6Q2pwT1pNckxMd2NvQXFMTlpQS0xDMWU5NXh2MURERDN1bW9pSDlvLWVYWlFYbFJxRHZSQXE2U1RHa3poeHdhaHZmcklUdHloR3MtSXlQbjFRdmk4cXFHd3lRRF9KeU41R2ZDTE0wM1kycDd4NXU4Sw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "《大行》花旗：2027年外匯展望鷹派聯儲局及AI建設動能料續支持美元財經新聞Financial News",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVEZGYXJTZzEwV1JjamQ5dEFHZlMzVkZoUmVfOG92bl9ac1dneWVHeU9GUTlYcldTNnY0SmpPQnVFT0gwX1pySWE3TzNOVU5zUHNjUGZUMnplQmZrdlpZVnM5bnZ2R3dlQmMxX05tdlluSVEtZTlNOXlHZWtsd3lncXZaN2xWdw?oc=5"
+      },
+      {
         "tag": "MACRO",
-        "title": "美股期貨上漲特朗普據報對芯片出口管制法案持謹慎態度美股US Stocks Quote - 外圍新聞內容Golbal News Content",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGdHYjYyeFgtYUdVaHhYVE50b1ZFTW51d2F4andJNlJlU0hzc1FGRTVwc0Y1ZFQ4eUt3VXRVa1dzb2U0TjVDNVlGTkZweEVfbFd6SFBfVkszNWZwaEVVazlScUdVTkpyYjc3SlNwV25SaUtZeDMzZDBoamstRFJQc3NIV2ZuVUN5bEE?oc=5"
+        "title": "moomoo 美股週三前瞻",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdFVNTUY0X0VHTlZmSWphNzVIX1dxVFN2RFlTQTJUNzBHd1dBRUxyUTBSa1ZZamZwcVEyV2FiNExkWkhXUmpPM3g0ekVoclZsLTVfc3NfZjhqZTVlWVQ2VWdURjltVEtuWURIZHNYSWtKR19JaWgtWjFGdWpjQVQ2S1JWc25pMmR1VjhTODVUWUxfb2pwVFhWaEpjN0ZhUHROV3ZTcg?oc=5"
       },
       {
         "tag": "AI/TECH",
         "title": "道指收市偏軟 納指跌逾1% 結束4日升勢",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Ic3ZXcVBXY1JsNnk1NHNIVjBmSDBrMGEwM2Uya19ScUxYNV9ZQnVtcngxc3FJcUNUYU9HNkY2b1FvSmpra2dRUFJvVW1NdE9uUE9OdzkzQzl1b2ktOUQ5eEpVRzlIS1ZlUU1xZDJRWQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "黃仁勳曝英偉達設緊急接班團隊 防意外自嘲「最近像被巴士撞」",
-        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNRWhCbE92QmNuLUpoNm5ETjlZczdzaFZDb3RjMm9qX3p1QWdINkZvRHI5WHNCX3VtS2lOSEJJdGFPRDVlZE5rR0NCOUFfMkZwRFFtekFVQmtRY1ZwaFhyT211WDRQY0ZxNG1CT3BMbUN0Q296bXJCaWp4bDkwMDVjV2R4NDc3ZFh3ZEM2NlBsdVBFdFAwN2Y4cHp2d3RkTDVLYmloUDlUNG9ZM3ZmcnE0WFQyMGlHYXdpS2tYbHdpOUx6SVlybXcwcjRHemJNN2MtVVRNTTRpMk9ialpUNDJFQlNxOGVGMGFkeGxWcW1zcGRFc1g1QzRubzRaZktBenloZl9zNFllOHdNMVAzRXVpWGJNS1o0VmNDb0wwZUM1OE5wMDMyeDdqT0NGbkFGZ3V3NVNjcDRCd0g5ZXJHM2JqcFl3b2lHMndULXl0cHY5NjVvM3dVMHU2b3dRLWo3Mko5ZjhIRkRwZjJ2T3NqeUlIZ1cyY1QwU2xXc0daZlpxYkdvV0sxQkJYaVRVU29aNnVKaVpvM2swcTZqVnRtR2czU2NhUU56VlNPLUI5VnpmZ3k?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達遭標普降信用評級 股價瀉逾5%",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3NXR1M3J3enI5WUJnRDUzdHdEelpJcUxMY3hvWWJFcmNDNHEzbEdiNUJObDI2cEF0MlJ1ZG9STVFIVzlVRDVkOFQtOThjdzFvaFh0MmZnbC1ETGRiS2I0?oc=5"
       },
       {
         "tag": "SEMI",
