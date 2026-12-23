@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 23, 2026 · 07:41 AM ET",
-  "updated_hkt": "Dec 23, 2026 · 20:41 HKT",
+  "updated_et": "Dec 23, 2026 · 08:43 AM ET",
+  "updated_hkt": "Dec 23, 2026 · 21:43 HKT",
   "qqq": {
-    "price": 669.0,
+    "price": 667.72,
     "close": 677.99,
-    "change_pct": -1.33,
-    "return_1m": 3.9,
+    "change_pct": -1.51,
+    "return_1m": 3.7,
     "ema50": 671.11,
     "ema100": 683.33,
     "ema200": 675.3,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 668.68,
-        "breakout_dist_pct": -0.05,
+        "breakout_dist_pct": 0.14,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -0.84,
+        "breakdown_dist_pct": -0.65,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": 1.43,
+        "breakout_dist_pct": 1.63,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -0.84,
+        "breakdown_dist_pct": -0.65,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 51.82,
+    "price": 51.52,
     "close": 54.19,
-    "change_pct": -4.37,
-    "return_1m": 5.73,
+    "change_pct": -4.93,
+    "return_1m": 5.12,
     "ema50": 55.88,
     "ema100": 61.16,
     "ema200": 62.11,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 51.94,
-        "breakout_dist_pct": 0.23,
+        "breakout_dist_pct": 0.82,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -2.22,
+        "breakdown_dist_pct": -1.65,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 4.86,
+        "breakout_dist_pct": 5.47,
         "breakdown_ll": 50.67,
-        "breakdown_dist_pct": -2.22,
+        "breakdown_dist_pct": -1.65,
         "bias": "BEARISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 266.01,
+    "price": 265.85,
     "close": 267.59,
-    "change_pct": -0.59,
-    "return_1m": 1.09,
+    "change_pct": -0.65,
+    "return_1m": 1.03,
     "ema50": 271.76,
     "ema100": 275.81,
     "ema200": 273.27,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27799.5,
+    "price": 27786.0,
     "anchor_1600_et": 27822.75,
-    "change_pct": -0.08
+    "change_pct": -0.13
   },
   "us10y": {
-    "yield_pct": 5.01,
-    "change_bps": 3.1,
-    "zn_price": 105.84,
-    "zn_change_pct": -0.13,
+    "yield_pct": 5.02,
+    "change_bps": 1.4,
+    "zn_price": 105.92,
+    "zn_change_pct": -0.06,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.78,
-    "change_pct": 0.05,
+    "rate": 161.85,
+    "change_pct": 0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -7.8
   },
   "vix": {
-    "value": 17.21,
-    "change_pct": 1.24
+    "value": 17.08,
+    "change_pct": 0.47
   },
   "vol_history": {
     "dates": [
@@ -990,8 +990,8 @@
     "mcclellan": 3.1
   },
   "fear_greed": {
-    "score": 44,
-    "rating": "fear"
+    "score": 50,
+    "rating": "neutral"
   },
   "credit_stress": {
     "ig_oas": 0.96,
@@ -1035,7 +1035,7 @@
         "inflecting": false
       },
       "fg": {
-        "val": 44.0,
+        "val": 50.0,
         "extreme": "NONE"
       },
       "qqq_z20": {
@@ -1055,7 +1055,6 @@
     "delta": 0,
     "prev_score": 39,
     "history": [
-      36,
       37,
       37,
       37,
@@ -1078,6 +1077,7 @@
       39,
       39,
       39,
+      39,
       39
     ],
     "regime": "CAUTIOUS",
@@ -1092,12 +1092,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
@@ -1397,9 +1397,9 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "Fed對美股影響有多大？高盛驚人試算標普500竟只剩3290點",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMllLdGpzc25XbGpYaFU3YVNfUXhiaDNaT3ljc3JFOFJOLTF3bDlWbTVlV3NnR2lpUkpDTmJRbzRIMzEwR21JakxKYU85d1V6VDVkWmdlYmxCUW1kOTVtSXFkbG50TUhfN0tzUmFhbEtSQTd4RGlhZjFLRnpkWnpndVNNNWM0ZE12?oc=5"
+        "tag": "SEMI",
+        "title": "美股盤前要點｜特朗普對芯片出口管制法案轉趨謹慎！傳SpaceX擬購約2500億美元英偉達芯片",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUpCb2NqdnV5d1lKVXRwOGwzaVU0ckE5cHNKTUFWeGFhenRBajU3OS1HRWVfekQ2bUljQUtFTW9GMjdIR0tEMmtWUUZCSU1kYTk1SmN1R19ZeHQyX2F2LWdZMEsxS0N2YVRyNUNDU2J4UkVuWGhpcVMweEpuaXFwdG83dy1MdVRQNlE?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -1407,19 +1407,19 @@
         "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxOUUlBY3hHeE96dlhCaUU1S2ZGV0hzdGh1bVQ0UWs3Y1RlMU9uQ0lsdU15Z0tPTVZrVXEycUlxcjQ1S0hTZW1kMlpHSTJtM2JjY25RRmZkMW14c0ZDSG1OXzFsaWF2cFVvek9wbWRySGktZDMydkl4OEdVVUNVdTRSRW5YWVNKSDNzYzRzc2xfNl9ra1VrbG16T0xDVkkyWkYtR050UktUUFRHZ3J0bndVYl9yYVVPcnA1SHdsd09FWDN1UG53R2VKYk41Y3g0MDJ2Unh6UlMzS1lvWmtMcTBwek9Qa2lXUGltZHhsekFWMWRxRlNnbUtJLUdyRlp5MjVzN0dDUlFvNm8zMGxrZHlBNDVoRVFRU1JzdEV1VlI5LUdBUUkwVFUxVnlRc0kwbjRObDNabHRXNVpER25SaXFyVXRwYmxSS3FMVGJvS240dXE2aGxIaHU3M1NJZ1JIZTNqMVpQanFTUF9CbERvQ1pyckpITTJvU05RMEkzSjNMRUtIYUtX?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "「AI央行」輝達今年砸至少700億美元帶動訂單 專家：明年出手恐更挑",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenNCMk84YkxTMFFZaDhCREszTFRFVlZNT1hwOHE0OU9SWVhINmZYeUJldlBpcDhyUzRSeGpnVU1aVnRtTEZtZzhHSVlMdmN1TFd5NTRWUF9iTGpSNWlTX3c1cFBidEJ1MXZNNVEydU5tWXRkWWRXLXY1RHVwckItLU1WSjZXblV3?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美聯儲最青睞通脹指標今晚出爐",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYl9KUDF3R2kyMmQ5NHZpcF9rVXZ1SU5zamhlNDlVVWt2YUNBamRDY2syTldUSC0wMEk2Q3VyMUtBX2l3bk9tVzJPWjRYcHE5UC14bDZQa0pnMzV5aFpkQlI1RTUyM1VoeTVQRmNRdnZ4SmxRei1Ja0FaYmRrX0VnNkFxZ0JKRXhwRkE?oc=5"
-      },
-      {
         "tag": "MACRO",
         "title": "美股前瞻 | 三大股指期貨漲跌不一 國際油價跌超3% 美國11月PCE今晚來襲",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbjR4TVNCdnk2TjNYY3lOVGIwcVl4QTRhNmhubjJDb2hPS3ZrQkRHU1luWDlybzJHbFlid094cHhlckpHMXcwYWJuOHdTVTJrTUUwdExRRUdwSmo3MVlBUEJHb0VQWTFYYXpPM3h1X0ZrMER5VzBKYktBaENUaEhaY2ZDLW1oZWJpU01iUA?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "股票期貨於關鍵通脹數據公布前上升",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTENucGdFM1gzRkpXaC10TVZ5VHBSa1dSQy1kR3VaX0YtT0daTXhpNWZyWnZ2d2ZqYWN4NURXeXdONXFjT3Y1LXJXTXVaTFJ1dTBPNzJLT3psNUhyX2hjY1oyWlRkQ1VPdDdJTnpIVVZjZFF0YS1pWkdaOExsVmhjNjhZQThqc01mMGE0?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "Erste看好2027年股市前景，上調博通及SpaceX評級",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFBhUjdjSTBad3pqdVdrTDItYTgtM0VuUTgtQThvWThzR016aV9JQTJUeXE5N293MWFJWmVZQlRiaXRQZWJCaHB5aWRuTHBEUFJTQ3ZkRXdxNGJRNUxBVTJRRXVRMzJwTGU5MDVQMW1kMGczel8yVVpSckhsbnh1VzUxQ2h3Tng4eUE?oc=5"
       },
       {
         "tag": "MACRO",
