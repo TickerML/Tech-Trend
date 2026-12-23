@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 22, 2026 · 10:12 PM ET",
-  "updated_hkt": "Dec 23, 2026 · 11:12 HKT",
+  "updated_et": "Dec 22, 2026 · 10:16 PM ET",
+  "updated_hkt": "Dec 23, 2026 · 11:16 HKT",
   "qqq": {
     "price": 677.99,
     "close": 677.99,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27645.25,
+    "price": 27644.25,
     "anchor_1600_et": 27822.75,
     "change_pct": -0.64
   },
   "us10y": {
     "yield_pct": 5.01,
     "change_bps": 0.1,
-    "zn_price": 105.92,
-    "zn_change_pct": -0.18,
+    "zn_price": 105.91,
+    "zn_change_pct": -0.19,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.63,
-    "change_pct": -0.04,
+    "rate": 161.65,
+    "change_pct": -0.02,
     "regime": "CALM"
   },
   "vxn": {
@@ -1065,7 +1065,6 @@
       39,
       39,
       39,
-      39,
       37,
       37,
       37,
@@ -1079,6 +1078,7 @@
       37,
       37,
       38,
+      50,
       50,
       50,
       50
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1426,8 +1426,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "標普下調輝達信用評級",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObWZUVTlGZDQ2UDQ5RTNQSC1OV0RvTXhZdnNLNHpxcmRYUDk4TFFqV2I1MjhhU0NFaWc2bS0wQ2YyaEI1a2FvbVBMU3BZY0IyazgteFNrMFplbW5aWkJKdi0xZU12MzR5a1NteldEdm5abFVTVng3ZVhaQnIwZ0tXS2t1a2lsR2Vsc28yeXM0Y242Szd2bFRDaEJPOGIxemNUOE9NUHpnbThZcW5KUW1RVDVuOWhhempCXzlPT2kwZ0FRQjBDWlE?oc=5"
+        "title": "輝達遭標普降信用評級 股價瀉逾5%",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3NXR1M3J3enI5WUJnRDUzdHdEelpJcUxMY3hvWWJFcmNDNHEzbEdiNUJObDI2cEF0MlJ1ZG9STVFIVzlVRDVkOFQtOThjdzFvaFh0MmZnbC1ETGRiS2I0?oc=5"
       }
     ]
   }
