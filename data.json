@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 23, 2026 · 05:29 PM ET",
-  "updated_hkt": "Dec 24, 2026 · 06:29 HKT",
+  "updated_et": "Dec 23, 2026 · 06:12 PM ET",
+  "updated_hkt": "Dec 24, 2026 · 07:12 HKT",
   "qqq": {
-    "price": 679.15,
+    "price": 679.3,
     "close": 677.26,
-    "change_pct": 0.28,
-    "return_1m": 11.81,
+    "change_pct": 0.3,
+    "return_1m": 11.84,
     "ema50": 671.35,
     "ema100": 683.21,
     "ema200": 675.37,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 673.74,
-        "breakout_dist_pct": -0.8,
+        "breakout_dist_pct": -0.82,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -1.9,
+        "breakdown_dist_pct": -1.92,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": -0.08,
+        "breakout_dist_pct": -0.1,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -2.32,
+        "breakdown_dist_pct": -2.35,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 54.14,
+    "price": 54.22,
     "close": 53.72,
-    "change_pct": 0.78,
-    "return_1m": 31.41,
+    "change_pct": 0.93,
+    "return_1m": 31.6,
     "ema50": 55.8,
     "ema100": 61.01,
     "ema200": 62.03,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 52.92,
-        "breakout_dist_pct": -2.25,
+        "breakout_dist_pct": -2.4,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -5.41,
+        "breakdown_dist_pct": -5.55,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 0.37,
+        "breakout_dist_pct": 0.22,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -5.41,
+        "breakdown_dist_pct": -5.55,
         "bias": "TRANSITION_UP"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 267.25,
+    "price": 267.39,
     "close": 266.77,
-    "change_pct": 0.18,
-    "return_1m": 4.57,
+    "change_pct": 0.23,
+    "return_1m": 4.62,
     "ema50": 271.57,
     "ema100": 275.63,
     "ema200": 273.22,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28198.5,
-    "anchor_1600_et": 28143.5,
-    "change_pct": 0.2
+    "price": 28179.75,
+    "anchor_1600_et": 28142.5,
+    "change_pct": 0.13
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.8,
-    "zn_price": 105.98,
-    "zn_change_pct": 0.0,
+    "zn_price": 105.95,
+    "zn_change_pct": -0.03,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.75,
-    "change_pct": 0.03,
+    "rate": 161.84,
+    "change_pct": 0.09,
     "regime": "CALM"
   },
   "vxn": {
@@ -1059,7 +1059,6 @@
     "prev_score": 53,
     "history": [
       50,
-      50,
       51,
       51,
       51,
@@ -1081,6 +1080,7 @@
       52,
       52,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1095,20 +1095,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
@@ -1405,9 +1405,14 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ETmVJaktBdWhNOW8wb3pkRDh6XzhtVzA4Y3lrb25GWnI5QmY1RF9VTlMyY3A1clB4al94N1JITjN5YUF6LUlYeGc2YXc2RTY0cV9tWDgxZzJLdktPRWlkMVVTc2E2dw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股初段上升",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2bG55S0dpNzFJcWdKMmZQUHNMRFVPSmI1amlkNHpwWGVlREd3bjFLWFk0d1A3X3UwR3g2S3FOMmw0MlFVUm05RVRhQzhiMkxqbUd1amFRQU5CWDExRWZwak43RjJsN0YxdXJObWl5QQ?oc=5"
+        "tag": "SEMI",
+        "title": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點",
+        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPSk9Pc1hXTzJPWDRVdklBemxxSGNrNU5wamhpdXNZUWpTY3F2T3Rjd0Zzcmt6NVRiakVfUzk2bGgyaVN4MXREcDlZTFRfUExSalN5cEZiMklraDlGQkhWeUJ0UG13YW03bDlLeE5ObV9ocnlaOTZDdFdRWXRnV0d3ekVaTTF4QXhVdWZ3dFU4NklTd2FEV0kxUkIwQ19OSXBWNDdoMDhJTFF1bGN5VUlCMGZyUV96ZFN2N0h0NTB5dkJYd2VJam5RQ1EzTWRuRFRQaEFWTFZHQVUtRFBhMGxnNlAyNlZYSENMSHpwYjUwVHFobkdYbHlFdmc5azVlN01rRzBVcFdfMEVWSlNyLS1nWVNLTFFESWMweFFzdUxnTnJSc3JwZnhZaGtkRTZjVHBIRnR6eEg0cGxsbHM2WVppcUJWZ0VWWXo1MVBIdkVlNDZMejUzVHQybmRzVWpweUgyTzRJQW1qb0NsWk9ENHNUZGhsRXJEN3owMXNoWHpfNjE?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "道指高收325點 納指升逾1% Nvidia反彈逾4%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtX1U2YlZHTk5WeHAyb0wzX1hiZWtTT2l4T2I4WWNSVnp2MGZMc0hJRlNqUzFXeTFGa1N0LTROZDE4NEpkNFlsRlJlY2pYVFJRN0NTSEdRX1E4WGMydWk3ZTJXYTlFVU5IS1ZJOFc4SQ?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1415,19 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQbGczbWtvbDRKNy1NcnhSZExzVnk0WG1FeGV3Vk5UMHgxMDBXSmZvN2JISUU4VHZZZDM2TVR0QmNGZzRrb2YzbGRVUm1yanRleW9zWGNDRHZPcVlnRXVpX2xmRTVuZHlkOS02UmdWd2haMjMycFlMdHlEVXplWllVbGxKcXFheTNxWVFoV1Azb2JtcXQ5eUhfN2RmWElxRUh5NTZSb2VpS195MVloNzc5Ukx3VVdPOVBmWGtqUGlBS1hHQkpmbmVlWXd3Mnh5TmthYkU1RjJpbFpwemhRbnBlQllyVEduczB6V0VUWWI1eDg2Y0xkamltN3FhVXVHaE5UN1VJN3A1OEhQWjJSczd6cC1JUVBfU1k3ek5VOTNUbw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股走勢丨道指收市升325點重越5萬關 Anthropic彈10.9%",
-        "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOUzVPRmQtSlhRaExTZnUyczlDbkF5MFlob1Q4WWgxMXp4Nm40c2U0SE9XbXJ5T0pFM1VQbDl1UmlmT24yUlhaNEVUbUpDNVZhNE4zZkNwbDFxSm5SaURkOWNwcnNEclVfN082dHF0QUhYNkJielYyNjUyWWZpLTZvbjJoWVVfRkM0WnVaZlhWZVQ3RDJUUElOMi05ZlJyeUFiSUZEQll4SlotR3Z1V0piOWpPd1lxbXBnQjNqNldXV2M2SkZEMk01ZkFmOHNObnc1bW54ZHlPSUx0dmExVTd3RmdXcGE2a2hiLTczcGl3NFlIZlpBYUloN1ZKNUFTTGt6RG9tM1JoTXB3ajZNRXZPOUpmU2NaRERWd19mVGtpNlBudlZlTHNPRC0ydmtzSzJ1N0dnYk13XzlDYTN1SGpzNEJrRzlQRnlRVWJjWQ?oc=5"
+        "tag": "AI/TECH",
+        "title": "美國加息預期升溫無阻美股升勢 納指收市升逾1%",
+        "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNRzhDUWE4T0Zpcjh0cldLQ0ZKM0otRlltYWJnNUgxUGtzMXRnV1poQUx2NEpPZXlQaHZIQ1p3SU4yaUpKcnJaYlhtNXNCbnRSR3ZvYU5DR09vZTBRaFVaaFNNTHZxOWxIeGowSy1jb3FQM08zaTJCaFJjRDQyblVvalRublpfOXJIMTNxTGtlWmk4V240Ymx6dWszblFHNmJVTFc3UFEzM1JmZlNtY3dlN1hFZklxY1BvVlJ0SGlSbnlKdnhhZldFWWVHcXVFZWpXSnNmTThJb1RSR2dQbmF4ZVM1aGF0ZWJxUWtmMzhxSEdULTViRWtwajc0UjJnQU9yY2pZcl9QbF9lSXlONl9odS1hXzRhd21xX3MwUWhZa3h4Ql9qWGt1ZFliUVc5RjVRelFUcWI5Rko?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "隔夜美股 | 三大指數上漲 Anthropic(ANT.US)漲10.9% 國際油價跌超3%",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMkVMY0txVGE1RTE3T0hyWnBoTzV6bTNBbVV1UFRMdzNuT0VIODdsQlB4Vzh3YnVHVkkxdFhCLXhESmZRS1U1Nlc1R3pqajRocW1RZlRqRkV0RU1OSm1sSUhSTUV5Q2I5Q2I2TTJiQ1QzR201NUNpNFZ6T2RPbGxLdG9TeUlzMG0xRV83Rw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達反彈，納斯達克跑贏華爾街其他股指",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONFgyT0N0ejZ0V3l4MC1rTzY3dkVpLWk5RmQwRWlLLXM4SVhnNTFJX0pxSnRmSDBlQnFJLVhsdHVnUUFMeFhCTDlYRzlLc1NpdVZHMTJXbGpySUNOVmpFRnZRNjYweVVOS0RyZnRPb3hSZ21uQWo2V09GdFNQWnRJb2lIanZFV01SNkQxai1sOE1QS2VsWXhYRk10cExWSDdTanFGOGN3djAwZw?oc=5"
+        "title": "特斯拉首次向個人客户交付Cybercab",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMDlZdVRqa0xaTTRpek81M3hub0tNcndHY25mZ2ZTTjZxdVVqMEx6eVJYd2IySFVlb1hUM1ZUdi1KLVpWMVJremZoUzFDaC1VQ2hrdzF0ZFdyTmMtMG1FaWdNS3dhOXk3ck5ubjZrbTZxUUdGM0RfaHRwZU5SNEJVaWU2bktzVkJ1R1E?oc=5"
       }
     ]
   }
