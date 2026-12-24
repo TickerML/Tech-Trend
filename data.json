@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 03:39 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 16:39 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 24, 2026 · 04:30 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 17:30 HKT",
   "qqq": {
-    "price": 677.26,
+    "price": 676.08,
     "close": 677.26,
-    "change_pct": 0.0,
-    "return_1m": 4.21,
+    "change_pct": -0.17,
+    "return_1m": 4.03,
     "ema50": 671.28,
     "ema100": 682.94,
     "ema200": 675.31,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 673.74,
-        "breakout_dist_pct": -0.52,
+        "breakout_dist_pct": -0.35,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -1.62,
+        "breakdown_dist_pct": -1.45,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": 0.2,
+        "breakout_dist_pct": 0.37,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -2.05,
+        "breakdown_dist_pct": -1.88,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 53.72,
+    "price": 53.45,
     "close": 53.72,
-    "change_pct": 0.0,
-    "return_1m": 9.82,
+    "change_pct": -0.5,
+    "return_1m": 9.27,
     "ema50": 55.46,
     "ema100": 60.61,
     "ema200": 61.71,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 52.92,
-        "breakout_dist_pct": -1.49,
+        "breakout_dist_pct": -0.99,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -4.67,
+        "breakdown_dist_pct": -4.19,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 1.15,
+        "breakout_dist_pct": 1.67,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -4.67,
+        "breakdown_dist_pct": -4.19,
         "bias": "TRANSITION_UP"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 266.77,
+    "price": 267.04,
     "close": 266.77,
-    "change_pct": 0.0,
-    "return_1m": 0.79,
+    "change_pct": 0.1,
+    "return_1m": 0.9,
     "ema50": 271.33,
     "ema100": 275.43,
     "ema200": 273.15,
@@ -198,13 +198,13 @@
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.7,
-    "zn_price": 106.02,
-    "zn_change_pct": 0.12,
+    "zn_price": 105.98,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.91,
-    "change_pct": 0.18,
+    "rate": 161.92,
+    "change_pct": 0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -2.46
   },
   "vix": {
-    "value": 15.64,
-    "change_pct": -0.26
+    "value": 15.61,
+    "change_pct": -0.45
   },
   "vol_history": {
     "dates": [
@@ -1057,7 +1057,6 @@
     "history": [
       39,
       39,
-      39,
       44,
       44,
       45,
@@ -1078,6 +1077,7 @@
       53,
       53,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1092,20 +1092,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
@@ -1397,9 +1397,14 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "德銀：今年美股回購總額達1.2萬億美元，AI投資前景將左右回購潮",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenQxbGhzNjBrQ1UwSlRiSnlZR1V3UEFsYXRXUWlDRlI2R2tXYmt5Z3JQMU1ydHFxSlpXMTQzeUdfUXlnY09nVFR4Z1ZobXVqelJwNlA4bklGWWZ0YVBaSldycFBlWkpVTmstSEdhSXc1enFJSHVxbldLX0UzMXh6SzFyclM1d054eUE?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達薪資曝光：軟件工程師與AI研究人員底薪達267萬元，法律副總裁基本年薪最高443萬元，還不含股權激勵",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMkFZaG1FNlRmdUZRaDQyVkQyR0VGVnJnRzdpSDFYM0pCS05kdDJFdVdSei15X2FqQWNsdVhVZG1CaW9zSS1UUkhtMHF4RVgtbGJ0N1JGclN0dXhwdEcxMlhNblowRnlOZ1l5OGRtaWY5cGxSUFMxRklpQWsxT2VJNnBBMVlDa1VnR3c?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【NVDA】英偉達高薪招聘搶人才 全球客戶經理基本年薪達43萬美元",
+        "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOY1Fwb2FzbERDS0N1UVhOUWdmUm1kd3p3WlR1UUxld0drdkpEMTBRWGx3TVRCMksySnpiRms4ZWJqeC1UTE9aNS1fTVpNTldjRHYxS3gzdlBjeW1EVDNCS1VUVGZ6c0ZCcjZWQi1hdEVTR18xVUFkQmcxNlJSeFVwZnJxSVB1WnAtZ2o0UmFFemdhYW9XNUstRnBKVnlPWEdEUjdGQWJLZ1FmbFV6ZVpmZGNJYTl6NHNETFNvSndEQzBzamF4TEI4Z05zdXZ6XzREY3pzUE54SllrNUczTk5GYjlhNE1HdnNGUmszdndZczAwaFY4WlQ1aXdCUEVjRjJGTG9hdmNzeWRkdERTZE5mUks4eHNwQTRGclRlRldFUnoyV29KZDlydk1QTmZLeXpoX0ZfcWxPZ01LZ2lSNFdPSm9HeXJyNjE4cEJsbThYR3dqcG0tdXRCVkt0ZWplYmRlSHYyTkk5cV9WTUJScENwYVpxNG1BMFNmYjloYTB3ZDM0YnlXRENOUUNjcVNBOUZ4QklKVlhxd0EyTW1S?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1407,24 +1412,19 @@
         "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQZnQ4RnZ1NG1jWVNza1JiNmx4bE5QeXd5YndreW45SU50Sno0Z0cyTjhiTElSZVJlbGEzRVhpRE51MVFpVkU2SDlVV1RHdUk0b3NTQnNseUJtSmR5SVRDWVp4MUxKR185TTZOQ0JFQlZWMUhLQmdTdjJNLW9sSndhRXVSb0NfdzRnUkxOaGtrcXpUZm5FMkZqREp3WWRfMWZHZS0xWUltNzVMcTlNaFBLNUUwQ2hRQkZlR1h2UXNiYThFOHF2T3pIVkloek1JWGFOeGdqb2FDRU9lVGUzSkFKMkJBSEV4dnRqbEVhUVVjbDF5TmhNRUdrLUlhVnNhNDh2S0QzRlN6N3k4LW1HN25CUGl5YmJCQzQwN25lWDQtQW10LWFBY1dSR09WOVpkQUszY1ZXMy00S0RQckw5X3g3TnBQUWhBTlRn?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "紐時：SpaceX明年向英偉達採購2,500億美元晶片 成最大客戶",
+        "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxNY2ZvWHVaeGJpQXBLYW5BcDFmZ2ZYcUpCb19PTG55R3N3am1XUXoxNjkxbFRBS1RMc1FOekVHY0xLQnJRYlpDV21nUXVDMEN4dS0yYXJvT0RvTlVfMUVqTnUweFQ5dU5lemltMTNOOWZkMi1vSEhiWVp2UUJyZE5TczZ2VTkyVHpCNG4xRTFvRERHZjFiSjcxYUZYWjFZS2xNQWZIak1kRkg0RUwyLTlodWtRRHNET21TcWJYUTVoTUdzYWxGbWtJNU9Ja2o4dXNkTlBtSXBRbWhXYnIzUEczczhORnJyMGpMdW94amlPS0YtWmI1TkpFVl84VFoyb3BZZFJrVVFMZFZqSTBwUXpyd1BwWGlFSjNtNTZBNFNpMXhjemVlTDQ2ZlpVSFZ6VTFiM0ZRQ3NTb0JvcHA1UEJFc1ZyaGNidl9NZDc5TEN0QUg2SUkzQ2FVQUxibDBkNFUzcG05Z3kxNDVaSUU?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "德銀：今年美股回購總額達1.2萬億美元，AI投資前景將左右回購潮",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenQxbGhzNjBrQ1UwSlRiSnlZR1V3UEFsYXRXUWlDRlI2R2tXYmt5Z3JQMU1ydHFxSlpXMTQzeUdfUXlnY09nVFR4Z1ZobXVqelJwNlA4bklGWWZ0YVBaSldycFBlWkpVTmstSEdhSXc1enFJSHVxbldLX0UzMXh6SzFyclM1d054eUE?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "【AI+回購潮】德銀稱今年美股回購總額1.2萬億美元 AI投資前景將左右回購潮",
         "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNZXpLNVNVUEpvaV94bkJKSFBEMFpBQXp2bWNBTFJJOExjUkdQNnJqQzMxTHdBOWQ4SGw0OExsR1ZyM1FYdGZiLUEwU19Ddk0yM0xjYTRKel80aTZMOXh3NDU1eTBFSEZab2tncjNFYmtpR0lFbVptdEo0cFgtSDA2Y0R6cXhlVHZGTUZ1ZGVXbFZUSHBKV1ZjM1RsWHlGUWo2Q0xIQ1RZd00td3ZDc3kyamM0ZHA2VUZ5a0U3Z0djM3R4Nk1KeW5YV3ZCUXZLWGJWQTRUUTNUbVdhTENQQkJLSXgyeXRVYThjUE9tY3BUd0NBR2tLbnRHZ091QzI3R3FqMndyZEsxVVY0aGtSRkJoRGQ3eEp4eWZwMVhLWDZldVA0M3lpMXZZSi1Pckt4NTRLMHFDQzdZdFFMbWlHN050TDlPdFF6MW90QS1ZajZpNWdzQ21ha1FxSzFlNUJHVU9ReG5uNGNUN3lUTXRUQnBPak1sbV9DOGJaQUdyTGZCUUpYVGV5V3IwMWVGNmcxMzQwNW5oV1paYk8ya05hVW5tdzV6WGRXaGVtV29RMmVUNDc4SndRQ0pvc3I1c3RmSkd5WTEzd3pvWVU4LXdmXzBR?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達在中國市場沒戲唱了？金融時報：2大業務仍有生機",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9jaFRSTVJfOC0zRkY5QTBiN2pIcm93amptZHBDVVN4dmxNMVlNZWY2YVdaT3gyMExZVF9WM05RZFFwWUowWnFzVkZxeXp6Rm930gFWQVVfeXFMTTZ6VGFHbmlsaGo3VmgzWVY4RjdSV3A2Unc1ekdneWg2eFBRSHhwVExqMXRzVXgtZlhNVHRKdHkxdnJ6MmdNZG5pTFRwcHQ3R3VEdWVGc2c?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美元和美債息上升 市場預期聯儲局明年繼續加息",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOGFrbFMwZmxxRFFSR1B3ckNSVzFXdHRLUUk5ZUZ4eEZHSjdwNWxOTjZDRzFKUldsbmlDbUY0UmtXZnZQQkJ0SlJiS2hNSFdxRmV5c2lnY0tvMldqV0pDZ3NtZGI2SERHb2NlOHJuYw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達薪資曝光：軟件工程師與AI研究人員底薪達267萬元，法律副總裁基本年薪最高443萬元，還不含股權激勵",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1ZUVkVaS3laUVJKSUZpUU1QRmpmNkhHNUNmSC1vODdRdVVTWHVETE1RSXdnWlQxSzFLU191Q09iUkRjYm5qUndfNkhiZTMycnJTSWh6NmVDR3NUcTY3QTRJTzJpZ3ZianJrTnhmNkdHWDNHT01jWnQyOFV5ci1TQVY5UFBuSGhuUHc?oc=5"
       }
     ]
   }
