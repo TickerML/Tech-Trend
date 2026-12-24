@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 24, 2026 · 07:06 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 20:06 HKT",
+  "updated_et": "Dec 24, 2026 · 08:05 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 21:05 HKT",
   "qqq": {
     "price": 676.08,
     "close": 677.26,
@@ -198,8 +198,8 @@
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.7,
-    "zn_price": 105.86,
-    "zn_change_pct": -0.03,
+    "zn_price": 105.89,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -214,8 +214,8 @@
     "slope_3d": -2.46
   },
   "vix": {
-    "value": 15.52,
-    "change_pct": -1.02
+    "value": 15.61,
+    "change_pct": -0.45
   },
   "vol_history": {
     "dates": [
@@ -990,7 +990,7 @@
     "mcclellan": 5.4
   },
   "fear_greed": {
-    "score": 49,
+    "score": 53,
     "rating": "neutral"
   },
   "credit_stress": {
@@ -1035,7 +1035,7 @@
         "inflecting": false
       },
       "fg": {
-        "val": 49.0,
+        "val": 53.0,
         "extreme": "NONE"
       },
       "qqq_z20": {
@@ -1055,7 +1055,6 @@
     "delta": 0,
     "prev_score": 53,
     "history": [
-      44,
       45,
       45,
       46,
@@ -1068,6 +1067,7 @@
       53,
       53,
       40,
+      53,
       53,
       53,
       53,
@@ -1092,24 +1092,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1398,8 +1398,8 @@
     "zh": [
       {
         "tag": "MACRO",
-        "title": "美股異動丨Coinbase盤前漲2.66% 美國銀行近乎翻倍上調其目標價",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFZuTnh5YzdjU29iUHZXWEVGMF96LVNIWUpMbHpUMk5jYXVLUEhCcTRNN2EzTFhPTlJzNlVIM0s5YV9ncWlsMGozaEI5UURxZTJkWG1yN1BobDNmSzc2YlNtQmpMU1RrR0FQcmVma1dwQ3pZWG1XV0Vsd1BET0JDTGNyTk5Id0xmZUE?oc=5"
+        "title": "美股盤前要點｜美股今日提前收盤，明日休市；特斯拉首次向私人客户交付Cybercab",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmFBMjJhbjJOM1hzMF85X3ZiV1hLT3E2SjVUc2o0dGVZQU02NkdkU3VNamhmMWdwSlp0cXNiR01JQ2gzZm51MXFRZVhRemRmdks0SVBnUDg1WkJoV2hTOGtuQVV0R2QzTXFDOGd4Y1F4U24zeXZEVW0xdEN2ZklHRURkcE11RlluRkE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1413,18 +1413,18 @@
       },
       {
         "tag": "MACRO",
+        "title": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdVpiMWlIek5pa2JYMVBGazBYb0Ewblo3R1RKeXRXVGRCRFlSVDVaeEVTNUxHeXYzellKRURrX2ZtRWNTSTFSaDFGY1VHaHlwZWpaZlZMVGNrWndNUkNxUzl2QWp4U2ZCOWMwaWUwR19wVlBnYlNZZEhUVk9kNktpSlF3anRtaTAwd0J4OA?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股異動丨Coinbase盤前漲2.66% 美國銀行近乎翻倍上調其目標價",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFZuTnh5YzdjU29iUHZXWEVGMF96LVNIWUpMbHpUMk5jYXVLUEhCcTRNN2EzTFhPTlJzNlVIM0s5YV9ncWlsMGozaEI5UURxZTJkWG1yN1BobDNmSzc2YlNtQmpMU1RrR0FQcmVma1dwQ3pZWG1XV0Vsd1BET0JDTGNyTk5Id0xmZUE?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWJveVhPVTQxNGtNaHJ3YXNMZWVmTHdDeG41cG85al9vdGliNVVJZTlSV3REODdQejZuSHJQZzFIU2xPbGFtOFNoM3VwbzR4Y2FOY2w2UUNUY1ZJUndBUk9oM3ZzOGJlbE91U1VBWHlQdk13WkEwU1g5OTJuWEpGS3RiUksxUW82dHc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股異動｜SpaceX盤前續漲超1%，星艦首次實現“雙回收”，大摩看高至300美元",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmQ1cXIyU3BZZGNuYnVMV2N3VEFsMGlpRkN4YmcwUlVYNVI2enczUC0tSHA3ekN1SmtKemNMaDBEZE5FcThLektXS056RHhheFdkUjJmY2lDa1hidjhTVkg4VENCazRjZGJWelV0UUlnb3F5LXVMWEFSUnFhYi1lZnRqYnlEdGtlLVE?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股前瞻 | 三大股指期貨齊漲 Anthropic(ANT.US)股價或創新高 稀土礦商股普跌",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZkFNM29pdV9NeGRJVlpFT0gwVFAtcE5CRnV2VDZ3UVVrdUdhQjFzMmV1NDBIeHo1cFZXb21wTWFBa2NvUUpqMmJGci0tME5WVk1qdlA2N2QzMXJabFI4TXVmUEw2bVFNMWRWYUNXajYzZTZZSlhMOXhsZVdidC1vWTBEVnlsOUk3anlFbg?oc=5"
       }
     ]
   }
