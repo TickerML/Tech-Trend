@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 24, 2026 · 08:05 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 21:05 HKT",
+  "updated_et": "Dec 24, 2026 · 09:07 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 22:07 HKT",
   "qqq": {
     "price": 676.08,
     "close": 677.26,
@@ -197,13 +197,13 @@
   },
   "us10y": {
     "yield_pct": 5.03,
-    "change_bps": 1.7,
+    "change_bps": 0.0,
     "zn_price": 105.89,
     "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.95,
+    "rate": 161.94,
     "change_pct": 0.21,
     "regime": "CALM"
   },
@@ -214,8 +214,8 @@
     "slope_3d": -2.46
   },
   "vix": {
-    "value": 15.61,
-    "change_pct": -0.45
+    "value": 15.43,
+    "change_pct": -1.59
   },
   "vol_history": {
     "dates": [
@@ -1056,7 +1056,6 @@
     "prev_score": 53,
     "history": [
       45,
-      45,
       46,
       46,
       52,
@@ -1067,6 +1066,7 @@
       53,
       53,
       40,
+      53,
       53,
       53,
       53,
@@ -1093,11 +1093,11 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -1109,11 +1109,11 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1397,6 +1397,11 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "新加坡擬12.28起訴MegaSpeed 涉走私英偉達AI晶片至中國",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUnJ0UkRvd0tfeWpsQ3RhcjlPT2Vfd3N2T1VYSXdCUmxSQWFuTHRweWxFRHZhWmh3T3U2dklsYXJtR3FrZjVQUUc5c2kyZlBmdi1URWRUR2tLMEVmUlM2c1EtTUhaRUtXSGhBVFlHRnh1MGJfS0l2eVlQNjd0WWd4a1lsN2FITHRucHBNVkh5cEF2M2UyelRreGpxdWpkNjBvak5mWm9hRDRpUzNoNGR1R09LSkNObGZPRE51RTMzdjVMa1NNd3IyY0tsN3hNUUFpTFpyVDQ3aVB6eDhqSmxIRVNWbDIyR0tRQ1R4RWNRSnE2bEtPcFgwTjlZUVFUdV8wN1FFXzN1SEdlR2JkNWltLW5naTVSUGstMkFCRS12MjIwdzdEbVZTcTVxS2UyQ1ltWnNkWEctSGl4d0RHdFltNkdpdGtOcktKeVdwVTdZZ21sS2V6VU9CdQ?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股盤前要點｜美股今日提前收盤，明日休市；特斯拉首次向私人客户交付Cybercab",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmFBMjJhbjJOM1hzMF85X3ZiV1hLT3E2SjVUc2o0dGVZQU02NkdkU3VNamhmMWdwSlp0cXNiR01JQ2gzZm51MXFRZVhRemRmdks0SVBnUDg1WkJoV2hTOGtuQVV0R2QzTXFDOGd4Y1F4U24zeXZEVW0xdEN2ZklHRURkcE11RlluRkE?oc=5"
@@ -1420,11 +1425,6 @@
         "tag": "MACRO",
         "title": "美股異動丨Coinbase盤前漲2.66% 美國銀行近乎翻倍上調其目標價",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFZuTnh5YzdjU29iUHZXWEVGMF96LVNIWUpMbHpUMk5jYXVLUEhCcTRNN2EzTFhPTlJzNlVIM0s5YV9ncWlsMGozaEI5UURxZTJkWG1yN1BobDNmSzc2YlNtQmpMU1RrR0FQcmVma1dwQ3pZWG1XV0Vsd1BET0JDTGNyTk5Id0xmZUE?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWJveVhPVTQxNGtNaHJ3YXNMZWVmTHdDeG41cG85al9vdGliNVVJZTlSV3REODdQejZuSHJQZzFIU2xPbGFtOFNoM3VwbzR4Y2FOY2w2UUNUY1ZJUndBUk9oM3ZzOGJlbE91U1VBWHlQdk13WkEwU1g5OTJuWEpGS3RiUksxUW82dHc?oc=5"
       }
     ]
   }
