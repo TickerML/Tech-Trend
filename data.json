@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 23, 2026 · 11:33 PM ET",
-  "updated_hkt": "Dec 24, 2026 · 12:33 HKT",
+  "updated_et": "Dec 24, 2026 · 12:31 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 13:31 HKT",
   "qqq": {
     "price": 677.26,
     "close": 677.26,
@@ -191,7 +191,7 @@
     }
   },
   "nq_futures": {
-    "price": 28150.5,
+    "price": 28152.0,
     "anchor_1600_et": 28142.5,
     "change_pct": 0.03
   },
@@ -199,12 +199,12 @@
     "yield_pct": 5.03,
     "change_bps": 1.7,
     "zn_price": 105.98,
-    "zn_change_pct": 0.0,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.77,
-    "change_pct": 0.1,
+    "rate": 161.86,
+    "change_pct": 0.15,
     "regime": "CALM"
   },
   "vxn": {
@@ -1064,7 +1064,6 @@
       39,
       39,
       39,
-      39,
       44,
       44,
       45,
@@ -1081,6 +1080,7 @@
       40,
       53,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1095,11 +1095,11 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
@@ -1107,12 +1107,12 @@
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
         "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
       },
@@ -1391,44 +1396,8 @@
         "tag": "FED/RATES",
         "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
         "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-        "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "SEMI",
-        "title": "硅谷投資大佬逆勢加倉英偉達和CoreWeave 稱股價或已觸底",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkNOTHNBbmtJbGc3X3R6RklLYzdRa2xkalpCdjVyMFVaYlZiRmNkY3hoSm1sdGlseFYwMy0xZHpRT09Hajc2WEZGbFRKa0dIZjBVdlFiUFp2REpqS2dnc1JEWGU4QTZEZmh0OFhiLWVPUzNubjFZa3R1enMyR1NnX1dvZlVxb3p5UFE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美中貿易休戰延長＋輝達領漲！美股全面收紅 道瓊重返5萬點",
-        "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPSk9Pc1hXTzJPWDRVdklBemxxSGNrNU5wamhpdXNZUWpTY3F2T3Rjd0Zzcmt6NVRiakVfUzk2bGgyaVN4MXREcDlZTFRfUExSalN5cEZiMklraDlGQkhWeUJ0UG13YW03bDlLeE5ObV9ocnlaOTZDdFdRWXRnV0d3ekVaTTF4QXhVdWZ3dFU4NklTd2FEV0kxUkIwQ19OSXBWNDdoMDhJTFF1bGN5VUlCMGZyUV96ZFN2N0h0NTB5dkJYd2VJam5RQ1EzTWRuRFRQaEFWTFZHQVUtRFBhMGxnNlAyNlZYSENMSHpwYjUwVHFobkdYbHlFdmc5azVlN01rRzBVcFdfMEVWSlNyLS1nWVNLTFFESWMweFFzdUxnTnJSc3JwZnhZaGtkRTZjVHBIRnR6eEg0cGxsbHM2WVppcUJWZ0VWWXo1MVBIdkVlNDZMejUzVHQybmRzVWpweUgyTzRJQW1qb0NsWk9ENHNUZGhsRXJEN3owMXNoWHpfNjE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "道指高收325點 納指升逾1% Nvidia反彈逾4%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtX1U2YlZHTk5WeHAyb0wzX1hiZWtTT2l4T2I4WWNSVnp2MGZMc0hJRlNqUzFXeTFGa1N0LTROZDE4NEpkNFlsRlJlY2pYVFJRN0NTSEdRX1E4WGMydWk3ZTJXYTlFVU5IS1ZJOFc4SQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4%",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5VU9QQndlQXdaYTVHNk0zZ1M0UktVa01lT1RldXB1UHR3U0swUlpaVnRFejRkZmVHRUhLRTV1S05yQTRzR1pzemxyYnFsbC0z?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "據報SpaceX計劃明年斥資2500億美元採購英偉達晶片(徐偉琪報道)",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsM2YxNENmbjVWdG1xMElVUkdqelVUUTJvS2thcjhSQzJFV09FbmNNSW9ZX29MVDJncFlLZzFzdWJzQTVIT3dVMTNlUVdhOU14eWowQWNPZzBPdGZxQlY2ZE4ycHlKazJvdk1maWI2TGJRM3FlUGc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "儘管美聯儲升息押注升溫，美元指數仍跌至106.00附近",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGtZcjdoT2ZNMG1SR0ZZUkZ5QXZWSkhJMWJZYjBfRDROMWttVlJnYXZhOUp1TlJtZEgxTUd2aUctWXg3SjN0RnVIbUlTeDdzLUlfU0ZTOS1XZkhLYVlJblhzMjg2cERNSE93WjJjS19UZ19CeG1mOUVRNUJ0VFVSQTRhc2JPT2N6R3NKbDJDSlloLWlnRHpjVnkyODFMeDRfakoyRVp0Q1Nub25qSm1hdThVVHoxTTdpY1lOczRmR1JqcGNZZ0E2TGM2SQ?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
