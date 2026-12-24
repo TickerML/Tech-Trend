@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 24, 2026 · 05:19 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 18:19 HKT",
+  "updated_et": "Dec 24, 2026 · 06:16 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 19:16 HKT",
   "qqq": {
     "price": 676.08,
     "close": 677.26,
@@ -192,14 +192,14 @@
   },
   "nq_futures": {
     "price": 28152.0,
-    "anchor_1600_et": 28142.5,
+    "anchor_1600_et": 28143.5,
     "change_pct": 0.03
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.7,
-    "zn_price": 105.97,
-    "zn_change_pct": 0.07,
+    "zn_price": 105.91,
+    "zn_change_pct": 0.01,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -214,8 +214,8 @@
     "slope_3d": -2.46
   },
   "vix": {
-    "value": 15.59,
-    "change_pct": -0.57
+    "value": 15.58,
+    "change_pct": -0.64
   },
   "vol_history": {
     "dates": [
@@ -1055,7 +1055,6 @@
     "delta": 0,
     "prev_score": 53,
     "history": [
-      39,
       44,
       44,
       45,
@@ -1078,6 +1077,7 @@
       53,
       53,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1092,15 +1092,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
@@ -1109,10 +1109,10 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1398,8 +1398,8 @@
     "zh": [
       {
         "tag": "MACRO",
-        "title": "美股異動｜Commerce盤前大漲26% Haveli Investments以每股4.15美元提出現金收購",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPb1ZjZFA3dEl0SUVGX0lmRWo4R2ZaM1lHd0FsaEpUa0ZucU5zZXE4MWp1Y1c1ZGxmTmdFcXdZdmdDY1JZLXBXTEtJQlFFcEdEaUxseVJyMGNsM2VwQkJJelR0VTZzQ2hVcThmeFppR1ZRMWZza2dGbTYwRHFSS0lmWkJsQkliWnB5MEE?oc=5"
+        "title": "美股異動丨Coinbase盤前漲2.66% 美國銀行近乎翻倍上調其目標價",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFZuTnh5YzdjU29iUHZXWEVGMF96LVNIWUpMbHpUMk5jYXVLUEhCcTRNN2EzTFhPTlJzNlVIM0s5YV9ncWlsMGozaEI5UURxZTJkWG1yN1BobDNmSzc2YlNtQmpMU1RrR0FQcmVma1dwQ3pZWG1XV0Vsd1BET0JDTGNyTk5Id0xmZUE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1418,13 +1418,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美股異動｜Anthropic盤前漲2.35% 新一代Claude模型獲市場看好",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ2ZPSXNHSXZCYVo0WGkyd1dPR0pWX0dsTVM2UzZrVkYyN3lqRGhLaG1BM3gzbml6Vlg5eEtqcDVaNjRiM2FFck55NzMtb2stX1dVbWRkdXNNeGtmcFRET2djZjRZMXYtR0Fkb05xdDlEdWVuY0hOSXN4Qjg1Z1gyOG5JTVNYa2dJbHc?oc=5"
+        "title": "美股異動｜Wolfspeed盤前一度漲超3%，與美光達成6億美元戰略合作",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdWJveVhPVTQxNGtNaHJ3YXNMZWVmTHdDeG41cG85al9vdGliNVVJZTlSV3REODdQejZuSHJQZzFIU2xPbGFtOFNoM3VwbzR4Y2FOY2w2UUNUY1ZJUndBUk9oM3ZzOGJlbE91U1VBWHlQdk13WkEwU1g5OTJuWEpGS3RiUksxUW82dHc?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股異動丨Coinbase盤前漲2.66% 美國銀行近乎翻倍上調其目標價",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdFZuTnh5YzdjU29iUHZXWEVGMF96LVNIWUpMbHpUMk5jYXVLUEhCcTRNN2EzTFhPTlJzNlVIM0s5YV9ncWlsMGozaEI5UURxZTJkWG1yN1BobDNmSzc2YlNtQmpMU1RrR0FQcmVma1dwQ3pZWG1XV0Vsd1BET0JDTGNyTk5Id0xmZUE?oc=5"
+        "title": "美股異動｜SpaceX盤前續漲超1%，星艦首次實現“雙回收”，大摩看高至300美元",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmQ1cXIyU3BZZGNuYnVMV2N3VEFsMGlpRkN4YmcwUlVYNVI2enczUC0tSHA3ekN1SmtKemNMaDBEZE5FcThLektXS056RHhheFdkUjJmY2lDa1hidjhTVkg4VENCazRjZGJWelV0UUlnb3F5LXVMWEFSUnFhYi1lZnRqYnlEdGtlLVE?oc=5"
       }
     ]
   }
