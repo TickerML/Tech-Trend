@@ -1,12 +1,12 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 24, 2026 · 03:06 PM ET",
-  "updated_hkt": "Dec 25, 2026 · 04:06 HKT",
+  "updated_et": "Dec 24, 2026 · 03:49 PM ET",
+  "updated_hkt": "Dec 25, 2026 · 04:49 HKT",
   "qqq": {
-    "price": 679.64,
+    "price": 679.4,
     "close": 680.84,
-    "change_pct": 0.35,
-    "return_1m": 6.7,
+    "change_pct": 0.32,
+    "return_1m": 6.66,
     "ema50": 671.65,
     "ema100": 682.9,
     "ema200": 675.36,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 683.49,
-        "breakout_dist_pct": 0.57,
+        "breakout_dist_pct": 0.6,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -1.97,
+        "breakdown_dist_pct": -1.93,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": -0.15,
+        "breakout_dist_pct": -0.12,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -2.4,
+        "breakdown_dist_pct": -2.36,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 54.19,
+    "price": 54.14,
     "close": 54.49,
-    "change_pct": 0.87,
-    "return_1m": 17.76,
+    "change_pct": 0.78,
+    "return_1m": 17.65,
     "ema50": 55.42,
     "ema100": 60.49,
     "ema200": 61.63,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 55.15,
-        "breakout_dist_pct": 1.77,
+        "breakout_dist_pct": 1.86,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -5.5,
+        "breakdown_dist_pct": -5.41,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -113,18 +113,18 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 0.28,
+        "breakout_dist_pct": 0.37,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -5.5,
+        "breakdown_dist_pct": -5.41,
         "bias": "TRANSITION_UP"
       }
     }
   },
   "qqqe": {
-    "price": 115.87,
+    "price": 115.96,
     "close": 115.87,
-    "change_pct": 0.57,
-    "return_1m": 5.74,
+    "change_pct": 0.65,
+    "return_1m": 5.82,
     "ema50": 114.49,
     "ema100": 115.45,
     "ema200": 113.72,
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 268.02,
+    "price": 267.99,
     "close": 268.07,
-    "change_pct": 0.47,
-    "return_1m": 0.74,
+    "change_pct": 0.46,
+    "return_1m": 0.73,
     "ema50": 271.21,
     "ema100": 275.29,
     "ema200": 273.11,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.93,
-    "change_pct": 0.2,
+    "rate": 161.9,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -1059,7 +1059,6 @@
     "prev_score": 56,
     "history": [
       53,
-      53,
       40,
       53,
       53,
@@ -1081,6 +1080,7 @@
       56,
       56,
       56,
+      56,
       56
     ],
     "regime": "CAUTIOUS",
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1400,14 +1400,19 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "【銘察秋毫】聖誕節前英偉達消息紛飛AI王者新考驗- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股三大指數初段升近1%",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpRlRjMl9NcllxbGpWR3U2dHliSjZOdk13bWowbkpJNHktNW4xUFlHaUVXbFZXNGsyVDdmSTNXS1FfbmJpSzJXT0xJdU13Z1FNaUFJdExlc2ExZUxCV3EtSnhRblBxS1NNcGhBdDVOUQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美股異動｜SpaceX鉅額訂單傳聞提振，英偉達續漲近2%",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdWNwa2ZoQWNDNG9Wclo1SzZjb3dLeFR6b2JhcjFQM0tsZUhiWG9INWdtR19mTGdFcWZDWWlPYU5DSVhJLTQzcWhxMWdUMkh0S0NUdDBfc3c0anBFc0c2eDVpSWlSZmpwc0RqN3h2bklVWVRod0Zzd3ZQZmhtMnRKcGZBY3VFYm11VGc?oc=5"
+        "tag": "AI/TECH",
+        "title": "財經觀察/美股明年方向關注AI投資增與減\\李耀華- 經濟",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUc1QwQjlpRjhjY3BTeXFYQW5JcENDd3ZubVRRQU9VUC1BTDNmdXNTSEpYVjZkQm9menVWSjE2aThaaWFaMnFxeWVlOVhjQmhPN2NoOU5hcEh4b2hkM0d6aUhFRDl1OFhrR1FaemxtQmhBUFp4?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1415,19 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeXNDeUZoLWNpREFUSkE3X2ZWTGx1OVhVOHVvMHp1eVlJM3hCaXlySmh1NjBTb2VySGlLN0pXaUVSaktEQVQtQlVER0dsTVR3WXR5RmNQTHlVR2lXQ0JDa2E4bUFpU1ZuZ0VzUnhkaEs5Z2dCT0FqcHVzV0lXRFNjd3dhUVAteldocHJXWWloeEtQbExtSm5WZ0NWQTdGdnFOYm1BTUk5cUtTVWJ6cm04dGozSEZVUVNlWFMtNFFHM1lBODh2OUJKSjRyTTQwR0VYa05oR3VRZzZEd1pnMXc4UHlnOHhQOUNTMk5WcWc3V2pQRkQyeXBHWW4wQmsxQlQwVWVFSFl4TWw1cGNVOW9PdVAwTDZRTWJydGRmUFJUczRhTzA1RXJJcG13SUthb0pYMk9TQTk0Mm9iVUVk?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "美股異動｜SpaceX鉅額訂單傳聞提振，英偉達續漲近2%",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd2ZLTFR5UmlMR0ZGWDdyNFoxVWhOaW91SF9RU25FMXR5SERyOWdxTk40WXBqQzVqU3FsTDlVeTA0REdLSEwzSmFESkJ3UkdZOTVZRDZiRzRINEdLSTBsWDRzYXpMSnlRaVVXUmlyZkN4TFFFOFBTa2FzZk40S3hLWkZidEduaGx1SWZwZUtxdlQzQQ?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股半日市道指升逾430點",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcnhlR1RzbHVheEFKMnRhdDNaYVNDNW0zQVduT2lKNWJMUDhEZGRhU0RRX3JfMHZObHlreWNFcloxY1dNakgyN3pqeUVId3dHUGVqZERmczV6OHhZUFExLVZFaWw5NEZBV1o5OFZPWDhGeVNhcVNZMDdLSEprc2tTV0cxblpMQnNYQUhwVDZyRzdGTkNuNmF2MGt4OXBJaHI1YlVkY2k5dDdMaGVjeXRhX3c3WjVuNTJsenZaUlZlVnRXakk?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "【美股收市】特朗普確認將簽芯片出口管制法案芯片股即乏力市場仍憧憬「聖誕老人升市」（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMijgVBVV95cUxOY2NURXN6ekFzRWpVNzA3WUJmeldnV1NzZlQ2THJvVmxOdG9UUDJEWThNNHVXWUVkcTRkVWNIaTN6MUQyeTBZMXVBUmo5RS1qaklxcHczdTJXekNOMkJPRW1COGlQazFlNTRiSEFpel84cXZSY0FmWklFOEJQa1R5enFaVjdkMVltOF9xNC1sRlZkNS1JQWpRZWR4RVdGVHBKQnJBRjFNUERYZGxzSDJqanlMZ05CUjlqSkFtVkUtNnhjWWRkNUloODdvOUthZWZlTl9DMzduak51RjNDMEZRWjUxNmdzMGhHVzZpMENaTVRQSEc5VUFDRGlXNzZiQUEzTUQ5TkJJV2wzZXdSSW52WlJPQ1lzaHZDZTJLbDRwSk5Ga0lWRW9ESnpjSC1rWHZBU0xndlhUTDVhUDFhQjVHLUlUN2tRZmp4TVJ4bnlfaXFGSWttWWtRQjRHM0oxcGlwdnMybk4zZ3cwelJLdkVrVFFWT0dCSGhoNnJGeDhKTmMtQ0l2NXAwVDZ0VGJzMjhBU3Bzc3pqU0p6cEFzbU1WUERXblVHQVFaU0dYX0ZRQWVwZndGVGxpQXBEbWZVNkZ2UTRoU3ZMVEJQUThCSGwtZ0VTSUtvb3FOU0h6c3Q4a19SdnhVNXVldmtKUHpCU3duUGxtYjdfajYyWnpacUFDa3lXU0Y4LXE5OE1RSjNtZTNvRDZPX2dNOVNRX0p1b1h6amlCRnV6X0xxbVRpTThXUHJPZTVlSjZnYXJJY1hGanRpbzczNU1QSkMtcXdsNXJSSDZRMldXYWtaZHVuYVQ0NVV2OHFNcWNkVDN5VXhaYXJxQmxJczZHZmllRzk1S0NoNXc1T1N0TG1tcUYxa2c?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股日誌｜聖誕快樂3大指數報佳音 Anthropic再破頂 比特幣逼近5萬美元",
-        "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNbXNiQkJibGtFWUhLTUtXQ1U2UkdMbUNOMnNzbXA5VzctNEFkRkxBUWJZUmVBUDJPQUFURkwwNzV5bVRnQlJiUDA0U1JyZFJHZW9HbFZQNEZSSjVBZTU5cC01Q2dXcC1pcFZpYmQ4S29FdFY1R1ctWEVsbTVCbk5EV1dSR3hqbGxsZjNrcHNZNmIwMHVKcy1wa3lkd1BPS1lXOEd6OXRMSlgzcGgyRTFMWVdBTWp5cUwzaFN3dW9zMkpWU2JLZEZHU1BMcjl5ZjhtbmxKdkp6bTVUcENzako1c1l0cDQtLTdsNmR1Zzc4VDlsclNBS19JNS1BLWhQQ3RkM2lYdVFnbTBWVHVLN0Z5VVhpRUkyVW9WYWtERWhmM1BqX0N0aVpwbk5fX25YRDdONlNOek1fYXc5ZFk0Q3Z2ZDJHZmtoTHdYUlppdWpQQ0I1dXVTZ2ltSEN6VGJBSHdmUW9ndElVVHFodXh1dGN0azcyU3JtUWpQNHFqeXhNNFJpOUdLeUdnbEJDOEQ4SE9aNWNGdHdBVXJMZw?oc=5"
       }
     ]
   }
