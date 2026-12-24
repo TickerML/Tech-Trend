@@ -1,12 +1,12 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 24, 2026 · 05:05 PM ET",
-  "updated_hkt": "Dec 25, 2026 · 06:05 HKT",
+  "updated_et": "Dec 24, 2026 · 05:51 PM ET",
+  "updated_hkt": "Dec 25, 2026 · 06:51 HKT",
   "qqq": {
-    "price": 679.79,
+    "price": 679.75,
     "close": 680.84,
-    "change_pct": -0.15,
-    "return_1m": 6.72,
+    "change_pct": -0.16,
+    "return_1m": 6.71,
     "ema50": 671.65,
     "ema100": 682.9,
     "ema200": 675.36,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 683.49,
-        "breakout_dist_pct": 0.54,
+        "breakout_dist_pct": 0.55,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -1.99,
+        "breakdown_dist_pct": -1.98,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,9 +54,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": -0.18,
+        "breakout_dist_pct": -0.17,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -2.42,
+        "breakdown_dist_pct": -2.41,
         "bias": "BEARISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 267.88,
+    "price": 268.1,
     "close": 268.07,
-    "change_pct": -0.07,
-    "return_1m": 0.68,
+    "change_pct": 0.01,
+    "return_1m": 0.77,
     "ema50": 271.21,
     "ema100": 275.29,
     "ema200": 273.11,
@@ -1070,10 +1070,10 @@
       53,
       53,
       53,
-      53,
       55,
       56,
       62,
+      56,
       56,
       56,
       56,
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
@@ -1406,6 +1406,11 @@
       },
       {
         "tag": "MACRO",
+        "title": "隔夜美股 | “聖誕老人行情”啟動 三大指數收漲 比特幣一度逼近5萬美元關口",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUGRjWG1fVTdxd09VX1hDTlNndUNsY3BZcDU4cjBCbHdxdWIxS0FvdTh5RjhHUnNqUFFZbVNuekdoSC1LR1pzSDNNVjhiY2Y1WWk4dy1HUXktaTZIQzZvdWhVTGJ1WlFEUUZTd0drQU9kYmVyRWc5OXc1YXcxSk92Vmt3OTBCRFdILURRbw?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "美股三大指數初段升近1%",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpRlRjMl9NcllxbGpWR3U2dHliSjZOdk13bWowbkpJNHktNW4xUFlHaUVXbFZXNGsyVDdmSTNXS1FfbmJpSzJXT0xJdU13Z1FNaUFJdExlc2ExZUxCV3EtSnhRblBxS1NNcGhBdDVOUQ?oc=5"
       },
@@ -1416,13 +1421,8 @@
       },
       {
         "tag": "MACRO",
-        "title": "機構：美股聖誕節前小幅走高，有望迎來“聖誕老人行情”",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOWlra0lHMGllVDhXMW1mY0JJYWNseEJKX0k3X1BsX3FNVG1CSmhmR1RQbXpERjBIa1lMdTFjcUJYN0I3TmNLNTYxQlgzbUhvbVpmSVlPa0E4ZXhzblFtVG9vUFNBUmt0UExsVWw3RUlFQTBkWld4N2lxNzE5NHNOMzRvbVd5S1NmUlE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "新加坡擬12.28起訴MegaSpeed 涉走私英偉達AI晶片至中國",
-        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNUnJ0UkRvd0tfeWpsQ3RhcjlPT2Vfd3N2T1VYSXdCUmxSQWFuTHRweWxFRHZhWmh3T3U2dklsYXJtR3FrZjVQUUc5c2kyZlBmdi1URWRUR2tLMEVmUlM2c1EtTUhaRUtXSGhBVFlHRnh1MGJfS0l2eVlQNjd0WWd4a1lsN2FITHRucHBNVkh5cEF2M2UyelRreGpxdWpkNjBvak5mWm9hRDRpUzNoNGR1R09LSkNObGZPRE51RTMzdjVMa1NNd3IyY0tsN3hNUUFpTFpyVDQ3aVB6eDhqSmxIRVNWbDIyR0tRQ1R4RWNRSnE2bEtPcFgwTjlZUVFUdV8wN1FFXzN1SEdlR2JkNWltLW5naTVSUGstMkFCRS12MjIwdzdEbVZTcTVxS2UyQ1ltWnNkWEctSGl4d0RHdFltNkdpdGtOcktKeVdwVTdZZ21sS2V6VU9CdQ?oc=5"
+        "title": "美股｜中美貿易休戰延長 道指收市升432點",
+        "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeXNDeUZoLWNpREFUSkE3X2ZWTGx1OVhVOHVvMHp1eVlJM3hCaXlySmh1NjBTb2VySGlLN0pXaUVSaktEQVQtQlVER0dsTVR3WXR5RmNQTHlVR2lXQ0JDa2E4bUFpU1ZuZ0VzUnhkaEs5Z2dCT0FqcHVzV0lXRFNjd3dhUVAteldocHJXWWloeEtQbExtSm5WZ0NWQTdGdnFOYm1BTUk5cUtTVWJ6cm04dGozSEZVUVNlWFMtNFFHM1lBODh2OUJKSjRyTTQwR0VYa05oR3VRZzZEd1pnMXc4UHlnOHhQOUNTMk5WcWc3V2pQRkQyeXBHWW4wQmsxQlQwVWVFSFl4TWw1cGNVOW9PdVAwTDZRTWJydGRmUFJUczRhTzA1RXJJcG13SUthb0pYMk9TQTk0Mm9iVUVk?oc=5"
       },
       {
         "tag": "MACRO",
