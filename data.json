@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 23, 2026 · 10:30 PM ET",
-  "updated_hkt": "Dec 24, 2026 · 11:30 HKT",
+  "updated_et": "Dec 23, 2026 · 11:33 PM ET",
+  "updated_hkt": "Dec 24, 2026 · 12:33 HKT",
   "qqq": {
     "price": 677.26,
     "close": 677.26,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28153.25,
+    "price": 28150.5,
     "anchor_1600_et": 28142.5,
-    "change_pct": 0.04
+    "change_pct": 0.03
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.7,
-    "zn_price": 105.95,
-    "zn_change_pct": -0.03,
+    "zn_price": 105.98,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.78,
-    "change_pct": 0.11,
+    "rate": 161.77,
+    "change_pct": 0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -1058,7 +1058,6 @@
     "delta": 0,
     "prev_score": 53,
     "history": [
-      51,
       39,
       39,
       39,
@@ -1081,6 +1080,7 @@
       53,
       40,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1096,15 +1096,15 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -1400,9 +1400,9 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "特朗普：聯儲局對美國造成的問題比中國更大促將利率降至最低",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTFF3c0VsQ29qazJpbUtzZXNPMXpCcmFZMUgyRWo2azNVdG8tWk54OGpZQmhubTNtLW1uWGQ4OVU4djRTaUNSaHY2WEhqYUJ4Y1pmYXZ6WlkyWjRucS13OVhtYWVPdFNaZVR1Z19DemVMS3IzbHA4LVA5NXl1SDlvMUZwd1Z2UWdIU040?oc=5"
+        "tag": "SEMI",
+        "title": "硅谷投資大佬逆勢加倉英偉達和CoreWeave 稱股價或已觸底",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbkNOTHNBbmtJbGc3X3R6RklLYzdRa2xkalpCdjVyMFVaYlZiRmNkY3hoSm1sdGlseFYwMy0xZHpRT09Hajc2WEZGbFRKa0dIZjBVdlFiUFp2REpqS2dnc1JEWGU4QTZEZmh0OFhiLWVPUzNubjFZa3R1enMyR1NnX1dvZlVxb3p5UFE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1415,19 +1415,19 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtX1U2YlZHTk5WeHAyb0wzX1hiZWtTT2l4T2I4WWNSVnp2MGZMc0hJRlNqUzFXeTFGa1N0LTROZDE4NEpkNFlsRlJlY2pYVFJRN0NTSEdRX1E4WGMydWk3ZTJXYTlFVU5IS1ZJOFc4SQ?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4%",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5VU9QQndlQXdaYTVHNk0zZ1M0UktVa01lT1RldXB1UHR3U0swUlpaVnRFejRkZmVHRUhLRTV1S05yQTRzR1pzemxyYnFsbC0z?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "據報SpaceX計劃明年斥資2500億美元採購英偉達晶片(徐偉琪報道)",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsM2YxNENmbjVWdG1xMElVUkdqelVUUTJvS2thcjhSQzJFV09FbmNNSW9ZX29MVDJncFlLZzFzdWJzQTVIT3dVMTNlUVdhOU14eWowQWNPZzBPdGZxQlY2ZE4ycHlKazJvdk1maWI2TGJRM3FlUGc?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "儘管美聯儲升息押注升溫，美元指數仍跌至106.00附近",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbGtZcjdoT2ZNMG1SR0ZZUkZ5QXZWSkhJMWJZYjBfRDROMWttVlJnYXZhOUp1TlJtZEgxTUd2aUctWXg3SjN0RnVIbUlTeDdzLUlfU0ZTOS1XZkhLYVlJblhzMjg2cERNSE93WjJjS19UZ19CeG1mOUVRNUJ0VFVSQTRhc2JPT2N6R3NKbDJDSlloLWlnRHpjVnkyODFMeDRfakoyRVp0Q1Nub25qSm1hdThVVHoxTTdpY1lOczRmR1JqcGNZZ0E2TGM2SQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股收盘Neocloud、光模块/高速互联普涨，CoreWeave涨超6%",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ETmVJaktBdWhNOW8wb3pkRDh6XzhtVzA4Y3lrb25GWnI5QmY1RF9VTlMyY3A1clB4al94N1JITjN5YUF6LUlYeGc2YXc2RTY0cV9tWDgxZzJLdktPRWlkMVVTc2E2dw?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "【美國經濟】核心PCE三年最勁 聯儲局下月勢再加息",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZZGZRWFl4Tjc0ZjJWUGc5dmJ0N3NDWWVEc1l1QlBCaUF3cmtjZWppVjViSzJBTFk3RTBqV2p4NTFvLVJhQWpRTlhFVnFMYXRPOHRnSmh4ZVpvYWJwaVNsVVhyQ0NKS28?oc=5"
       }
     ]
   }
