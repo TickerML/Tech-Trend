@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 12:31 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 13:31 HKT",
+  "updated_et": "Dec 24, 2026 · 01:29 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 14:29 HKT",
   "qqq": {
     "price": 677.26,
     "close": 677.26,
@@ -192,7 +192,7 @@
   },
   "nq_futures": {
     "price": 28152.0,
-    "anchor_1600_et": 28142.5,
+    "anchor_1600_et": 28143.5,
     "change_pct": 0.03
   },
   "us10y": {
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.86,
-    "change_pct": 0.15,
+    "rate": 161.87,
+    "change_pct": 0.16,
     "regime": "CALM"
   },
   "vxn": {
@@ -1063,7 +1063,6 @@
       39,
       39,
       39,
-      39,
       44,
       44,
       45,
@@ -1081,6 +1080,7 @@
       53,
       53,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1095,12 +1095,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -1108,15 +1108,15 @@
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
       },
@@ -1391,13 +1396,39 @@
         "tag": "AI/TECH",
         "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
         "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "川習達成協議帶動輝達漲4%？財經名嘴另提一原因、點名OpenAI",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPdFpmdHNROTJrZkNJanFHRjhCbVFZeHBzbkhvRGF2M3NTTXJzclhZWndUWmZmaFdaM3RVQ05TcXFrSjhxYzctbGdVbWY0NXZmd2hIMXpmX2xSS0EwNjFiVGR4Ykloc293bC00amFqRTQzTEd0Wk1udHNGYTBROF9rbFdmaHlvRjJFYkVtY2hmQ1k4UV9uMjkwenE3OHROc2NkMzNtT2w4U3cyUE9DQkV4SWpEbTNDR2d0YlQwRFU3Tk1XT0ptNzkyczgzNGVPOExoaHVaX1NOWW8xUUJfcnotbXNENHI1b2NwR1Z6a1hEbDdTNXlRbnhCQUFNS3RPM19HWlBQU0NOZUpzRWZZem8yclY1QXVaRC01MnlzZkVBUjdydUtPUEkxazZjMUNCZ1huejBLd0tlVV9rR19IRnlPYVY5N2FPU0tVRldrSC16X01NY2QzTnpHZkRBVnRUM0xWSjBjNkhFYw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "硅谷投資大佬逆勢加倉英偉達和CoreWeave 稱股價或已觸底",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHBuNWNQVUd2aVZidUVPdy10S1Y3NG9jN0t2YUs2Z0ZaTDNhT1dyczVfS0hPQnRmMVZwUWxDdFFxNXJlVnF5NnpSVWluSkszSnBhN3ZFWGZuQ3JxTzU3Q0JYbVFNekpySW1PdVJKcF9OX3BreEZnaDBkaVd4aG9jcEcwWll3THlIbnc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美股收盤／川普暗示否決晶片管制法案 美中延長休戰半年 輝達大漲4.4%",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5VU9QQndlQXdaYTVHNk0zZ1M0UktVa01lT1RldXB1UHR3U0swUlpaVnRFejRkZmVHRUhLRTV1S05yQTRzR1pzemxyYnFsbC0z?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "據報SpaceX計劃明年斥資2500億美元採購英偉達晶片(徐偉琪報道)",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SUVdXLUhKdno1LThBT2xIRG8xNFlhRy0zbzVndWVReEx3NS1sWWRPZmw1RmNoUk0waldYUm15N3Q5RzFNYWxRbmhNSGRPTkluM0pEWmVHMWltTENXWDIxUlU2cWFDYnZZNUVFX0JhSQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【英偉達間諜風波】新加坡下周一起訴Megaspeed兩罪 涉處理犯罪得益",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOVzd1NU9KOFZIZEIzczZKMjRua3VfZ0FDSnNuYW9Vc19ZZXlzYVZzWGlMOGN1Vm9fRnRCWTZXYjJxWkJiX2wtc2NhNE5meFVOZW95aUpBOTcyOXN2bEJIWmpqWFRPMnZjUmJSb0hPbGlheUs2NkRIdnNFcm1INndZYzR0OGFSdzZKQTRreEVhUkxYc3R2V1VKa1R4WFhwQ2J0c2lGeDRxcmdJZ1ZUd21mOHlKTVhHV2g1b2czRnBfMGVtdGpjVXlPMWlaa1JDWXo0emh0djlrRUNoSUFpQ2RsZVZQRUE2RWxXam9jN09NLWZrdVFha2o3VVQ1RjRhNEo4amM2NHlqSkJSVFROaWpNNTlodUY3WEw2VmRuNzdoakJfQnVQTW0yYVliNWU1NlluRGhWa21sdEVVaTVBLWUxRmFxUVVuQ0NxV2dBQTlESTFndWRKNV9XWXBCUGpzWS14c1hJMWZLTUIyZ0h3U01yaElEUUJwUlp5V1VRRnpnYUh2VkVVNEJBYTVUTkVlZy1QQkhzcVBsRGdXdmo0QjdMcg?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "道指高收325點 納指升逾1% Nvidia反彈逾4%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtX1U2YlZHTk5WeHAyb0wzX1hiZWtTT2l4T2I4WWNSVnp2MGZMc0hJRlNqUzFXeTFGa1N0LTROZDE4NEpkNFlsRlJlY2pYVFJRN0NTSEdRX1E4WGMydWk3ZTJXYTlFVU5IS1ZJOFc4SQ?oc=5"
+      }
+    ]
   }
 }
