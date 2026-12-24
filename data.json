@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 02:43 AM ET",
-  "updated_hkt": "Dec 24, 2026 · 15:43 HKT",
+  "updated_et": "Dec 24, 2026 · 03:39 AM ET",
+  "updated_hkt": "Dec 24, 2026 · 16:39 HKT",
   "qqq": {
     "price": 677.26,
     "close": 677.26,
@@ -192,19 +192,19 @@
   },
   "nq_futures": {
     "price": 28152.0,
-    "anchor_1600_et": 28142.5,
+    "anchor_1600_et": 28143.5,
     "change_pct": 0.03
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 1.7,
-    "zn_price": 106.0,
-    "zn_change_pct": 0.1,
+    "zn_price": 106.02,
+    "zn_change_pct": 0.12,
     "regime": "CALM"
   },
   "usdjpy": {
     "rate": 161.91,
-    "change_pct": 0.19,
+    "change_pct": 0.18,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,12 +214,11 @@
     "slope_3d": -2.46
   },
   "vix": {
-    "value": 15.68,
-    "change_pct": -9.63
+    "value": 15.64,
+    "change_pct": -0.26
   },
   "vol_history": {
     "dates": [
-      "2025-12-29",
       "2025-12-30",
       "2025-12-31",
       "2026-01-02",
@@ -470,7 +469,6 @@
       "2026-12-23"
     ],
     "vix": [
-      14.2,
       14.33,
       14.95,
       14.51,
@@ -721,7 +719,6 @@
       15.68
     ],
     "vxn": [
-      18.39,
       18.95,
       19.56,
       19.75,
@@ -1061,7 +1058,6 @@
       39,
       39,
       39,
-      39,
       44,
       44,
       45,
@@ -1081,6 +1077,7 @@
       53,
       53,
       53,
+      53,
       53
     ],
     "regime": "CAUTIOUS",
@@ -1095,19 +1092,19 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
@@ -1115,7 +1112,7 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1400,14 +1397,19 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "硅谷投資大佬逆勢加倉英偉達和CoreWeave 稱股價或已觸底",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMHBuNWNQVUd2aVZidUVPdy10S1Y3NG9jN0t2YUs2Z0ZaTDNhT1dyczVfS0hPQnRmMVZwUWxDdFFxNXJlVnF5NnpSVWluSkszSnBhN3ZFWGZuQ3JxTzU3Q0JYbVFNekpySW1PdVJKcF9OX3BreEZnaDBkaVd4aG9jcEcwWll3THlIbnc?oc=5"
+        "tag": "AI/TECH",
+        "title": "德銀：今年美股回購總額達1.2萬億美元，AI投資前景將左右回購潮",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenQxbGhzNjBrQ1UwSlRiSnlZR1V3UEFsYXRXUWlDRlI2R2tXYmt5Z3JQMU1ydHFxSlpXMTQzeUdfUXlnY09nVFR4Z1ZobXVqelJwNlA4bklGWWZ0YVBaSldycFBlWkpVTmstSEdhSXc1enFJSHVxbldLX0UzMXh6SzFyclM1d054eUE?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "走私輝達晶片丨新加坡將對Megaspeed提刑事指控",
         "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQZnQ4RnZ1NG1jWVNza1JiNmx4bE5QeXd5YndreW45SU50Sno0Z0cyTjhiTElSZVJlbGEzRVhpRE51MVFpVkU2SDlVV1RHdUk0b3NTQnNseUJtSmR5SVRDWVp4MUxKR185TTZOQ0JFQlZWMUhLQmdTdjJNLW9sSndhRXVSb0NfdzRnUkxOaGtrcXpUZm5FMkZqREp3WWRfMWZHZS0xWUltNzVMcTlNaFBLNUUwQ2hRQkZlR1h2UXNiYThFOHF2T3pIVkloek1JWGFOeGdqb2FDRU9lVGUzSkFKMkJBSEV4dnRqbEVhUVVjbDF5TmhNRUdrLUlhVnNhNDh2S0QzRlN6N3k4LW1HN25CUGl5YmJCQzQwN25lWDQtQW10LWFBY1dSR09WOVpkQUszY1ZXMy00S0RQckw5X3g3TnBQUWhBTlRn?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "【AI+回購潮】德銀稱今年美股回購總額1.2萬億美元 AI投資前景將左右回購潮",
+        "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNZXpLNVNVUEpvaV94bkJKSFBEMFpBQXp2bWNBTFJJOExjUkdQNnJqQzMxTHdBOWQ4SGw0OExsR1ZyM1FYdGZiLUEwU19Ddk0yM0xjYTRKel80aTZMOXh3NDU1eTBFSEZab2tncjNFYmtpR0lFbVptdEo0cFgtSDA2Y0R6cXhlVHZGTUZ1ZGVXbFZUSHBKV1ZjM1RsWHlGUWo2Q0xIQ1RZd00td3ZDc3kyamM0ZHA2VUZ5a0U3Z0djM3R4Nk1KeW5YV3ZCUXZLWGJWQTRUUTNUbVdhTENQQkJLSXgyeXRVYThjUE9tY3BUd0NBR2tLbnRHZ091QzI3R3FqMndyZEsxVVY0aGtSRkJoRGQ3eEp4eWZwMVhLWDZldVA0M3lpMXZZSi1Pckt4NTRLMHFDQzdZdFFMbWlHN050TDlPdFF6MW90QS1ZajZpNWdzQ21ha1FxSzFlNUJHVU9ReG5uNGNUN3lUTXRUQnBPak1sbV9DOGJaQUdyTGZCUUpYVGV5V3IwMWVGNmcxMzQwNW5oV1paYk8ya05hVW5tdzV6WGRXaGVtV29RMmVUNDc4SndRQ0pvc3I1c3RmSkd5WTEzd3pvWVU4LXdmXzBR?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1420,14 +1422,9 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uOGFrbFMwZmxxRFFSR1B3ckNSVzFXdHRLUUk5ZUZ4eEZHSjdwNWxOTjZDRzFKUldsbmlDbUY0UmtXZnZQQkJ0SlJiS2hNSFdxRmV5c2lnY0tvMldqV0pDZ3NtZGI2SERHb2NlOHJuYw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "【美股期貨】平安夜美股半日市 道指期貨升135點、納指期貨微升5點（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPdVI4N0YyUVROajdTU2dMdGJNbFFfYUtUSjN3OXRKd29RUHd5cUFHTEh2cWtDSWw4YkFvdERmSFNnU2JzaHVpeUZpUDhVbXFNMVBSeVQtT3h2SENxMmQ5SnQzeW9mTy11V1hXZjdGMUhmT2NLYVoyekxkM09JQllObmhDUVVzU2NaQWdtS2tWbWxlcmhMbmZEUTBJa05vUkpwUFNnQjdsTzNhM2VEZUFBOXhnZXhxRGVqM0FNeWRQdFBFOG5GVzNxT19iQ3hNYkpQOHNNR3owbVVyb3JvX0dTUGFkUVY5QTZXLUVDQktVOE1YeXJnQjdJMXpiU0JFZWJMNDl1TklobnIxZjhOa2JrQTIzM3NkVFhtNEV6djhSUU5GcHRCa1F0V3BmaXNSenh3VzJQSzMzcThMTDVhOVBBb0pNUmRKa3hfa1lQVVgtNnpBVXNwTGd0WXkyNXU2ZVBDMHR4SGhIbl9fenM1cTV3UGNXYjdKZ3ZJY25ub2dYR2J2UGJQZ2tpTnl2T1huVGRaaVpTRnJXNU5CMFFMVDlXRE1yOXppRVRuOUV1Y3NVNEc2OXdHaElDNERNLXhfUjJFTEJRMnZVUUFSNTV5UXVQcFQ5TFlsamdGT3V5aS0yOVBSYUMtUEktNWUtODlwV2daeUtCeEhiS1ZpN3RUbnRfRGIyaW1taDA?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "輝達訂單遭取消引發二手拋售潮 數十億美元AI晶片抵押債券面臨風險",
-        "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxOcVpRZExCNXhDcnpzRzJGNnZQY19kM2pzRnlkdFJiZ0wwUTJWSV9YR2NJU0oxbEtwUnp6WEIySThqc2Jzd3VDQ3RHWVlmZVlvQTdYWFNSRkxIZUtrM2pNWDI1ZU5vMXQzcnRlOWxJdF9WUUs2VTBLbTlzcU5aZGJTOG4tcGdzZVJwX2p0OWJleGpTbjhSWjJvWU5zUlBOdWNYbFJDeGoxa1dxejJMOS1SX1VTLUxCNXEtLXhWa3BmQWlQMmtId0tPVHpkdjZtTUpsNTJxVHZNNnJnWVZrNk94Q0ZNMThEcHhrMk9feUxaS2xiWVBDMmR3RFlIUkNNMTY3Y0kxWlVwX0tjVmNybVBUbkxldzUzSW0wb0pOM0ZWNjdmNXg2ZHI2Q2FJS0F2dWdOb0hNRlVBVW1jU3R6WllUZmZ3bnNqNzBQZDBDaGN1QXpLSXI5SXBjUzZHaXl1eGpNV1czb3k1OHVHX1phR1dMYnBGVjB5ZXVhQWxaR09DeUVVNldMTTJMMFZYNFg0WndNUXZkQnlPcVdlSmc1VWxmV1ZYUU10UDVwWVRsYTFURGhUR2U4MDFfeXY1Zw?oc=5"
+        "title": "英偉達薪資曝光：軟件工程師與AI研究人員底薪達267萬元，法律副總裁基本年薪最高443萬元，還不含股權激勵",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ1ZUVkVaS3laUVJKSUZpUU1QRmpmNkhHNUNmSC1vODdRdVVTWHVETE1RSXdnWlQxSzFLU191Q09iUkRjYm5qUndfNkhiZTMycnJTSWh6NmVDR3NUcTY3QTRJTzJpZ3ZianJrTnhmNkdHWDNHT01jWnQyOFV5ci1TQVY5UFBuSGhuUHc?oc=5"
       }
     ]
   }
