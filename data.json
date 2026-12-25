@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 25, 2026 · 01:33 AM ET",
-  "updated_hkt": "Dec 25, 2026 · 14:33 HKT",
+  "updated_et": "Dec 25, 2026 · 02:50 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 15:50 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.87,
-    "change_pct": 0.04,
+    "rate": 161.75,
+    "change_pct": -0.03,
     "regime": "CALM"
   },
   "vxn": {
@@ -1060,7 +1060,6 @@
     "history": [
       53,
       53,
-      53,
       55,
       56,
       62,
@@ -1077,6 +1076,7 @@
       56,
       54,
       54,
+      56,
       56,
       56,
       56,
@@ -1099,11 +1099,11 @@
       "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -1111,12 +1111,12 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1405,9 +1405,14 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "華爾街對2027年美股前景嚴重分化！標普500目標位相差2000點",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckFXRFJKekpCWC1pbFJVeEpSTE5FWXFOQl9LNE04YmNhVUpCaVkxalpZSG9oVUp5ZWhyNjlwWEtsbmgwcUFfam9NOUxFdFdwdXZiNEtZcmk2YmtBanRDSXdBeEpDc0FzQ2dNNWNmLXdSckpibGw0UVBKY0F1d2FmeFd1aTFST1BHS2c?oc=5"
+        "tag": "AI/TECH",
+        "title": "日經指數收低，科技股追隨美國同業下跌",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3lyYk5Qc0VzajFjeHI1U3k4R0pTX1VZUVVLNEpTSTJwTjd4Yzd5aFhOV1lGaGJqeEw3RHpfT3pLczF3WXlvekdKWFZxSzViWE43X0k1SUR1N1k2Nkc2ZjczaUpwVnFydHJaSHpyOEJfMkpiRnRiQWpuRERUaEtTcTV0dnpsRy1qUXc?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1418,11 +1423,6 @@
         "tag": "MACRO",
         "title": "Yahoo 財經 - 即時股票市場消息、報價、商業及財經新聞",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9SbFRCY3JTNTNYQ0pIVXhjMTZaS2NDQzg1Q09tak9zYVphZksxZDg4ZXV4SEdDTWswYW9PeW9hYkY3Snc?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "「大空頭」清倉英偉達、反手做多博通！ 仍堅持「AI泡沫已破裂」",
-        "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxQUWNyV3U3cl9iZHAtUVVFbEU2NnB5UHF4NTg0el9HWW1jUl9iTUEzVXpUbzdhWGJkbEoybWc3a1lJTlZMWWJ2SmVSd0RuY0NFWWNESHIxam12Q0IzTl93SWxlM1ctR2lVbFhwSXpaNkVOLVdtNHBnZGRfR04tR2RueHhQWDdGdU5QeTFvNWxja1NLMzh2TDhBR3ByZ05mN3FrcEhjc21fQzROeHVBM0VqSDh6eGwxU2JKREFOeWtzWjNLY3A5Y3lCSHZpcmNlREo5aVhfTnZZY1FORC03SXhWV2J0R0trZnBhR1ctR2toSkYweUpfczVZSWtOMGpTNm5ScGdRT3ZwdzRRWGdkVHktSDhEQS14c3Z5M294U09fTndTOXNuYXRNZC1ZMGs1ZkQ1OTlSNm5aUm5xV0RiQjZzMFFaSEtkbUdPQllzcWExejhWZ2dPRTBCYkRMSnVjRkxIZUJlTVdSb2pEdEVGcnJ0SklxbWJoc3RWZzRkWlBIbVlXeWpBZEE?oc=5"
       },
       {
         "tag": "FED/RATES",
