@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 10:11 AM ET",
-  "updated_hkt": "Dec 25, 2026 · 23:11 HKT",
+  "updated_et": "Dec 25, 2026 · 10:52 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 23:52 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1064,9 +1064,9 @@
       56,
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1411,23 +1411,23 @@
       },
       {
         "tag": "SEMI",
+        "title": "伊朗無人機內發現英偉達Jetson Thor晶片 美媒稱經東南亞中間商流入",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT3NKYXdCOWUxV2d2eFgtVEIwSS1KUFFsNDRaVThEVmhCZ2ZDeVRTbmwyUkRmMHRNTXVMX0RBd1d5NjllTm1uN0FJUjgwR3N5cXJtOUljWHd1QzNucWxvbHExQjJlRE55bWNUUVFqVWR5SDdueE5NcS1HLXZidHRTbzc2dW1KQzRySGhyUmhoQU1PUWllTzNBX2lpNTE2dHYwWGdibWlQa3JQOVZJZm9KbWxPcS1yTmVXRGhQMW5iTEotdXlFZS14eVpvU2hwcFHSAc8BQVVfeXFMUEhiUXdiSVBtcXh4bWtKWnBpV1JNdlIyUWdjTUJwamg0RmtVMWlzbmNuN1dSY1lHVkhHYnljdXNZQW1CWmRRLTZKdlFDWHBYVDhfaS10MmRzQlJUbmJvQlhOU0RaTWZXMUpjdGc0YnlLY29LMFg1TFdUVXFjYzNBWnJPOWVnYTVrU2hzdWk5ZGpNYkZ6ZmE1TzhsWkw5RENrdmV4dmRmZUhkdEs2R3JGOHRqWEcwbGRVUXk0Q3FLNk5Rb3JsR1pmQ3hCWkFIemFr?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美中延長貿易休戰至 2027 年 美股期指週四盤前全面走揚",
-        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQeWk2cExzZjYwaVF4ZkJJeWktMk9PTkg4Q0lSdHNiRGthX09HSUdFZF9RdTdXNWtRS2ZiaVNlVk0wM1lfb2ZyeGpxd0RWZW9XZV84MDV5Z3dOaElQN2V3dkZpT0JXQVpfMWhieUhucHgxQ0FvOWNKOVBIYjJFZ0VhOWtQUkttZ1kzOGRFbmkzeVZoTFdnLTlQRkVDbDk4Y1drVTZ5NjJ6OEdFbnBmTjJ5eDFvVTYzTUN5cUg0d2czaXB0eHQ2UGZkYnQ5QUtzVi0xdWhTZXpsUTU1YTVGNnYzMWJYWXAySVNEMmVwbG9UWDZFRVczcGotQWNfXzRqc3VlYWVzR0hwR21pU05qMW1kVlBNaTEtc2F5QkVBRFM1dlVKQ3B0Q3lrdlFvRUVOZTJFa0pkck5FazMwcXJXUE9fRlZkU2FCSFNJSjJSdnk5VTA3RDVwdXJMeFVtN2hRSElWVW9oQndTTkhtMnRJ?oc=5"
+        "title": "美股銀行陷熊市波克夏逆勢漲14% 坐擁3523億美元現金防禦",
+        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMnpld0t3TFlYLV9iaUtHZE9UV3JLT2ExYlZubWVBZVRULWdXbGtvaGJSQTJSMDhRVEhEaGk2S2FpaVNkZWt5VVJ3V240bGpLQnhDdEdGUDJLdGFGT0RETHY5a21fV1EtQm4wTGZHT1lnb2xPUjAxdWd6cDRxWk95a0pkMnZPTzZMdF80YWRjcHVYZWhIV0x4X1BTMWtWZExtcUFKbWIwN3BxRUt1dDgwVGxoZXpWcVFvR0V4LUxpRkJtWFNYTTUzcFBlOFlMT2xVMTRqMWdpWWxBTm9ySHFzaFRoTzZpUVQxaF9HNmREUnFGNFZVcUN1VlRhNnNDd2xOZW1paE9qVVVvNVRjWlVSUkVHV1M1TjlzMU00WF9EN2tIajlibjRNWFFuZjZyVmtIeFFZUlhaU2p1aGVmeFlaeVdVTnVILVNUYzVIb3phUzV4WUhMUTh2aHV3RlZfWjg5a0x6cU12dVc2YVc5?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "【銘察秋毫】聖誕節前英偉達消息紛飛AI王者新考驗- 財經",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "$英偉達 (NVDA.US)$",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA3ejJQbWNEb0J6TnJyNjdOR0R2d1U2YzB1THN5UXZQMXVQTjEyVW9FWFVLeTl2eWhKSVVqYlRQM2lQb3V5N1hRWFdIc2RHcGJCNEVFd20tSDFYWWoyUDRjTE9zQmRqeTg3RkhjNVNXaTBLRk9Gc1hRNVNweC1lUQ?oc=5"
       }
     ]
   }
