@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 25, 2026 · 07:34 AM ET",
-  "updated_hkt": "Dec 25, 2026 · 20:34 HKT",
+  "updated_et": "Dec 25, 2026 · 08:36 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 21:36 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1067,9 +1067,9 @@
       56,
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,15 +1095,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
@@ -1112,7 +1112,7 @@
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1400,9 +1400,9 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "知名分析師Ives重申蘋果400美元目標價",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUJZOFJpMVBIU3NPSVBJV2FPdWRieWhnZnF5YjEtQ21vbVFHMkFVejhjLVBhX2FweXhXR0l4YlRodU5Ia01PT3ZJdHA4Zkd0NXA1SnhjWUxwdVJJcWt1SGZNa0lmQUcxdUpsUmtHUW5kZUhMODNPd3hFWWpScGsyTzktOURYakhVQXc?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達或於明年1月CES發佈RTX 60系列",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNVIzT1BSRFBCU05qTDZ6dmRoV3dZcmZZbDVPTDl5c0d1THJCNkdMeDhPZlg1T0ljRG9VRXc1ejJ3RkNTRm9INTZRXzFfRXBzSTR6SWtfRGg3T3ZDRjgxR0hxRFBvSTNVNWsxZzRWWDJCVVQ1NWx5ajNxMjlkcUF3RTlad0xDZWpiUXc?oc=5"
       },
       {
         "tag": "SEMI",
