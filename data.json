@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 25, 2026 · 02:50 AM ET",
-  "updated_hkt": "Dec 25, 2026 · 15:50 HKT",
+  "updated_et": "Dec 25, 2026 · 03:44 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 16:44 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.75,
-    "change_pct": -0.03,
+    "rate": 161.8,
+    "change_pct": -0.01,
     "regime": "CALM"
   },
   "vxn": {
@@ -1059,7 +1059,6 @@
     "prev_score": 56,
     "history": [
       53,
-      53,
       55,
       56,
       62,
@@ -1081,6 +1080,7 @@
       56,
       56,
       56,
+      56,
       56
     ],
     "regime": "CAUTIOUS",
@@ -1096,10 +1096,10 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
@@ -1107,15 +1107,15 @@
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1405,14 +1405,14 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "日經指數收低，科技股追隨美國同業下跌",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3lyYk5Qc0VzajFjeHI1U3k4R0pTX1VZUVVLNEpTSTJwTjd4Yzd5aFhOV1lGaGJqeEw3RHpfT3pLczF3WXlvekdKWFZxSzViWE43X0k1SUR1N1k2Nkc2ZjczaUpwVnFydHJaSHpyOEJfMkpiRnRiQWpuRERUaEtTcTV0dnpsRy1qUXc?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "日經指數收低，科技股追隨美國同業下跌",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3lyYk5Qc0VzajFjeHI1U3k4R0pTX1VZUVVLNEpTSTJwTjd4Yzd5aFhOV1lGaGJqeEw3RHpfT3pLczF3WXlvekdKWFZxSzViWE43X0k1SUR1N1k2Nkc2ZjczaUpwVnFydHJaSHpyOEJfMkpiRnRiQWpuRERUaEtTcTV0dnpsRy1qUXc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1425,9 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9SbFRCY3JTNTNYQ0pIVXhjMTZaS2NDQzg1Q09tak9zYVphZksxZDg4ZXV4SEdDTWswYW9PeW9hYkY3Snc?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "債市分析 ｜美債息逼近5厘、油輪遇襲燃通脹憂慮守短存續期保彈性",
-        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQTEEwWWcyLWdFZF9SQnJOeFJRV1lqZldueEJHd25HWmVVcnFiVFRMZUZKUVZpVFBuVVVZcExITnFwTmNoT2M3ME9NTEJxTVl0eDk4V2J6NUp4NmtIWnJzLVdKUGM3Y0FWbkowWHJ3ZEplX2xzTlhYR2FEYUpqUjlUVVhkVTFhZWNWN1FfRFlwSGJIaWZfT2UzbkZTQUUyZldkaVRzOWRIcTlxcDBvLUYzNl9OVmxSTWdqbjJRcFVLeUotQW95cmRaR09qWWlrajZpYThLckFOUWdBU252MS1rQ0pSRm5GNkdGcXNWa1hXZTdNWXJ5VVYtZjlvNzR0U2s1eEJXd0RiMTlHOFlYbmtNbVRUVm1wRDJrVWhCbllmT1UtOG9jY1dHbm9DZHZES0ZTMVRBYm1ad1RTaXFkRTZMRFREaDUtZE5LY1RvZzI3cGUxdXBpUEE?oc=5"
+        "tag": "SEMI",
+        "title": "新加坡將起訴Megaspeed 涉走私英偉達晶片到中國",
+        "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQzdTMmRkV0ZDZFpZaG9NZGdpVnY5VkQ0bzB1SEZRb3g4bkQycjloWjRVRmUwRTdENFNjUGF2eU5LNzhBYnV1MDBmRzdXZ1N1T0htRkQtRV8xbUVNazFGWjFoMkhWWW1nMFBrVWpKXzFkcXpPaFdVQ25CbG9DNkUwb29raHJsNWg4VjFleFk2dFlaYzlGLVZfOXJjZ1d2a0FSU2hyRXZZY05NM3FHSlN5LVltb1QzM2hjRnJnRjVpS1MtNnY1OTl2bXlxQ2NmREp3WnoxWnF6cS04UGtCSW55UG9uUm42eHhPMFlyY1JnRFVFZmtfaEF6aWRzeHpWek82U2FjNVY3YlJRNG5UQW5FVTNlVENId3dXaG5reVkwZ3EwT21xcnZRc3pVWVEtWVZOOFV1TDh5Q292N3M?oc=5"
       }
     ]
   }
