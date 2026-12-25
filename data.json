@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 12:21 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 01:21 HKT",
+  "updated_et": "Dec 25, 2026 · 12:59 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 01:59 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1061,9 +1061,9 @@
       56,
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,27 +1095,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1400,6 +1400,11 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "本田考慮收購日產汽車少量股權暫無合併計劃",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "英偉達高薪搶人才 全球客戶經理、銷售總監同樣薪酬不菲...",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3UzZ1AwQVFyZGdJV2NwMkdXYnVBRXVfeTdScXdFLTlabjA4Yk5CelpWdmZ4Nk5vNHJIcGhROEVuSjNURUJtb0M3S3llMmxjZHRkc3VUMklBd0ZtbFk3SlVkd3NnRjJ0TUR6T2h6aXJPazFKZzlLZE5PYk5RYUN6TDY3WE1uSmc0NXFtaVgyVQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "【銘察秋毫】聖誕節前英偉達消息紛飛AI王者新考驗- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
       }
     ]
   }
