@@ -1,7 +1,7 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 25, 2026 · 04:59 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 05:59 HKT",
+  "updated_et": "Dec 25, 2026 · 05:37 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 06:37 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1095,15 +1095,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
@@ -1111,8 +1111,8 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1400,6 +1400,11 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JNzdRYUxWZ2NsUjJwVXk0X2xzRmRUZXlRb2E3d3dDZTRibzlWQ2lvV3hvU0x4S1FzT0tWaGRwTzBPMk9lRzR0cHJ0RTZ0S2dE?oc=5"
@@ -1408,11 +1413,6 @@
         "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1426,8 +1426,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達高薪搶人才 全球客戶經理、銷售總監同樣薪酬不菲...",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3UzZ1AwQVFyZGdJV2NwMkdXYnVBRXVfeTdScXdFLTlabjA4Yk5CelpWdmZ4Nk5vNHJIcGhROEVuSjNURUJtb0M3S3llMmxjZHRkc3VUMklBd0ZtbFk3SlVkd3NnRjJ0TUR6T2h6aXJPazFKZzlLZE5PYk5RYUN6TDY3WE1uSmc0NXFtaVgyVQ?oc=5"
+        "title": "$SpaceX (SPCX.US)$ $英偉達 (NVDA.US)$ $特斯拉 (TSLA.US)$ $谷歌-A (GOOGL.US)$",
+        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPRDIwd0thYkdxelhYN0tyQlpRRFJMTUJnMmxxYld6T19mTnM0RDc3V2s5MnRjbmIxbXhhZHpZTWgwZTc2Y0R2UVRDaGg3VkRQV3hPZlhzYTdQMkhWUmhqMDkzN3lZNUxlQnlfZWlFaXl3RzlyOGZhc2Njc0xESm9raHVXU3I4cnp2SE1ad3NRNHpZaWlmdUpROUpETVZ6SldJTFZLckswU2otSTlHYVZBeG5RMmZidzRNUTNYUWR6SkNUMEJ1RjQ1M2pBY0JUX1ZGcjhfaXZwR3BYVlVfbS1yLWY3czRqZ000M01ZRktHYS0zQk50V1ZZX1REZEpZMmtSWHF0U25SeUh6anFmSjA5MzFQZ2JsZmhOYWFHb01CWXUxT3c4QzVpTFRKM2E1UEZDZ3NwVVpCaHNmTmd5NEgzZXU1VUdEcVdnN2Q0ZERQSlpzai1IaTNNelAySU9rUkZQTXJUVXFDNWMtc3hDMUJkajh1VXZOajBTRjBjUHdNZGNhZ20zRTlzRzQtRQ?oc=5"
       }
     ]
   }
