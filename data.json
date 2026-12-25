@@ -1,7 +1,7 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 25, 2026 · 05:37 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 06:37 HKT",
+  "updated_et": "Dec 25, 2026 · 06:15 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 07:15 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1096,23 +1096,23 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1405,6 +1405,11 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "本田考慮收購日產汽車少量股權暫無合併計劃",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
+      },
+      {
         "tag": "AI/TECH",
         "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
         "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JNzdRYUxWZ2NsUjJwVXk0X2xzRmRUZXlRb2E3d3dDZTRibzlWQ2lvV3hvU0x4S1FzT0tWaGRwTzBPMk9lRzR0cHJ0RTZ0S2dE?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "MACRO",
         "title": "美中延長貿易休戰至 2027 年 美股期指週四盤前全面走揚",
         "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQeWk2cExzZjYwaVF4ZkJJeWktMk9PTkg4Q0lSdHNiRGthX09HSUdFZF9RdTdXNWtRS2ZiaVNlVk0wM1lfb2ZyeGpxd0RWZW9XZV84MDV5Z3dOaElQN2V3dkZpT0JXQVpfMWhieUhucHgxQ0FvOWNKOVBIYjJFZ0VhOWtQUkttZ1kzOGRFbmkzeVZoTFdnLTlQRkVDbDk4Y1drVTZ5NjJ6OEdFbnBmTjJ5eDFvVTYzTUN5cUg0d2czaXB0eHQ2UGZkYnQ5QUtzVi0xdWhTZXpsUTU1YTVGNnYzMWJYWXAySVNEMmVwbG9UWDZFRVczcGotQWNfXzRqc3VlYWVzR0hwR21pU05qMW1kVlBNaTEtc2F5QkVBRFM1dlVKQ3B0Q3lrdlFvRUVOZTJFa0pkck5FazMwcXJXUE9fRlZkU2FCSFNJSjJSdnk5VTA3RDVwdXJMeFVtN2hRSElWVW9oQndTTkhtMnRJ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "$SpaceX (SPCX.US)$ $英偉達 (NVDA.US)$ $特斯拉 (TSLA.US)$ $谷歌-A (GOOGL.US)$",
-        "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPRDIwd0thYkdxelhYN0tyQlpRRFJMTUJnMmxxYld6T19mTnM0RDc3V2s5MnRjbmIxbXhhZHpZTWgwZTc2Y0R2UVRDaGg3VkRQV3hPZlhzYTdQMkhWUmhqMDkzN3lZNUxlQnlfZWlFaXl3RzlyOGZhc2Njc0xESm9raHVXU3I4cnp2SE1ad3NRNHpZaWlmdUpROUpETVZ6SldJTFZLckswU2otSTlHYVZBeG5RMmZidzRNUTNYUWR6SkNUMEJ1RjQ1M2pBY0JUX1ZGcjhfaXZwR3BYVlVfbS1yLWY3czRqZ000M01ZRktHYS0zQk50V1ZZX1REZEpZMmtSWHF0U25SeUh6anFmSjA5MzFQZ2JsZmhOYWFHb01CWXUxT3c4QzVpTFRKM2E1UEZDZ3NwVVpCaHNmTmd5NEgzZXU1VUdEcVdnN2Q0ZERQSlpzai1IaTNNelAySU9rUkZQTXJUVXFDNWMtc3hDMUJkajh1VXZOajBTRjBjUHdNZGNhZ20zRTlzRzQtRQ?oc=5"
       }
     ]
   }
