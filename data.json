@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 02:28 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 03:28 HKT",
+  "updated_et": "Dec 25, 2026 · 03:03 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 04:03 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1058,9 +1058,9 @@
     "delta": 0,
     "prev_score": 56,
     "history": [
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,20 +1095,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
@@ -1405,6 +1405,11 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
       },
       {
+        "tag": "AI/TECH",
+        "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JNzdRYUxWZ2NsUjJwVXk0X2xzRmRUZXlRb2E3d3dDZTRibzlWQ2lvV3hvU0x4S1FzT0tWaGRwTzBPMk9lRzR0cHJ0RTZ0S2dE?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "MACRO",
         "title": "美股銀行陷熊市波克夏逆勢漲14% 坐擁3523億美元現金防禦",
         "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxOMnpld0t3TFlYLV9iaUtHZE9UV3JLT2ExYlZubWVBZVRULWdXbGtvaGJSQTJSMDhRVEhEaGk2S2FpaVNkZWt5VVJ3V240bGpLQnhDdEdGUDJLdGFGT0RETHY5a21fV1EtQm4wTGZHT1lnb2xPUjAxdWd6cDRxWk95a0pkMnZPTzZMdF80YWRjcHVYZWhIV0x4X1BTMWtWZExtcUFKbWIwN3BxRUt1dDgwVGxoZXpWcVFvR0V4LUxpRkJtWFNYTTUzcFBlOFlMT2xVMTRqMWdpWWxBTm9ySHFzaFRoTzZpUVQxaF9HNmREUnFGNFZVcUN1VlRhNnNDd2xOZW1paE9qVVVvNVRjWlVSUkVHV1M1TjlzMU00WF9EN2tIajlibjRNWFFuZjZyVmtIeFFZUlhaU2p1aGVmeFlaeVdVTnVILVNUYzVIb3phUzV4WUhMUTh2aHV3RlZfWjg5a0x6cU12dVc2YVc5?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "華爾街看明年美股掀多空論戰AI交易仍面臨兩大考驗| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JNzdRYUxWZ2NsUjJwVXk0X2xzRmRUZXlRb2E3d3dDZTRibzlWQ2lvV3hvU0x4S1FzT0tWaGRwTzBPMk9lRzR0cHJ0RTZ0S2dE?oc=5"
       }
     ]
   }
