@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 11:44 PM ET",
-  "updated_hkt": "Dec 25, 2026 · 12:44 HKT",
+  "updated_et": "Dec 25, 2026 · 12:37 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 13:37 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -198,13 +198,13 @@
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.92,
-    "zn_change_pct": 0.03,
+    "zn_price": 105.89,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.89,
-    "change_pct": 0.05,
+    "rate": 161.93,
+    "change_pct": 0.07,
     "regime": "CALM"
   },
   "vxn": {
@@ -1062,7 +1062,6 @@
       53,
       53,
       53,
-      53,
       55,
       56,
       62,
@@ -1081,6 +1080,7 @@
       54,
       56,
       56,
+      56,
       56
     ],
     "regime": "CAUTIOUS",
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1400,6 +1400,11 @@
     ],
     "zh": [
       {
+        "tag": "SEMI",
+        "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "華爾街對2027年美股前景嚴重分化！標普500目標位相差2000點",
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckFXRFJKekpCWC1pbFJVeEpSTE5FWXFOQl9LNE04YmNhVUpCaVkxalpZSG9oVUp5ZWhyNjlwWEtsbmgwcUFfam9NOUxFdFdwdXZiNEtZcmk2YmtBanRDSXdBeEpDc0FzQ2dNNWNmLXdSckpibGw0UVBKY0F1d2FmeFd1aTFST1BHS2c?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "新加坡將起訴Megaspeed 涉走私英偉達晶片到中國",
         "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQQzdTMmRkV0ZDZFpZaG9NZGdpVnY5VkQ0bzB1SEZRb3g4bkQycjloWjRVRmUwRTdENFNjUGF2eU5LNzhBYnV1MDBmRzdXZ1N1T0htRkQtRV8xbUVNazFGWjFoMkhWWW1nMFBrVWpKXzFkcXpPaFdVQ25CbG9DNkUwb29raHJsNWg4VjFleFk2dFlaYzlGLVZfOXJjZ1d2a0FSU2hyRXZZY05NM3FHSlN5LVltb1QzM2hjRnJnRjVpS1MtNnY1OTl2bXlxQ2NmREp3WnoxWnF6cS04UGtCSW55UG9uUm42eHhPMFlyY1JnRFVFZmtfaEF6aWRzeHpWek82U2FjNVY3YlJRNG5UQW5FVTNlVENId3dXaG5reVkwZ3EwT21xcnZRc3pVWVEtWVZOOFV1TDh5Q292N3M?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "特朗普聖誕前夕決定簽晶片禁令 美股最後22分鐘急轉直下 中國堅決反制 稀土股逆市升逾4% 中芯與ASML誰陷最大危機？",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ2NTQ0Faa3JMcXNNQkc1OVh0Y2ZOSE1UUDhISTIzTkxOTTJ1S3FlRU4wYlFzTDVHMEtGQVVVUjJtZGhLSGN3RVlsZ3hJakVQTnB2b1JUZWZjcTVuMFZjWXVJTVY3c0JrR0Z3dTBUZmVkc3A0NGFVRnJtN24tODdCbGNiNFJQaU5aWTlkZWIxZUtSUENKNDViUlB4enRjZUFsZU5ETXdURERER2xxZDNhSW9CMmRLRVdDalB2Qjg1ZjFDRmxaYVNSSzM5REtERDk1eXhiMlFHNEZJTkF1dEdaejFLNkFWM1loLWpuNG16M2VCV0M1Zll2Q2R0SEhEUQ?oc=5"
       }
     ]
   }
