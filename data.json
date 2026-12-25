@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 03:03 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 04:03 HKT",
+  "updated_et": "Dec 25, 2026 · 03:45 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 04:45 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1059,7 +1059,7 @@
     "prev_score": 56,
     "history": [
       54,
-      54,
+      56,
       56,
       56,
       56,
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -1115,8 +1115,8 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
