@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 09:58 PM ET",
-  "updated_hkt": "Dec 25, 2026 · 10:58 HKT",
+  "updated_et": "Dec 24, 2026 · 10:47 PM ET",
+  "updated_hkt": "Dec 25, 2026 · 11:47 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -203,7 +203,7 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.88,
+    "rate": 161.87,
     "change_pct": 0.04,
     "regime": "CALM"
   },
@@ -1055,10 +1055,9 @@
   },
   "overall_meter": {
     "score": 56,
-    "delta": 2,
-    "prev_score": 54,
+    "delta": 0,
+    "prev_score": 56,
     "history": [
-      53,
       53,
       53,
       53,
@@ -1081,6 +1080,7 @@
       56,
       54,
       54,
+      56,
       56
     ],
     "regime": "CAUTIOUS",
@@ -1095,24 +1095,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNZjFQVlBDU2JuLXp5TUNINE9CZV9lOEJkQTRXQ1B0RVRRMUZpaWVXVVhQVUdzVWJYRi1GcVlld3lUWlRYM204VzU1cXUwalNmVjFkVzlocmpQODVKVW9QY012Qk4xcVNpb0s1dXhtckNkenZZQU9rTmlTY0V4NS1PaGVZU19RdHdBb05peEgwczdDLU1qLXVXSlotdWdhVGtSeGRNR0UxSFBXNGhkVnZhOVluei0yanJmUTFtNXNPbDE2c283bTYwZWVMejJvcGxDdTBpTkgyM3g4R2hUMjZiVkd5S1pIRTBSRXI2Z2t0TzBGbWFzV0FpYzEtT2N3SHZFMFNpQmgxc0gxWnJPMTZZZEhYdXNSSWV5ZnJNR2RjRmV6SDllRGkyYllCVGRaRnZ0ZjlBa1VWajNNdGpMV09zNWNLek41ajBDWDZYenIxZHFJa3dSYm5jd2xsWWJlWW9MQUxaTS1EaTA4TmNBQkhZWk5YSHVnRW1PVnpJdmZDUHlRa29oeF9SX1ZaUHE1ZWliLXZsYW1RUnR0cEZvVk9qY05wNlZwTUJhZDhsLQ?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "市場憧憬出現「聖誕老人升市」 美股三大指數全線向上",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYmQxMVlDNkJsQkU5ZlhXYVhGNE5Ub21MazN3NkY3NkpkTk00Y3BsRnI4V2V1SS1XWnhNMWx0T0xTZmE2VFJUdFdJek1GYlkxcGV2NkZZY3ZtYlVlZ0hoZ0pBVGpnYU1OZ0FGandtZTFKeFlWY3NiQkxhdkhya3dMWnFjRTJYbHpiME9GWWNBejNiVTU2bHBfSDdNSnh0SnJKLTFVT2wwemh3S3dnR3NXelJqYVI0Y1BfMkVDVGMxYWVRN3RfYmNuRDQ5clV6dU0zR3pCX3FnRkpmMVlyQzdiR0ZrNkVQS2pGazlTS292MWdraDhCN29JSWp1WmkwWThGQ3ZJbzdhVHdlOHJaQ2J1Vzd5d2pPNlpaMnJ3d0VHUmtxUW1aVTBOMmRuZF9IR2lOUE1ZQ0hraFpYR0ZjNDI5SzlHbkRwMUhjX1VWM3EyTQ?oc=5"
+        "tag": "SEMI",
+        "title": "特朗普聖誕前夕決定簽晶片禁令 美股最後22分鐘急轉直下 中國堅決反制 稀土股逆市升逾4% 中芯與ASML誰陷最大危機？",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZ2NTQ0Faa3JMcXNNQkc1OVh0Y2ZOSE1UUDhISTIzTkxOTTJ1S3FlRU4wYlFzTDVHMEtGQVVVUjJtZGhLSGN3RVlsZ3hJakVQTnB2b1JUZWZjcTVuMFZjWXVJTVY3c0JrR0Z3dTBUZmVkc3A0NGFVRnJtN24tODdCbGNiNFJQaU5aWTlkZWIxZUtSUENKNDViUlB4enRjZUFsZU5ETXdURERER2xxZDNhSW9CMmRLRVdDalB2Qjg1ZjFDRmxaYVNSSzM5REtERDk1eXhiMlFHNEZJTkF1dEdaejFLNkFWM1loLWpuNG16M2VCV0M1Zll2Q2R0SEhEUQ?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股三大指數初段升近1%",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpRlRjMl9NcllxbGpWR3U2dHliSjZOdk13bWowbkpJNHktNW4xUFlHaUVXbFZXNGsyVDdmSTNXS1FfbmJpSzJXT0xJdU13Z1FNaUFJdExlc2ExZUxCV3EtSnhRblBxS1NNcGhBdDVOUQ?oc=5"
+        "title": "市場憧憬出現「聖誕老人升市」 美股三大指數全線向上",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNYmQxMVlDNkJsQkU5ZlhXYVhGNE5Ub21MazN3NkY3NkpkTk00Y3BsRnI4V2V1SS1XWnhNMWx0T0xTZmE2VFJUdFdJek1GYlkxcGV2NkZZY3ZtYlVlZ0hoZ0pBVGpnYU1OZ0FGandtZTFKeFlWY3NiQkxhdkhya3dMWnFjRTJYbHpiME9GWWNBejNiVTU2bHBfSDdNSnh0SnJKLTFVT2wwemh3S3dnR3NXelJqYVI0Y1BfMkVDVGMxYWVRN3RfYmNuRDQ5clV6dU0zR3pCX3FnRkpmMVlyQzdiR0ZrNkVQS2pGazlTS292MWdraDhCN29JSWp1WmkwWThGQ3ZJbzdhVHdlOHJaQ2J1Vzd5d2pPNlpaMnJ3d0VHUmtxUW1aVTBOMmRuZF9IR2lOUE1ZQ0hraFpYR0ZjNDI5SzlHbkRwMUhjX1VWM3EyTQ?oc=5"
       }
     ]
   }
