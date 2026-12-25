@@ -1,7 +1,7 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 25, 2026 · 06:15 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 07:15 HKT",
+  "updated_et": "Dec 25, 2026 · 06:47 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 07:47 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1096,22 +1096,22 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1405,9 +1405,9 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "本田考慮收購日產汽車少量股權暫無合併計劃",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
+        "tag": "SEMI",
+        "title": "輝達距高點回檔40% 歷史數據揭財報後股價上漲機率僅五成",
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPMlFHQU1VMmNheHJndTZndkhQU0J0d01sa2dNYlk1M0tDZTlhRldwTFdsQmFCTHZfYmJXWEpQSVI3UDZhMHRMVWFhdGNIaWFiUXNnWnFZclZqalVmYmc3T0dESzgzQ2hYUnAzUEpTUG56dmQyWWFnU0o1VndFZjM2cEE1RGFoQlgxVGRZcnAyclVKUnpLX3JvOHV0ampWSHZPUzZwdHlkQnFIR3FyNlotckFEalg5dEs2SU1HdU1UQ1Z4MjEtZTNGZDVHVUVKQ2dmTVVhZU1jcy1ia0JjUlRjSDN2d0xlVlBWa3V1MGdOb19RT3NfN1JtMUs3WlhOYlBFcFVpTDhabXZzbENRZG9rRENiYVk5LVJxbGZJUVJKU1pkUk9tYk9aWk13V0FDUnF2VFdLbWtfcmhEakNRR2h1VS1tdlhGYzJ6MnFEQmtNUGx5UDNBbFRRbWpHVF9xTE16bHNrSFVBLTU4U0w5VDZZMGcyRXQwcHMtQUVzMmRNTQ?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -1425,9 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQT3NKYXdCOWUxV2d2eFgtVEIwSS1KUFFsNDRaVThEVmhCZ2ZDeVRTbmwyUkRmMHRNTXVMX0RBd1d5NjllTm1uN0FJUjgwR3N5cXJtOUljWHd1QzNucWxvbHExQjJlRE55bWNUUVFqVWR5SDdueE5NcS1HLXZidHRTbzc2dW1KQzRySGhyUmhoQU1PUWllTzNBX2lpNTE2dHYwWGdibWlQa3JQOVZJZm9KbWxPcS1yTmVXRGhQMW5iTEotdXlFZS14eVpvU2hwcFHSAc8BQVVfeXFMUEhiUXdiSVBtcXh4bWtKWnBpV1JNdlIyUWdjTUJwamg0RmtVMWlzbmNuN1dSY1lHVkhHYnljdXNZQW1CWmRRLTZKdlFDWHBYVDhfaS10MmRzQlJUbmJvQlhOU0RaTWZXMUpjdGc0YnlLY29LMFg1TFdUVXFjYzNBWnJPOWVnYTVrU2hzdWk5ZGpNYkZ6ZmE1TzhsWkw5RENrdmV4dmRmZUhkdEs2R3JGOHRqWEcwbGRVUXk0Q3FLNk5Rb3JsR1pmQ3hCWkFIemFr?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美中延長貿易休戰至 2027 年 美股期指週四盤前全面走揚",
-        "url": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQeWk2cExzZjYwaVF4ZkJJeWktMk9PTkg4Q0lSdHNiRGthX09HSUdFZF9RdTdXNWtRS2ZiaVNlVk0wM1lfb2ZyeGpxd0RWZW9XZV84MDV5Z3dOaElQN2V3dkZpT0JXQVpfMWhieUhucHgxQ0FvOWNKOVBIYjJFZ0VhOWtQUkttZ1kzOGRFbmkzeVZoTFdnLTlQRkVDbDk4Y1drVTZ5NjJ6OEdFbnBmTjJ5eDFvVTYzTUN5cUg0d2czaXB0eHQ2UGZkYnQ5QUtzVi0xdWhTZXpsUTU1YTVGNnYzMWJYWXAySVNEMmVwbG9UWDZFRVczcGotQWNfXzRqc3VlYWVzR0hwR21pU05qMW1kVlBNaTEtc2F5QkVBRFM1dlVKQ3B0Q3lrdlFvRUVOZTJFa0pkck5FazMwcXJXUE9fRlZkU2FCSFNJSjJSdnk5VTA3RDVwdXJMeFVtN2hRSElWVW9oQndTTkhtMnRJ?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達高薪搶人才 全球客戶經理、銷售總監同樣薪酬不菲...",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3UzZ1AwQVFyZGdJV2NwMkdXYnVBRXVfeTdScXdFLTlabjA4Yk5CelpWdmZ4Nk5vNHJIcGhROEVuSjNURUJtb0M3S3llMmxjZHRkc3VUMklBd0ZtbFk3SlVkd3NnRjJ0TUR6T2h6aXJPazFKZzlLZE5PYk5RYUN6TDY3WE1uSmc0NXFtaVgyVQ?oc=5"
       }
     ]
   }
