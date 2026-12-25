@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 11:33 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 00:33 HKT",
+  "updated_et": "Dec 25, 2026 · 12:21 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 01:21 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1062,9 +1062,9 @@
       56,
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -1115,8 +1115,8 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1400,11 +1400,6 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "本田考慮收購日產汽車少量股權暫無合併計劃",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
@@ -1423,6 +1418,11 @@
         "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達高薪搶人才 全球客戶經理、銷售總監同樣薪酬不菲...",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3UzZ1AwQVFyZGdJV2NwMkdXYnVBRXVfeTdScXdFLTlabjA4Yk5CelpWdmZ4Nk5vNHJIcGhROEVuSjNURUJtb0M3S3llMmxjZHRkc3VUMklBd0ZtbFk3SlVkd3NnRjJ0TUR6T2h6aXJPazFKZzlLZE5PYk5RYUN6TDY3WE1uSmc0NXFtaVgyVQ?oc=5"
       },
       {
         "tag": "SEMI",
