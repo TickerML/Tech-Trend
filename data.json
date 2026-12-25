@@ -1,7 +1,7 @@
 {
   "session_type": "regular",
-  "updated_et": "Dec 25, 2026 · 12:59 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 01:59 HKT",
+  "updated_et": "Dec 25, 2026 · 01:42 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 02:42 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1060,9 +1060,9 @@
     "history": [
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -1400,11 +1400,6 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "本田考慮收購日產汽車少量股權暫無合併計劃",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXB0OW9wbTJ3UklsRFRSckN2a0JRVkFzeXp0RFk1X2JjMUZpeTF2T2t4MXJPYnpPbXY3VER3Yk53SDRfekhHdFBEcFBTdzBUNGhJb1pUNWw2ZTZFZTR4ZTRWZzZtbXdiSExfQmZQdk92V3I0TUd0bGxBTG9ybEdLdzRDenNqNXB1MUE?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
@@ -1423,6 +1418,11 @@
         "tag": "SEMI",
         "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
         "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "「女股神」買台積ADR 大砍輝達| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12RVIwSzBnTzJEZWJGR2s5S1RNTnlVWVQxSHpqcEVXQmpDZHp1amowSTdMMUZiMlA3dkpZdkJLZWFfU2V1QnpLTy1Ddl9SSVU2?oc=5"
       },
       {
         "tag": "SEMI",
