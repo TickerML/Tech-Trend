@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 24, 2026 · 08:11 PM ET",
-  "updated_hkt": "Dec 25, 2026 · 09:11 HKT",
+  "updated_et": "Dec 24, 2026 · 09:11 PM ET",
+  "updated_hkt": "Dec 25, 2026 · 10:11 HKT",
   "qqq": {
     "price": 677.26,
     "close": 677.26,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.91,
-    "change_pct": 0.06,
+    "rate": 161.88,
+    "change_pct": 0.04,
     "regime": "CALM"
   },
   "vxn": {
@@ -1055,10 +1055,9 @@
   },
   "overall_meter": {
     "score": 54,
-    "delta": -2,
-    "prev_score": 56,
+    "delta": 0,
+    "prev_score": 54,
     "history": [
-      53,
       53,
       53,
       53,
@@ -1081,6 +1080,7 @@
       56,
       56,
       56,
+      54,
       54
     ],
     "regime": "CAUTIOUS",
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
         "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html"
       },
@@ -1391,23 +1396,13 @@
         "tag": "AI/TECH",
         "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
         "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
       }
     ],
     "zh": [
       {
         "tag": "MACRO",
         "title": "華爾街對2027年美股前景嚴重分化！標普500目標位相差2000點",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMVFnQlY0d2FiWkxlVFhaeDJaMFg5M2w5OHNWc2Q0bnVCZFVLMXRrY2VrZ2RwOU5UMTFQb053NFlKSWlMblk4RVlKY2p4d2NUX0xzdTNKWHhFZlpNWnFSb1F5eGY1NUJhVnlBQ3BkR2ZmejJZdjRIR3JLbVVTbnNGaGpXc201RXJORUE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "【銘察秋毫】聖誕節前英偉達消息紛飛AI王者新考驗- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOckFXRFJKekpCWC1pbFJVeEpSTE5FWXFOQl9LNE04YmNhVUpCaVkxalpZSG9oVUp5ZWhyNjlwWEtsbmgwcUFfam9NOUxFdFdwdXZiNEtZcmk2YmtBanRDSXdBeEpDc0FzQ2dNNWNmLXdSckpibGw0UVBKY0F1d2FmeFd1aTFST1BHS2c?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1418,6 +1413,11 @@
         "tag": "SEMI",
         "title": "美中貿易休戰延長美股多收紅！川普預告簽晶片管制法案拖累費半",
         "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNZjFQVlBDU2JuLXp5TUNINE9CZV9lOEJkQTRXQ1B0RVRRMUZpaWVXVVhQVUdzVWJYRi1GcVlld3lUWlRYM204VzU1cXUwalNmVjFkVzlocmpQODVKVW9QY012Qk4xcVNpb0s1dXhtckNkenZZQU9rTmlTY0V4NS1PaGVZU19RdHdBb05peEgwczdDLU1qLXVXSlotdWdhVGtSeGRNR0UxSFBXNGhkVnZhOVluei0yanJmUTFtNXNPbDE2c283bTYwZWVMejJvcGxDdTBpTkgyM3g4R2hUMjZiVkd5S1pIRTBSRXI2Z2t0TzBGbWFzV0FpYzEtT2N3SHZFMFNpQmgxc0gxWnJPMTZZZEhYdXNSSWV5ZnJNR2RjRmV6SDllRGkyYllCVGRaRnZ0ZjlBa1VWajNNdGpMV09zNWNLek41ajBDWDZYenIxZHFJa3dSYm5jd2xsWWJlWW9MQUxaTS1EaTA4TmNBQkhZWk5YSHVnRW1PVnpJdmZDUHlRa29oeF9SX1ZaUHE1ZWliLXZsYW1RUnR0cEZvVk9qY05wNlZwTUJhZDhsLQ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "【銘察秋毫】聖誕節前英偉達消息紛飛AI王者新考驗- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
       },
       {
         "tag": "MACRO",
