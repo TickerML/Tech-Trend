@@ -1,7 +1,7 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 25, 2026 · 06:47 AM ET",
-  "updated_hkt": "Dec 25, 2026 · 19:47 HKT",
+  "updated_et": "Dec 25, 2026 · 07:34 AM ET",
+  "updated_hkt": "Dec 25, 2026 · 20:34 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -1068,9 +1068,9 @@
       56,
       56,
       56,
+      54,
+      54,
       56,
-      54,
-      54,
       56,
       56,
       56,
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
         "url": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html"
       },
@@ -1391,18 +1396,13 @@
         "tag": "AI/TECH",
         "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
         "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html"
       }
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
+        "tag": "MACRO",
+        "title": "知名分析師Ives重申蘋果400美元目標價",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRUJZOFJpMVBIU3NPSVBJV2FPdWRieWhnZnF5YjEtQ21vbVFHMkFVejhjLVBhX2FweXhXR0l4YlRodU5Ia01PT3ZJdHA4Zkd0NXA1SnhjWUxwdVJJcWt1SGZNa0lmQUcxdUpsUmtHUW5kZUhMODNPd3hFWWpScGsyTzktOURYakhVQXc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1410,9 +1410,9 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
-        "tag": "AI/TECH",
-        "title": "日經指數收低，科技股追隨美國同業下跌",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY3lyYk5Qc0VzajFjeHI1U3k4R0pTX1VZUVVLNEpTSTJwTjd4Yzd5aFhOV1lGaGJqeEw3RHpfT3pLczF3WXlvekdKWFZxSzViWE43X0k1SUR1N1k2Nkc2ZjczaUpwVnFydHJaSHpyOEJfMkpiRnRiQWpuRERUaEtTcTV0dnpsRy1qUXc?oc=5"
+        "tag": "SEMI",
+        "title": "方舟投資為何拋售英偉達？「女股神」兩度爆買台積電背後關鍵信號",
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxOWmJVMzVjZVI1RXdxOHdpMjIxSFRERWpqaTN5NVM5WTVMb1c1X2FlVWp1Y0hCVl9Qd1FrREVrWUxRN0x1aV84YjVNbEpfVUdEbkVBaFloNHV5T0tFbDBMTnBwcm5pdXZIcW9tdUltWTRYX29hUVVPbjAyR2gtRzIyeE5JRzVIanlvcXlPNklLNmVLbzJ4SHZ5WUZBX3dyVE50ZFptb090c0lXUmNRZGh5U0hBdmlGU2lvb1hkcHo1SVBVbGRia25qakJNb20yN09yTDNBbUF0SVc1UkF6eWxraVZTM05qU3Q3eFFGSnBWWkVBTTVqSG9raks1dWNiWVVvTzhsMFpuc3RGcGRZQ3JRdFQyLTF5T0R4WHBoaFFYRWJxZUpUQWdRdzgxY2M4c3VUdGEtanFqTlkzS0I4T3dZZmt2ZXl3Y0p0YWxVQllpYkg5aHhnemZmQ240WERkOTI1blp4ZUw4ejZudWtBZEoyTDZGM1FQbE5KRkY4aXRaUEV2Z3N3Q1d5MUtVZWNiNV9adEFmR2FPNTc5Sjg5VExHTkZxVzVlMjRST1Z5emM5Yi0wVlV2bWFGVWJOZzM?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE94VzZpYVZlaHZvTkdYNHRoQTZRUkJLcHpkaEdCYUdZMGZDS1dNcEdXd3F4Z1dsOW43cktydXdPaURGcFZQZ1g1NFVOZnVpMXdKOWJwcGUtLXlVVERfSXhJeFlxMjhXalM1Z2xHZWdYTzM1WXVtbmZz?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達高薪搶人才 全球客戶經理、銷售總監同樣薪酬不菲...",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX3UzZ1AwQVFyZGdJV2NwMkdXYnVBRXVfeTdScXdFLTlabjA4Yk5CelpWdmZ4Nk5vNHJIcGhROEVuSjNURUJtb0M3S3llMmxjZHRkc3VUMklBd0ZtbFk3SlVkd3NnRjJ0TUR6T2h6aXJPazFKZzlLZE5PYk5RYUN6TDY3WE1uSmc0NXFtaVgyVQ?oc=5"
+        "tag": "AI/TECH",
+        "title": "美股Q4財報季將登場 華爾街寄望金融與AI基建股成催化劑",
+        "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQcWJKeVdtTWpfNkQ5eU5tMFo1d01qdVhKZ3lteWFfcmFNNkNMSWZSb2VwbmFHZmVGc1JhM3Q4Wmx5czNVY2JEcXRucm82dWJTS3h0MmJ2b0xEMWtwZDB0ZFEyN1RDTDg2aTEybVhlUzRWNlE5RVVsZ3V0NDJkM3JmZHM1cmpFSkNHeTl4bTBwdUp3SVl5NFRSUGdsUFllaGtUbHlJcGh0ZGRkV00yU2UweUNVX29UaWhvVndLT20yWTZ2TGdWenoxT3k4Ti13SVloYjhCdUpRbXZrWXZ3R3hFXzVKYks1ajA4cGtkajNMT3libGxPOHZDRFVUTHM1OHR4WjlxN1R0dFhLeWxld3VmT2JxMHdEQUVzM3otejY0ZHd6Ti1IdHYwYXBWaFlPcVI3aVdRaHcxQk8yVXNuSFR0RUdNWldZTVdVVl96bEZKMWZ2bmhTbGF3SEs5SlBmdVdIQVFxWUNsWG50M0FYYzl0d05VdWFBUQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美中貿易休戰延長美股多收紅！川普預告簽晶片管制法案拖累費半",
-        "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxNZjFQVlBDU2JuLXp5TUNINE9CZV9lOEJkQTRXQ1B0RVRRMUZpaWVXVVhQVUdzVWJYRi1GcVlld3lUWlRYM204VzU1cXUwalNmVjFkVzlocmpQODVKVW9QY012Qk4xcVNpb0s1dXhtckNkenZZQU9rTmlTY0V4NS1PaGVZU19RdHdBb05peEgwczdDLU1qLXVXSlotdWdhVGtSeGRNR0UxSFBXNGhkVnZhOVluei0yanJmUTFtNXNPbDE2c283bTYwZWVMejJvcGxDdTBpTkgyM3g4R2hUMjZiVkd5S1pIRTBSRXI2Z2t0TzBGbWFzV0FpYzEtT2N3SHZFMFNpQmgxc0gxWnJPMTZZZEhYdXNSSWV5ZnJNR2RjRmV6SDllRGkyYllCVGRaRnZ0ZjlBa1VWajNNdGpMV09zNWNLek41ajBDWDZYenIxZHFJa3dSYm5jd2xsWWJlWW9MQUxaTS1EaTA4TmNBQkhZWk5YSHVnRW1PVnpJdmZDUHlRa29oeF9SX1ZaUHE1ZWliLXZsYW1RUnR0cEZvVk9qY05wNlZwTUJhZDhsLQ?oc=5"
+        "tag": "FED/RATES",
+        "title": "債市分析 ｜美債息逼近5厘、油輪遇襲燃通脹憂慮守短存續期保彈性",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQTEEwWWcyLWdFZF9SQnJOeFJRV1lqZldueEJHd25HWmVVcnFiVFRMZUZKUVZpVFBuVVVZcExITnFwTmNoT2M3ME9NTEJxTVl0eDk4V2J6NUp4NmtIWnJzLVdKUGM3Y0FWbkowWHJ3ZEplX2xzTlhYR2FEYUpqUjlUVVhkVTFhZWNWN1FfRFlwSGJIaWZfT2UzbkZTQUUyZldkaVRzOWRIcTlxcDBvLUYzNl9OVmxSTWdqbjJRcFVLeUotQW95cmRaR09qWWlrajZpYThLckFOUWdBU252MS1rQ0pSRm5GNkdGcXNWa1hXZTdNWXJ5VVYtZjlvNzR0U2s1eEJXd0RiMTlHOFlYbmtNbVRUVm1wRDJrVWhCbllmT1UtOG9jY1dHbm9DZHZES0ZTMVRBYm1ad1RTaXFkRTZMRFREaDUtZE5LY1RvZzI3cGUxdXBpUEE?oc=5"
       }
     ]
   }
