@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 02:59 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 15:59 HKT",
+  "updated_et": "Dec 26, 2026 · 03:41 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 16:41 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,26 +1096,26 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1401,18 +1401,18 @@
     "zh": [
       {
         "tag": "SEMI",
-        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelRRZ3RlR0VIcWhQclFENkRBZi0zY29GRl8wbWdELXdsdDlITEdEWVVTeHFyZXllZ001bmRyUUpJcmZRYURQWEw3UkxTUWxMOWhVVG9wVmtBR242UndfTFZ2T3prOGRmcm5vYTBMZFk1dlBORXV4UF9jZ1FHb0pSSVg2RDhMNU9jLVE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
-        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
+        "title": "英偉達開源新AI智能體",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQmNHTFBfZjNBODRPQXJtM0N5MFpkem14UVZqYkVMeU5HUm1vbFpLSlIxQkplanlBdzllU2V6ZElNTU9uX01kWE5rVmV1cU5lM0pvNW5Ha2E2RVp5eF9hZUh1TW5TbTdWQzgyNGhZWFQzYVJNOF9paHE0TE9YNWN1M2x4YTZFY0JvT3c?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "ARKK大砍英偉達(NVDA.US) 46.2% 轉買臺積電(TSM.US)：出口管制與信評下調重塑AI 供應鏈配置作者智通財經 - Investing.com 香港",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kUWdlU0hYUm1TUThNR0xMektlZzdkOEZBc05UaS0wOTlzOHl4T3hmbmpjSVVtY2lMSWJKZGdFSW5pU2I3NWxlQjZXeDdZZ2hSVE95U2hJVTRzZTdHbVN5ei1RVUh1eTRrQlUwNDFReVE?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
+        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1425,9 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美股點燃耶誕行情但半導體股走跌…下周關注Fed會議紀錄| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pN1o0TXUwbFA4Rm0za3pQZnVLU28zSXlyR2YyY1RWTEVPb01SVGt3VGdJNThtWEtrVkJnSHlPQ2lwdHdlRGhfeW1lTHN5UnNC?oc=5"
+        "tag": "SEMI",
+        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelRRZ3RlR0VIcWhQclFENkRBZi0zY29GRl8wbWdELXdsdDlITEdEWVVTeHFyZXllZ001bmRyUUpJcmZRYURQWEw3UkxTUWxMOWhVVG9wVmtBR242UndfTFZ2T3prOGRmcm5vYTBMZFk1dlBORXV4UF9jZ1FHb0pSSVg2RDhMNU9jLVE?oc=5"
       }
     ]
   }
