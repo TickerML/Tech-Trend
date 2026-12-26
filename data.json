@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 04:02 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 05:02 HKT",
+  "updated_et": "Dec 26, 2026 · 04:40 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 05:40 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,27 +1096,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1405,6 +1405,11 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHZqdUQ5UWNfOEV0SEYwRVMxcU1TNlhuQWNGMzgyWnc4RHhSeDFsVTY3dFBMdTVzcFJLN1FpdjFMM25KR1pFMmpPMGZsMUdGejNNSE41eGluNFN5MlFPdy00RjFxbzNicFJzOHFMc280WjUxZnROeVlqTjFVYTVzM1ZkeU1LWTRPNkE?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "華爾街料美股明年續漲標指最牛見9000點",
         "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUHVSNl9qVUJPZmpJTVFKX0tWM21nOTBHUld1cmIzZjBZUTBzQW9QT1pSTjB6Z0REMVh0cDFWSGlUNU80SkE0ZWtWYnNWTEdoV19EQ0ZnQW5kdllxRGdyZTljSGZrdDBMLWxybHdrMkljaEYyclBSUmxaS2lDeTZGSVkyd1hRMHJrSHF6RERDNEwzc2VfRVN5dVV0cGw3cTRwMXNIdmFrTkg2bXZOVll5Z0xBTFd0SjVlbl9PRlRZNl9aWnRtSEtKbzh0blVZYXJxTnFlVkhHczhFUzRMRnp5WWh4YUhPZVNnbWJIekdSU2RpTXhCOVVWNi1jTTVrOUxqcGp5VEhOeFVvT2Z5VnFXSjlRVWJHd2Q5aTQ1MXlhMENXOUU?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "聖誕行情啟動美股上周全線升美芯片出口管制或升級均衡配置應對市場波動- 財經",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jNGxoQnU1T2Z2STZ5c05VZ1o3UW5NajlYbk9wdFBOTkhkSlJlVzR4NFFDZHlFZkNudmFfUHdYSWZ1RG1nNjBWQmw3V3hBQTRrUGtUM0R0YVRsdjljazc4QlRmNl95TEo0RzlmOFNaZm9ackI4Y3Zv?oc=5"
       }
     ]
   }
