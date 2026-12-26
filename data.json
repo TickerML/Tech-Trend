@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 09:42 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 22:42 HKT",
+  "updated_et": "Dec 26, 2026 · 10:14 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 23:14 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1099,23 +1099,23 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1400,9 +1400,9 @@
     ],
     "zh": [
       {
-        "tag": "SEMI",
-        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHZqdUQ5UWNfOEV0SEYwRVMxcU1TNlhuQWNGMzgyWnc4RHhSeDFsVTY3dFBMdTVzcFJLN1FpdjFMM25KR1pFMmpPMGZsMUdGejNNSE41eGluNFN5MlFPdy00RjFxbzNicFJzOHFMc280WjUxZnROeVlqTjFVYTVzM1ZkeU1LWTRPNkE?oc=5"
+        "tag": "MACRO",
+        "title": "山西省政府與沃爾瑪中國舉行工作會談",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUJ0dFc1WWxOUTB4TG5MX1BJbFMyVWF5Ym5DbEdtUXBpZU9zNG8zU0p5X0UwSkFicFNOall1Mk11dGZkY3VRVVNucUswUUFjYkZDLWR1czh0OEpvYjFLYjE0Ql8tZ3BoSWJnc2pCN2lBX0RoZi1YZjdvVjFvSkJNTG1hR095UFZxSkE?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1416,6 +1416,11 @@
       },
       {
         "tag": "MACRO",
+        "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝 | NOWNEWS今日新聞",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EeTdId1k1LWMxUVdLbFJHQU1yV0FjN3VsbzFaWmgyc215Mk5Db25tVTVPV092azJWdjItZUtRZjFaY0ZXM18xZXU0SXJMYlZRM1NsUlpIWXNXS1ZadEJBdXZLVFVFZ1lVejQ4aDhUNWM?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "聖誕節美股債市全天休市，匯市清淡交投，下周一恢復交易",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdFlhbTdRcVdaZG4wblhydzVlbDBlZ0hTNmpRRWlNSXR4Vlh6ZjBJZ0U4cWl3WXcySWZlR2N0cmdWNjE5TzZIR01GLW9TSjd1MnNobmZwWU9xUGt0WUZicXJiZEwtV2s1ZmNqVFNWaHZodXdZ?oc=5"
       },
@@ -1423,11 +1428,6 @@
         "tag": "FED/RATES",
         "title": "美股迎2026年尾聲！ 聚焦Fed會議紀錄、川普晶片管制動向- 國際",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lQk9QT3FWbjIzT1RnQTZiY3M2aUpsZVhsWTVoTzctaUpSa2xyU3VxcWVQVmNtQlNYb1lrVzJsdDdyZUlJaE5VbGt4VkZhY1gtRGlwb2twMXNSTE4yakZJ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "ARKK大砍英偉達(NVDA.US) 46.2% 轉買臺積電(TSM.US)：出口管制與信評下調重塑AI 供應鏈配置作者智通財經 - Investing.com 香港",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kUWdlU0hYUm1TUThNR0xMektlZzdkOEZBc05UaS0wOTlzOHl4T3hmbmpjSVVtY2lMSWJKZGdFSW5pU2I3NWxlQjZXeDdZZ2hSVE95U2hJVTRzZTdHbVN5ei1RVUh1eTRrQlUwNDFReVE?oc=5"
       }
     ]
   }
