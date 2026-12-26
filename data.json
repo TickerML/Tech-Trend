@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 25, 2026 · 11:37 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 12:37 HKT",
+  "updated_et": "Dec 26, 2026 · 12:23 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 13:23 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,8 +1095,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
@@ -1104,19 +1104,19 @@
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達或於明年1月CES發佈RTX 60系列",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQU04bWxKLUpYLURFTkR2bzc3SmdseTRIV2hYRTh1bFNUZ1RmN0VYSVItTGVTNkRWVTY3c0JDM0xialp4bVpxT1M5NkNqNDlCQWIxRkc0R2hlMGREQ3VEa3JQY3Q1UlBDbFBNVHBwWUQ4V1RUdi1xakJMeVhGWi12dDl4bVFtTmxaT1E?oc=5"
-      },
-      {
         "tag": "FED/RATES",
         "title": "美債 40 萬億碾壓美聯儲：5 大替代幣流動性博弈 作者 智通財經 - Investing.com 香港",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HQlYxanBnb1R3ckY4aHpsOFMxRTRzRk41cFJ4Q2x4QzR0cVkxclFxQXlPQXVZcnltRFB6Y0VGYm9PQTlvQ0JVWmlVVE5NOTJmZEJhaTltaHh4OGwtRXJTSWs2LUNsMEJZeElsVk9PNi0?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "晨報摘要 12/25｜港股美股盤前",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGxHLU9mMHJpLWJxUTJQQ0RCWUFKS05EclpQcWlKbXBsYTF1MXVWejRpdFlyX2RzQ1pFWmxvSEZfR2FmcG4xMUdLZFI4SG5USjhncm42TFl5LXBZQ0NzSmtDMDA0SE5tQTMyclg5YWdDODZhdDgxVHlHUEJPOEMxdWZxc1lhMUpmUU5ZZXZVY0xMaGc?oc=5"
       }
     ]
   }
