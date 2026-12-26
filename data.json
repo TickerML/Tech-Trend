@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 10:14 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 23:14 HKT",
+  "updated_et": "Dec 26, 2026 · 10:48 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 23:48 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,10 +1096,10 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
@@ -1107,16 +1107,16 @@
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1405,14 +1405,14 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUJ0dFc1WWxOUTB4TG5MX1BJbFMyVWF5Ym5DbEdtUXBpZU9zNG8zU0p5X0UwSkFicFNOall1Mk11dGZkY3VRVVNucUswUUFjYkZDLWR1czh0OEpvYjFLYjE0Ql8tZ3BoSWJnc2pCN2lBX0RoZi1YZjdvVjFvSkJNTG1hR095UFZxSkE?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美股點燃聖誕行情 但半導體股走跌 下周關注Fed會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yYmJnbTZBc2V1NHFKRWJ3TVp0Z1N4MVhJTUNUZ2NIald2VzkwSEF0S3NXOXU3RkRRQ0hiNVpiUzN5YlFIaXhab2FOcDFDTHNkX2lNR3cwcEo2SE1ubGg4aExn0gFnQVVfeXFMT3VMMlRQNExQd0xRdmZjV1NEanJJaTdYUjlRUDZ6dVlmTEM1dGVGclFHWmd5N2F0cV9mWTE1NU9JQkc5MjFmSTdyZC0zN1R0cEwydDFuVG9YdG9CSWlTYVVOWGFLRUJuZw?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
         "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美股點燃聖誕行情 但半導體股走跌 下周關注Fed會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yYmJnbTZBc2V1NHFKRWJ3TVp0Z1N4MVhJTUNUZ2NIald2VzkwSEF0S3NXOXU3RkRRQ0hiNVpiUzN5YlFIaXhab2FOcDFDTHNkX2lNR3cwcEo2SE1ubGg4aExn0gFnQVVfeXFMT3VMMlRQNExQd0xRdmZjV1NEanJJaTdYUjlRUDZ6dVlmTEM1dGVGclFHWmd5N2F0cV9mWTE1NU9JQkc5MjFmSTdyZC0zN1R0cEwydDFuVG9YdG9CSWlTYVVOWGFLRUJuZw?oc=5"
       },
       {
         "tag": "MACRO",
