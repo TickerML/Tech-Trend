@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 01:05 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 14:05 HKT",
+  "updated_et": "Dec 26, 2026 · 02:04 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 15:04 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1401,8 +1401,18 @@
     "zh": [
       {
         "tag": "SEMI",
+        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTXVQV3dPVFlNbEVOWjF2OXdpcVlvNU1ZR0ZKYUpDSTFnYjdqR0wxc1lwSnNlbEc0MURheE14OFpLbzlpeVJUNnZablFTT2RKZUhSelRXdUhmcmI5TTEzQ1FnRHY5OW1tN1JJNkpYQWtYaHhOQjNsVHNIR2dISHhmUzVMb1I1WS1STGc?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
         "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達開源新AI智能體",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIdm1oVWJlS0lfZC0zWW5US3ZFcHVvd19UT2h6V2dvYklSRldvZkZENTd5U0NHYkZiV1lyNmtQNVNXUVg3MTRUM1JWVHJhdnRndU1veUhtWmNlVW9CQmE2ZklNeUFjM3BTcUE?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1418,16 +1428,6 @@
         "tag": "FED/RATES",
         "title": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達或於明年1月CES發佈RTX 60系列",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQU04bWxKLUpYLURFTkR2bzc3SmdseTRIV2hYRTh1bFNUZ1RmN0VYSVItTGVTNkRWVTY3c0JDM0xialp4bVpxT1M5NkNqNDlCQWIxRkc0R2hlMGREQ3VEa3JQY3Q1UlBDbFBNVHBwWUQ4V1RUdi1xakJMeVhGWi12dDl4bVFtTmxaT1E?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美債 40 萬億碾壓聯儲局：5 大替代幣流動性博弈",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGw0dzVzbUFtZXhyQzlBWmVHbklyRkJoRExJNWp3UEpGMTByTG1pbVJ0SE5sVHUxNkFxTjQ2SWxWamV6RDV6U005cF9YZEFnVlRpSm1vZzRnb3RkaG1LdlVxRW1LOWZCWTZBeDhiYUhMOFNpMFZSTXR0TGF2bGNiR3NMa2ZlWGtmZFBlS2hFUlpVeHo3OS1HdUJLZEdLZmIwUGhoZVhLZGhPM0NObUROaTU2UQ?oc=5"
       }
     ]
   }
