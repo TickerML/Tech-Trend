@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 06:22 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 07:22 HKT",
+  "updated_et": "Dec 26, 2026 · 06:55 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 07:55 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1416,18 +1416,18 @@
       },
       {
         "tag": "MACRO",
-        "title": "伊爾艾朗：年終美股勁漲 勿誤判2027變數已化解",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85WEszUmd4cWlsbXo5QVJyd1BFV0dvd3NfUHpwd0dzSVUzTTZHU0daZnhzb1Z0d1Rub3BudmVxTkUxM0NtazdOMWUwOVo0VmNvRGZKX3BzeXIwT3Mtc214UVJtVEp5cU3SAWdBVV95cUxPOVhLM1JneHFpbG16OUFScndQRVdHb3dzX1B6cHdHc0lVM002R1NHWmZ4c29WdHdUbm9wbnZlcU5FMTNDbWs3TjFlMDlaNFZjb0RmSl9wc3lyME9zLXNteFFSbVRKeXFN?oc=5"
-      },
-      {
-        "tag": "MACRO",
         "title": "美股迎今年最後交易週！2027年開局恐不平靜",
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "山西省政府與沃爾瑪中國舉行工作會談",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEdIal9WM1FEZGx5SHFqV3ljMnQ1c2REeWdNOC1aQWdqd014ZkM4bVVVUkV3OGduWERpUDYydVJkZFVjazhDVTNYT25kcXFHMmQwSkZMVmpBbGd6enRmbFFjSDhobHk4dEpPT3hFNnN0b0FqdEFjT1BQSHJZM20xZ1ZXMXpxQktfRGc?oc=5"
+        "title": "伊爾艾朗：年終美股勁漲 勿誤判2027變數已化解",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85WEszUmd4cWlsbXo5QVJyd1BFV0dvd3NfUHpwd0dzSVUzTTZHU0daZnhzb1Z0d1Rub3BudmVxTkUxM0NtazdOMWUwOVo0VmNvRGZKX3BzeXIwT3Mtc214UVJtVEp5cU3SAWdBVV95cUxPOVhLM1JneHFpbG16OUFScndQRVdHb3dzX1B6cHdHc0lVM002R1NHWmZ4c29WdHdUbm9wbnZlcU5FMTNDbWs3TjFlMDlaNFZjb0RmSl9wc3lyME9zLXNteFFSbVRKeXFN?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZQm1iVTgyN1JxbVBjM2RDdG9ia29MTDlhTVIwSzhOaHZfckMzNE1pX2Z5ZmYyUXNLdno5U2ltYlB0a2ZkeGlyU0VTOXBKWkU?oc=5"
       }
     ]
   }
