@@ -1,7 +1,7 @@
 {
   "session_type": "after_hours",
-  "updated_et": "Dec 25, 2026 · 06:47 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 07:47 HKT",
+  "updated_et": "Dec 25, 2026 · 07:36 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 08:36 HKT",
   "qqq": {
     "price": 679.75,
     "close": 680.84,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.8,
-    "change_pct": -0.01,
+    "rate": 161.81,
+    "change_pct": 0.12,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1405,9 +1405,9 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達距高點回檔40% 歷史數據揭財報後股價上漲機率僅五成",
-        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPMlFHQU1VMmNheHJndTZndkhQU0J0d01sa2dNYlk1M0tDZTlhRldwTFdsQmFCTHZfYmJXWEpQSVI3UDZhMHRMVWFhdGNIaWFiUXNnWnFZclZqalVmYmc3T0dESzgzQ2hYUnAzUEpTUG56dmQyWWFnU0o1VndFZjM2cEE1RGFoQlgxVGRZcnAyclVKUnpLX3JvOHV0ampWSHZPUzZwdHlkQnFIR3FyNlotckFEalg5dEs2SU1HdU1UQ1Z4MjEtZTNGZDVHVUVKQ2dmTVVhZU1jcy1ia0JjUlRjSDN2d0xlVlBWa3V1MGdOb19RT3NfN1JtMUs3WlhOYlBFcFVpTDhabXZzbENRZG9rRENiYVk5LVJxbGZJUVJKU1pkUk9tYk9aWk13V0FDUnF2VFdLbWtfcmhEakNRR2h1VS1tdlhGYzJ6MnFEQmtNUGx5UDNBbFRRbWpHVF9xTE16bHNrSFVBLTU4U0w5VDZZMGcyRXQwcHMtQUVzMmRNTQ?oc=5"
+        "tag": "MACRO",
+        "title": "美股百年數據出爐 九成主動型基金長期績效跑輸大盤",
+        "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOcWxyakxIX3RkZ3ZEci0xdnVwTHhqSm1xXy1tME9xYms0TnZDazc3U1ZyVEJpY3dzZFU4WDFvT1gzbmtqTzBiQW55eXZRSDRGVzNZcXUxZWlyMnJqX2NwM3ItT2wzczI4angtVmpibk9oZTFtV01XSWdmcUJFNDAzaGpBZmNGU3VLTFAyQjAzazJMZHhSNkhHTmlMN0VTdWZ0WWMyR0ViS1FIMnloZUFScklaUmdUWGFGaEJoazVzaEZ3T3k0MGFkZHM4a2dPVmk1ZGw4TVFqTUlfOGZUOHo3WDlJR3NDQVZyTG1CLVU1X25rcWtnM2xOZm52VUk3Zno2MHp4VHJORzBWRjZkUi11TUN0Vlk0LTEyZVpubXhMM1dYS0liOGQwYm1aUUg2dHNDZ2l1SlVIcVpxSFVBY0Q5NmFZNF93SUE4MEtqWVBiemJsSDhsYjg5SXlXUVE4bmEwakxXa2gyV2tudUg5VW81WQ?oc=5"
       },
       {
         "tag": "AI/TECH",
