@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 06:45 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 19:45 HKT",
+  "updated_et": "Dec 26, 2026 · 07:17 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 20:17 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,20 +1095,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
@@ -1405,6 +1405,11 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUJ0dFc1WWxOUTB4TG5MX1BJbFMyVWF5Ym5DbEdtUXBpZU9zNG8zU0p5X0UwSkFicFNOall1Mk11dGZkY3VRVVNucUswUUFjYkZDLWR1czh0OEpvYjFLYjE0Ql8tZ3BoSWJnc2pCN2lBX0RoZi1YZjdvVjFvSkJNTG1hR095UFZxSkE?oc=5"
       },
       {
+        "tag": "FED/RATES",
+        "title": "美股點燃聖誕行情 但半導體股走跌 下周關注Fed會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yYmJnbTZBc2V1NHFKRWJ3TVp0Z1N4MVhJTUNUZ2NIald2VzkwSEF0S3NXOXU3RkRRQ0hiNVpiUzN5YlFIaXhab2FOcDFDTHNkX2lNR3cwcEo2SE1ubGg4aExn0gFnQVVfeXFMT3VMMlRQNExQd0xRdmZjV1NEanJJaTdYUjlRUDZ6dVlmTEM1dGVGclFHWmd5N2F0cV9mWTE1NU9JQkc5MjFmSTdyZC0zN1R0cEwydDFuVG9YdG9CSWlTYVVOWGFLRUJuZw?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "美股科技權重衝破40%創千禧年後新高 專家示警回檔恐相當痛苦",
         "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPb3FuaktfVGo1LTNtWERub2hGc0RsRms0S2l0bGlickFWR3hYR0pXNzgtaU44b3JVbFcyeEhLbjhtOHN4UFJUb3RDYU0wOXN4eXA1ZGlfSlAycE5PSWJWRFBwZWhVTk9rUzdmQThIbjlpYUw3c3UxNVoyamwwcE5KYjJtZXVVc1djdjhIa3Y5YzRZWXR6S01qRkdzZUNzRUNxXzN1UEE4N2NkVjc0MlA5NEVtNmQ5UlkyWEo2NjBCMGstYzZVcEVWRHFYZUVwZklnS3FKTEpSd3M2akhiUW15WUF3TWZvT0tIOGNHNUpnUk5JVXBxM21zSGJEenlvT0xhaHBoZ2R0VF9XM0xwMHhKMTU1Q2VQOWtTMEZGSVJlTDRsNGQ0MWwxTHBtd3BJTFlIMEN2djZuN2g3alNPMnRhWFM1X1plLVZVOG5JbVpWbzNBSDYwdjNNcjQxUDliOUMzdjd0R0ZWY19uNHVFWFBTYlRvdWhid2RVTG1YQ1E2V1RBMElxNk5hOXVhNkwxVE40WEhpbTNwd2o?oc=5"
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "輝達賺得多，錢真的收回來了嗎？12/26拆開現金流的三筆帳",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtazYzd3NSeEtZNjdqN2VzQU1VTmYybDFnRVhzSUhWMXB6ZWE1dVFuUTV5TlVTOWltX3laLWwtbDVRaWJXOWxXN3FSc0p2bFBWODFJLUp1ZmlLRTBYeGfSAWNBVV95cUxQdlQzeVZRU0NvY3lWbEtnSVZOZG44bnh1dk4yWkpydmNQVjVQSkxzM1lKVG93V1k2Ymo3N29UcW5teXUtdnotNnNScFR6dHhGQ1JzRVk1TUdrRXo2WHRMOGxzU2c?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5"
       }
     ]
   }
