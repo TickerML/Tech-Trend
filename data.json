@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 11:26 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 00:26 HKT",
+  "updated_et": "Dec 26, 2026 · 12:00 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 01:00 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,23 +1095,23 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1421,13 +1421,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "就業下滑美聯儲仍升息！2027美股可能走勢曝 | NOWNEWS今日新聞",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1EeTdId1k1LWMxUVdLbFJHQU1yV0FjN3VsbzFaWmgyc215Mk5Db25tVTVPV092azJWdjItZUtRZjFaY0ZXM18xZXU0SXJMYlZRM1NsUlpIWXNXS1ZadEJBdXZLVFVFZ1lVejQ4aDhUNWM?oc=5"
-      },
-      {
-        "tag": "MACRO",
         "title": "聖誕節美股債市全天休市，匯市清淡交投，下周一恢復交易",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdFlhbTdRcVdaZG4wblhydzVlbDBlZ0hTNmpRRWlNSXR4Vlh6ZjBJZ0U4cWl3WXcySWZlR2N0cmdWNjE5TzZIR01GLW9TSjd1MnNobmZwWU9xUGt0WUZicXJiZEwtV2s1ZmNqVFNWaHZodXdZ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "黃仁勳：輝達不賣晶片了，美國要拿下全球90%的AI",
+        "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LQ0hwZUk4aU5uMWhOd29sYWhzQVA1TFdCanZKZ0FEaWN0UGxXc2xteExYb1Z3YmRvc2VkcVlXLXlBVXhhelFYSw?oc=5"
       }
     ]
   }
