@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 12:23 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 13:23 HKT",
+  "updated_et": "Dec 26, 2026 · 01:05 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 14:05 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,27 +1095,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美債 40 萬億碾壓美聯儲：5 大替代幣流動性博弈 作者 智通財經 - Investing.com 香港",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1HQlYxanBnb1R3ckY4aHpsOFMxRTRzRk41cFJ4Q2x4QzR0cVkxclFxQXlPQXVZcnltRFB6Y0VGYm9PQTlvQ0JVWmlVVE5NOTJmZEJhaTltaHh4OGwtRXJTSWs2LUNsMEJZeElsVk9PNi0?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達或於明年1月CES發佈RTX 60系列",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQU04bWxKLUpYLURFTkR2bzc3SmdseTRIV2hYRTh1bFNUZ1RmN0VYSVItTGVTNkRWVTY3c0JDM0xialp4bVpxT1M5NkNqNDlCQWIxRkc0R2hlMGREQ3VEa3JQY3Q1UlBDbFBNVHBwWUQ4V1RUdi1xakJMeVhGWi12dDl4bVFtTmxaT1E?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "晨報摘要 12/25｜港股美股盤前",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNGxHLU9mMHJpLWJxUTJQQ0RCWUFKS05EclpQcWlKbXBsYTF1MXVWejRpdFlyX2RzQ1pFWmxvSEZfR2FmcG4xMUdLZFI4SG5USjhncm42TFl5LXBZQ0NzSmtDMDA0SE5tQTMyclg5YWdDODZhdDgxVHlHUEJPOEMxdWZxc1lhMUpmUU5ZZXZVY0xMaGc?oc=5"
+        "tag": "FED/RATES",
+        "title": "美債 40 萬億碾壓聯儲局：5 大替代幣流動性博弈",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONGw0dzVzbUFtZXhyQzlBWmVHbklyRkJoRExJNWp3UEpGMTByTG1pbVJ0SE5sVHUxNkFxTjQ2SWxWamV6RDV6U005cF9YZEFnVlRpSm1vZzRnb3RkaG1LdlVxRW1LOWZCWTZBeDhiYUhMOFNpMFZSTXR0TGF2bGNiR3NMa2ZlWGtmZFBlS2hFUlpVeHo3OS1HdUJLZEdLZmIwUGhoZVhLZGhPM0NObUROaTU2UQ?oc=5"
       }
     ]
   }
