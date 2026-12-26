@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 25, 2026 · 09:25 PM ET",
-  "updated_hkt": "Dec 26, 2026 · 10:25 HKT",
+  "updated_et": "Dec 25, 2026 · 10:11 PM ET",
+  "updated_hkt": "Dec 26, 2026 · 11:11 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -1398,6 +1398,37 @@
         "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "SEMI",
+        "title": "今日焦點丨朗普稱將簽署芯片管制法案；美股三大指數收漲，Anthropic創上市以來新高;英偉達和SpaceX加入前沿模型論壇",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMU42U3VibUJjTFdwai1BTzhqa19ZaGs1QnlCc0kwQVZpUFVEbDZwdGhDNVU4OVliNTlrZWM5UV84RzZrY0VVank5UlUzMnJQbURkM0tRbm43ajN5QmhjQzRrRE1Fdw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美股點燃耶誕行情但半導體股走跌…下周關注Fed會議紀錄| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pN1o0TXUwbFA4Rm0za3pQZnVLU28zSXlyR2YyY1RWTEVPb01SVGt3VGdJNThtWEtrVkJnSHlPQ2lwdHdlRGhfeW1lTHN5UnNC?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "Fed 一邊升息、一邊買美債：年底這筆錢，能當成股市利多嗎？",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NNFF1Y0IwQmE3eDlNNWk1WmlmTFA1N0U4LWF2NVJYQms3QUFrMFBpdVNOOUtQMThOMHM2NlpRWUJRYnBtbG5LeVR2bm9xRW5Ddmk2TzBSM3dYdGM0eXfSAWNBVV95cUxOOWRjT25hQzI4cEhzNkoxSTE0VHd2SnMzUV9US1FrMmlwbHYyLTI1VEhZM21yc1lxejFPM3FmZFpoMjZhNi1aZ3JaMG5qb1hrR09BbUJLOVpJSFV2Tk1vbnZPdG8?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "英偉達或於明年1月CES發佈RTX 60系列",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQU04bWxKLUpYLURFTkR2bzc3SmdseTRIV2hYRTh1bFNUZ1RmN0VYSVItTGVTNkRWVTY3c0JDM0xialp4bVpxT1M5NkNqNDlCQWIxRkc0R2hlMGREQ3VEa3JQY3Q1UlBDbFBNVHBwWUQ4V1RUdi1xakJMeVhGWi12dDl4bVFtTmxaT1E?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股年底波動加劇 三大指數自高點回檔一成",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPY3dXUmhBNlp2dzI3ajB1cVE4bEFPWXcxTUJIMnBMT2s1TEVhd0pKZ2lqakNHaTRFQVVuWVRoTkFsUjYzVmNmNEU4c3QzanFrZ0R2dk5fVGdmanJWbk5SYmtrZGVHT3J1RGdrSG9iRzNxcHpWTkM0NnBncUhMXzkzNmlOQlduUVJtbG4tNzlqOVN0MnA4ZUtaczgtVThZWjdrOVNTRkpzRFdhSmVEb0tIMkxYSGhoVXA3T25Ta0wyZV9OV0V5OVRoc1Y2cWF4eTJ4aWwyMG5kQjExbjZ0Rkl6SUNPUWFBWkxyMWNpVndXVGVqNVRZR3l1NjQ4THdJLWZhdjl6QVFMN3NrSVUtMUNQekQ2bHg0a1NtZy1GdWl2UEtYZnRFMS1JaUZMVE5VNmRKV2l0LS13?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達、甲骨文、OpenAI如赤壁戰船綁在一起，還是共享AI榮景？",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93QlA2MFFEVkVwZXVfUWo2empWY0NRUDF2N0ZiamdvdWZySmF1cHQwc1dqS0pQR2JzTklhWEg3bFVWV2M3YmEwSldoeEVLN0dFakVwRnhkRnR6OUh5VTdUS2JzcGxLNHczbjBIX0M0a3VBUXNv?oc=5"
+      }
+    ]
   }
 }
