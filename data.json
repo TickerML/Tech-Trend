@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 04:17 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 17:17 HKT",
+  "updated_et": "Dec 26, 2026 · 05:01 AM ET",
+  "updated_hkt": "Dec 26, 2026 · 18:01 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,27 +1096,27 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1400,24 +1400,19 @@
     ],
     "zh": [
       {
-        "tag": "FED/RATES",
-        "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVFOT2FOM0pSLXRrOGRIcGd0aXBMaTBMNWEzdGFLWi1DOXAxOWxnN203WFdOQjR0TGZtRzh1bGZpS0hoVXN6dTA3VURwT0VTMXFUd3F5TG9udkV1eGRKV3dUc2h2dWRPRGtpcWlZaThYYlhjTExWbDdTTURpaF8xNDFLbUhFRlV1?oc=5"
+        "tag": "SEMI",
+        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPelRRZ3RlR0VIcWhQclFENkRBZi0zY29GRl8wbWdELXdsdDlITEdEWVVTeHFyZXllZ001bmRyUUpJcmZRYURQWEw3UkxTUWxMOWhVVG9wVmtBR242UndfTFZ2T3prOGRmcm5vYTBMZFk1dlBORXV4UF9jZ1FHb0pSSVg2RDhMNU9jLVE?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "數據：散户第四季度淨買入英偉達佔比達36%，Robinhood投資團隊卻轉向美光",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5td1VyUWZYSXdQTUhDOEo4Nk1CMERLMHNkMS1rYzhNVDJ2SDhiUmwxeWhvOFFYdEJyOTFQbTNnQWFqazM0QWEzVVR3aExWTnVxWWtXUElMd09HTlQtcTkxRnhVNkdGYThlZmpB?oc=5"
+        "title": "川普一席話挽救半導體？ 輝達領軍半導體股反彈",
+        "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNLTlxTF9wOThWdDVKRVJ5UUdVRk9IVl9yTXBnRGxFU1JTeksteHZISUNSNjFCaGFrZlB3ZnJLMURzSmVwQ1lRV0xmaF9mTnZuN3dkOGM4U1RBSUEyNG8zVGhsNjNxNHMxRFRvRzNwTno1MFVuTXU4N0p3SDFKQlhyamdTZUY1UXdfSW9KbjdsazcySHFLODh6Sk5vZV9IQUc2clJuQThDdmFkemtVLW8yaWN6bEdkQzZWbTVYV3R5RmdKVHh3NlhBVTRsMHVNMk5tWktXTE00UjRsa05XaUZfWWVlVVplNU9rV1Q2ZVhPQ3M0QmxRSklGOEdxalVXWC1RYndpbGI5ZV9sUVVnMlpYV1dLbXZRemttdW9UUjJ4MnhuTnRVRmQ0azdMX0t0UkFHTU1qSVNIUTZFVDVZS0ZFaHZ3?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "ARKK大砍英偉達(NVDA.US) 46.2% 轉買臺積電(TSM.US)：出口管制與信評下調重塑AI 供應鏈配置作者智通財經 - Investing.com 香港",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kUWdlU0hYUm1TUThNR0xMektlZzdkOEZBc05UaS0wOTlzOHl4T3hmbmpjSVVtY2lMSWJKZGdFSW5pU2I3NWxlQjZXeDdZZ2hSVE95U2hJVTRzZTdHbVN5ei1RVUh1eTRrQlUwNDFReVE?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
-        "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1428,6 +1423,11 @@
         "tag": "SEMI",
         "title": "輝達賺得多，錢真的收回來了嗎？12/26拆開現金流的三筆帳",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtazYzd3NSeEtZNjdqN2VzQU1VTmYybDFnRVhzSUhWMXB6ZWE1dVFuUTV5TlVTOWltX3laLWwtbDVRaWJXOWxXN3FSc0p2bFBWODFJLUp1ZmlLRTBYeGfSAWNBVV95cUxQdlQzeVZRU0NvY3lWbEtnSVZOZG44bnh1dk4yWkpydmNQVjVQSkxzM1lKVG93V1k2Ymo3N29UcW5teXUtdnotNnNScFR6dHhGQ1JzRVk1TUdrRXo2WHRMOGxzU2c?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmeG9wdVlxZDlkSFRXeUpvUDNrSGZMNFFxTFhBMzRxTUd1TFJhN2FIZ29xazlMeDQzVXhXOWc4bHZKRGRiWVcxaW53ZC1oVk0?oc=5"
       }
     ]
   }
