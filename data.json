@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 10:48 AM ET",
-  "updated_hkt": "Dec 26, 2026 · 23:48 HKT",
+  "updated_et": "Dec 26, 2026 · 11:26 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 00:26 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,24 +1095,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1405,14 +1405,19 @@
         "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdUJ0dFc1WWxOUTB4TG5MX1BJbFMyVWF5Ym5DbEdtUXBpZU9zNG8zU0p5X0UwSkFicFNOall1Mk11dGZkY3VRVVNucUswUUFjYkZDLWR1czh0OEpvYjFLYjE0Ql8tZ3BoSWJnc2pCN2lBX0RoZi1YZjdvVjFvSkJNTG1hR095UFZxSkE?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "伊爾艾朗：年終美股勁漲 勿誤判2027變數已化解",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85WEszUmd4cWlsbXo5QVJyd1BFV0dvd3NfUHpwd0dzSVUzTTZHU0daZnhzb1Z0d1Rub3BudmVxTkUxM0NtazdOMWUwOVo0VmNvRGZKX3BzeXIwT3Mtc214UVJtVEp5cU3SAWdBVV95cUxPOVhLM1JneHFpbG16OUFScndQRVdHb3dzX1B6cHdHc0lVM002R1NHWmZ4c29WdHdUbm9wbnZlcU5FMTNDbWs3TjFlMDlaNFZjb0RmSl9wc3lyME9zLXNteFFSbVRKeXFN?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "晶片禁令重擊科技股 美股卻逆勢走揚原因「大公開」！",
         "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQbmprTkZ1bjlDcHJkN2dHY1RMSXg4NTAydGUyUWJ2RklLQUVraGFRVUZNU0RKV1l6MjYwYnFkOXlmMnpTeGZIbkVacnYxNUl0OHYtd21qb2ZXSThoXzFuY0swNEZkRFdWZVdpLXBiVjd1M0VxNjZEY0dlQjZHQkE2TVItSDhtSlBick9kU0hDcWdlQkpzVExXOGk0QzVqS1UxUEhzeTItMXpMSEhBLWxXTnFkeDRMWFIzS21PV3VwaFBXT3BEWG0telRPNF81aDhDTVVWaGdOMTRScEFUNmdTVnBvMkdjbzlraDNpZDJoTnRzVGlTd2VuLWFhRjZXOXExOHBtcFVnYXBZMDAxYjF6UmRjaGZ0eElWM0l5TGVaYTVFN3paUVBNX0pRbHRVZkdQb0o5X3pwcklrdnJ0ako4ZVN2SUExSjBic3VfRDROeTlGYUVvcHhPdnRn?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美股點燃聖誕行情 但半導體股走跌 下周關注Fed會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yYmJnbTZBc2V1NHFKRWJ3TVp0Z1N4MVhJTUNUZ2NIald2VzkwSEF0S3NXOXU3RkRRQ0hiNVpiUzN5YlFIaXhab2FOcDFDTHNkX2lNR3cwcEo2SE1ubGg4aExn0gFnQVVfeXFMT3VMMlRQNExQd0xRdmZjV1NEanJJaTdYUjlRUDZ6dVlmTEM1dGVGclFHWmd5N2F0cV9mWTE1NU9JQkc5MjFmSTdyZC0zN1R0cEwydDFuVG9YdG9CSWlTYVVOWGFLRUJuZw?oc=5"
+        "tag": "SEMI",
+        "title": "美股強彈慶耶誕 半導體卻黯然",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9naVFOSl91Y0JEVVEtTlhGX2REV3dxb0hkSThscmdGTWR0QVhJSEtocHQ3dVJyRXR5c0FxbnB5eXplV1oyRTRXYWlkeWU3U0RB0gFWQVVfeXFMTTdfcnhzTVZ1RVNMNTZXdmJVZWdXUnBTTHRqaGszc3ltdEZSd3ZvenViQmJkSUVjZndBWEY0R1c2V3dXeUZJUVI0UnF6ZGRxbkVac1I3Mmc?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1423,11 +1428,6 @@
         "tag": "MACRO",
         "title": "聖誕節美股債市全天休市，匯市清淡交投，下周一恢復交易",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjdFlhbTdRcVdaZG4wblhydzVlbDBlZ0hTNmpRRWlNSXR4Vlh6ZjBJZ0U4cWl3WXcySWZlR2N0cmdWNjE5TzZIR01GLW9TSjd1MnNobmZwWU9xUGt0WUZicXJiZEwtV2s1ZmNqVFNWaHZodXdZ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "美股迎2026年尾聲！ 聚焦Fed會議紀錄、川普晶片管制動向- 國際",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lQk9QT3FWbjIzT1RnQTZiY3M2aUpsZVhsWTVoTzctaUpSa2xyU3VxcWVQVmNtQlNYb1lrVzJsdDdyZUlJaE5VbGt4VkZhY1gtRGlwb2twMXNSTE4yakZJ?oc=5"
       }
     ]
   }
