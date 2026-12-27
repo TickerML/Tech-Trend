@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 05:03 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 06:03 HKT",
+  "updated_et": "Dec 27, 2026 · 05:44 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 06:44 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.81,
-    "change_pct": 0.12,
+    "rate": 161.87,
+    "change_pct": 0.03,
     "regime": "CALM"
   },
   "vxn": {
@@ -1096,14 +1096,14 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
@@ -1405,9 +1405,14 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU01NaUQtQUR0M2pSMFBSS0IzcVBLVTVLR29jRDFseEhRUDZXRzlxbVJ4SElZUnNnM1FKZTdtRlluSmtFTG44MXVKbmdtdzVfMkY0M3Z1QUJReVlwMkZNdXBKamNXUk9zM1NmVWxfdFJteU1Na1BwRTh5Yks0RUZ4RXlGMjBFM2JX?oc=5"
+        "tag": "MACRO",
+        "title": "美聯儲明年1月加息25個基點的概率為85%",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXhDS01NT3VTUTdkS3hDNDdjeHRmelJQb2tHM2VsTC1BdXNUWThCMEo5emR4X3pMaEc2ZGxtSGZDS0FYbDgyb0x4ZHk3RVJwbWNUWTkxNEJDbHB2Vy1kR2JFWFNpR0xfZnNIUGkxQUQzOEt4TzM3Rml6NXRYLWVEQWE5RFRlNmJWa0E?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "2026財經回顧｜美股虎頭蛇尾險倒跌 比特幣瀉4成最傷 專家撐AI泡沫未爆",
+        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQS3FuNlBtSFgzOExjWGFsaVUzMEJIVmJxQjBHb0o4dzFBM0Nld0txUG9yN2IzRFU2T25UR2JyUHNrbXVNekQ2UjFlQTNzRWw5aWpUenRvT3l0SWJUSnhiSl9PLWVWRFoySXFqRWdxTm5SWjB0RjBuVmdWYUNVcE9ZUHI1ZS1oLWJSTk1CU1lMN3k1bjNLNWp6MklhN0ZsRWpTZEFfUTRUc2xNWUtjcUh5Mm00aFpWbDI1azRJakVNdjF1MEhkZXRpYi1nZllNQ0J0UW9zSThyZnRyNnp1VUdBb3J3VkRtVGR3NGM5UUJQRkdRaDFiUkIzQmo3ekxzd0R3Rno5dHF3SXBTWUpyVERJeDI2dHVIUV92UjZ3RFpteDkxb1JERGRfdDBramdQQlo1MU8yUEJmaWw1Q0lJUWVtV1FiZjhRbDJIR0xpTjhKNHN6d0hUSVMtQm9nVkpYYWJ3WE9PcTE4bUcyVDZDWGRhdV95em1jOGtsWUE0TDFMeEh0SVUyTnpHdnpzUDJaUTBtN2p6LUVPbzhEUWFRWkpndnZQc0VLQW91M0E?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1418,11 +1423,6 @@
         "tag": "SEMI",
         "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "環球市場起落大 美股2026年虎頭蛇尾",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVGVEWUVNaXg5c2c1ek9Fbm9OV2pDQjdmSzk2LTVmNmliOU1LZFRydEh5cTFFNUFHc0x2VUFKS2xJV2VJM2stUmoydWp6T0tURm9UWTBISzlOR1JUSWlkbnlVNlFXcTd1aHZ5SFFscHJVd3ZSNnVjOFRwY0FUOGxLSm9yYlhTRjc2bDRxTUV5bi1MSTh4SmhwM3Q5WEVGOXpZaGpIVkNvdWVFODZTRFd5ZFd5ZWhhWVFaMnBZUWxialpMaXFtZnpFM2tYUmNVS1IxQlNxT3A4UzY2Y3dhVkExZXRBTWRudDROTmNDcVBPenE0LWtmMDd5dmctY0NqNFl6WFkteEJ1UnYyb3Ba?oc=5"
       },
       {
         "tag": "SEMI",
