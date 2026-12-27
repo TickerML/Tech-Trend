@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 02:14 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 03:14 HKT",
+  "updated_et": "Dec 27, 2026 · 02:49 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 03:49 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,8 +1095,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
@@ -1104,15 +1104,15 @@
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZnNhc1BxSlRkLTNpaHhrMGdlRjVDMHFMa2RlUVlsUm9iNk5mX2hXc0NaTlRpUnFIbF9GR0pSamdId2JWbHhVYjdTVEllcFBYVWJQLUQ2UmpGVU9NUTRCN3E2WHVjdGxvQkNSR0NFWFhEZEY4Z3lxMFhSRGpoTGNfdEVqZ0cyTkpCTGR0R3QyZTVCdEhqR3ktVDVDUGdZZVNHemdTS2lkeDhObDJ5cFJ6VWF0SFZVUkFha1d2a2lzNUtoMUh5bk0yT3QycjA4RlpBMFVDdGI0bXRLN1BzbGFfVG92VW4yWWtmZUt5Yjd1U2RIVDg?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美價值股明年還有戲",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41d0xmUkZBXzBIX2F0MmkwYVRPbGphMHM2LTRkb2dxSXFKUS1ZMmFiZTFoYWpFR3FRU3YwSGVXMU9tTHk4c25kcF9paVFDbmV4ajlJZXBvX2xiUHUt0gFiQVVfeXFMUEV3cTRlR0h6aXVsNDh4U3dIVnltajVKWlRCS1hUaGw2UFI2eWs1VktXZm85SFJVcTFmTEttVnNDZS1Xb2lPQlJHa3I4TjNBZFVpR25jSVB4Zlh1aE1YOURROEE?oc=5"
+        "tag": "SEMI",
+        "title": "歷經輝達風波 AI盛世台灣的下一步",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnI4RlJFN29TeXlHVG1oSVM5aldkOU1QbXVNdXZQZ2hOUHlEVDdmZkFjMkR5S3pvUDhQLWhyR3BxaXYxUkhMemtRQnhnVGFBM3REaURNREN6QUd2NU1RRmFlMzlrTGhQYmJZb0xOamFFbHJMaHB2eDRxMjM4NHFZZ2sxYUVJZkhpbkRqSHZrRFM0WEcxT0FmOVNMU1FwdnhtZ2Iw?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "投資者關注美聯儲紀要 為動盪美股年終收官",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zblZ6TnVTakFyZk5mSlM5UVVRUTRYaEh0ZUEwOVluS2E3RHpJRVdBdzlOLWkwUnVTUTMzMmRJNTNWV3ZyRDNWeVVYZlZWU3hqbEJWTndtQllGUFFiTDlOTm1OODl5a0g1WnY4ZXRia2xSeF95Y3g4?oc=5"
+        "title": "美價值股明年還有戲",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41d0xmUkZBXzBIX2F0MmkwYVRPbGphMHM2LTRkb2dxSXFKUS1ZMmFiZTFoYWpFR3FRU3YwSGVXMU9tTHk4c25kcF9paVFDbmV4ajlJZXBvX2xiUHUt0gFiQVVfeXFMUEV3cTRlR0h6aXVsNDh4U3dIVnltajVKWlRCS1hUaGw2UFI2eWs1VktXZm85SFJVcTFmTEttVnNDZS1Xb2lPQlJHa3I4TjNBZFVpR25jSVB4Zlh1aE1YOURROEE?oc=5"
       }
     ]
   }
