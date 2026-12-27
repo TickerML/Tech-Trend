@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 05:25 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 18:25 HKT",
+  "updated_et": "Dec 27, 2026 · 05:59 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 18:59 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,12 +1095,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -1111,11 +1111,11 @@
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "美國AI晶片出口管制衝擊輝達GPU市場！二手庫存難脫手、數十億美元抵押債務藏風險",
-        "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxNV1AxVHZiSVhjT01xQ21rSDNINWJmSVZVdzIzdDR4TnpQZnptVExmOTNwRVBjZmQwN2haRWNjZkxNRjk4MUVOODFqeHFqTjNrT2NheWpRRkRFWUlKd19UMmVTaVZIVDFRS05oZlg4S1ZwdkhRZzl2RmdzZ01vTFJYazhIRnR2aFRVMmh2M3ZScTczZVZYWVNEOUstNnFnN3hDZFlHdDdoZFJOZG9qamZqamNHbTJmcEtWb1dadnljTkdaSWJMalJuLUQ0cmQyaklJNmM5czM5UDRtalJtOHpySlloaS1JeERLVTViZ2FjVzFUYnFneEFqako1SGFXY0EtbnZUVGYwM01UU0NRdm1YMkxUYkNuM0RiNU9iYzAzQ3NuZGs4RnUyVlExZHJFR082MDBKcXdnVTQxamQ0V255am1mVTYwY0llNmpLUjRKV3E0NDl5ZjFiZV9yLXd3UUtZakNHREx5THY2SFlDOFJWczNMZGFiamFLcUZJRm1taFQ1V1l1WWtoSlJQZHJzTll4U2ZudjhIQm9BaFJlZVlGU2IwMXU3MWtYdFZNU0hLeDZVbExuTHZGdHk4dXJCRnMwUndERzFxaDRXNXpPVGl6R2liQWMyZ2pVWHlabnRfbDZUdXJleUhMSkFUUGxLMklR?oc=5"
-      },
-      {
         "tag": "AI/TECH",
         "title": "納指ETF易方達：因交易價格溢價將臨停並提示風險",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcXA5ck1xdkpTOGhueUZWNl9rVkRHS2VJbVlQeHlMMmZhVEpqT1lCSG1oRDRmeG52TFlhdUpJa1pjV0x2Z0ZfVTMwVDk0bm1VVV9VampJemxJb09OZ2ZkVzhtS0ZsRzd3YVE?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "聯儲局2027年利率走向 大行預測南轅北轍 大摩料連續加息3次",
+        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSXk5LTJsSEpjVmFWR1d2TGJJRG0wQ0c3YU52ZzFVTG5Hck5UUHFjcDhDcF9scldNVy1xLUh1T0xQMk9mTG9GYldZUDIxLUw5aldoMDN0aGozZTJRZmRCc1BuMnVyQjcwSVRnWGU2bVBSSURxQW5lS2t4T0c0R1NCa0xicDR0TnB2dnl0NFViY0RBUkxkQTlpa2lxNXdxU0FVSWxnalFudDh5a2pMVFk5ME1uUGhENE14d2Y1Wk1LTzBHQjVvcHhIX2p5amNWdDRrVnE4bDVWelRSWDhLdk1GR3JvZlB4NDFBMTVyTFZIR1NwcDJ3cExrdmxjeWtLWUNoUWNqM1N1bUY1d29xY1g1bG1yR0hEVWpkZ3R0LUZRcWVsazliLU51N2VpbmNNVVotSzA0S01DbXBfRGZwN19uOEpaQjZSWTFjY2VRS3lTazgzWE9zYXFxX09pdnlaMDlVNnRTUlZNbEc1YXd0SXBUZGhYTW9rN0xmOXQ0OVh3SEdxV3FYTDN4bA?oc=5"
       }
     ]
   }
