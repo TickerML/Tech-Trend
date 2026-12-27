@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 04:30 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 05:30 HKT",
+  "updated_et": "Dec 27, 2026 · 05:03 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 06:03 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1099,20 +1099,20 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1401,6 +1401,11 @@
     "zh": [
       {
         "tag": "FED/RATES",
+        "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
         "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU01NaUQtQUR0M2pSMFBSS0IzcVBLVTVLR29jRDFseEhRUDZXRzlxbVJ4SElZUnNnM1FKZTdtRlluSmtFTG44MXVKbmdtdzVfMkY0M3Z1QUJReVlwMkZNdXBKamNXUk9zM1NmVWxfdFJteU1Na1BwRTh5Yks0RUZ4RXlGMjBFM2JX?oc=5"
       },
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "歷經輝達風波 AI盛世台灣的下一步",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3JJY0t6cE9LUm9hSzMwWDc5c2szWVpCSEJoZm9zTDFvSmEtRkY1cHlmeE9STzFjdTJkNm9jRkpCWFp2UTlaV1Y4UC1LYnI4RHlnQ0tDY3k4TTZ1RVJ4ZjRaSVRHR0J5emVHT1VFcWhZT2dYTHU1T29yTHNmdnZOeXFWYVZ2cHp1NEZsdEdSNDVsRWdFcHFRTjZkbHRKTVhMYmI0?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "以古鑑今 等待美股見底條件|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZnNhc1BxSlRkLTNpaHhrMGdlRjVDMHFMa2RlUVlsUm9iNk5mX2hXc0NaTlRpUnFIbF9GR0pSamdId2JWbHhVYjdTVEllcFBYVWJQLUQ2UmpGVU9NUTRCN3E2WHVjdGxvQkNSR0NFWFhEZEY4Z3lxMFhSRGpoTGNfdEVqZ0cyTkpCTGR0R3QyZTVCdEhqR3ktVDVDUGdZZVNHemdTS2lkeDhObDJ5cFJ6VWF0SFZVUkFha1d2a2lzNUtoMUh5bk0yT3QycjA4RlpBMFVDdGI0bXRLN1BzbGFfVG92VW4yWWtmZUt5Yjd1U2RIVDg?oc=5"
       }
     ]
   }
