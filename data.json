@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 07:14 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 20:14 HKT",
+  "updated_et": "Dec 27, 2026 · 08:04 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 21:04 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,27 +1096,27 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1400,6 +1400,11 @@
     ],
     "zh": [
       {
+        "tag": "FED/RATES",
+        "title": "AI增長放緩擔憂升温、利率走高，美股價值股相對成長股創2000年以來最佳年度表現",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORGlzZ0lBQ3FQd0x3TUcyZGVTLTZOUDRaWkxvQXM2Tzh0MGxwNFB5dGt4M3pHSlNXbDZBLTd3UUpfNnZGOU1GY1hRVWhKb3NSeVdxT2tra3hCenNLeXA0ZXhnMC1ja2VoQUNxWUR6SGN4YjhWRDhPUjlBdDU0OEFkaXBnZzRsSG91TEE?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
@@ -1410,9 +1415,9 @@
         "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPdXdkdlkwUzlIWjZBS0VaOFdyQ1JoaWU3UUpraEpvLW5tZjdWcjdFYlZHYm5vaDFjVlBIUS1BWFlUakxuTnBvU1BnaFBmY2w0MzlDY2VFWnVVaG9YZzNlRUF3c3ZQSlk1enBsZ0tubV8zM3FmN2pzNTRvTU5peEhabF9qaHduSjV3d1NHRzhmaUljM3VUdkh3cm0waTU5SnVuTDdRdF93R1RIRVpDR1lOeWg2VWlUWTQ1cDQ5Y0t6cXIwNWRiNXh1R01YaWNaa2k0alNYMmdQOEdsZHNSNmEtWTQ2QnBmZk1SS1JKRENyQVNGMmZ3REtFd3dJZDhmQUowOXRzM3dZSE1UY1k3NTRsSUg2M0RWZ2NCUVNPcjVETTZyMzY0ak9NYWVrdmpXcmtRSGZpU0FhbFhwRXNwbVRrc01TRmlBRTBmdzhkaXZhUGJhckdwUE9ITjdzR0dlS3NIVS1BRjBfTXZ2N1JpbE5uTS1JQTktbnlidHE4ZE13QmV4OWo3a0hQSmlvRnoyUTJYWnl1SC1VNkxvXzRNY3V6NkdB0gGiA0FVX3lxTFBEbHJjTXE2MFFHMWU4WEp2aEpIN3g5Z1VoSmhZZGtnTDB6Y1NnTWl1amVMQWVSNFcwd2FPRHVlak1tREkzQ0s1SGZlcElBLXRibnlSN19DaVg1cENiSGk2UU9XSVdLeTc0bG94SGJNXzJMQnYwNUIwdEkzRUs0YS11ZmppbFE1UkhpNExaZzV1MjNNU2NGcV9DR1V1MlNldGRDT0l3dUNuSWZ3bWRQTmFqSXMtLVg2WXRwS1NtV0hfUFAzNGM5ODhIdVAtRV9YaHdMeTFPZ1BKbnU3cWxDVEYwbldvVVhLbEgtN29ITG9SeVo4MnhTaFlTSzhPRHlndm1SM0pQc05rV09jR3V2aFNta2pFT1FLLTkzSWdudnVYbURIZ2Rrbi1tUmVBLWJnb2ZvR3hvY2ZmUDU0VmtBSDVxbHBrZ1JwRVNqcGN5V0JuVGNoakdtNjlUY1BrOENoSjY3Ylc3U25vdEIyMG1qLXhPS1VuUXdtYWtRSjFGUHNPZG05WkZGb1E0ekFaRjdkc201a05TeDJpWTRqcUR6Ynh1ZWc?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "Coinbase遭黑客攻擊“少量”公司資金被盜",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFFxYmZCcmpMV3gwOEFRZWxnbkdLcFpOeHE5UGlPeGNKRVJ2LXhzMTA1TjloOFJNbUZfNXpnN2FTZFdQYk5URkM2dzdmUlI5VUdIRVdJcHc5YVBITFJwd1BJLWJZRzhxaTJHMmdZREdlSEpRV2s5VXRKTEtwajJoY2E4WU9oSmN6THc?oc=5"
+        "tag": "SEMI",
+        "title": "英媒：輝達中東供應鏈疑遭滲透犯罪集團行賄員工換晶片| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZTFRxMjZJeVEwRFhsdDN1SkVZWEJfSV9RVV9HQ0lFdHlmU3dwenpWUEI4WE9WdmpDZFZ0WGpEenlva3cyWDRDUTBFT3R0SjJI?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1420,14 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "年底數據周：港出口數據打頭陣 聯儲局會議紀錄成焦點",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxORlViYndfMHhwR1J5dHJPdDhOa1JLRlNWbTVqdGl1WEE4c00yeUxGUjdKdW56LWYzeHhqckxzVWtiZEgxVk1JMDdUWTlQTVZTQm1BUm40VVBKMWVzcTluY3NEbWpST0pNVFJXR19vUFVTbTR0ZXNrc2xOQk5MTnFjQ1VkdThZVldKa0dlWkhjV3RvZlFHU25oOGhVQUFnWm5HY1MyRzZEMUJCOXlkUDBZdGsweHJsRDQ4Z2paYlU0TzVZOHJtbVhRd2pKWDBmN010NGQ0VVNaeF85SWFRQTh6TWMtVW9iemdvYVRZS083a2t1N3A2bEdLVmpTMEMxVE1PU2t6eEVtS2c4OUZZYlRkN1VIS3lfSkxBMmtVUHVTVGdRb2lNVjJDSEI2TFl0WGwyOXBYRjFHSXgxSDdHSU9yQ0t5ME95aWZmaGpUNjN6MzNUNUZxNTZabC14SlRHaUcxbVczcjRnVGRuaWEwY2l4ZEFmenE?oc=5"
-      },
-      {
         "tag": "AI/TECH",
-        "title": "納指ETF易方達：因交易價格溢價將臨停並提示風險",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcXA5ck1xdkpTOGhueUZWNl9rVkRHS2VJbVlQeHlMMmZhVEpqT1lCSG1oRDRmeG52TFlhdUpJa1pjV0x2Z0ZfVTMwVDk0bm1VVV9VampJemxJb09OZ2ZkVzhtS0ZsRzd3YVE?oc=5"
+        "title": "AI投資若急降將衝擊美國經濟及美股 德銀料增長停滯",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjBLMFRFUm9yczRUaXFMa09sWEFZS2RwTUZVMHdNcGdrTTNFRTZZQ2JtSFFjUnVEbEZNUVplUEFiQ3h0X1o2REc3dGFQQUgwbnk1OEl6ZjRWbW9WMmRtaVRBb2l3cE5SSkhydmVYWF8tajBHMDRwaWoxUEg0ZjBVT3J2elBhQkR0aGdLS0VjUQ?oc=5"
       }
     ]
   }
