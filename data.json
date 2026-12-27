@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 12:15 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 13:15 HKT",
+  "updated_et": "Dec 27, 2026 · 12:56 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 13:56 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1400,19 +1400,19 @@
     ],
     "zh": [
       {
-        "tag": "MACRO",
-        "title": "分析師對美股後市看法- 投資理財",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "《紐時》對英偉達的「國安指控」：一場粗疏的新聞包裝｜安經緯",
         "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPQU11d0tTeUlrUUgwOUl5bmV6Yy1yVXlXSzdrMGM5aG9aVGUwT2RweHNIU0xWRkNtYS1NUzNXR0NyYTBtZTc2Vng4bG9meXVHeWNrUFpJekNGRUZieVV0V1liYjBtdk9kQmhkcUV2Xy1oMlo2TzVKUXU2cmpkeDNjTTNfTjVQejVpQ2NrUVBRVk4yX2NxazNqeVF0REdPUFBlblJRS0FuTGx3aHkyOEh0TTFSdzBUT0F2Tkp3ZE1HTUlySVZuZ0JFWE5SQ1Fkd0doSklMYWd6b3RVODVtcFpXREdOQzQ1UjU1OVdvZDA5TEx4ZGZfZF9IUEo3QzBqc01DN0d0OHQzaUIxaDN1LW9GVDFJdEsxcUt4dTVEeHVfWTNSdlg1MXNhZXFEbnR2YXNHY0JYM0xjMkxQMUs4MTQ1aHptWndPdVBVd3BMQ1IzYkNwNkcxWDEzRWx3N0RnNWVhdTVZMzNqS2xTa2YwZ3EwNVI4VkxwLWpEaHc?oc=5"
       },
       {
         "tag": "MACRO",
+        "title": "分析師對美股後市看法- 投資理財",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "雅培宣佈召回部分治療用營養品",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3NodTRUWkcycXF3WjdzYWVzdWwwWTZUVUVaYUlONGdHbjM2ZktlSjI4eGYtcllJRlA4Z1YtYWZEQV9Kd0pUM0UtYUZ4a18yQU14RGYyMnlkY19CU3FZeUpGWnhueThkYy1JQ2ZhQjVEb1RYZ0pFdEV2UFM2NHFsOWE1Z2lpcE5PcUE?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTVRHQU5iOXRsbFBka0ZQQzlOcl9ZamdocWstSjVsd1plV1dnNUNFckI4MmY2MXFmdzBkRmhELUZBMEVpclNhRFlGbzNVWXdRVDlCZlU0aDFhSHQzcnp2VERrdHI0NndEcm0xbFRDLVlkXzBnajVsWFNSS2YxdHNOYWNKM1dEaXRELXc?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1421,13 +1421,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "英偉達主管傳被國際毒梟賄賂 圖以10萬美元及免費旅行換取晶片",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9UVUVkdWR0aHJ6eDNubzE4aU5UdWpMYjRGcGExZDExVEVhZEFVMEpURWhka2hKRktRM1lCVkV4ZzZRVzZvZm11Z1FXSXlSZTBLSnc?oc=5"
+        "title": "國際毒梟砸330萬買通輝達高層？疑盯上高階晶片 公司急啟動內部調查",
+        "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOSnZhLXpLUDRoWXo4Ump1cEdLcmhQOV9jTHhPSlRiZWNGcHNKdnhGWnRYMloxcmhhX1BUTjAxV1hYeUtkU1FDRDFoMnF4ZXM4VWhPNlZpZEJRZ25HYm5Ea0J4dFFLc2taUUxVVzV4bUptMFlpclhYbUpqRmlvNU00RWlpY3BrcTJ3Y2tNM2hCZm5uSUdRUXMwRTdHTGdDZnI3MmRHd09UbnJQb3NaNjhaYlo4cGVidDlyX25jekNLZlNkYWNCbGhLaC1QM0ZDNVNiTzYwSDM5SGk4MGxtMFJCLUdWSUpEUThPelB3b2FzNHNoR0F0S215Ukt3UWJMLTh2ekZwdENsRllyMVJtVmk5aHMtSkItOXlua2ZLS1NQLTZqeWswQWk1aDlJLXdpZVBSbDkxTjFLS0xCYUxGdnpZTjVDbEhrNEdURmM4dkpDY2lRT1JWeXp5aEdkckxVTWg2aDZzTEpZUE82UTJGMm84cTdRRGVGSGJQQ2NwNU9zNlJnR1lnTzRIT2QwXzJfUW9jNFM1VWpjQ3VGMFpxa2paMVh4aVkzUXdodERZTVFPS3V6UQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "黃仁勳又遇大麻煩？疑愛爾蘭毒梟收買輝達高層換晶片",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfeWZ2R24wUnYzaXg1SXFwc3BvbWo3R1lGVUNySjNKRVFDRmM2SEhmQkdwVUZRZ1E5YzVLdmdsamJkUjk5RFFUV2Z4NFh1YlhJX1hUekNLeXQyWFM1LUFJ0gFkQVVfeXFMUE94a0NiTzZjTDhUeWwyeWI3MVdNSG5DMm14NlFVYnZJSmdzYW5PWUlIY1ZoR0ZFZEhvamdETzBXZmU4ckE4ZXJndnk4dXNwMGFLeWZpVEthWlNVQ3lRcHBoVTAwcw?oc=5"
+        "tag": "FED/RATES",
+        "title": "美股牛市明年面兩重壓 關稅通脹疊加AI舉債",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1cXRQV2FpYkVNeWhVSjg4OC1vcEhTVk9iN1VIRUZXamROTE9DUkFQeEJzcVRHZ2FxTXBEVEZ5WG1hSlVVYTgzdEM0aVRfd3BoTGtr?oc=5"
       }
     ]
   }
