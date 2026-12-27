@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 10:15 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 11:15 HKT",
+  "updated_et": "Dec 26, 2026 · 11:17 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 12:17 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,22 +1096,22 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
       "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
@@ -1405,9 +1405,9 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1dzNEgtNDBlbUdZMnYwT1FuRjVtWnZOeWtDWHNqbndZT2JVRmM5a1ZLckFOWVJyWUQxM19MRlRuQVBEcmVkaEt3MUxzbWJHbFhZNkdGbWlkRjR6dGRTMjAwc3J6X1ZsbDBLeXhTMmpyUXF3cHp6Tk5iVmdQczdYMnZveFBxLXFw?oc=5"
+        "tag": "AI/TECH",
+        "title": "蘋果、伯克希爾成為AI交易對沖標的",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZVZ6OG9Hb2VKZ3I4X1Q0a0M1QjRmVDh6QmlPTkZzZU5HZHVReWVKQ1dXcks4SUVUc05sb25sdjd4aEhkR1dEZHZ1VE5mU2JfbU54SFIzUXVvam9qR0hmamxIZjMyZHdnZTVPZF9TU0cyOGVmdjZTVUFQUmJrdUpkZWNzRXh5MkFINWc?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1416,8 +1416,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wYjNhUnM5aEVjX3BodEVsM0RVb29RZmdGcktZck1oSHpTU3NrR2M0TlBySkk2c0NxSEFSQ0p6dl9nLVdiOGZjTHgwcHBJZ3ZRRjQ0NmxOX05BTkpWNVQ00gFkQVVfeXFMTlB0QkhWNWhZNHZDaE1FWVBrTV81R3ZqNU9pTGNIMml3eGZJOEJMUzV6Nm5PcXpjS3ZyWDZhWGxLQnlSTGZ5R0EtbUpZRXlnTnhGTUxROVk4NEVIWDJfd1gwWmRMaA?oc=5"
+        "title": "黃仁勳又遇大麻煩？疑愛爾蘭毒梟收買輝達高層換晶片",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfeWZ2R24wUnYzaXg1SXFwc3BvbWo3R1lGVUNySjNKRVFDRmM2SEhmQkdwVUZRZ1E5YzVLdmdsamJkUjk5RFFUV2Z4NFh1YlhJX1hUekNLeXQyWFM1LUFJ0gFkQVVfeXFMUE94a0NiTzZjTDhUeWwyeWI3MVdNSG5DMm14NlFVYnZJSmdzYW5PWUlIY1ZoR0ZFZEhvamdETzBXZmU4ckE4ZXJndnk4dXNwMGFLeWZpVEthWlNVQ3lRcHBoVTAwcw?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1425,9 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達年投700億美元，AI客戶融資門檻卻在提高",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN3ktRjVrOW1uTTY4RlNhYnNVdXR5VkdXTnFhbmd4UlhkMVBEbGJCRUJ4YlMtdUtzRlVBenFnRXduUHg2aXFsTkJIN3NKT01QLTV0aHZObV9JMkpXZEkwUUZfQWtvNWhENU9lYUxGNkFVemw2bmpLTkdXa3d6RlpBdTRUSlBUUm9pa3NoNmdLUVZWeVBzeUNvMUlsWHlrcnROSmJQLVE0MTA0d3BubkE?oc=5"
+        "tag": "MACRO",
+        "title": "聖誕行情啟動美股上周全線升美芯片出口管制或升級均衡配置應對市場波動- 財經",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1jNGxoQnU1T2Z2STZ5c05VZ1o3UW5NajlYbk9wdFBOTkhkSlJlVzR4NFFDZHlFZkNudmFfUHdYSWZ1RG1nNjBWQmw3V3hBQTRrUGtUM0R0YVRsdjljazc4QlRmNl95TEo0RzlmOFNaZm9ackI4Y3Zv?oc=5"
       }
     ]
   }
