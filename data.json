@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 11:03 AM ET",
-  "updated_hkt": "Dec 28, 2026 · 00:03 HKT",
+  "updated_et": "Dec 27, 2026 · 11:45 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 00:45 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,27 +1096,27 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1401,13 +1401,18 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "AI增長放緩擔憂升温、利率走高，美股價值股相對成長股創2000年以來最佳年度表現",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVC1CdEpRWTFhVVp2RnkxcW9ldkc4QzR3b2xkY0tfVmZ2NFVIT3ZoMXowRDNEOWJHVE9ETkZ1NVoyQWxTQjFfbFJPSGhUdmdWWnJIOWR2LUNEZ2lWeGQ5UVhMZklvdEQxY1VscW5sR3lLTjl0ZjBGOG1KMXh5VlotT2gyT2dKcGxSUkE?oc=5"
+        "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU01NaUQtQUR0M2pSMFBSS0IzcVBLVTVLR29jRDFseEhRUDZXRzlxbVJ4SElZUnNnM1FKZTdtRlluSmtFTG44MXVKbmdtdzVfMkY0M3Z1QUJReVlwMkZNdXBKamNXUk9zM1NmVWxfdFJteU1Na1BwRTh5Yks0RUZ4RXlGMjBFM2JX?oc=5"
       },
       {
         "tag": "SEMI",
         "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "以古鑑今 等待美股見底條件|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZnNhc1BxSlRkLTNpaHhrMGdlRjVDMHFMa2RlUVlsUm9iNk5mX2hXc0NaTlRpUnFIbF9GR0pSamdId2JWbHhVYjdTVEllcFBYVWJQLUQ2UmpGVU9NUTRCN3E2WHVjdGxvQkNSR0NFWFhEZEY4Z3lxMFhSRGpoTGNfdEVqZ0cyTkpCTGR0R3QyZTVCdEhqR3ktVDVDUGdZZVNHemdTS2lkeDhObDJ5cFJ6VWF0SFZVUkFha1d2a2lzNUtoMUh5bk0yT3QycjA4RlpBMFVDdGI0bXRLN1BzbGFfVG92VW4yWWtmZUt5Yjd1U2RIVDg?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "輝達走私風暴襲台 學者：美管制越嚴對台越有利",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RMnRtTUhKZEpMbng5bHdnVnhLTHZoaXVMN2xEV1lER2RQZnNYZ2ktdHpFTVJsa1pzanNWbjJ4YjZkYVNiSDRsUUMzTHZjRUNLTHpLdU9NbDJhdWpteHhxd2V30gFnQVVfeXFMT3BPMkE4dFBSSVNZTUNhNUV5dWw5cHlwUU9hNmU4b3JPNzNHVnE2VE5aa2hWa21BSFpSTG5HeG1EcnY0dG9jNU9fakRVckNWbV93Ukp4X1Q3MnphUjZoaWpuR1YxR1paUQ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "AI晶片市場新變局？英特爾借英偉達受挫之機，中國客戶承諾採購逾200萬顆Crescent Island晶片",
-        "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPdXdkdlkwUzlIWjZBS0VaOFdyQ1JoaWU3UUpraEpvLW5tZjdWcjdFYlZHYm5vaDFjVlBIUS1BWFlUakxuTnBvU1BnaFBmY2w0MzlDY2VFWnVVaG9YZzNlRUF3c3ZQSlk1enBsZ0tubV8zM3FmN2pzNTRvTU5peEhabF9qaHduSjV3d1NHRzhmaUljM3VUdkh3cm0waTU5SnVuTDdRdF93R1RIRVpDR1lOeWg2VWlUWTQ1cDQ5Y0t6cXIwNWRiNXh1R01YaWNaa2k0alNYMmdQOEdsZHNSNmEtWTQ2QnBmZk1SS1JKRENyQVNGMmZ3REtFd3dJZDhmQUowOXRzM3dZSE1UY1k3NTRsSUg2M0RWZ2NCUVNPcjVETTZyMzY0ak9NYWVrdmpXcmtRSGZpU0FhbFhwRXNwbVRrc01TRmlBRTBmdzhkaXZhUGJhckdwUE9ITjdzR0dlS3NIVS1BRjBfTXZ2N1JpbE5uTS1JQTktbnlidHE4ZE13QmV4OWo3a0hQSmlvRnoyUTJYWnl1SC1VNkxvXzRNY3V6NkdB0gGiA0FVX3lxTFBEbHJjTXE2MFFHMWU4WEp2aEpIN3g5Z1VoSmhZZGtnTDB6Y1NnTWl1amVMQWVSNFcwd2FPRHVlak1tREkzQ0s1SGZlcElBLXRibnlSN19DaVg1cENiSGk2UU9XSVdLeTc0bG94SGJNXzJMQnYwNUIwdEkzRUs0YS11ZmppbFE1UkhpNExaZzV1MjNNU2NGcV9DR1V1MlNldGRDT0l3dUNuSWZ3bWRQTmFqSXMtLVg2WXRwS1NtV0hfUFAzNGM5ODhIdVAtRV9YaHdMeTFPZ1BKbnU3cWxDVEYwbldvVVhLbEgtN29ITG9SeVo4MnhTaFlTSzhPRHlndm1SM0pQc05rV09jR3V2aFNta2pFT1FLLTkzSWdudnVYbURIZ2Rrbi1tUmVBLWJnb2ZvR3hvY2ZmUDU0VmtBSDVxbHBrZ1JwRVNqcGN5V0JuVGNoakdtNjlUY1BrOENoSjY3Ylc3U25vdEIyMG1qLXhPS1VuUXdtYWtRSjFGUHNPZG05WkZGb1E0ekFaRjdkc201a05TeDJpWTRqcUR6Ynh1ZWc?oc=5"
       }
     ]
   }
