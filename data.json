@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 12:46 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 01:46 HKT",
+  "updated_et": "Dec 27, 2026 · 01:28 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 02:28 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -198,8 +198,8 @@
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.92,
-    "zn_change_pct": 0.03,
+    "zn_price": 105.89,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -1095,12 +1095,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -1108,15 +1108,15 @@
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1416,6 +1416,11 @@
       },
       {
         "tag": "MACRO",
+        "title": "美價值股明年還有戲",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41d0xmUkZBXzBIX2F0MmkwYVRPbGphMHM2LTRkb2dxSXFKUS1ZMmFiZTFoYWpFR3FRU3YwSGVXMU9tTHk4c25kcF9paVFDbmV4ajlJZXBvX2xiUHUt0gFiQVVfeXFMUEV3cTRlR0h6aXVsNDh4U3dIVnltajVKWlRCS1hUaGw2UFI2eWs1VktXZm85SFJVcTFmTEttVnNDZS1Xb2lPQlJHa3I4TjNBZFVpR25jSVB4Zlh1aE1YOURROEE?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "投資者關注美聯儲紀要 為動盪美股年終收官",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zblZ6TnVTakFyZk5mSlM5UVVRUTRYaEh0ZUEwOVluS2E3RHpJRVdBdzlOLWkwUnVTUTMzMmRJNTNWV3ZyRDNWeVVYZlZWU3hqbEJWTndtQllGUFFiTDlOTm1OODl5a0g1WnY4ZXRia2xSeF95Y3g4?oc=5"
       },
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "輝達走私風暴襲台 學者：美管制越嚴對台越有利",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RMnRtTUhKZEpMbng5bHdnVnhLTHZoaXVMN2xEV1lER2RQZnNYZ2ktdHpFTVJsa1pzanNWbjJ4YjZkYVNiSDRsUUMzTHZjRUNLTHpLdU9NbDJhdWpteHhxd2V30gFnQVVfeXFMT3BPMkE4dFBSSVNZTUNhNUV5dWw5cHlwUU9hNmU4b3JPNzNHVnE2VE5aa2hWa21BSFpSTG5HeG1EcnY0dG9jNU9fakRVckNWbV93Ukp4X1Q3MnphUjZoaWpuR1YxR1paUQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "年底數據周：港出口數據打頭陣 聯儲局會議紀錄成焦點",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxORlViYndfMHhwR1J5dHJPdDhOa1JLRlNWbTVqdGl1WEE4c00yeUxGUjdKdW56LWYzeHhqckxzVWtiZEgxVk1JMDdUWTlQTVZTQm1BUm40VVBKMWVzcTluY3NEbWpST0pNVFJXR19vUFVTbTR0ZXNrc2xOQk5MTnFjQ1VkdThZVldKa0dlWkhjV3RvZlFHU25oOGhVQUFnWm5HY1MyRzZEMUJCOXlkUDBZdGsweHJsRDQ4Z2paYlU0TzVZOHJtbVhRd2pKWDBmN010NGQ0VVNaeF85SWFRQTh6TWMtVW9iemdvYVRZS083a2t1N3A2bEdLVmpTMEMxVE1PU2t6eEVtS2c4OUZZYlRkN1VIS3lfSkxBMmtVUHVTVGdRb2lNVjJDSEI2TFl0WGwyOXBYRjFHSXgxSDdHSU9yQ0t5ME95aWZmaGpUNjN6MzNUNUZxNTZabC14SlRHaUcxbVczcjRnVGRuaWEwY2l4ZEFmenE?oc=5"
       }
     ]
   }
