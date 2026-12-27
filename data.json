@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 07:34 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 08:34 HKT",
+  "updated_et": "Dec 26, 2026 · 08:42 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 09:42 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,8 +1095,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
@@ -1104,19 +1104,19 @@
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1416,8 +1416,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
+        "title": "英偉達年投700億美元，AI客戶融資門檻卻在提高",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN3ktRjVrOW1uTTY4RlNhYnNVdXR5VkdXTnFhbmd4UlhkMVBEbGJCRUJ4YlMtdUtzRlVBenFnRXduUHg2aXFsTkJIN3NKT01QLTV0aHZObV9JMkpXZEkwUUZfQWtvNWhENU9lYUxGNkFVemw2bmpLTkdXa3d6RlpBdTRUSlBUUm9pa3NoNmdLUVZWeVBzeUNvMUlsWHlrcnROSmJQLVE0MTA0d3BubkE?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1426,8 +1426,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZQm1iVTgyN1JxbVBjM2RDdG9ia29MTDlhTVIwSzhOaHZfckMzNE1pX2Z5ZmYyUXNLdno5U2ltYlB0a2ZkeGlyU0VTOXBKWkU?oc=5"
+        "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
       }
     ]
   }
