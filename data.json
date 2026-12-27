@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 01:40 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 14:40 HKT",
+  "updated_et": "Dec 27, 2026 · 02:38 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 15:38 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -198,8 +198,8 @@
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.89,
-    "zn_change_pct": 0.0,
+    "zn_price": 105.92,
+    "zn_change_pct": 0.03,
     "regime": "CALM"
   },
   "usdjpy": {
@@ -1095,8 +1095,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
@@ -1104,18 +1104,18 @@
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1402,7 +1402,7 @@
       {
         "tag": "SEMI",
         "title": "英偉達四款GPU租金近一週普跌，H100租價一夜跌去約10.3%",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaHk0WXZzUGFfbFAwdnQzNXpWVFNJTHZBcjZKeHNTbXV2Rnh4TEFNb3Q4aGEtTnA5SEhFS3QzMGVoaFFUUUhTWUU3QnBqc2hfTVpvRkRlenpCS1VlMWpXdG5jS0kyTHN1MG9iWmZlLV9LXzQxT2NSazZJOW5qMEZ1VmJSMXVWMmdRV2pzTGpQM05aYUdacXZpcURqZTAzcnot?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPblpodUwwcTFkdUppTEdsMTUzUlRRbVMzdDEwSEs5dm5RWEp2MlNlVzhHa2YxTWxzWHQ3R3FtY1pRMjVVX1Q3UnVhX2VTTHZJdjMxZTE0NllsYXJXMmJaNWV0Z3RHdnZ6d3ZLMHFfR1FvUktlanhfbjM3RlBsNkQ1RlBTS082dGQ5MGc?oc=5"
       },
       {
         "tag": "SEMI",
@@ -1415,14 +1415,14 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達主管傳被國際毒梟賄賂 圖以10萬美元及免費旅行換取晶片",
-        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPekQtVzZXUHNSMWRUSHViV1Q3MWFFMHBHUXFFLVpldEJ2TVR1NjFVYjVNYzl6YmtFN25UVllfUEsyY09UTjM3cG1FRlBIRE1VMF9XS2I0RnJjbDRYZGlYSTRhelBTa0xGYzBsWGE2Y3VzSGhOX21tVXUwQXF2UmY3aVRnNlhFbFN5RUlORlJvMXp5YldYSF82b3BqS2oyM29JT0xfcURHTGVoSkdLRTRac3praER5bVJoSUdHX3Z3enphSk9TbEdaSWFib1I2X2dIcGhoVTBYc3dRbS1Yb3FqeGFTSkdBU0FGSWVHOHpGazhmT1lHUllid3pKTnpkS2ZPT3dRUnk3MnhuS1VFZnFVM1FPUW9fOEw2V0FWV1NTVlZSOWd3Qk9tSkl5UElCRzlMVFBkdnN6elZzZzBMdko1MDh6azIyMUdjYTZKSWNDV2UyQmwtM256QU9peVV6TUR6UUNFdHBBVGU3d1hJc1ZFeEtpSExmT1lkMklFczdvU2ktX3V0UkJPQU13OENTSXh2b1VkWDY5TVV1ZUpraE5JaWtNcTVDNTlrLUE?oc=5"
-      },
-      {
         "tag": "FED/RATES",
         "title": "聯儲局2027年利率走向 大行預測南轅北轍 大摩料連續加息3次",
         "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSXk5LTJsSEpjVmFWR1d2TGJJRG0wQ0c3YU52ZzFVTG5Hck5UUHFjcDhDcF9scldNVy1xLUh1T0xQMk9mTG9GYldZUDIxLUw5aldoMDN0aGozZTJRZmRCc1BuMnVyQjcwSVRnWGU2bVBSSURxQW5lS2t4T0c0R1NCa0xicDR0TnB2dnl0NFViY0RBUkxkQTlpa2lxNXdxU0FVSWxnalFudDh5a2pMVFk5ME1uUGhENE14d2Y1Wk1LTzBHQjVvcHhIX2p5amNWdDRrVnE4bDVWelRSWDhLdk1GR3JvZlB4NDFBMTVyTFZIR1NwcDJ3cExrdmxjeWtLWUNoUWNqM1N1bUY1d29xY1g1bG1yR0hEVWpkZ3R0LUZRcWVsazliLU51N2VpbmNNVVotSzA0S01DbXBfRGZwN19uOEpaQjZSWTFjY2VRS3lTazgzWE9zYXFxX09pdnlaMDlVNnRTUlZNbEc1YXd0SXBUZGhYTW9rN0xmOXQ0OVh3SEdxV3FYTDN4bA?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美股牛市明年面兩重壓 關稅通脹疊加AI舉債",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1cXRQV2FpYkVNeWhVSjg4OC1vcEhTVk9iN1VIRUZXamROTE9DUkFQeEJzcVRHZ2FxTXBEVEZ5WG1hSlVVYTgzdEM0aVRfd3BoTGtr?oc=5"
       },
       {
         "tag": "SEMI",
