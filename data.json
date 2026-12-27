@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 12:15 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 01:15 HKT",
+  "updated_et": "Dec 27, 2026 · 12:46 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 01:46 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1099,19 +1099,19 @@
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
@@ -1420,14 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zblZ6TnVTakFyZk5mSlM5UVVRUTRYaEh0ZUEwOVluS2E3RHpJRVdBdzlOLWkwUnVTUTMzMmRJNTNWV3ZyRDNWeVVYZlZWU3hqbEJWTndtQllGUFFiTDlOTm1OODl5a0g1WnY4ZXRia2xSeF95Y3g4?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "年底數據周：港出口數據打頭陣 聯儲局會議紀錄成焦點",
-        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxORlViYndfMHhwR1J5dHJPdDhOa1JLRlNWbTVqdGl1WEE4c00yeUxGUjdKdW56LWYzeHhqckxzVWtiZEgxVk1JMDdUWTlQTVZTQm1BUm40VVBKMWVzcTluY3NEbWpST0pNVFJXR19vUFVTbTR0ZXNrc2xOQk5MTnFjQ1VkdThZVldKa0dlWkhjV3RvZlFHU25oOGhVQUFnWm5HY1MyRzZEMUJCOXlkUDBZdGsweHJsRDQ4Z2paYlU0TzVZOHJtbVhRd2pKWDBmN010NGQ0VVNaeF85SWFRQTh6TWMtVW9iemdvYVRZS083a2t1N3A2bEdLVmpTMEMxVE1PU2t6eEVtS2c4OUZZYlRkN1VIS3lfSkxBMmtVUHVTVGdRb2lNVjJDSEI2TFl0WGwyOXBYRjFHSXgxSDdHSU9yQ0t5ME95aWZmaGpUNjN6MzNUNUZxNTZabC14SlRHaUcxbVczcjRnVGRuaWEwY2l4ZEFmenE?oc=5"
-      },
-      {
         "tag": "SEMI",
         "title": "輝達走私風暴襲台 學者：美管制越嚴對台越有利",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RMnRtTUhKZEpMbng5bHdnVnhLTHZoaXVMN2xEV1lER2RQZnNYZ2ktdHpFTVJsa1pzanNWbjJ4YjZkYVNiSDRsUUMzTHZjRUNLTHpLdU9NbDJhdWpteHhxd2V30gFnQVVfeXFMT3BPMkE4dFBSSVNZTUNhNUV5dWw5cHlwUU9hNmU4b3JPNzNHVnE2VE5aa2hWa21BSFpSTG5HeG1EcnY0dG9jNU9fakRVckNWbV93Ukp4X1Q3MnphUjZoaWpuR1YxR1paUQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "年底數據周：港出口數據打頭陣 聯儲局會議紀錄成焦點",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxORlViYndfMHhwR1J5dHJPdDhOa1JLRlNWbTVqdGl1WEE4c00yeUxGUjdKdW56LWYzeHhqckxzVWtiZEgxVk1JMDdUWTlQTVZTQm1BUm40VVBKMWVzcTluY3NEbWpST0pNVFJXR19vUFVTbTR0ZXNrc2xOQk5MTnFjQ1VkdThZVldKa0dlWkhjV3RvZlFHU25oOGhVQUFnWm5HY1MyRzZEMUJCOXlkUDBZdGsweHJsRDQ4Z2paYlU0TzVZOHJtbVhRd2pKWDBmN010NGQ0VVNaeF85SWFRQTh6TWMtVW9iemdvYVRZS083a2t1N3A2bEdLVmpTMEMxVE1PU2t6eEVtS2c4OUZZYlRkN1VIS3lfSkxBMmtVUHVTVGdRb2lNVjJDSEI2TFl0WGwyOXBYRjFHSXgxSDdHSU9yQ0t5ME95aWZmaGpUNjN6MzNUNUZxNTZabC14SlRHaUcxbVczcjRnVGRuaWEwY2l4ZEFmenE?oc=5"
       }
     ]
   }
