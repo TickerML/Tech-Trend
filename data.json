@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 06:55 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 07:55 HKT",
+  "updated_et": "Dec 26, 2026 · 07:34 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 08:34 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,27 +1095,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1410,14 +1410,14 @@
         "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUHVSNl9qVUJPZmpJTVFKX0tWM21nOTBHUld1cmIzZjBZUTBzQW9QT1pSTjB6Z0REMVh0cDFWSGlUNU80SkE0ZWtWYnNWTEdoV19EQ0ZnQW5kdllxRGdyZTljSGZrdDBMLWxybHdrMkljaEYyclBSUmxaS2lDeTZGSVkyd1hRMHJrSHF6RERDNEwzc2VfRVN5dVV0cGw3cTRwMXNIdmFrTkg2bXZOVll5Z0xBTFd0SjVlbl9PRlRZNl9aWnRtSEtKbzh0blVZYXJxTnFlVkhHczhFUzRMRnp5WWh4YUhPZVNnbWJIekdSU2RpTXhCOVVWNi1jTTVrOUxqcGp5VEhOeFVvT2Z5VnFXSjlRVWJHd2Q5aTQ1MXlhMENXOUU?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
-      },
-      {
         "tag": "MACRO",
         "title": "美股迎今年最後交易週！2027年開局恐不平靜",
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
       },
       {
         "tag": "MACRO",
