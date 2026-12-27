@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 09:26 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 10:26 HKT",
+  "updated_et": "Dec 26, 2026 · 10:15 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 11:15 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,24 +1095,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
@@ -1425,9 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股年終行情有戲 三大指數周線收高 投資人明年布局盯兩變數",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KVlgzX3EzN0NSb0hweHZEWUlSLWFhMS1JUTBTY2JCbXdiSFlZQ3ZTS0ZmVWRqbnZMelc3NHI4VF9YaWhCeHJJZll5WE1hUGVKQk1wNmlXMlduYkFR0gFiQVVfeXFMTWdnYjFhd2RDVW9UX0RqeG9vRGNYdWhSbTl2RHRMSkJ4V1cyZlRBSGRLajRRZks4WllnSTNURm1BNzMwazlGckRJWnBjZE9kRzVUUkloVmRmNnptbm1tSWh0a1E?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達年投700億美元，AI客戶融資門檻卻在提高",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN3ktRjVrOW1uTTY4RlNhYnNVdXR5VkdXTnFhbmd4UlhkMVBEbGJCRUJ4YlMtdUtzRlVBenFnRXduUHg2aXFsTkJIN3NKT01QLTV0aHZObV9JMkpXZEkwUUZfQWtvNWhENU9lYUxGNkFVemw2bmpLTkdXa3d6RlpBdTRUSlBUUm9pa3NoNmdLUVZWeVBzeUNvMUlsWHlrcnROSmJQLVE0MTA0d3BubkE?oc=5"
       }
     ]
   }
