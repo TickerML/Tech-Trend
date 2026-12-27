@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 05:59 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 18:59 HKT",
+  "updated_et": "Dec 27, 2026 · 06:36 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 19:36 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,15 +1096,15 @@
   "active_narratives": {
     "us10y": {
       "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -1115,7 +1115,7 @@
       "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1401,11 +1401,6 @@
     "zh": [
       {
         "tag": "SEMI",
-        "title": "英偉達四款GPU租金近一週普跌，H100租價一夜跌去約10.3%",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPblpodUwwcTFkdUppTEdsMTUzUlRRbVMzdDEwSEs5dm5RWEp2MlNlVzhHa2YxTWxzWHQ3R3FtY1pRMjVVX1Q3UnVhX2VTTHZJdjMxZTE0NllsYXJXMmJaNWV0Z3RHdnZ6d3ZLMHFfR1FvUktlanhfbjM3RlBsNkQ1RlBTS082dGQ5MGc?oc=5"
-      },
-      {
-        "tag": "SEMI",
         "title": "《紐時》對英偉達的「國安指控」：一場粗疏的新聞包裝｜安經緯",
         "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPQU11d0tTeUlrUUgwOUl5bmV6Yy1yVXlXSzdrMGM5aG9aVGUwT2RweHNIU0xWRkNtYS1NUzNXR0NyYTBtZTc2Vng4bG9meXVHeWNrUFpJekNGRUZieVV0V1liYjBtdk9kQmhkcUV2Xy1oMlo2TzVKUXU2cmpkeDNjTTNfTjVQejVpQ2NrUVBRVk4yX2NxazNqeVF0REdPUFBlblJRS0FuTGx3aHkyOEh0TTFSdzBUT0F2Tkp3ZE1HTUlySVZuZ0JFWE5SQ1Fkd0doSklMYWd6b3RVODVtcFpXREdOQzQ1UjU1OVdvZDA5TEx4ZGZfZF9IUEo3QzBqc01DN0d0OHQzaUIxaDN1LW9GVDFJdEsxcUt4dTVEeHVfWTNSdlg1MXNhZXFEbnR2YXNHY0JYM0xjMkxQMUs4MTQ1aHptWndPdVBVd3BMQ1IzYkNwNkcxWDEzRWx3N0RnNWVhdTVZMzNqS2xTa2YwZ3EwNVI4VkxwLWpEaHc?oc=5"
       },
@@ -1416,18 +1411,23 @@
       },
       {
         "tag": "MACRO",
+        "title": "Coinbase遭黑客攻擊“少量”公司資金被盜",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMFFxYmZCcmpMV3gwOEFRZWxnbkdLcFpOeHE5UGlPeGNKRVJ2LXhzMTA1TjloOFJNbUZfNXpnN2FTZFdQYk5URkM2dzdmUlI5VUdIRVdJcHc5YVBITFJwd1BJLWJZRzhxaTJHMmdZREdlSEpRV2s5VXRKTEtwajJoY2E4WU9oSmN6THc?oc=5"
+      },
+      {
+        "tag": "MACRO",
         "title": "分析師對美股後市看法- 投資理財",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "納指ETF易方達：因交易價格溢價將臨停並提示風險",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rcXA5ck1xdkpTOGhueUZWNl9rVkRHS2VJbVlQeHlMMmZhVEpqT1lCSG1oRDRmeG52TFlhdUpJa1pjV0x2Z0ZfVTMwVDk0bm1VVV9VampJemxJb09OZ2ZkVzhtS0ZsRzd3YVE?oc=5"
+        "title": "納指ETF匯添富：因交易價格溢價 12月28日起臨時停牌",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWVEpaNVdRdGlBTlFUd2ExNW15ZXgyRVcxZUNYSVR0UU5GS3lSQ0hHRFJNZVNwd1ZVb3lFa1pQVVV0bk1vTXFLVTlsS3plc21hRnJSeWx5WmN0ZkhvcEV1UF9TWTBpVDZYZWc?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "聯儲局2027年利率走向 大行預測南轅北轍 大摩料連續加息3次",
-        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSXk5LTJsSEpjVmFWR1d2TGJJRG0wQ0c3YU52ZzFVTG5Hck5UUHFjcDhDcF9scldNVy1xLUh1T0xQMk9mTG9GYldZUDIxLUw5aldoMDN0aGozZTJRZmRCc1BuMnVyQjcwSVRnWGU2bVBSSURxQW5lS2t4T0c0R1NCa0xicDR0TnB2dnl0NFViY0RBUkxkQTlpa2lxNXdxU0FVSWxnalFudDh5a2pMVFk5ME1uUGhENE14d2Y1Wk1LTzBHQjVvcHhIX2p5amNWdDRrVnE4bDVWelRSWDhLdk1GR3JvZlB4NDFBMTVyTFZIR1NwcDJ3cExrdmxjeWtLWUNoUWNqM1N1bUY1d29xY1g1bG1yR0hEVWpkZ3R0LUZRcWVsazliLU51N2VpbmNNVVotSzA0S01DbXBfRGZwN19uOEpaQjZSWTFjY2VRS3lTazgzWE9zYXFxX09pdnlaMDlVNnRTUlZNbEc1YXd0SXBUZGhYTW9rN0xmOXQ0OVh3SEdxV3FYTDN4bA?oc=5"
+        "title": "年底數據周：港出口數據打頭陣 聯儲局會議紀錄成焦點",
+        "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxORlViYndfMHhwR1J5dHJPdDhOa1JLRlNWbTVqdGl1WEE4c00yeUxGUjdKdW56LWYzeHhqckxzVWtiZEgxVk1JMDdUWTlQTVZTQm1BUm40VVBKMWVzcTluY3NEbWpST0pNVFJXR19vUFVTbTR0ZXNrc2xOQk5MTnFjQ1VkdThZVldKa0dlWkhjV3RvZlFHU25oOGhVQUFnWm5HY1MyRzZEMUJCOXlkUDBZdGsweHJsRDQ4Z2paYlU0TzVZOHJtbVhRd2pKWDBmN010NGQ0VVNaeF85SWFRQTh6TWMtVW9iemdvYVRZS083a2t1N3A2bEdLVmpTMEMxVE1PU2t6eEVtS2c4OUZZYlRkN1VIS3lfSkxBMmtVUHVTVGdRb2lNVjJDSEI2TFl0WGwyOXBYRjFHSXgxSDdHSU9yQ0t5ME95aWZmaGpUNjN6MzNUNUZxNTZabC14SlRHaUcxbVczcjRnVGRuaWEwY2l4ZEFmenE?oc=5"
       }
     ]
   }
