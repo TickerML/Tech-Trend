@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 26, 2026 · 08:42 PM ET",
-  "updated_hkt": "Dec 27, 2026 · 09:42 HKT",
+  "updated_et": "Dec 26, 2026 · 09:26 PM ET",
+  "updated_hkt": "Dec 27, 2026 · 10:26 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,20 +1095,20 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
@@ -1116,7 +1116,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1405,9 +1405,19 @@
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "華爾街料美股明年續漲標指最牛見9000點",
-        "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUHVSNl9qVUJPZmpJTVFKX0tWM21nOTBHUld1cmIzZjBZUTBzQW9QT1pSTjB6Z0REMVh0cDFWSGlUNU80SkE0ZWtWYnNWTEdoV19EQ0ZnQW5kdllxRGdyZTljSGZrdDBMLWxybHdrMkljaEYyclBSUmxaS2lDeTZGSVkyd1hRMHJrSHF6RERDNEwzc2VfRVN5dVV0cGw3cTRwMXNIdmFrTkg2bXZOVll5Z0xBTFd0SjVlbl9PRlRZNl9aWnRtSEtKbzh0blVZYXJxTnFlVkhHczhFUzRMRnp5WWh4YUhPZVNnbWJIekdSU2RpTXhCOVVWNi1jTTVrOUxqcGp5VEhOeFVvT2Z5VnFXSjlRVWJHd2Q5aTQ1MXlhMENXOUU?oc=5"
+        "tag": "SEMI",
+        "title": "AI算力版圖洗牌！小摩：輝達合作占比僅28%、ASIC方案合計逾5成",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR1dzNEgtNDBlbUdZMnYwT1FuRjVtWnZOeWtDWHNqbndZT2JVRmM5a1ZLckFOWVJyWUQxM19MRlRuQVBEcmVkaEt3MUxzbWJHbFhZNkdGbWlkRjR6dGRTMjAwc3J6X1ZsbDBLeXhTMmpyUXF3cHp6Tk5iVmdQczdYMnZveFBxLXFw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "聯儲局2027年利率走向 大行預測南轅北轍 大摩料連續加息3次",
+        "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQSXk5LTJsSEpjVmFWR1d2TGJJRG0wQ0c3YU52ZzFVTG5Hck5UUHFjcDhDcF9scldNVy1xLUh1T0xQMk9mTG9GYldZUDIxLUw5aldoMDN0aGozZTJRZmRCc1BuMnVyQjcwSVRnWGU2bVBSSURxQW5lS2t4T0c0R1NCa0xicDR0TnB2dnl0NFViY0RBUkxkQTlpa2lxNXdxU0FVSWxnalFudDh5a2pMVFk5ME1uUGhENE14d2Y1Wk1LTzBHQjVvcHhIX2p5amNWdDRrVnE4bDVWelRSWDhLdk1GR3JvZlB4NDFBMTVyTFZIR1NwcDJ3cExrdmxjeWtLWUNoUWNqM1N1bUY1d29xY1g1bG1yR0hEVWpkZ3R0LUZRcWVsazliLU51N2VpbmNNVVotSzA0S01DbXBfRGZwN19uOEpaQjZSWTFjY2VRS3lTazgzWE9zYXFxX09pdnlaMDlVNnRTUlZNbEc1YXd0SXBUZGhYTW9rN0xmOXQ0OVh3SEdxV3FYTDN4bA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "美國晶片封鎖反而不用怕？外媒點出輝達2027年「逆襲2大理由」",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wYjNhUnM5aEVjX3BodEVsM0RVb29RZmdGcktZck1oSHpTU3NrR2M0TlBySkk2c0NxSEFSQ0p6dl9nLVdiOGZjTHgwcHBJZ3ZRRjQ0NmxOX05BTkpWNVQ00gFkQVVfeXFMTlB0QkhWNWhZNHZDaE1FWVBrTV81R3ZqNU9pTGNIMml3eGZJOEJMUzV6Nm5PcXpjS3ZyWDZhWGxLQnlSTGZ5R0EtbUpZRXlnTnhGTUxROVk4NEVIWDJfd1gwWmRMaA?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1415,19 +1425,9 @@
         "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOLWpESWxBRFc5aWduM3JpbGpBcndkUlZzcUttUVdJVXREQllZem55Ulh2YUYyTWFOMFdQZzJRamM2N2VxWWdBLS1heVU1QVRBR1kwNGVLdXJmbHcxZGI0VGtPZS1KZXlFX0phbE9ZZW1LQjNHY01COVd1Qm16RUZGeU9YX1dMckh2cmJ3dUhRVzlGRFA0TFlta3N4dDFDZG1LMTlURmdHVDJnVEw4T0xPeXpoV3VIZ29RbGswQWg1RTZIZmlZSEdSTlpNRGRNLUNCSFBuWmRJZHBkMUF6S0RPMmhUMXBGbF9JcVZtb2tPMm1fUmVuSlhLN2xJR0p3cWRINWtRVi01VXZPRG1HR2x6R0xKeU5aVzV5NFFEdzM3QWdrZ180eEE?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "英偉達年投700億美元，AI客戶融資門檻卻在提高",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN3ktRjVrOW1uTTY4RlNhYnNVdXR5VkdXTnFhbmd4UlhkMVBEbGJCRUJ4YlMtdUtzRlVBenFnRXduUHg2aXFsTkJIN3NKT01QLTV0aHZObV9JMkpXZEkwUUZfQWtvNWhENU9lYUxGNkFVemw2bmpLTkdXa3d6RlpBdTRUSlBUUm9pa3NoNmdLUVZWeVBzeUNvMUlsWHlrcnROSmJQLVE0MTA0d3BubkE?oc=5"
-      },
-      {
         "tag": "MACRO",
-        "title": "伊爾艾朗：年終美股勁漲 勿誤判2027變數已化解",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85WEszUmd4cWlsbXo5QVJyd1BFV0dvd3NfUHpwd0dzSVUzTTZHU0daZnhzb1Z0d1Rub3BudmVxTkUxM0NtazdOMWUwOVo0VmNvRGZKX3BzeXIwT3Mtc214UVJtVEp5cU3SAWdBVV95cUxPOVhLM1JneHFpbG16OUFScndQRVdHb3dzX1B6cHdHc0lVM002R1NHWmZ4c29WdHdUbm9wbnZlcU5FMTNDbWs3TjFlMDlaNFZjb0RmSl9wc3lyME9zLXNteFFSbVRKeXFN?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "輝達能保住丟不起的市場？ | 國際專欄 | 專欄",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yMGI0TW1HQmhDclJyZkJRMDFONHhzZV9ERWUxeTV4REJJb0Q5dE5HM1N1OHY3Vm44UEt5OGpiXzZoLXF0bHVFTGJTLUU1UXBJX0R0cGxPWFRHQQ?oc=5"
+        "title": "美股年終行情有戲 三大指數周線收高 投資人明年布局盯兩變數",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KVlgzX3EzN0NSb0hweHZEWUlSLWFhMS1JUTBTY2JCbXdiSFlZQ3ZTS0ZmVWRqbnZMelc3NHI4VF9YaWhCeHJJZll5WE1hUGVKQk1wNmlXMlduYkFR0gFiQVVfeXFMTWdnYjFhd2RDVW9UX0RqeG9vRGNYdWhSbTl2RHRMSkJ4V1cyZlRBSGRLajRRZks4WllnSTNURm1BNzMwazlGckRJWnBjZE9kRzVUUkloVmRmNnptbm1tSWh0a1E?oc=5"
       }
     ]
   }
