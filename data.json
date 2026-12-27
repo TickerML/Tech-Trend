@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 03:59 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 04:59 HKT",
+  "updated_et": "Dec 27, 2026 · 04:30 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 05:30 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,7 +1095,7 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
@@ -1104,11 +1104,11 @@
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
@@ -1116,7 +1116,7 @@
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1405,6 +1405,11 @@
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU01NaUQtQUR0M2pSMFBSS0IzcVBLVTVLR29jRDFseEhRUDZXRzlxbVJ4SElZUnNnM1FKZTdtRlluSmtFTG44MXVKbmdtdzVfMkY0M3Z1QUJReVlwMkZNdXBKamNXUk9zM1NmVWxfdFJteU1Na1BwRTh5Yks0RUZ4RXlGMjBFM2JX?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "美股今年有望重現「聖誕行情」",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQMllYNWs4Qnhlei1lMTNtbExIRzh0U1B5WnBNWXRoam5zNUh2NjZvWHpBcWtfUGduVnBUbUtPT2FwdjZfRnVfTTR1Ql9Wb3pBbkg5RG50Um9MUEEwbkRnLWFLY0tlVS1md29yU3hkZTVnYlZ1YURYcWVsN0FEalEzZEdkZUZRUmtJOXVkLWhwSThQLVFyQTRfQ3FieTl0ZTNWWmU0SDdudlI5T1lrcGRqZVVUQXpqVE52aG5yMVdva2JwN3N1dVRjTlJHR2M1QjhHSVN4eDc1akFHNDJKajBtOUdhMmVvOU9vM3c5M2s2bGJkT2V4V2M3ME9HZnlzSmVLdDIxdUkxUHpiVHVCVkxaZnNrQUVIZjBOcG1ndElMUGRNeTF5V1gzNUgwTS1zY2YzR0hZ?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
@@ -1415,19 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVGVEWUVNaXg5c2c1ek9Fbm9OV2pDQjdmSzk2LTVmNmliOU1LZFRydEh5cTFFNUFHc0x2VUFKS2xJV2VJM2stUmoydWp6T0tURm9UWTBISzlOR1JUSWlkbnlVNlFXcTd1aHZ5SFFscHJVd3ZSNnVjOFRwY0FUOGxLSm9yYlhTRjc2bDRxTUV5bi1MSTh4SmhwM3Q5WEVGOXpZaGpIVkNvdWVFODZTRFd5ZFd5ZWhhWVFaMnBZUWxialpMaXFtZnpFM2tYUmNVS1IxQlNxT3A4UzY2Y3dhVkExZXRBTWRudDROTmNDcVBPenE0LWtmMDd5dmctY0NqNFl6WFkteEJ1UnYyb3Ba?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "歷經輝達風波 AI盛世台灣的下一步",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3JJY0t6cE9LUm9hSzMwWDc5c2szWVpCSEJoZm9zTDFvSmEtRkY1cHlmeE9STzFjdTJkNm9jRkpCWFp2UTlaV1Y4UC1LYnI4RHlnQ0tDY3k4TTZ1RVJ4ZjRaSVRHR0J5emVHT1VFcWhZT2dYTHU1T29yTHNmdnZOeXFWYVZ2cHp1NEZsdEdSNDVsRWdFcHFRTjZkbHRKTVhMYmI0?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "以古鑑今 等待美股見底條件|香港經濟日報",
         "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZnNhc1BxSlRkLTNpaHhrMGdlRjVDMHFMa2RlUVlsUm9iNk5mX2hXc0NaTlRpUnFIbF9GR0pSamdId2JWbHhVYjdTVEllcFBYVWJQLUQ2UmpGVU9NUTRCN3E2WHVjdGxvQkNSR0NFWFhEZEY4Z3lxMFhSRGpoTGNfdEVqZ0cyTkpCTGR0R3QyZTVCdEhqR3ktVDVDUGdZZVNHemdTS2lkeDhObDJ5cFJ6VWF0SFZVUkFha1d2a2lzNUtoMUh5bk0yT3QycjA4RlpBMFVDdGI0bXRLN1BzbGFfVG92VW4yWWtmZUt5Yjd1U2RIVDg?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "歷經輝達風波 AI盛世台灣的下一步",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVnI4RlJFN29TeXlHVG1oSVM5aldkOU1QbXVNdXZQZ2hOUHlEVDdmZkFjMkR5S3pvUDhQLWhyR3BxaXYxUkhMemtRQnhnVGFBM3REaURNREN6QUd2NU1RRmFlMzlrTGhQYmJZb0xOamFFbHJMaHB2eDRxMjM4NHFZZ2sxYUVJZkhpbkRqSHZrRFM0WEcxT0FmOVNMU1FwdnhtZ2Iw?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美價值股明年還有戲",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41d0xmUkZBXzBIX2F0MmkwYVRPbGphMHM2LTRkb2dxSXFKUS1ZMmFiZTFoYWpFR3FRU3YwSGVXMU9tTHk4c25kcF9paVFDbmV4ajlJZXBvX2xiUHUt0gFiQVVfeXFMUEV3cTRlR0h6aXVsNDh4U3dIVnltajVKWlRCS1hUaGw2UFI2eWs1VktXZm85SFJVcTFmTEttVnNDZS1Xb2lPQlJHa3I4TjNBZFVpR25jSVB4Zlh1aE1YOURROEE?oc=5"
       }
     ]
   }
