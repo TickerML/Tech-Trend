@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 10:29 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 23:29 HKT",
+  "updated_et": "Dec 27, 2026 · 11:03 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 00:03 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1096,27 +1096,27 @@
   "active_narratives": {
     "us10y": {
       "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1401,8 +1401,8 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU01NaUQtQUR0M2pSMFBSS0IzcVBLVTVLR29jRDFseEhRUDZXRzlxbVJ4SElZUnNnM1FKZTdtRlluSmtFTG44MXVKbmdtdzVfMkY0M3Z1QUJReVlwMkZNdXBKamNXUk9zM1NmVWxfdFJteU1Na1BwRTh5Yks0RUZ4RXlGMjBFM2JX?oc=5"
+        "title": "AI增長放緩擔憂升温、利率走高，美股價值股相對成長股創2000年以來最佳年度表現",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVC1CdEpRWTFhVVp2RnkxcW9ldkc4QzR3b2xkY0tfVmZ2NFVIT3ZoMXowRDNEOWJHVE9ETkZ1NVoyQWxTQjFfbFJPSGhUdmdWWnJIOWR2LUNEZ2lWeGQ5UVhMZklvdEQxY1VscW5sR3lLTjl0ZjBGOG1KMXh5VlotT2gyT2dKcGxSUkE?oc=5"
       },
       {
         "tag": "SEMI",
