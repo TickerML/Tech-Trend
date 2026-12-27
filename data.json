@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 08:52 AM ET",
-  "updated_hkt": "Dec 27, 2026 · 21:52 HKT",
+  "updated_et": "Dec 27, 2026 · 09:26 AM ET",
+  "updated_hkt": "Dec 27, 2026 · 22:26 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -1095,12 +1095,12 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
       "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
       "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
@@ -1108,7 +1108,7 @@
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
@@ -1116,7 +1116,7 @@
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1410,24 +1410,24 @@
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
       },
       {
+        "tag": "MACRO",
+        "title": "投資者關注美聯儲紀要 為動盪美股年終收官",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0zblZ6TnVTakFyZk5mSlM5UVVRUTRYaEh0ZUEwOVluS2E3RHpJRVdBdzlOLWkwUnVTUTMzMmRJNTNWV3ZyRDNWeVVYZlZWU3hqbEJWTndtQllGUFFiTDlOTm1OODl5a0g1WnY4ZXRia2xSeF95Y3g4?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "AI晶片市場新變局？英特爾借英偉達受挫之機，中國客戶承諾採購逾200萬顆Crescent Island晶片",
         "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxPdXdkdlkwUzlIWjZBS0VaOFdyQ1JoaWU3UUpraEpvLW5tZjdWcjdFYlZHYm5vaDFjVlBIUS1BWFlUakxuTnBvU1BnaFBmY2w0MzlDY2VFWnVVaG9YZzNlRUF3c3ZQSlk1enBsZ0tubV8zM3FmN2pzNTRvTU5peEhabF9qaHduSjV3d1NHRzhmaUljM3VUdkh3cm0waTU5SnVuTDdRdF93R1RIRVpDR1lOeWg2VWlUWTQ1cDQ5Y0t6cXIwNWRiNXh1R01YaWNaa2k0alNYMmdQOEdsZHNSNmEtWTQ2QnBmZk1SS1JKRENyQVNGMmZ3REtFd3dJZDhmQUowOXRzM3dZSE1UY1k3NTRsSUg2M0RWZ2NCUVNPcjVETTZyMzY0ak9NYWVrdmpXcmtRSGZpU0FhbFhwRXNwbVRrc01TRmlBRTBmdzhkaXZhUGJhckdwUE9ITjdzR0dlS3NIVS1BRjBfTXZ2N1JpbE5uTS1JQTktbnlidHE4ZE13QmV4OWo3a0hQSmlvRnoyUTJYWnl1SC1VNkxvXzRNY3V6NkdB0gGiA0FVX3lxTFBEbHJjTXE2MFFHMWU4WEp2aEpIN3g5Z1VoSmhZZGtnTDB6Y1NnTWl1amVMQWVSNFcwd2FPRHVlak1tREkzQ0s1SGZlcElBLXRibnlSN19DaVg1cENiSGk2UU9XSVdLeTc0bG94SGJNXzJMQnYwNUIwdEkzRUs0YS11ZmppbFE1UkhpNExaZzV1MjNNU2NGcV9DR1V1MlNldGRDT0l3dUNuSWZ3bWRQTmFqSXMtLVg2WXRwS1NtV0hfUFAzNGM5ODhIdVAtRV9YaHdMeTFPZ1BKbnU3cWxDVEYwbldvVVhLbEgtN29ITG9SeVo4MnhTaFlTSzhPRHlndm1SM0pQc05rV09jR3V2aFNta2pFT1FLLTkzSWdudnVYbURIZ2Rrbi1tUmVBLWJnb2ZvR3hvY2ZmUDU0VmtBSDVxbHBrZ1JwRVNqcGN5V0JuVGNoakdtNjlUY1BrOENoSjY3Ylc3U25vdEIyMG1qLXhPS1VuUXdtYWtRSjFGUHNPZG05WkZGb1E0ekFaRjdkc201a05TeDJpWTRqcUR6Ynh1ZWc?oc=5"
       },
       {
+        "tag": "SEMI",
+        "title": "輝達走私風暴襲台 學者：美管制越嚴對台越有利",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RMnRtTUhKZEpMbng5bHdnVnhLTHZoaXVMN2xEV1lER2RQZnNYZ2ktdHpFTVJsa1pzanNWbjJ4YjZkYVNiSDRsUUMzTHZjRUNLTHpLdU9NbDJhdWpteHhxd2V30gFnQVVfeXFMT3BPMkE4dFBSSVNZTUNhNUV5dWw5cHlwUU9hNmU4b3JPNzNHVnE2VE5aa2hWa21BSFpSTG5HeG1EcnY0dG9jNU9fakRVckNWbV93Ukp4X1Q3MnphUjZoaWpuR1YxR1paUQ?oc=5"
+      },
+      {
         "tag": "MACRO",
         "title": "分析師對美股後市看法- 投資理財",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1uZlFyYjJxMThheXZQSGJ5a3o2Yk5Dd1ZGanBnSkc3TXEweGc3MVUxcS02b2lSVlB2UEtKb1U5UzRfeXB0cWdEV1JiMDkzeFZiSjZtcFBNdW9GOU5wOThfY21xUGhTTzFRb0pheDNiTFZ5ZkhfSWI0?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "$英偉達 (NVDA.US)$",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51bHFVUlNrN1RTMVBVMTl0T1RyUXZDdHpHR2hXSU91T2lrYmhqUUhlVkRYam93TXlCX3E2bVBOaUM3REs2V1owdFRlTWxYd2E1YWMtbTh6NnhKTlE2anlJS2FnTWw5NzlWcWNyMUdldHhTR292aTk0UkNTNVNJdw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "AI投資若急降將衝擊美國經濟及美股 德銀料增長停滯",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZjBLMFRFUm9yczRUaXFMa09sWEFZS2RwTUZVMHdNcGdrTTNFRTZZQ2JtSFFjUnVEbEZNUVplUEFiQ3h0X1o2REc3dGFQQUgwbnk1OEl6ZjRWbW9WMmRtaVRBb2l3cE5SSkhydmVYWF8tajBHMDRwaWoxUEg0ZjBVT3J2elBhQkR0aGdLS0VjUQ?oc=5"
       }
     ]
   }
