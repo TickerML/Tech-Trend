@@ -1,7 +1,7 @@
 {
-  "session_type": "closed",
-  "updated_et": "Dec 27, 2026 · 05:44 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 06:44 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 27, 2026 · 06:14 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 07:14 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28277.0,
+    "price": 28191.0,
     "anchor_1600_et": 28277.0,
-    "change_pct": 0.0
+    "change_pct": -0.3
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.92,
-    "zn_change_pct": 0.03,
+    "zn_price": 105.89,
+    "zn_change_pct": 0.0,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.87,
-    "change_pct": 0.03,
+    "rate": 161.94,
+    "change_pct": 0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
       "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1406,8 +1406,13 @@
       },
       {
         "tag": "MACRO",
-        "title": "美聯儲明年1月加息25個基點的概率為85%",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcXhDS01NT3VTUTdkS3hDNDdjeHRmelJQb2tHM2VsTC1BdXNUWThCMEo5emR4X3pMaEc2ZGxtSGZDS0FYbDgyb0x4ZHk3RVJwbWNUWTkxNEJDbHB2Vy1kR2JFWFNpR0xfZnNIUGkxQUQzOEt4TzM3Rml6NXRYLWVEQWE5RFRlNmJWa0E?oc=5"
+        "title": "特朗普：美聯儲是美國的頭號敵人",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlA4R2FsSjZOa2ZURkdXckNaSWdiLWgwNW5xTXNnNUFnTmUyYjNXb2owV04zZFl1X01MMmhKUkhjckp6bGMtdFN6WTg1aVJqQ3BwaVhLd2VyTThpUlgyQ3Naa2VsSzdpMVdGaDNfSjdCelh2VE1YM2k4UmFWd0IyN2dlRzlUTDJWN0E?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUk2d1JZek8ydkxRLTc3N0dqeGdyOUZ2Q0UzT3V2aGdBb1lSTDVzY290cUdTck9HUl8zZkd6aWZzRVZjU2FMdi1ySjVhTFlJYU9GUWt6TTJyYkZpVXQtRUtoaDYwWkI1dzhPd040UW9yY05SaFhmSDRlTjVTakxnTWdDdHFnRGU4b3FTR1Z2d0tKdw?oc=5"
       },
       {
         "tag": "AI/TECH",
@@ -1423,11 +1428,6 @@
         "tag": "SEMI",
         "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
         "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "歷經輝達風波 AI盛世台灣的下一步",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOU3JJY0t6cE9LUm9hSzMwWDc5c2szWVpCSEJoZm9zTDFvSmEtRkY1cHlmeE9STzFjdTJkNm9jRkpCWFp2UTlaV1Y4UC1LYnI4RHlnQ0tDY3k4TTZ1RVJ4ZjRaSVRHR0J5emVHT1VFcWhZT2dYTHU1T29yTHNmdnZOeXFWYVZ2cHp1NEZsdEdSNDVsRWdFcHFRTjZkbHRKTVhMYmI0?oc=5"
       }
     ]
   }
