@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 28, 2026 · 12:51 AM ET",
-  "updated_hkt": "Dec 28, 2026 · 13:51 HKT",
+  "updated_et": "Dec 28, 2026 · 02:02 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 15:02 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28047.5,
+    "price": 28059.75,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.81
+    "change_pct": -0.77
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 106.02,
-    "zn_change_pct": 0.12,
+    "zn_price": 105.97,
+    "zn_change_pct": 0.07,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.42,
-    "change_pct": 0.38,
+    "rate": 162.53,
+    "change_pct": 0.45,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1416,18 +1416,18 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "特朗普：聯儲局是美國頭號敵人",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaXBDaHNYR21MVDhaX0RuQlVKN0stX09qZWFLYXhuODJlWEd3SDlvYXhqSTdkVW9sTmx1cjQ2bUhfRGxMenp3WmRod1hlWGs1Y0U2MmVwV1Y2bF93UFZRaUdRcF9INUE4NGtvaDIxLVl6TUtwWEhjNWc2aTZfX2lKbFNVZnAzbkVPU1JRX2lzRVJ0elNCUFhUUjdtU1pZdUpPRzBlMGF0anNmbHpUX29ZX3ZseWQ4R25Ba2U1OE55ajVyNjNqOG90QXdseGNCekd4QXFJVzZTdkM2YWtXbzRqV1VVY0czazNFdmxuLUlSNVRNMjZBazZJeTc4M3EwR2oyb0ZwcXdwaUcyRlJITWhpRHgzN08?oc=5"
+        "title": "隨著聯準會升息押注和美國殖利率堅挺提振美元，黃金走弱",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZnNRUE9YcGpHSDQ2WHpNWXREb2phSGVjaldhb1JfSXhzTjZnOEJQOEVKYTE2ZHhvVkdoZm1OSjBVbk80RlFOWlVEUl9MMElzYnhzUENGMDU4UGlsTHJZTHMyNUlDZEZhZ3JqdVBSQ0tkTWZRV2tVRFpYaXVIdzZfaVFGMGFBMGxUOWZCUm0wUGlTN1ExcXk4d2s4WnZya0VZWGV3QzJFUFBXdTREUEh6RzRQSzRPWDh2WHhKc05TeC1xZ0xoVUs0bTdzc1diWHNCQ3A2VVhvUVI4VkN6N19mSFhOLUtZbkRxdWZQUldPWHdpUHIzcVE?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWk9YLWN1NW1UY1JEblI3el9paTE0SFZiMTJqVVFZQnJjQmVaYUJRZk1VUzJxZWpQLVV6Um16V053b0NkWTZOYzBBRUVJZE1VTWdYdTdlVGJGWDktbS1fTmtaTW9obEFPeTdod1VsQkZDcXlUWnhNT3BidXZCSTJNRTYzR2ZkUl9KTEhWa3VhU3ZEZkg2YnBDUlJlOExEMkxIRHZ1anJEOHROODFCcFNWYUJ0RVpjdEFWS2tGcDd5SGdtbUkzb3JicWNlT2g3SWxFSnM0MGRRd0NTYlNBNVpQRG5NTkR5RXJSN2NOQnRNcEV0elpBQnNycnAtcTYtZ3ZhZHBzUzhpSWp6RHRsd3RRclBaWFBMUQ?oc=5"
+        "tag": "SEMI",
+        "title": "英偉達最古老的盟友如何成為中國晶片走私的後門- 紐約時報中文網",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNZRmNVVzhKQWNNSmNSdXNmeEQzSEpRQWtRUXdGdm9Idm5ySXFFWXU0eVpYQkdjVm1XcUJwUUxhOVd5SE5VUVJWMVdTcVRreWstR0t2NzJwZUtfa3drNG5FMGdEMHhOVmF0c2w2MTRpQWZtQk9ZaGp1Tm1MMUxUREFFZWYzQUhMbGUwbQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdFJIQjV3UE5rZHpGVmxDUXdMNmE3Tmo0bmdwOGJmUFJvUDJzTVZRYmFfdjN6cWM3NG9IeFp0TGExUlFfSU5UaFhGOVpSQVotNS1vRnVWT2NrZjNpQmJkTUFtby0?oc=5"
+        "tag": "SEMI",
+        "title": "新加坡當局刑事起訴MEGASPEED 涉走私輝達晶片",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOZmZCUTlDbDhSNXlWelI4SFZTRWFySDBfN21RckEyR3pHRFNEYzQ0enlCb1BGbEppT3Y4VlVwZXZ6WnF3WGNuRUE4SWVPOVFvdXgwN2NsMGFwLVlSVXhCTVJPM21tbGxHd1o0TGN6bDgzT3lEc3NhWXUydnlDM1NTSDRDT010UF8tY0l4Y1ZtU3M5bzZjcDVydHJiTkV2VVdQN0hjdUlkaFpUX1h0RlNscjVMcjRpLWlBMUlQdjdkN3ZfZVNOQS1IM1pTQjJ5TTJlb2NOMERxLUlHMDZWdHFhSjkzR3VDQ2NJWUhBZXI3ZXBob2RLeEQwbU1jNnpEV2NjbEpQYWNIaEF4MUlWNktkUzYyZw?oc=5"
       }
     ]
   }
