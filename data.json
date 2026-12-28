@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 27, 2026 · 10:37 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 11:37 HKT",
+  "updated_et": "Dec 27, 2026 · 11:47 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 12:47 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,9 +191,9 @@
     }
   },
   "nq_futures": {
-    "price": 28107.25,
+    "price": 28068.0,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.6
+    "change_pct": -0.74
   },
   "us10y": {
     "yield_pct": 5.03,
@@ -203,8 +203,8 @@
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.81,
-    "change_pct": 0.12,
+    "rate": 162.23,
+    "change_pct": 0.26,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
       "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "SEMI",
+        "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+        "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+      },
+      {
+        "tag": "SEMI",
         "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
         "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
       },
@@ -1391,23 +1396,18 @@
         "tag": "AI/TECH",
         "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
         "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
       }
     ],
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
+        "title": "特朗普稱聯儲局是美國「最危險的敵人」",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTJpUlg3ZklRVUdQRWd1VURBcUUtTTFuREhXRnVXeGFyTnRDdTRULTNpTm9GcE5sMWR1TzBhYkczclFWLTBHeXl4ZlByZVBSMFAxWm0xaEIzazVXMGxjcm42emJiSlNxZ0Nsa3haemtmUl9RM0x4WU5UQ1p5TVhTRFBBU1dralBueEdj?oc=5"
       },
       {
         "tag": "FED/RATES",
-        "title": "特朗普稱聯儲局是美國「最危險的敵人」",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTJpUlg3ZklRVUdQRWd1VURBcUUtTTFuREhXRnVXeGFyTnRDdTRULTNpTm9GcE5sMWR1TzBhYkczclFWLTBHeXl4ZlByZVBSMFAxWm0xaEIzazVXMGxjcm42emJiSlNxZ0Nsa3haemtmUl9RM0x4WU5UQ1p5TVhTRFBBU1dralBueEdj?oc=5"
+        "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1421,13 +1421,13 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWk9YLWN1NW1UY1JEblI3el9paTE0SFZiMTJqVVFZQnJjQmVaYUJRZk1VUzJxZWpQLVV6Um16V053b0NkWTZOYzBBRUVJZE1VTWdYdTdlVGJGWDktbS1fTmtaTW9obEFPeTdod1VsQkZDcXlUWnhNT3BidXZCSTJNRTYzR2ZkUl9KTEhWa3VhU3ZEZkg2YnBDUlJlOExEMkxIRHZ1anJEOHROODFCcFNWYUJ0RVpjdEFWS2tGcDd5SGdtbUkzb3JicWNlT2g3SWxFSnM0MGRRd0NTYlNBNVpQRG5NTkR5RXJSN2NOQnRNcEV0elpBQnNycnAtcTYtZ3ZhZHBzUzhpSWp6RHRsd3RRclBaWFBMUQ?oc=5"
+        "title": "特朗普：聯儲局是美國頭號敵人",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaXBDaHNYR21MVDhaX0RuQlVKN0stX09qZWFLYXhuODJlWEd3SDlvYXhqSTdkVW9sTmx1cjQ2bUhfRGxMenp3WmRod1hlWGs1Y0U2MmVwV1Y2bF93UFZRaUdRcF9INUE4NGtvaDIxLVl6TUtwWEhjNWc2aTZfX2lKbFNVZnAzbkVPU1JRX2lzRVJ0elNCUFhUUjdtU1pZdUpPRzBlMGF0anNmbHpUX29ZX3ZseWQ4R25Ba2U1OE55ajVyNjNqOG90QXdseGNCekd4QXFJVzZTdkM2YWtXbzRqV1VVY0czazNFdmxuLUlSNVRNMjZBazZJeTc4M3EwR2oyb0ZwcXdwaUcyRlJITWhpRHgzN08?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "特朗普指聯儲局為美國最大最危險頭號敵人",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMUtVY2dWRmM3VF9mZGtsUkMzN0xCT3FVXzFJRXBiVVNwUVJhMXZWUk1VRUNtaU9rREhZWUVMM1JpanBTM3NXUDRrZzJOVk04bUhpSE1BZmFlcHZkRm5OWmNyeDhtcXJLd1VaRU1JYWxJZVRIODZUVUNoaVpHRkVUTkdvM19yV19rendDWDZsM0JnUTdYcVlzc05TbUpmMmIzeGRGcFRCd2NPcW5iWUdSbnBMYU9BaDlHUlEtUVRGX2RDdzB1SjUycWE1U21xbW9fZjZmZ3h4R05uUGxTT25YZllKbjd6UU5vZFZQNVJTZFNoV3h0alhvcnZMSUZQQXhKdV8yWlBFdnZhdXpYUm5Ba0phaWNwQkx2WXVWWkZSN3VON0VGaE5kVkFmZw?oc=5"
+        "tag": "SEMI",
+        "title": "輝達丨中東供應鏈疑遭滲透 傳犯罪集團買通員工走私晶片",
+        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOZ3ZDNHFudXJzcjhGR3pRZ2dNdHZocTFCcjJlck9GXzlKNmJuVXRBVmtkaUpRYzh6elRSZnAzWWdrX2ZFZTcza0ZoVjFFZnhzeGRsVFZxZG9oU1hIZi00WlBTRVBiUlRtNXZHWmNJY0hQNkctcVZidlF0TEgzak13Rlo1N2N1Z2xNb1U3UFZZem15ZUF2TjFyeTZqanZqbGtEZWdKT29xdlZBQ0E1Q3M2ZTNoM2RXbzVuWUJXYVlkSkZmQzBuQWVpTmZOamt4d0FOQXpiakczQ3RkV3NkLUFkZnNYTmkyZi0zUkF1aFRWZFZYbXF0elk3c09BNmw3QmdEaWtPRG5JVFo1VWROM3QwRHp2U2xyQl9GemlzZUllZEx2bXFKT2VIUTh4TXVJaUkwWklzN0c1NEJzVnR5VmlpY0czRGtMTmt4MlRzTlNncG9pLU5oTmpwSTE5VzlTQW5zNldfMEdDbmRxRnBZMUR2NTQwb0ZJMF9GVHhyTmhVb2FyZTM3WkZzZkYtOHI0MEN4bTJVQk43cHRteElKYVE?oc=5"
       }
     ]
   }
