@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 27, 2026 · 07:37 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 08:37 HKT",
+  "updated_et": "Dec 27, 2026 · 08:51 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 09:51 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28120.25,
+    "price": 28046.75,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.55
+    "change_pct": -0.81
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 106.02,
-    "zn_change_pct": 0.12,
+    "zn_price": 106.06,
+    "zn_change_pct": 0.16,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.96,
-    "change_pct": 0.1,
+    "rate": 162.24,
+    "change_pct": 0.26,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,8 +1095,8 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
@@ -1104,15 +1104,15 @@
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1398,6 +1398,37 @@
         "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "FED/RATES",
+        "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "報告：美光(MU.US)今年超越英偉達(NVDA.US)成標普500指數增長最大貢獻者料英偉達明年重奪榜首",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXBIWklWM2EtNTROWFNIR0xDOGhuYTBtSlNhRTR6SjhJV1IyYV9HSTN5SHV1Y1NLNHZuWnJ5a3hKZ3VPdWEyUktLamQyRVlEVlNxMDJLUTBkUlNlV09WRGU3N2hMWUVCNTNJRUw5VkR4T2dHRVVUMG14NVlVYWlTNTVvTjFVYk9iWGNxdDRMUW92dw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "市場本周注視聯儲局公布議息會議紀要 及內地企業營運情況",
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNdVZuRVA5STlHejRoOHZjNGc0dG5XU2JjdEJyUkhQNzNiMU9aZGE5ZTVCU0NuSTBrUi1hSUhHVHcxamgxQW1hTnhaSHFzcE5lVTdURWlyTVl5Y2JfRmtSOHQ4MjVMemxuY3NKVkNQSUZ2UVVfd0VpdWZ5ZkgyOFk5OGF1VDNJVjczenFtU3JZY1ZmeG9xWDdnaXBYQ0dpZ2MxOVlURWtrTmY2NldKQ05RVDhlNWpNamh0OEpTQzg2WUxOT2RDc3I3TmlVQUg2THVkeU5LN1ZTTzFtZGZwcEVBZmhqQ2Y2M1huTFlTOG9qVlpkS1FQMmtadW9CYmhxS2hjcXQxWFNFLXJHeTNaa2RSUzVET2piSHBaZXZvcGVWMEJNQjgtRmpSLUVMOS1IMG1yNTJzd0Z1WWdQR05vREotdHlib3dBa3ZMTFlVVUxseFFYYV9faWI2VEVONnMta3Zwcy1Icm5CVkhaQTdsQVdPeWs5U3dLbXlYQkd5U1FkWQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUk2d1JZek8ydkxRLTc3N0dqeGdyOUZ2Q0UzT3V2aGdBb1lSTDVzY290cUdTck9HUl8zZkd6aWZzRVZjU2FMdi1ySjVhTFlJYU9GUWt6TTJyYkZpVXQtRUtoaDYwWkI1dzhPd040UW9yY05SaFhmSDRlTjVTakxnTWdDdHFnRGU4b3FTR1Z2d0tKdw?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "特朗普稱「聯儲局是美國最危險敵人」 不是中國、俄羅斯或其他人",
+        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQa1kxTmFkT19mVkFYRzRYWXk0TGNtMVJHeC0yNVRUbVoxVl8zeFhQaWNYLUs4NEpRcnFMOVluRFpSMTBzaVJvZ05GeW5lbjZGWGoxRmlJa1Bjbk1hUnRRV1ZhYUpNYVg2aHZCa3B3Q0NHR0pGR0tnV1ZEYTdFb1Z5OUNQRmV4ZDBxOXVFbWJGc1VhVDZQQmNSVHp0alRROEFKanhPazFrM3NGemoyb0xIaEpicklScGJzdUhkOEZzQXdyTC0tUkc4Tk5XN3k4OFFMXzlma2NuYjhDOFc4OE55VEd1aEExQm1yQmxYZW9aR3lJNVUtUnY2VkJXT01PaHRaRjBVNzlpUzVWdTZSWDdSRVQ0V1hqR29JT1IwZUNyOHJJNnN4bEJNdTdjb2dRWkp1OXIxQ25DdkwxMmZHRWVsT0U2MU9uUFhIcDh0UjBjVXpudXNUSzZFQkdOVVpTV3lUOEtjZUVKaHNjOF9xN0p3Q2pJU25xUjlGR2Y5cDlCRWRhcm00SnlSNERWRURhQ2puZVZIYVJ3SDJWb2JwV3M4REowMDI3cjA5UTJzUVB0SGpzME01QVBrMzR6dFU?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "【美國息口】特朗普發炮 稱聯儲局為美國最大兼最危險敵人 重申美國利率應全球最低",
+        "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPSy01bVhoX1NuYXFFMUdQUTFlRXVaemoxVDlvMGlFemJjcWx5dVpKQW5mVXFaSXhHMTdXNXl3RnFKSVhjLXF0aS1HWC10SjVOaUo4bVBkYXJRWkpZTDdPbmUwTTFON2RZVEdaeF9LaHpUajdib1R2UFhxamlpcUdlYmRJT0oySEtwa2ppWW1jdFNSN1FhVmcwM0NmUThQNGtDbXNxVFp1Y2lSbmUzWDM0M2hRVThTQlZRVDJwanFhU1ZDczM1bjJCem13cnBIVElrdHRkN21oaGtXZm44aWdmOTlDOWowY3h2R0FfbExJZmNLc21WSmZhZkVHOFhmenBEbUtEa1gzbjJELU9qV05pYWt0WkhRajlpQ191RzU2NTQ1OFFnQTZUYzlEYlZPNE5mTTRGakVFQXdTZzF6VDBJVkhEanRzZnB4d3UtSTZHZzNuci10T2RLNTNZd0ZtNTlUNnhMMVNpYWhSVkdGZmpwVHpqR3RCWnA1NlFXVGxHMGhsZ1Y4SFNZOUpka3l0OVVYQTY1TjNmTnViNzJzOUcwTWtoMngtclpuS2R0Y0dHUXBxZktDeEhwa0k0ZUo3d3V4UUlZSjhRZXpZMVgxM0xKRWJ5SzN5VDhxOWFaQWhSTlVZSXZIc3B3bzE0dFdvR05sODNBZGY5OThtaDhWV2R4NXUwX3BEUFgwQVN3cnNnTVhsdDFtVWR3Y1cwaEoxcGxRZlZwQg?oc=5"
+      }
+    ]
   }
 }
