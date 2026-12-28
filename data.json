@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 27, 2026 · 06:46 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 07:46 HKT",
+  "updated_et": "Dec 27, 2026 · 07:37 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 08:37 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28105.0,
+    "price": 28120.25,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.61
+    "change_pct": -0.55
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.97,
-    "zn_change_pct": 0.07,
+    "zn_price": 106.02,
+    "zn_change_pct": 0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 161.91,
-    "change_pct": 0.06,
+    "rate": 161.96,
+    "change_pct": 0.1,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
+      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1398,37 +1398,6 @@
         "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html"
       }
     ],
-    "zh": [
-      {
-        "tag": "FED/RATES",
-        "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yNDJjUHVtNFAzSHZ0YTFFYXF2OWk4Q3ZVM2hnMmFodVVwcmdJbVBHSmp5ZmF4QmR5M2ZFeGRWX1lPblZpeGotRHNEb2p6b3VMT0NkbmRnZVdZeWg4eV9sYmFmc2dxRHVfYXV0YVFENA?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "特朗普：美聯儲是美國的頭號敵人",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNlA4R2FsSjZOa2ZURkdXckNaSWdiLWgwNW5xTXNnNUFnTmUyYjNXb2owV04zZFl1X01MMmhKUkhjckp6bGMtdFN6WTg1aVJqQ3BwaVhLd2VyTThpUlgyQ3Naa2VsSzdpMVdGaDNfSjdCelh2VE1YM2k4UmFWd0IyN2dlRzlUTDJWN0E?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUk2d1JZek8ydkxRLTc3N0dqeGdyOUZ2Q0UzT3V2aGdBb1lSTDVzY290cUdTck9HUl8zZkd6aWZzRVZjU2FMdi1ySjVhTFlJYU9GUWt6TTJyYkZpVXQtRUtoaDYwWkI1dzhPd040UW9yY05SaFhmSDRlTjVTakxnTWdDdHFnRGU4b3FTR1Z2d0tKdw?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "2026財經回顧｜美股虎頭蛇尾險倒跌 比特幣瀉4成最傷 專家撐AI泡沫未爆",
-        "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQS3FuNlBtSFgzOExjWGFsaVUzMEJIVmJxQjBHb0o4dzFBM0Nld0txUG9yN2IzRFU2T25UR2JyUHNrbXVNekQ2UjFlQTNzRWw5aWpUenRvT3l0SWJUSnhiSl9PLWVWRFoySXFqRWdxTm5SWjB0RjBuVmdWYUNVcE9ZUHI1ZS1oLWJSTk1CU1lMN3k1bjNLNWp6MklhN0ZsRWpTZEFfUTRUc2xNWUtjcUh5Mm00aFpWbDI1azRJakVNdjF1MEhkZXRpYi1nZllNQ0J0UW9zSThyZnRyNnp1VUdBb3J3VkRtVGR3NGM5UUJQRkdRaDFiUkIzQmo3ekxzd0R3Rno5dHF3SXBTWUpyVERJeDI2dHVIUV92UjZ3RFpteDkxb1JERGRfdDBramdQQlo1MU8yUEJmaWw1Q0lJUWVtV1FiZjhRbDJIR0xpTjhKNHN6d0hUSVMtQm9nVkpYYWJ3WE9PcTE4bUcyVDZDWGRhdV95em1jOGtsWUE0TDFMeEh0SVUyTnpHdnpzUDJaUTBtN2p6LUVPbzhEUWFRWkpndnZQc0VLQW91M0E?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股今年有望重現「聖誕行情」",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQMllYNWs4Qnhlei1lMTNtbExIRzh0U1B5WnBNWXRoam5zNUh2NjZvWHpBcWtfUGduVnBUbUtPT2FwdjZfRnVfTTR1Ql9Wb3pBbkg5RG50Um9MUEEwbkRnLWFLY0tlVS1md29yU3hkZTVnYlZ1YURYcWVsN0FEalEzZEdkZUZRUmtJOXVkLWhwSThQLVFyQTRfQ3FieTl0ZTNWWmU0SDdudlI5T1lrcGRqZVVUQXpqVE52aG5yMVdva2JwN3N1dVRjTlJHR2M1QjhHSVN4eDc1akFHNDJKajBtOUdhMmVvOU9vM3c5M2s2bGJkT2V4V2M3ME9HZnlzSmVLdDIxdUkxUHpiVHVCVkxaZnNrQUVIZjBOcG1ndElMUGRNeTF5V1gzNUgwTS1zY2YzR0hZ?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "英偉達驚傳國際毒梟滲透 英媒爆砸10萬美元收買員工換高階AI晶片",
-        "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQSlExWk9jWXBoajZ6X1NDSC1RNVUzd0ZraWZwaDB0TDVlMUZtX0dJektyZ0JIcGZQcVMxcmlQd2ZyNEQzc29QOXk2ajlYcUhBU09KLUIxQm1Oa3hrLWpIVUl6NDBHbFRBajVRb19ONDF2WTlhempzUFl5Y0V4Q3NvV2hvdW9FSmFZcVVNRXNrRlc1alhRNmdPOE9aYlVPTF9tX1pwUWQtMDdLbjgwWU55TnBaLTYyRHQ4TDdvb2ljdkRWRkZ4S2pHZ1V4WjFfbGdLdDFWRWQ1OG5EdktTckR2TlJvbEE5WWlPelNGRFJ4YTl4dFBFcG9tNVVIWVRqVzJBVXU0UW1nZVhRQ0hHMGlWdl9UWVVZRlU4ZEY1NFVyTnQ2MkM1bFhzWHhRd3ZEc2h6TmQ2dnpIVl92d0JnQkFUM2tzMW9kOGVsYlR3SFRGWER6ckV3OHZaYlhkcnlwSlpxTnV4bzhZNHFmcm5CX2d3N2NTOUk4MFEwcklBeW10N1JCWlZwYU5HZW5pVk9uUzNPSHRBZ21JdHNlcExFN1FsTWZiZlB5d2hhdDE4TDd2SDFRZG1BQVNicFc4aUpJc1R4?oc=5"
-      }
-    ]
+    "zh": []
   }
 }
