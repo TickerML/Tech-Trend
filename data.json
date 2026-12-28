@@ -1,12 +1,12 @@
 {
   "session_type": "pre_market",
-  "updated_et": "Dec 28, 2026 · 07:15 AM ET",
-  "updated_hkt": "Dec 28, 2026 · 20:15 HKT",
+  "updated_et": "Dec 28, 2026 · 08:37 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 21:37 HKT",
   "qqq": {
-    "price": 673.12,
+    "price": 675.63,
     "close": 680.84,
-    "change_pct": -1.13,
-    "return_1m": 5.67,
+    "change_pct": -0.77,
+    "return_1m": 6.07,
     "ema50": 671.65,
     "ema100": 682.9,
     "ema200": 675.36,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 683.49,
-        "breakout_dist_pct": 1.54,
+        "breakout_dist_pct": 1.16,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -1.02,
+        "breakdown_dist_pct": -1.39,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": 0.81,
+        "breakout_dist_pct": 0.44,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -1.45,
+        "breakdown_dist_pct": -1.82,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 52.65,
+    "price": 53.25,
     "close": 54.49,
-    "change_pct": -3.38,
-    "return_1m": 14.41,
+    "change_pct": -2.28,
+    "return_1m": 15.72,
     "ema50": 55.42,
     "ema100": 60.49,
     "ema200": 61.63,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 55.15,
-        "breakout_dist_pct": 4.75,
+        "breakout_dist_pct": 3.57,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -2.74,
+        "breakdown_dist_pct": -3.83,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": 3.21,
+        "breakout_dist_pct": 2.05,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -2.74,
+        "breakdown_dist_pct": -3.83,
         "bias": "TRANSITION_UP"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 266.54,
+    "price": 266.99,
     "close": 268.07,
-    "change_pct": -0.57,
-    "return_1m": 0.18,
+    "change_pct": -0.4,
+    "return_1m": 0.35,
     "ema50": 271.21,
     "ema100": 275.29,
     "ema200": 273.11,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27962.0,
+    "price": 28025.25,
     "anchor_1600_et": 28277.0,
-    "change_pct": -1.11
+    "change_pct": -0.89
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.97,
-    "zn_change_pct": 0.07,
+    "zn_price": 105.95,
+    "zn_change_pct": 0.06,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.78,
-    "change_pct": 0.6,
+    "rate": 162.67,
+    "change_pct": 0.53,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -2.56
   },
   "vix": {
-    "value": 17.2,
-    "change_pct": 16.06
+    "value": 17.07,
+    "change_pct": 15.18
   },
   "vol_history": {
     "dates": [
@@ -990,7 +990,7 @@
     "mcclellan": 7.4
   },
   "fear_greed": {
-    "score": 54,
+    "score": 50,
     "rating": "neutral"
   },
   "credit_stress": {
@@ -1035,7 +1035,7 @@
         "inflecting": false
       },
       "fg": {
-        "val": 54.0,
+        "val": 50.0,
         "extreme": "NONE"
       },
       "qqq_z20": {
@@ -1051,8 +1051,8 @@
     }
   },
   "overall_meter": {
-    "score": 50,
-    "delta": 0,
+    "score": 56,
+    "delta": 6,
     "prev_score": 50,
     "history": [
       56,
@@ -1074,17 +1074,17 @@
       56,
       56,
       56,
-      56,
       50,
       50,
       50,
-      50
+      50,
+      56
     ],
     "regime": "CAUTIOUS",
     "direction": "NEUTRAL",
     "dir_source": "STRUCTURE_CHOP",
     "components": {
-      "trend": 38.0,
+      "trend": 58.0,
       "breadth": 56.6,
       "credit_macro": 45.0,
       "volatility": 66.4
@@ -1092,24 +1092,24 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
       "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
@@ -1395,6 +1395,37 @@
         "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html"
       }
     ],
-    "zh": []
+    "zh": [
+      {
+        "tag": "FED/RATES",
+        "title": "美國股市投資者本周聚焦聯儲局會議紀錄及中國對特朗普默許晶片限制措施的回應",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWc5eGlxelJlR0h5VHhrb2xNNFo1TnJOZVh0ZDR4a1V6b1dYZl83dTdJeXFKeUhOOEJLU05GN1hSbkN5YWNuM2dYcTR2cktyd2N1akJuN09tVzNfbW8tZnpOZTQ5ejNBSm5QWGdEemxzbUtmY1Z5UktKaFRCRWk5S3BlUE1OYmhSWnZZ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Megaspeed在新加坡受到起訴 與轉運英偉達晶片相關",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNNThFcGQ2Zk9fd1dsTG9DaUJTVEM2WFRCTkJPUUt5X1IwYnluM1BscDcxbXlYcFM4d3ZGZzhMbnVtVGstbnQ4WkdlYkVVRjdBU19mVTFXTkhJenpVUk95XzIyelc5TnpZWkN2YVlXS3U3c01oeGd5UU9lWEFpTTNSSG9mNDVmT3k5MUhwb19ub1NlYzNkZnlRRTVpc0JyTlQ4RHJPVjllOEtYYmctY2dHRzl0U0VtVVVMVUhjT1c3SjZtTm51N3JCQlFWNnF6X1NVQWNzcmpOeUNKUGFGV2h5MElvdW94S3JBYTZHcGtGdl8zb0hqdm9GTXFVS3NFc2NWMlFXZHQxS2hjR2VMTV930gGPAkFVX3lxTFB6dzNTYlQ1SlBFTkhCaF9ibmxmYlNhQlNWb1JXWlFBVzBkeTc5WS1pZkhxX3ZIVS0zdlRoMnQxSmp1RU80M1NZSkxyZG1jekhQb2VpcVVfNnNxbjdMTWs5WE9zSVU0RGpyNEgyYmlteXp2YTlYM0hyMXpWUHBJejBkX0gyT19EVDlMTVpVYnowQmg1OTg5bGZ1Zkg2dDZFSWFxNzNhY2JCVG5jRmM2Q0lRN0tUdUxRNHZLSjgyQkhKMXBwVU5aUHJhUVhHT0YteXktTzdDS2REeDRYeGEwLUFMcFNHY3pacmRGcDl6VVhIYWk5RkdjOC0yd0tfWnJWd20tVmw5RlNsRkliYjRuRDg?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "走私晶片｜英偉達中東供應鏈疑遭犯罪集團滲透 花10萬美元收買資深員工助走私高階AI晶片",
+        "url": "https://news.google.com/rss/articles/CBMiogRBVV95cUxNY1R5NTV4QzBjeXB4RlNrdHlxZGpLdDNmcmEyU3lvWURub0pPY0RDalJtVmhQaFIxTEpzUS10bTFHQTIwX3F2cl8yUjY1Rm1DdnlxVzNPcHd6bk5oR1NEZzlpTTktOXpjNnFGeXJuSzZQeGdkZ1h2eHo5eUFqT3c3ZHozbVhnWXB5d1ZTNzRyNTFmV01oMlA2UGE0VzdkLUJvbjJTSDhaSjJQNmxZYy1Ec3hodVNqX19ORy1ZNHNJdm51RnFZdEFNQy1FelVXdFhsaVVDY2ExdnNnQnZYTXh6ZTVIUW9tOUhkSFFEVTFucVpzLThlYW0tdFhaNFFWRHlsT0E4TUVXNENDb2tHSGFfMXkwTzhUXzJ3U2NMV0hZWko5OEFsQ3lNRG9ZOERHZENNWEE3WWVRZDJacHVOM2pic3JOeUJ6alozRFhheFBqblRaS0RvaVh1OTlvRDFGTEFvdUZBUTU3d0NQenVvbmxzc1M3U2VRTUFXa2t1V2gwa0xLbkJ5RTA2Z1l1SG56YjZFTnphX1M4b2RnN3BlLXBKeDZ0THppSVRRckxWZnZTQW0wczhzTnJTOW9XbE95Q0hQMDZ4Q3ByM1FvenRsX3pTRVAzWVJyRUdIaXUtc0xlOGJMQ0V6c2g4ZGo5VlhWVzdEeVdDcnRvRnRJU1JmYWhVSzVYUlEtQ2tlZUJFRXJfNnd5cnhtNmxqaXBVd2w2T0Z6UHc?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "【01智勝投資講座 - 開局篇】2027最新港美股布局、ETF及輪證攻防",
+        "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQR29LQklwa2FsbVc1b0NFbDh4V2JURWNyN0JhZS0xYm02YnpIcHhaa0pkNUJhV3RlVlpuWEZPLUVteUVMOXVHelNNZFhiM1dKQUlNTHFPUHE5c2Q2UWxDeTFzUGRCa2RvNUtjS2lvQV9MRW1FUUNwXzRrVm9ZdHFLMG44RmFpMTlpYnhtMHNORkxzQW9FRXBGbl80VTB5WFdvV1N2eERtVnZhT1N1aWpGRTgtdnpQb1E3WEpneE1BaEVqZHVXNUdRM3dxa04xbmxEQzZZWG5ncWFoSmRRLUVYelVwcGx1RTVoaDE4UFlMVHhWbVZTaXhqdENhYXgwcWpoTFZnWGVVOWpDU3BOTjA3VDhIbThDQnlZZm9uaWVuVG5aZlAzZ1dCM3J6bkprOFZyMHY1N2E2aFJBR1Zxd1BISU1CejV1WnNhVV9TNzNiQmt3a2kydWlZVzduZDV6blFDcVNRQ1hXYmZCdXg4eGdPVVNwNjhsVHJ3ajVZU2dPbUlwdw?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "涉走私英偉達芯片到中國 新加坡對Megaspeed提刑事起訴",
+        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaV95UWlJUkx6MzkwbzZ1LUc0VkQwUTNxN2x4WFkxWF9fMHhTdTlRVzZvWWprdXNybWNUUy02VTQ0emt2UTY3dFE0STIzQ0lFSTlmWnFQNXllREdhSWt0YXpPR3k4WXcxaDN3ekFLMDhiY09JMTBkYmtjZjZLMFdfamxweXlHdTZSekZSRUtZT0t6aDN0c3praTIwRXRGYnRabWZ5VFdZQi15Mk03eFBTSFllYW9GS01wUVViOWZXRk9vQ3YzN3MtM1VhOUVGeDZCZEhnUHh2Vk1ZbFRKcUxJQXlxWGRVUjMzYXgtMVRIMmlGVUowRV9UTnNUM0ZVMG50TGE4UFM0cHNlUnF6UnJfQlVoX2RyaFAzQ2lXRnJVYThVay1mcE1Pc0xBS2JxRHV1M2I1UDNkSXI5TDUwaXJkamlqTmhmWXRZY2FJd3VYWWN5Z0V2QWRzUFdHbF8?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "Megaspeed被指轉運輝達晶片伺服器遭新加坡起訴 申請押後八周再訊",
+        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxOZzVRVXppczBuaFFWOGxBY2hzSTZKcWtYaUFEUDdnQmg0Zk42ZDBaYVVyWENEczZZSGZRZVk4OXRtc2xGNE1CV1Zhd3Z3UGhkank5NnN2SmNoVC04QmVxVEpDODRDWTE1dDdsdDc2WTcxOS1JMkNPN19JQW12ZzAwbWhXaHZHaEoxaGhDU195ckxqelRrd2FUb0FYem5uWFFMTFB6TVlMWmMtSEtKNFoyekNmeUZ4aUpIeEFNZDBKY0xrRHdqM1ppdG5TMk1salI2QzB4a3ZGQjJZazhLWjZjT01TazY2NXRDT2ZpVmx4M1o5LWxkVlRqTHpWOEtqd3lWTjlSM3VScGhwR2dHbEtLOWpDTlZGc2xnT21Ub0pzbXU4ZjVqSmZlSWdzYkxmS1ltZlZ1bzJqNDZheFdsSEVLTEZmQ1ZIek5uNkl0Ym9FVG5xbEt4WWV0WlJhSzNRVDRYM2ZBXzhHM3J5TFk1aGJTVy1IYzNtVXdBc3JXeS0ybw?oc=5"
+      }
+    ]
   }
 }
