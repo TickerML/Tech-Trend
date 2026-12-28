@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 28, 2026 · 03:32 AM ET",
-  "updated_hkt": "Dec 28, 2026 · 16:32 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 28, 2026 · 04:40 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 17:40 HKT",
   "qqq": {
-    "price": 680.84,
+    "price": 673.3,
     "close": 680.84,
-    "change_pct": 0.0,
-    "return_1m": 6.88,
+    "change_pct": -1.11,
+    "return_1m": 5.7,
     "ema50": 671.65,
     "ema100": 682.9,
     "ema200": 675.36,
@@ -43,9 +43,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 683.49,
-        "breakout_dist_pct": 0.39,
+        "breakout_dist_pct": 1.51,
         "breakdown_ll": 666.27,
-        "breakdown_dist_pct": -2.14,
+        "breakdown_dist_pct": -1.04,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 678.59,
-        "breakout_dist_pct": -0.33,
+        "breakout_dist_pct": 0.79,
         "breakdown_ll": 663.36,
-        "breakdown_dist_pct": -2.57,
+        "breakdown_dist_pct": -1.48,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 54.49,
+    "price": 52.68,
     "close": 54.49,
-    "change_pct": 0.0,
-    "return_1m": 18.41,
+    "change_pct": -3.32,
+    "return_1m": 14.48,
     "ema50": 55.42,
     "ema100": 60.49,
     "ema200": 61.63,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "HL",
         "breakout_hh": 55.15,
-        "breakout_dist_pct": 1.21,
+        "breakout_dist_pct": 4.69,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -6.02,
+        "breakdown_dist_pct": -2.79,
         "bias": "BULLISH"
       },
       "tf1h": {
@@ -113,18 +113,18 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.34,
-        "breakout_dist_pct": -0.28,
+        "breakout_dist_pct": 3.15,
         "breakdown_ll": 51.21,
-        "breakdown_dist_pct": -6.02,
+        "breakdown_dist_pct": -2.79,
         "bias": "TRANSITION_UP"
       }
     }
   },
   "qqqe": {
-    "price": 115.87,
+    "price": 115.9,
     "close": 115.87,
-    "change_pct": 0.0,
-    "return_1m": 5.74,
+    "change_pct": 0.03,
+    "return_1m": 5.77,
     "ema50": 114.49,
     "ema100": 115.45,
     "ema200": 113.72,
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 268.07,
+    "price": 267.43,
     "close": 268.07,
-    "change_pct": 0.0,
-    "return_1m": 0.76,
+    "change_pct": -0.24,
+    "return_1m": 0.51,
     "ema50": 271.21,
     "ema100": 275.29,
     "ema200": 273.11,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 27955.75,
+    "price": 27989.25,
     "anchor_1600_et": 28277.0,
-    "change_pct": -1.14
+    "change_pct": -1.02
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 105.95,
-    "zn_change_pct": 0.06,
+    "zn_price": 105.91,
+    "zn_change_pct": 0.01,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.83,
-    "change_pct": 0.63,
+    "rate": 162.89,
+    "change_pct": 0.67,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,8 +214,8 @@
     "slope_3d": -2.56
   },
   "vix": {
-    "value": 17.13,
-    "change_pct": 15.59
+    "value": 17.1,
+    "change_pct": 15.38
   },
   "vol_history": {
     "dates": [
@@ -1051,8 +1051,8 @@
     }
   },
   "overall_meter": {
-    "score": 56,
-    "delta": 0,
+    "score": 50,
+    "delta": -6,
     "prev_score": 56,
     "history": [
       56,
@@ -1078,13 +1078,13 @@
       56,
       56,
       56,
-      56
+      50
     ],
     "regime": "CAUTIOUS",
     "direction": "NEUTRAL",
     "dir_source": "STRUCTURE_CHOP",
     "components": {
-      "trend": 58.0,
+      "trend": 38.0,
       "breadth": 56.6,
       "credit_macro": 45.0,
       "volatility": 66.4
@@ -1092,27 +1092,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Treasury yields are calm with no immediate macro shock to QQQ.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "債市維持區間整理，市場焦點回歸個股動能與市場寬度。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
-      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
+      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1398,8 +1398,13 @@
     "zh": [
       {
         "tag": "FED/RATES",
-        "title": "特朗普稱聯儲局是美國「最危險的敵人」",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdTJpUlg3ZklRVUdQRWd1VURBcUUtTTFuREhXRnVXeGFyTnRDdTRULTNpTm9GcE5sMWR1TzBhYkczclFWLTBHeXl4ZlByZVBSMFAxWm0xaEIzazVXMGxjcm42emJiSlNxZ0Nsa3haemtmUl9RM0x4WU5UQ1p5TVhTRFBBU1dralBueEdj?oc=5"
+        "title": "川普重砲批聯準會是「比中俄更危險的敵人」 喊話要求全球最低利率",
+        "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQLVRCQmFvUW0zSVZubFUycWRleTFJVFA4ZXRqUnNaRFBhOWtZZlpHVjZXUmdSUV9BMzZVTkx1eEZRNFJqYVRHOGZ4dnJyVDY0RGlwdFp2ZGZMTkVsaGhONTFQekNUQ2lBSWEwV09lZXpVZU5PYzhkbXQ4a2x6TVZNbXZrWGQ2UmFDUTI4ekk0QWM1WXotVFJNdld1aF9FXzNnQTZ2dFprS3lfb25ESjNKcndiWGptazZwSjdDOTllb24zS2RYVVowbnJRZV9NUVNrc3JUSVVoaEtncEhyRVhYbnFzNUxrTFZMd21Jd1d6aGMyWGhYckQzTlJnREI4WHl0bUFWY2pSZ2dnajNTQUxGTk5kaWxWOV82UGVYQWc3U3AwSTRhMnhPRzFhaVFzSFRxcmtINVV4djIzYjBFVXBPY3JCSS1KNFJBMF9qQWtpejlpXzllOWhvRmJSd3U4OE5UQmxROU5EY3FPdko0Y3NUM0phZ3RCMG5ZVlYwNkdZd3QyRWJ1VVhWQ21ZLVBSbW43X2N6ekZLQzNDOEdyaGZ2MXRBdUIyaXk3UE9BSHcyRUQ?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "古巴遇襲兼出口管制法案即將生效 納指期貨跌逾350點 韓股跌2% 越南股市整合VNI跌1.3%",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNFNUdzNvRTh5Tld6cHlGc3JRVkVQWmQ4Z0EtZTBIbUl5N0pjYWgyRVJIMUNDazRoSkhSUnAtel9Ya0Q3d3hOcWxqdlVRWjNPci1KbDZucm5CaGVyOHU1OVUwSXZqdXFZNzlvQTFZYTZiZ25CcW82NlBtQmZMY3FVYVBmcTVVMnA4S3ZV?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1408,23 +1413,18 @@
       },
       {
         "tag": "FED/RATES",
+        "title": "聯儲局加息預期升溫、美元走強，金價承壓下滑 作者 Investing.com - Investing.com 香港",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUUFY5TkI0aldOWGV3NWJ5R25sYUFPSTdjczJZMjlqOU9TM2lwR25zOXpQZzRHS0xJZzhSLW0wemtqN2RFbUI1c0lWWDkwVktaY3R2RlFpN0haZllUNmJtY1N2YXpWd2YxZmRDaGE1UQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
         "title": "隨著聯準會升息押注和美國殖利率堅挺提振美元，黃金走弱",
         "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZnNRUE9YcGpHSDQ2WHpNWXREb2phSGVjaldhb1JfSXhzTjZnOEJQOEVKYTE2ZHhvVkdoZm1OSjBVbk80RlFOWlVEUl9MMElzYnhzUENGMDU4UGlsTHJZTHMyNUlDZEZhZ3JqdVBSQ0tkTWZRV2tVRFpYaXVIdzZfaVFGMGFBMGxUOWZCUm0wUGlTN1ExcXk4d2s4WnZya0VZWGV3QzJFUFBXdTREUEh6RzRQSzRPWDh2WHhKc05TeC1xZ0xoVUs0bTdzc1diWHNCQ3A2VVhvUVI4VkN6N19mSFhOLUtZbkRxdWZQUldPWHdpUHIzcVE?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "英偉達最古老的盟友如何成為中國晶片走私的後門- 紐約時報中文網",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXNZRmNVVzhKQWNNSmNSdXNmeEQzSEpRQWtRUXdGdm9Idm5ySXFFWXU0eVpYQkdjVm1XcUJwUUxhOVd5SE5VUVJWMVdTcVRreWstR0t2NzJwZUtfa3drNG5FMGdEMHhOVmF0c2w2MTRpQWZtQk9ZaGp1Tm1MMUxUREFFZWYzQUhMbGUwbQ?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "特朗普炮轟聯儲局 比中國俄羅斯更危險：國家最大、最危險的敵人",
-        "url": "https://news.google.com/rss/articles/CBMivgNBVV95cUxPcjhlRFVxYUNDSGljTlJtOEp3NHc0cENwbVhydkp4cHVSUGJwNWR4NC1pT2plZU1JTFZJbGMyUWZaSk9FUXlBbVJBS3VkU1FCeXQ4dFJhSWx4eXFJbHMyUXJQV1NsTzl5dksxbTBYVmpGd25QYVZBMC1NQWdWVC1oeGdUekxiVG5FY0xiUFpDYlJzR2FReUdqeXpqRmo1WEdHd0tHMUlUY3BqMkNYNndNcjJaSUFpUXhxczRMaXdpRXR2Ylo5QnBNbnhFOXIxbUZqWTZaQlVPcTBpdjB2QjNqbWxlQ2kyVkV5RmlsWGctSXkwck1tVy1JS29qS1FwYU5FV0xHMlh5UUlRckdsZk9CZk1ZbEtWenBRQ3pkWjZyQWs2RV9LUmtWUThITjNFMFVzY1lwLTlOanZWZVJZbjAtZlV0MXNKSTFoWFpjekh4ODd4aVpSYkVUb1RTdGhaTFk1OUlOd1JKTV9GVmZyQzFXajMzeEFZcnY1djJPaWd0SUEwTWJpdUFuMEtFUGl6Y0JzSnMxRzNBM2VTRTREem11YW9SZVhjYXJ0aXh5T3pfSVJad2didWViTF9ZdEpYUQ?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "【美股期貨】美期向下 道指期貨跌63點 納指期貨跌0.8%（不斷更新）",
-        "url": "https://news.google.com/rss/articles/CBMitANBVV95cUxOaFJubDFOc3l4LW1QQ2hQQTRfREl4SkRMWlprUTJGT0ZGMUtmZ1VlRG9XUDkwRng1cVAxWWUzMWVzUWRUNnZPT3B1WTJNTk1TRWxMVGEzV2h1TENNUzU3Z2hHUkMyeTk0cHp4T0I0czdBUFRuaVBuS3p1SnlPVjJtakN6ZmpTeG4wcjhlZWNyckEtMW52SkpEVU1PNmx3ekpOaW5KMmU5Y1A1T29uR2NGMVlfTDAwb2RSMWcxdlcteW1ZRE11T0JoZlMzZUtxaERSdUxsUC1uMWUxdnBTZVFyWWxvVlFkVUpJTm9USUtNd3JldkxiNDJ5Z19lTjRldTlNU2NYeF9DWU9qNDZ2YUVWNHkxblh0d1R5VXBReUFPQ3hsYTFHMTRsVnNpbGRReWhuN1dmOFYyY2lhUEZuUEFfQWJycUVqYTAzWlRWcWRoRkZuRnE3NW1PcVBuZ3JkbkZtNnNfc0VxQWtyNVZFeHdVUHphcWhLRW1maGliamNCQW1tTlZlNVdGQ1BjZnBxTHEyMmZjYnYwYVh0OGJZWS1QU3lndnZGWk51VjVsdUVYWG1IR2Fi?oc=5"
+        "title": "涉走私英偉達芯片到中國 新加坡對Megaspeed提刑事起訴",
+        "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNaV95UWlJUkx6MzkwbzZ1LUc0VkQwUTNxN2x4WFkxWF9fMHhTdTlRVzZvWWprdXNybWNUUy02VTQ0emt2UTY3dFE0STIzQ0lFSTlmWnFQNXllREdhSWt0YXpPR3k4WXcxaDN3ekFLMDhiY09JMTBkYmtjZjZLMFdfamxweXlHdTZSekZSRUtZT0t6aDN0c3praTIwRXRGYnRabWZ5VFdZQi15Mk03eFBTSFllYW9GS01wUVViOWZXRk9vQ3YzN3MtM1VhOUVGeDZCZEhnUHh2Vk1ZbFRKcUxJQXlxWGRVUjMzYXgtMVRIMmlGVUowRV9UTnNUM0ZVMG50TGE4UFM0cHNlUnF6UnJfQlVoX2RyaFAzQ2lXRnJVYThVay1mcE1Pc0xBS2JxRHV1M2I1UDNkSXI5TDUwaXJkamlqTmhmWXRZY2FJd3VYWWN5Z0V2QWRzUFdHbF8?oc=5"
       }
     ]
   }
