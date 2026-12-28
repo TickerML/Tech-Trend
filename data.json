@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 27, 2026 · 11:47 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 12:47 HKT",
+  "updated_et": "Dec 28, 2026 · 12:51 AM ET",
+  "updated_hkt": "Dec 28, 2026 · 13:51 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28068.0,
+    "price": 28047.5,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.74
+    "change_pct": -0.81
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 106.03,
-    "zn_change_pct": 0.13,
+    "zn_price": 106.02,
+    "zn_change_pct": 0.12,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.23,
-    "change_pct": 0.26,
+    "rate": 162.42,
+    "change_pct": 0.38,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,28 +1095,28 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
-      "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
+      "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
       "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
-      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
+      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
   "wording_bank": {
@@ -1416,18 +1416,18 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9LT2d2LU0yS3NTaU1VZW9OQ2E3OTlpUGdaY1Z1V2VtN3pLVVVhQlVUZU1VeXFUWElsOTFWNlB4RjZpT2JLMkpoMUQ3MTVQRk9jZGpoSUtVYzVyU1BmU21TVWVoY2ZuWTBCeEo2Rkt5SGZKNlQ4SVZGbw?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
         "title": "特朗普：聯儲局是美國頭號敵人",
         "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOaXBDaHNYR21MVDhaX0RuQlVKN0stX09qZWFLYXhuODJlWEd3SDlvYXhqSTdkVW9sTmx1cjQ2bUhfRGxMenp3WmRod1hlWGs1Y0U2MmVwV1Y2bF93UFZRaUdRcF9INUE4NGtvaDIxLVl6TUtwWEhjNWc2aTZfX2lKbFNVZnAzbkVPU1JRX2lzRVJ0elNCUFhUUjdtU1pZdUpPRzBlMGF0anNmbHpUX29ZX3ZseWQ4R25Ba2U1OE55ajVyNjNqOG90QXdseGNCekd4QXFJVzZTdkM2YWtXbzRqV1VVY0czazNFdmxuLUlSNVRNMjZBazZJeTc4M3EwR2oyb0ZwcXdwaUcyRlJITWhpRHgzN08?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達丨中東供應鏈疑遭滲透 傳犯罪集團買通員工走私晶片",
-        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOZ3ZDNHFudXJzcjhGR3pRZ2dNdHZocTFCcjJlck9GXzlKNmJuVXRBVmtkaUpRYzh6elRSZnAzWWdrX2ZFZTcza0ZoVjFFZnhzeGRsVFZxZG9oU1hIZi00WlBTRVBiUlRtNXZHWmNJY0hQNkctcVZidlF0TEgzak13Rlo1N2N1Z2xNb1U3UFZZem15ZUF2TjFyeTZqanZqbGtEZWdKT29xdlZBQ0E1Q3M2ZTNoM2RXbzVuWUJXYVlkSkZmQzBuQWVpTmZOamt4d0FOQXpiakczQ3RkV3NkLUFkZnNYTmkyZi0zUkF1aFRWZFZYbXF0elk3c09BNmw3QmdEaWtPRG5JVFo1VWROM3QwRHp2U2xyQl9GemlzZUllZEx2bXFKT2VIUTh4TXVJaUkwWklzN0c1NEJzVnR5VmlpY0czRGtMTmt4MlRzTlNncG9pLU5oTmpwSTE5VzlTQW5zNldfMEdDbmRxRnBZMUR2NTQwb0ZJMF9GVHhyTmhVb2FyZTM3WkZzZkYtOHI0MEN4bTJVQk43cHRteElKYVE?oc=5"
+        "tag": "FED/RATES",
+        "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWk9YLWN1NW1UY1JEblI3el9paTE0SFZiMTJqVVFZQnJjQmVaYUJRZk1VUzJxZWpQLVV6Um16V053b0NkWTZOYzBBRUVJZE1VTWdYdTdlVGJGWDktbS1fTmtaTW9obEFPeTdod1VsQkZDcXlUWnhNT3BidXZCSTJNRTYzR2ZkUl9KTEhWa3VhU3ZEZkg2YnBDUlJlOExEMkxIRHZ1anJEOHROODFCcFNWYUJ0RVpjdEFWS2tGcDd5SGdtbUkzb3JicWNlT2g3SWxFSnM0MGRRd0NTYlNBNVpQRG5NTkR5RXJSN2NOQnRNcEV0elpBQnNycnAtcTYtZ3ZhZHBzUzhpSWp6RHRsd3RRclBaWFBMUQ?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "【美國本周焦點】美股4日市 市場聚焦聯儲局會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQdFJIQjV3UE5rZHpGVmxDUXdMNmE3Tmo0bmdwOGJmUFJvUDJzTVZRYmFfdjN6cWM3NG9IeFp0TGExUlFfSU5UaFhGOVpSQVotNS1vRnVWT2NrZjNpQmJkTUFtby0?oc=5"
       }
     ]
   }
