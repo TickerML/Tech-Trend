@@ -1,7 +1,7 @@
 {
   "session_type": "overnight",
-  "updated_et": "Dec 27, 2026 · 08:51 PM ET",
-  "updated_hkt": "Dec 28, 2026 · 09:51 HKT",
+  "updated_et": "Dec 27, 2026 · 09:43 PM ET",
+  "updated_hkt": "Dec 28, 2026 · 10:43 HKT",
   "qqq": {
     "price": 680.84,
     "close": 680.84,
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28046.75,
+    "price": 28128.75,
     "anchor_1600_et": 28277.0,
-    "change_pct": -0.81
+    "change_pct": -0.52
   },
   "us10y": {
     "yield_pct": 5.03,
     "change_bps": 0.0,
-    "zn_price": 106.06,
-    "zn_change_pct": 0.16,
+    "zn_price": 105.98,
+    "zn_change_pct": 0.09,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.24,
-    "change_pct": 0.26,
+    "rate": 162.12,
+    "change_pct": 0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -1095,16 +1095,16 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "美債殖利率走勢溫和，未對納斯達克 100 造成額外宏觀干擾。"
+      "en": "Contained 10Y yield movement keeps duration risk in the background.",
+      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
     },
     "usdjpy": {
       "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
@@ -1112,11 +1112,11 @@
     },
     "credit": {
       "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1406,8 +1406,13 @@
       },
       {
         "tag": "SEMI",
-        "title": "報告：美光(MU.US)今年超越英偉達(NVDA.US)成標普500指數增長最大貢獻者料英偉達明年重奪榜首",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRXBIWklWM2EtNTROWFNIR0xDOGhuYTBtSlNhRTR6SjhJV1IyYV9HSTN5SHV1Y1NLNHZuWnJ5a3hKZ3VPdWEyUktLamQyRVlEVlNxMDJLUTBkUlNlV09WRGU3N2hMWUVCNTNJRUw5VkR4T2dHRVVUMG14NVlVYWlTNTVvTjFVYk9iWGNxdDRMUW92dw?oc=5"
+        "title": "報告：美光(MU.US)今年超越英偉達(NVDA.US)成標普500指數增長最大貢獻者 料英偉達明年重奪榜首",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSDAzUVJYOC15NEx5YlcwZ3hla2FHdS1ia1hHNVFXV3VXbGpHRmN1R3dmVVIwbERsdWEyS215aTFFZDNzX3AyV1VJaXNpME5wRG5iSlRHb3d6eWZCUUJHVTI2MEFRczI2UVVGbjc4X2JaU3hMcl81OWtDdE84NUVRRE8yZ1NRYVFHaVhJ?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達丨中東供應鏈疑遭滲透 傳犯罪集團買通員工走私晶片",
+        "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxOZ3ZDNHFudXJzcjhGR3pRZ2dNdHZocTFCcjJlck9GXzlKNmJuVXRBVmtkaUpRYzh6elRSZnAzWWdrX2ZFZTcza0ZoVjFFZnhzeGRsVFZxZG9oU1hIZi00WlBTRVBiUlRtNXZHWmNJY0hQNkctcVZidlF0TEgzak13Rlo1N2N1Z2xNb1U3UFZZem15ZUF2TjFyeTZqanZqbGtEZWdKT29xdlZBQ0E1Q3M2ZTNoM2RXbzVuWUJXYVlkSkZmQzBuQWVpTmZOamt4d0FOQXpiakczQ3RkV3NkLUFkZnNYTmkyZi0zUkF1aFRWZFZYbXF0elk3c09BNmw3QmdEaWtPRG5JVFo1VWROM3QwRHp2U2xyQl9GemlzZUllZEx2bXFKT2VIUTh4TXVJaUkwWklzN0c1NEJzVnR5VmlpY0czRGtMTmt4MlRzTlNncG9pLU5oTmpwSTE5VzlTQW5zNldfMEdDbmRxRnBZMUR2NTQwb0ZJMF9GVHhyTmhVb2FyZTM3WkZzZkYtOHI0MEN4bTJVQk43cHRteElKYVE?oc=5"
       },
       {
         "tag": "FED/RATES",
@@ -1416,18 +1421,13 @@
       },
       {
         "tag": "FED/RATES",
-        "title": "《美債》美國債市25日因耶誕節休市一天 - 頭條新聞 - 新聞",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYUk2d1JZek8ydkxRLTc3N0dqeGdyOUZ2Q0UzT3V2aGdBb1lSTDVzY290cUdTck9HUl8zZkd6aWZzRVZjU2FMdi1ySjVhTFlJYU9GUWt6TTJyYkZpVXQtRUtoaDYwWkI1dzhPd040UW9yY05SaFhmSDRlTjVTakxnTWdDdHFnRGU4b3FTR1Z2d0tKdw?oc=5"
+        "title": "聯儲局轉趨鷹派 股市受壓並利好美元|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWk9YLWN1NW1UY1JEblI3el9paTE0SFZiMTJqVVFZQnJjQmVaYUJRZk1VUzJxZWpQLVV6Um16V053b0NkWTZOYzBBRUVJZE1VTWdYdTdlVGJGWDktbS1fTmtaTW9obEFPeTdod1VsQkZDcXlUWnhNT3BidXZCSTJNRTYzR2ZkUl9KTEhWa3VhU3ZEZkg2YnBDUlJlOExEMkxIRHZ1anJEOHROODFCcFNWYUJ0RVpjdEFWS2tGcDd5SGdtbUkzb3JicWNlT2g3SWxFSnM0MGRRd0NTYlNBNVpQRG5NTkR5RXJSN2NOQnRNcEV0elpBQnNycnAtcTYtZ3ZhZHBzUzhpSWp6RHRsd3RRclBaWFBMUQ?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "特朗普稱「聯儲局是美國最危險敵人」 不是中國、俄羅斯或其他人",
-        "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQa1kxTmFkT19mVkFYRzRYWXk0TGNtMVJHeC0yNVRUbVoxVl8zeFhQaWNYLUs4NEpRcnFMOVluRFpSMTBzaVJvZ05GeW5lbjZGWGoxRmlJa1Bjbk1hUnRRV1ZhYUpNYVg2aHZCa3B3Q0NHR0pGR0tnV1ZEYTdFb1Z5OUNQRmV4ZDBxOXVFbWJGc1VhVDZQQmNSVHp0alRROEFKanhPazFrM3NGemoyb0xIaEpicklScGJzdUhkOEZzQXdyTC0tUkc4Tk5XN3k4OFFMXzlma2NuYjhDOFc4OE55VEd1aEExQm1yQmxYZW9aR3lJNVUtUnY2VkJXT01PaHRaRjBVNzlpUzVWdTZSWDdSRVQ0V1hqR29JT1IwZUNyOHJJNnN4bEJNdTdjb2dRWkp1OXIxQ25DdkwxMmZHRWVsT0U2MU9uUFhIcDh0UjBjVXpudXNUSzZFQkdOVVpTV3lUOEtjZUVKaHNjOF9xN0p3Q2pJU25xUjlGR2Y5cDlCRWRhcm00SnlSNERWRURhQ2puZVZIYVJ3SDJWb2JwV3M4REowMDI3cjA5UTJzUVB0SGpzME01QVBrMzR6dFU?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "【美國息口】特朗普發炮 稱聯儲局為美國最大兼最危險敵人 重申美國利率應全球最低",
-        "url": "https://news.google.com/rss/articles/CBMipARBVV95cUxPSy01bVhoX1NuYXFFMUdQUTFlRXVaemoxVDlvMGlFemJjcWx5dVpKQW5mVXFaSXhHMTdXNXl3RnFKSVhjLXF0aS1HWC10SjVOaUo4bVBkYXJRWkpZTDdPbmUwTTFON2RZVEdaeF9LaHpUajdib1R2UFhxamlpcUdlYmRJT0oySEtwa2ppWW1jdFNSN1FhVmcwM0NmUThQNGtDbXNxVFp1Y2lSbmUzWDM0M2hRVThTQlZRVDJwanFhU1ZDczM1bjJCem13cnBIVElrdHRkN21oaGtXZm44aWdmOTlDOWowY3h2R0FfbExJZmNLc21WSmZhZkVHOFhmenBEbUtEa1gzbjJELU9qV05pYWt0WkhRajlpQ191RzU2NTQ1OFFnQTZUYzlEYlZPNE5mTTRGakVFQXdTZzF6VDBJVkhEanRzZnB4d3UtSTZHZzNuci10T2RLNTNZd0ZtNTlUNnhMMVNpYWhSVkdGZmpwVHpqR3RCWnA1NlFXVGxHMGhsZ1Y4SFNZOUpka3l0OVVYQTY1TjNmTnViNzJzOUcwTWtoMngtclpuS2R0Y0dHUXBxZktDeEhwa0k0ZUo3d3V4UUlZSjhRZXpZMVgxM0xKRWJ5SzN5VDhxOWFaQWhSTlVZSXZIc3B3bzE0dFdvR05sODNBZGY5OThtaDhWV2R4NXUwX3BEUFgwQVN3cnNnTVhsdDFtVWR3Y1cwaEoxcGxRZlZwQg?oc=5"
+        "tag": "MACRO",
+        "title": "美股「聖誕行情」失落3年 今年有望重現？",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZWpFa3FyOHlmSmJWRW9uQmJCUUYxclJnM21sRVZBeURnOTBSTjd5bTRBR1NUUGE5REdSTmNQTGNkVk5RVjJKTl9uYVBDRTh4M1dBZTl4WmxHRHFzTVc5Skt4ckhyZlhLalU3NTJWYVBYZGZiYUVxNzhidFFLMjA4VmJYQmtoczNvRDhzZ3JKdw?oc=5"
       }
     ]
   }
