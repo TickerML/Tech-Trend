@@ -1,7 +1,7 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Dec 29, 2026 · 05:03 PM ET",
-  "updated_hkt": "Dec 30, 2026 · 06:03 HKT",
+  "session_type": "overnight",
+  "updated_et": "Dec 29, 2026 · 09:41 PM ET",
+  "updated_hkt": "Dec 30, 2026 · 10:41 HKT",
   "qqq": {
     "price": 674.72,
     "close": 674.72,
@@ -62,10 +62,10 @@
     }
   },
   "tqqq": {
-    "price": 52.92,
+    "price": 53.01,
     "close": 53.01,
-    "change_pct": -0.17,
-    "return_1m": 8.74,
+    "change_pct": 0.0,
+    "return_1m": 8.92,
     "ema50": 55.27,
     "ema100": 60.22,
     "ema200": 61.45,
@@ -102,9 +102,9 @@
         "high_state": "HH",
         "low_state": "LL",
         "breakout_hh": 54.15,
-        "breakout_dist_pct": 2.32,
+        "breakout_dist_pct": 2.15,
         "breakdown_ll": 52.68,
-        "breakdown_dist_pct": -0.45,
+        "breakdown_dist_pct": -0.62,
         "bias": "TRANSITION_DOWN"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 54.15,
-        "breakout_dist_pct": 2.32,
+        "breakout_dist_pct": 2.15,
         "breakdown_ll": 52.42,
-        "breakdown_dist_pct": -0.94,
+        "breakdown_dist_pct": -1.11,
         "bias": "TRANSITION_UP"
       }
     }
@@ -123,33 +123,33 @@
   "qqqe": {
     "price": 114.94,
     "close": 114.94,
-    "change_pct": -0.0,
-    "return_1m": 2.17,
-    "ema50": 114.55,
-    "ema100": 115.45,
-    "ema200": 113.74,
-    "rsi14": 53.29,
-    "hv30": 29.28,
-    "zscore_20d": 0.64,
-    "zscore_20d_slope": -0.38,
+    "change_pct": 0.0,
+    "return_1m": 2.37,
+    "ema50": 114.33,
+    "ema100": 115.22,
+    "ema200": 113.52,
+    "rsi14": 53.95,
+    "hv30": 29.25,
+    "zscore_20d": 0.73,
+    "zscore_20d_slope": -0.29,
     "macd_daily": {
-      "macd": 0.43,
-      "signal": -0.09,
-      "hist": 0.51,
+      "macd": 0.44,
+      "signal": -0.08,
+      "hist": 0.52,
       "bullish": true
     },
     "macd_monthly": {
       "macd": 7.74,
-      "signal": 7.84,
-      "hist": -0.1,
+      "signal": 7.83,
+      "hist": -0.09,
       "bullish": false
     },
     "macd_regime": "COUNTER_RALLY",
     "frama": {
-      "value": 112.96,
-      "upper_band": 116.01,
-      "lower_band": 109.91,
-      "dist_pct": 1.76,
+      "value": 112.74,
+      "upper_band": 115.77,
+      "lower_band": 109.71,
+      "dist_pct": 1.95,
       "fractal_dim": 1.7,
       "band_pos": "INSIDE",
       "trend": "CHOP"
@@ -191,20 +191,20 @@
     }
   },
   "nq_futures": {
-    "price": 28006.75,
-    "anchor_1600_et": 28020.5,
-    "change_pct": -0.05
+    "price": 28094.0,
+    "anchor_1600_et": 28020.25,
+    "change_pct": 0.26
   },
   "us10y": {
     "yield_pct": 5.06,
     "change_bps": 2.8,
-    "zn_price": 105.69,
-    "zn_change_pct": -0.16,
+    "zn_price": 105.7,
+    "zn_change_pct": -0.15,
     "regime": "CALM"
   },
   "usdjpy": {
-    "rate": 162.65,
-    "change_pct": 0.46,
+    "rate": 162.74,
+    "change_pct": 0.09,
     "regime": "CALM"
   },
   "vxn": {
@@ -1055,10 +1055,9 @@
   },
   "overall_meter": {
     "score": 48,
-    "delta": -7,
-    "prev_score": 55,
+    "delta": 0,
+    "prev_score": 48,
     "history": [
-      56,
       56,
       56,
       56,
@@ -1081,6 +1080,7 @@
       56,
       56,
       55,
+      48,
       48
     ],
     "regime": "CAUTIOUS",
@@ -1095,27 +1095,27 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Contained 10Y yield movement keeps duration risk in the background.",
-      "zh": "長端債息波動收斂，暫無顯著估值壓縮風險。"
+      "en": "Bond market is range-bound, leaving equities driven by earnings and breadth.",
+      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Calm FX backdrop supports orderly global risk appetite.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "High fractal dimension flags choppy congestion—avoid chasing breakouts.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
@@ -1400,34 +1400,34 @@
     ],
     "zh": [
       {
-        "tag": "AI/TECH",
-        "title": "美股｜道指收市跌25點 納指挫0.61% 中概股指數跌3.79%",
-        "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQUUVIMnFlQmwtbUtXd09QWlNYQ2h0Z1dCTThpcGN2UF9fY0N0b0F4RlhCSThlcE0wOWlaWkZNOUg4YmlwMERnanBYVjFGWk13Ylp1amVWQVZPQ0cxN2pfZmNkaGo0NUs0LTRxZFZacDM3YTBHQk5DZFljX00wdVNOcVRHVmZHeDh0YzkyNThVSTk4QkZ0dFp6T3dIaHJhWDM1Ym5YRDdCWURpdGJmd1pBTVVsUWRLdk5Kd0N0OUMwaGhZNExteDNndnVVdzQtWE9FdlA0eWdOMEdXaEhiWGZsc3gwcDFRZXlfM3E2bm1tSm80M1lwUmt1czI5Wjkta3BTYWc4U2NxUTk4VnRjYlhmQl9jVVRoal81UGhSVW5ZVHZuLWt6VmUyT0x2aXFlc3hSYkRXT0wxcFlZMzNPd1I4RERzX1NzOTdPNkVHdHl3eFlyMWM?oc=5"
+        "tag": "FED/RATES",
+        "title": "10年期美債殖利率升破5.06% 公債標售需求偏弱 市場靜待Fed會議紀錄",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUmh4dDlwc2hPdk5PMEsyWk15WmM2eTFEY054dnl4Z0hmaE1uUmFPMGoyWVgtQ2x2YjZJZnNWMzZWQTYzam5hN28ya3l1emIxUlFvWlBuUnRZSmkyZFM5eXliODdWZGt2S3ZWOWpDdGlRbnFIMFlVanpPTVlYcC0wajhMMEd5c19t?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "美股初段變動不大",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBEeGowTUE0YnF4Z1VkcjNrbGhaRnFZT1pkRkFta2E0dXRZdFJyZ2ROc3dRT3JrSk5jd0cza1JMb1BCdEVPX1FUc2didjQzTmkxN2ZzbkFHNVlybVQ5NkFuMG8yZ2xabXN0dHFlcTdOYw?oc=5"
+        "title": "今日我咁睇｜美股微跌成交續縮 臨近歲晚交投淡靜 恒指年底前料整固｜小編苟豪",
+        "url": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNOHlRbDlXczdfU0IwejA4LVZDQXcweV9DS2I1SVF4ZS1zOEZ6QTZSQ2pMSDYwQmRzRXBTdTlVQWNqd3pHUC00d1Z6b2lxNHREQXdXcEM4cWFyOWhxckQxV1dqZDAtZjRmc3V4UWtLRUZSd0J4b1Y4VzZJZTU1Z1NYUkhTNlRvMER6dWNlenFNb0ZNOWZiVVZFNEhmYmxSRmZWV3BZb29OUl91R3gyZ3J4WGdTSnEyQmU3NVUwTFhacmVBaHVOWVBsTTJIcGFxSm1xb3c2QVhPaDNqT25mZ0ZRYlNjZTNZR3hQdUpsYWRjNTJUZTdkaVpDalpxcGtiY0NMMjJGQ19KWGxHM3JUQ3ZTbDA2d1ZxZzlLcEVoZ3NKRzdmX2c2WnNoQmV2WVdnZXRBZ3dsWk5wOC1vY2RSUzRvWThSOTRCRkE5MTRTVGQ0dUs1cEpFVHNERDFDZV9rZFdZX0JsS2VhbEo4bWdHS3NqdXNkOTVTbE9oTG5VSzZUb2liTGJHYnFlTzRnNW8yRVJqek4wU0l4RmJoYkw1RVExdnl6SEl3VmFpY0dZNmRtTnhDN1A0M0l5ODdGNVAzTjd2UmtmUHdpWnB5aTVrWDctQVRrV0FrTW9pUjhjR2RBMjAtUExRMEJheV9OVkoxTkU?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "金價跌逾1% 受美元及美債息上升影響",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56WDEtSEtyYU5tblVwZjdTc0hGVEpIb2JzYmVwdEpSTE5BQ3pONWdDYWVCcU1VMHJkNnFza3l1M2lvQkZhR0JuQ1NPdGxXVGhEQXJub1pCNXBOUUN4cFlHbzZLVUNudGdjZU1XdEtJZw?oc=5"
       },
       {
         "tag": "MACRO",
-        "title": "10年債息見5.1厘 美股偏軟",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMGdxUTJ1R0ZvTGRXVGpzaldjNVN5ai00ek52d1JSdmljbzRlQWNvb21taklISURSbFJGYUdFNnlkRDlpdkt5RExwTVplTHdxU1hLc21Vd2t6V3pSSG1VY2tlOExhd1NtekN0aWF0dWlFckhCcjdDdWh6SzRvXzRWWFVBaW5sOFdXQUt4dEh5NEUxOFI2d0RobHk0alR3WlRaSzAwMzBvWXRoSGk2ZVp1NjZ3dHdNbGdXRXV1NWxkR3dpVEMtNVBUVjBqOHBfand1d0pucFZQVnJCZEU?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "12月29日美國重要經濟數據摘要",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUF83TlExUmE2UXdxZERYQWNjUHVWSUF1XzctLWFkX0hDRlB5ZXhqTzFuRlRMRkZxd2ZhWjAyYUVzcFFsUWpIbFJLLVNvUFJjMDA1MTNYTEl4d0pJLTRLWkNqWFY3R1dCdE5TcjZTQmJGTEhic1dHOXlZVldJUU9JMGhnY3lkTUNjeWxR?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "華爾街押注美股2027年大漲逾10% 智庫示警恐重挫25%",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQV0NBRWpuNDFpek9lUmpieG9MUEpNMEhPYUt2blB1aDV5YTVXcU9WcWJNRm9aOTVUSDZsMUZ6QllzQ3NqUl9wSldLeGFKam05VVI1Vm5qTGx2dUVtSmVvR0RreDZUT3poYVdDUWYyZHphSGZUbmdMWU1ubTVWdDVMOFU2cWFCZk05cGZvQ3Bab044aF9XMEF2UUtMN0pQY0tlcWxIdDMzVmRteE5zaXFnbldpT2ZWYjZYc1BfNWlBSU1mUW5SSWdvelpjZUlPaTlaY0l1cWtETE4zNFZtTkY0cjlidkNDTTk0SUVFa01oekpVV2pnMnhSRmxvOTZqYW5VemtLSFZnQXhhUXIyV2UtdEd6TFpobElhN2hhWS03YXVwMUVidmdNTGJLUDhOakZxTjk5ZG5VSEpMUWRZRTFZ?oc=5"
+        "title": "高盛警告2027年美股更難賺錢 標指盈利增速料降至18%｜投行觀點",
+        "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxQa1R4YnI3N2d1cjhfV3Q5SXhlQ2ZMLXc0NGMtM1lkRU42RWdUYklzaGp5QkM2NVEwQ053Qi1XemtUNEp4dE92QWh2ekUxT0ZaYzk2eXBRd0FpVzBsdlRPUVl4NHdKMHJpNS1iNEdPREVCeWd4QzhrQTFWdFZzSGxfelU2ZXVtOU03X0NQaDEwY3hFUUw2enlUYVlhd0JOVzNGMDdWRlNfU25xS0VWMUVWWXItdXVQdkNkRHFpQkVvV0FDQktkXzMycXFYdjZqODNUQ0xkMFY5MFd1RVNXdURnMGRuOXpHNnhJdTlVSWJPMXpfbVdNM0ZYMmlwalozVUNzNmpMd2J2Qmd4ckFmOVhrLU44QXlXSjlkMlZVRDRJd2JYT3NmZ1ozcm5hQzY5TnFISnNIWWNOWVdMMk9Za05pZFVxTGVmLUVDTnk5YV9uY0FiRE9vaEJoUHh2VE5qeTdBcVV6ODBsOUNaSnYxYzZWdUlhanJYTWt5cW5hdmhDRXdTN0JGOF91MkhXbDRQZ0NjOUtkbnQ5d2dEMHlGSkRZeQ?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美股日誌｜納指七雄滿江紅 晶片股再捱沽 網絡安全股發圍",
-        "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxQYm5rWUV4T2VQaGx0OWlFNDVKR2NsTVo2alFhbzNFOGg4eExQRlVQZWZPdXByNU5JUUw5QXFlejNWQWR4TkdZWDI5clhXaklEWkRObFdsSmRSNV9lQWtrS3hhYUc2U0dTMVY0ZEpvVU4wZW9FNnd5LWtzNHdRaUQ1TW9sTDhLMkI0MUMtaUU4clh1N2NRek5PdDIxQ0FSdkJ6OWM3dE1RX1lPa3RwN3NsTXpXREd0djhva1ZJeDBvZnJCd0RFTlp6SG1odERxZzB2eUFFaDFianJYOWZLZ2xkTzhMNzFEcEhTN3IyS3JIUU5YZzlhaWtiaGF3LThPRlZaOS16UUdWTW5rVWFTSkplRlhQeDFJVk9sdHFPTlpOa1l0YmVsa0lvNk9HZHVWcGZSZVF5V3pQa2poRlBUbFVxbUMzY0VuZkNLWV9HUVYyYXotSGt0NlpWamh0TkZDWFZpM3B5QmtlUlNFZkhiTlh2OXljQ2dQRmhqTDJZOURqNA?oc=5"
+        "title": "美股走勢丨納指收市跌0.61% Anthropic與晶片股受壓",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPZUZOc0ItTldldU8wRWFCZEU1eDJxTXhZZG0zelZZWXhuVndQakRjako3R0pzRXlzdGg3bFhsdGFaSlc5X3VaZS1VN0x5UHd4VjQxNXQxa05oN1B3S0p0UF9Bbkc4RFhrTVUxRmNrV3ZmQUg1QmV3T1ExY3FNUUdZYlo2YXV4TDlWZFEzTE1OQld0aXdTdkR2NmlhVFAtdkxCN01fc0NuczRSbF9IODl2ZDg2SFkwcm94OVl3RnFzY1pWMTNMYzBETzF2WF92dWZTMk9ld3F0YklhWS1hcDJ6dVBRakQzdHc0aXJTTDhkWHhGVEhjR3Y1MVlsQnVfR1BYMmFlVnMzbnhuN01qYVJaaEFmZXRIdGpoMFFpVW1zLTJtYmg5SE5WTHlFWEJpNEpabHoxdkVXSmFGbi1zVjlURXk1NXVnT3M?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uMXRLV3NDMUxOZUMtb1AyWUhfdGYxck1kREIxTTN0VUxuQWJ6VE1tbHlWTjVJeDB2cnV1MWZFMFVrVnNKLVJmVmZkVQ?oc=5"
       }
     ]
   }
