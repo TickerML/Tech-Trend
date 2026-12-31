@@ -1,12 +1,12 @@
 {
-  "session_type": "overnight",
-  "updated_et": "Dec 30, 2026 · 10:23 PM ET",
-  "updated_hkt": "Dec 31, 2026 · 11:23 HKT",
+  "session_type": "pre_market",
+  "updated_et": "Dec 31, 2026 · 06:24 AM ET",
+  "updated_hkt": "Dec 31, 2026 · 19:24 HKT",
   "qqq": {
-    "price": 669.63,
+    "price": 667.8,
     "close": 669.63,
-    "change_pct": 0.0,
-    "return_1m": 1.92,
+    "change_pct": -0.27,
+    "return_1m": 1.64,
     "ema50": 671.94,
     "ema100": 682.39,
     "ema200": 675.21,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 677.92,
-        "breakout_dist_pct": 1.24,
+        "breakout_dist_pct": 1.52,
         "breakdown_ll": 665.42,
-        "breakdown_dist_pct": -0.63,
+        "breakdown_dist_pct": -0.36,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 677.92,
-        "breakout_dist_pct": 1.24,
+        "breakout_dist_pct": 1.52,
         "breakdown_ll": 673.29,
-        "breakdown_dist_pct": 0.55,
+        "breakdown_dist_pct": 0.82,
         "bias": "TRANSITION_UP"
       }
     }
   },
   "tqqq": {
-    "price": 51.82,
+    "price": 51.3,
     "close": 51.82,
-    "change_pct": 0.0,
-    "return_1m": 3.27,
+    "change_pct": -1.0,
+    "return_1m": 2.23,
     "ema50": 55.14,
     "ema100": 60.05,
     "ema200": 61.35,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 53.77,
-        "breakout_dist_pct": 3.76,
+        "breakout_dist_pct": 4.81,
         "breakdown_ll": 50.81,
-        "breakdown_dist_pct": -1.94,
+        "breakdown_dist_pct": -0.95,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,18 +113,18 @@
         "high_state": "LH",
         "low_state": "HL",
         "breakout_hh": 53.77,
-        "breakout_dist_pct": 3.76,
+        "breakout_dist_pct": 4.81,
         "breakdown_ll": 52.68,
-        "breakdown_dist_pct": 1.66,
+        "breakdown_dist_pct": 2.69,
         "bias": "TRANSITION_UP"
       }
     }
   },
   "qqqe": {
-    "price": 114.12,
+    "price": 114.11,
     "close": 114.12,
-    "change_pct": 0.0,
-    "return_1m": 1.22,
+    "change_pct": -0.01,
+    "return_1m": 1.21,
     "ema50": 114.32,
     "ema100": 115.2,
     "ema200": 113.52,
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 262.45,
+    "price": 261.78,
     "close": 262.45,
-    "change_pct": 0.0,
-    "return_1m": -3.69,
+    "change_pct": -0.26,
+    "return_1m": -3.93,
     "ema50": 270.54,
     "ema100": 274.71,
     "ema200": 272.85,
@@ -198,13 +198,13 @@
   "us10y": {
     "yield_pct": 5.06,
     "change_bps": -0.8,
-    "zn_price": 105.48,
-    "zn_change_pct": -0.21,
-    "regime": "CALM"
+    "zn_price": 105.23,
+    "zn_change_pct": -0.55,
+    "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.38,
-    "change_pct": -0.22,
+    "rate": 162.5,
+    "change_pct": -0.14,
     "regime": "CALM"
   },
   "vxn": {
@@ -214,12 +214,11 @@
     "slope_3d": 2.91
   },
   "vix": {
-    "value": 16.82,
-    "change_pct": 8.17
+    "value": 17.58,
+    "change_pct": 4.52
   },
   "vol_history": {
     "dates": [
-      "2026-01-05",
       "2026-01-06",
       "2026-01-07",
       "2026-01-08",
@@ -470,7 +469,6 @@
       "2026-12-30"
     ],
     "vix": [
-      14.9,
       14.75,
       15.38,
       15.45,
@@ -721,7 +719,6 @@
       16.82
     ],
     "vxn": [
-      20.01,
       19.53,
       20.03,
       20.15,
@@ -1054,11 +1051,10 @@
     }
   },
   "overall_meter": {
-    "score": 39,
-    "delta": 0,
+    "score": 35,
+    "delta": -4,
     "prev_score": 39,
     "history": [
-      56,
       56,
       56,
       56,
@@ -1081,7 +1077,8 @@
       54,
       40,
       39,
-      39
+      39,
+      35
     ],
     "regime": "CAUTIOUS",
     "direction": "DOWN",
@@ -1089,33 +1086,33 @@
     "components": {
       "trend": 18.0,
       "breadth": 47.7,
-      "credit_macro": 45.0,
+      "credit_macro": 30.0,
       "volatility": 50.1
     }
   },
   "active_narratives": {
     "us10y": {
-      "en": "US 10Y yields are steady—rates are neutral for tech direction today.",
-      "zh": "10 年期美債殖利率平穩，利率面今日對科技股呈中性影響。"
+      "en": "Rising 10Y yields increase valuation drag; stay selective with 3x leverage.",
+      "zh": "長端利率上行帶來估值折現壓力，短線追價需更加審慎。"
     },
     "usdjpy": {
-      "en": "Calm FX backdrop supports orderly global risk appetite.",
-      "zh": "套利資金面穩定，亞洲時段未出現異常去槓桿訊號。"
+      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "zh": "FRAMA 趨於走平，TQQQ 在無方向震盪中易承受槓桿耗損。"
     },
     "macd": {
       "en": "Daily MACD is bouncing inside a bearish Monthly trend—treat as a counter-rally.",
       "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
+      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1400,34 +1397,34 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股異動丨多重利好疊加，禾賽盤前漲2.5%",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMjJ2MERpWHlXNXVyYzhXVUlBUGNodGYwWVBTbWFhaW4tLU9KTUN5WEVPRmJ4NlppZjVJZUZKVHRFTkQ3cTdWaFRVbjRCSGplWF85djd0M042OXBlNFVkN0YzRFFDcngzVjF6SmQ2NjhYcnV1amVITTBVNE1OcWFLbDREVUlvLXgxa1E?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "部署加息｜聯儲局會議紀錄反映 幾乎一致支持加息 特朗普：聯儲局為「最大敵人」",
+        "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxPU3BIWmozaF9fNkZvbjZhc0E4UHZEV2VrR2QtMVRMX2U1TllGN0NJbDRqajRaVmZteVRkdjZHTm5GNTZNOGFlWWJFQmlENjhqNkN5cDVpYnFTVDRnZEFTbmJRQ0VhcWV2RHVBMS0xZUdNV3lEekFMbnYwTUNIR0FsVE9WSmkzSFRrVUhvNW9HN1B6M0UyZHA1VEhOeHVoUVlQTmc0WDJmU0FwbXU2WHBVZnIyUUhzU0F4WmNTN2Q1eHBKM0xPbW5oYmlsRnJPV0w4TXZ3Qkw4eWFWaGd0MzE2YktJekc1aFlISWthczQ4VmlNYklQcEljZU5hVWNJVzZuUzlFczJFWG54cW9heE52SXlVclZmS2dUelo5TWZ5TE5vSkItSjdXOEYzUEJqLXVhbzJ5Q192MTFhWkQzVGJIYXBrMFdjMVc2ZFhzTkFjTUdiMk1qMWNGdmc1bUJnQm13eHd2NnpzUy0yS1FxOFZVWlU0TnZOSFk?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美股走勢丨道指收市挫493點 聯儲局釋放鷹派立場",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkZm93eExFdjcwczNiLWlaQVd3bTVoc1U4SGtjTklXYmZjUFlJZWVQTEFyaTc3U1ZqVng5alh4UzY2YTUwbUZBSjVUaDREOXIzYm5rOGFRQmZFVW1Pb3c?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股投資｜免佣等於零手續費？即睇美股23小時交易時間表及好處",
+        "url": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNR0M5Y0FINW1aWHhUQlFfWURzMHowYkhzLWFKT2pTazdwS3JvZHdoZVpMVml4ck1OS1ZYUjh2eTJHSW9zYzI4ZmRiVi01VmtBMmlCRzJQLWM1Y2IxYkk3OEFvVEJQRTl1WDJqaFhOejdydE1mNXNHVWNXVE1iZTc5VnF2dHdDdWYwUnBuT0RTVEJSU3Vhd2ZMTWN6MUgwbTA2SGV4QlNEY2ZuRVk5dzVGeHQ2NE9mcGVoSk1EdDN1ajEtWVhyOTBDdmxjbFZsMVBDaHltS2ROMU9PVW5CWVRYd3o2aE8zNmJwV1NTZGVLeDJjV0ZRZVp1bkdSWXZRdjRnUjEwX0V5VWFuQ0Z5czFuVjNwTEVPakhLMXYwNlhGRzg2OE84QjhyZGdhc20ySGFDRVBMNmc2Z3NPV0hKVDE2cndSTnZQUVFrR3VRbWdMUWRlWkd1WGswb2dMTUMwVUpDU0RXOEN2UUFQckpVX2FoWkYzRHUxSGhURV9VMG14YktqQmJVS3I2VU93dGFWQ0M5SnY2Q253LWQ3amM4MW56cVlJN1cxRTlaaXVJRFNrVEg3Qnc?oc=5"
+      },
+      {
         "tag": "SEMI",
         "title": "今日焦點丨美聯儲“放鷹”，美股全線下跌；英偉達跌超2%，網絡安全股逆市普漲",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RaU1vQmZpWTJUVGI1REN5Ym1jV08wUXMwc3h1TU4zZlRjallxWmR4Y3NNWkNHY1h1WUxIV0N2NmJRYktsMnpSYUhIUG1femJDVUxIMXczZ2VIVjZ0TURtaEtaeHpkZw?oc=5"
       },
       {
-        "tag": "FED/RATES",
-        "title": "美元指數曾突破107水平 聯儲局會議紀錄發放鷹派信號",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45cWxtM2RDNnpFSUhacHIwbl9fWUVSRVNJQURhSzkwaHV0MlJacnRpejhNNU5aVWFmR2loVnVzM0Y3SnpzU0NFREE3eGVZTEhkdElpZlZqNGRBS01SLXR4VzNBZzg3QXhBeUF3MnFDVQ?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "12/31跨年及元旦「美股是否開盤」 2027總共休10天一表掌握",
-        "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNklWNm5pOW1scm1BLVV4ZUozY3NwSUdhNlpuZTBrV21DeFFTN2xBZHN4SFdGZW9ySnhmVHFjTzRRdzNubkZ6YzJuZ2lrMDlsY0d3V2tHY1I1Z1d6eVhrRFA2Szk1c2hQd2dyQUk0UXN2NkgtV21mcm9OVk5pZlVoWmhockJnX004a0o4eFVQNy1uaUJ0NmtsR3JwRXE4UzBjRGZJZWpiWjJMVFQ0em1yaVBqdFFmZG1DZEZvQ2JOWGhuMGttVHFRcjMzTm04LWlTUlZEdFhDdU5HRi1Cc3FKR0tKOVpncWhfMnNmbGZHQlpPemZJZUNKWl9MS1dfeVZWUGhZREktT3N3Y2Y3UDgwODlnNDZRakdlckR0dVJlZTllY1BycERmNGFPejFldzg3dHMwcVhFT0dtLUNhREhNWkxhQWQ1UQ?oc=5"
-      },
-      {
         "tag": "SEMI",
-        "title": "2026回顧｜英偉達跌落神壇 AI神童遇滑鐵盧 盤點十筆最瘋狂交易",
-        "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxQYVhjTXYwUWl3OC1KcFlzVHA0WElSSEM4bGZxX1lUMXNFYWJZMWpsczIwOUpwUUpqdFhkTVRESXNCbkwxNlRmRmdieWJiWm1zY3p4TTJ2bEh1QV96elhXa0oyTTVDbDljMUdrMlI4N3c5eGxIN0YyNnpUeklNMm5GYm1ITURIanN5RkhUN0M2VUVfM1c2dm4wVE5ZLWoyWXhaME1EVTQzdXlxZmxFNk13TE1yQ0lBUFZ0SlhHNThmZV9aeU43UWo4Sk4yYnkyTDJpeUlxWjBVeUdhc1BRSnRrYklCVUdRT08wY01KRXZXbDI3YTk1Mko2aFdZazVGUE9GUElBSmY4SjZoLVB6VmVUMU9xTG9JUWlIeEZVMXFEbVNja3BKZzNwOFlmWTV4ZXZGQWF6WlZJczJPVDljRy1SQ1ZwTi1yR01DazdkakN4SlVIR0lycjhwLXU5OHlreUN6OTNFanFfZW9hWGRQZEJPWGhxZ3FabFRUNjhlVUpaNi1TQVNNZlJ0WjRZVnpueWJtTF9tbTBtS3F6T1dRd0pqNlpR?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "印尼：英偉達芯片為滿足國內運營需求而非進行轉售",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb1VsQ2ZQY0MtcmVEUVV3RUF1Z2ppc0Nib3UtTUlIM2gyVnRRN3Q5cmhsWmZtakJwbnNTYUs3Y2tKUVNOWmhxc3RHWkNyYWVURDlINGxtX2RxaUpnS0FtYnpPZDZ4amxxdl91RnBxRUE0dU9NVkJqYjZueFduRnhiVVFfMnlHUEZRX3c?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "開市焦點．一圖看清｜聯儲局議息紀錄放鷹 港股半日市料回吐約200點收爐",
-        "url": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQY2FqMjY5UFQ4MVEzNVNlblR5bDFOSDhKM1dfT0VmektwLXVQVTcyRkRJMG9iTGpCZXMtXzhNZXJtUkl2aWlQLXBCTW9wUERLbXVJNVdpNmt6RDIwZ3dhTHdJUkZBNzVKSFhYRFhOR1NpLXc2ZmxGalJCWE5qdGFpX05jbEZVbVk1V2J6RENXWl96TU90OWtjeFJSZlJmMk00MUIxR0JwXzhHS3BGQThhS0R3MHd1NWhGRjVXcUNBNHpyVTdmcFhtd0NmYWgtNEpMSENrYU1ib0NpZkMwcjFKWThLc0ZWaE10RFY4b3E0b2l3aVg1NlpuQ0pHbE5rQ0VKY242TVctTXNpVmswcEhtdkVvMGZvdWlrLUw1QkxGMWNEd1U2ZUlDQUtiVldyTDNTMGtFMWQ4bXl3RmNVcFp1VlF4T2QtRklZY1BpMGdkUlRoM2NONnY0OEI5UEZxeGpNeElWMGZKd215Mk51a05qRG1uTWdnck5lMmpzRGtMeVRMQllRM2todW1WOU5KSFFjeDYwNngtVE9LVjltcFBPRk40TXUzVE0?oc=5"
+        "title": "英偉達與SpaceX聯手打造軌道計算",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdDE0dXlqdWhFU1lOZE9hU2t6eWRwdEUzQ1I4QjA4Y29HVWtic2t3Vy1jN2NFYWM1V2wtTzFFOFlFMGtzSG5lU1FXUUFiSU5MVEs5NFZRb0FuMDdxQWRpVUl4RkxDRG45UGI1cU93VEhNdy1zc19fLWFPWGhuTzY3djNmblZ0LXJQZ3dmbUlZZXRuRU1rMFpzVHJrbw?oc=5"
       }
     ]
   }
