@@ -1,12 +1,12 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Dec 31, 2026 · 06:58 PM ET",
-  "updated_hkt": "Jan 01, 2027 · 07:58 HKT",
+  "session_type": "overnight",
+  "updated_et": "Jan 01, 2027 · 01:04 AM ET",
+  "updated_hkt": "Jan 01, 2027 · 14:04 HKT",
   "qqq": {
-    "price": 662.0,
+    "price": 662.52,
     "close": 662.52,
-    "change_pct": -0.08,
-    "return_1m": -1.02,
+    "change_pct": 0.0,
+    "return_1m": -0.95,
     "ema50": 671.57,
     "ema100": 682.0,
     "ema200": 675.08,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 671.07,
-        "breakout_dist_pct": 1.37,
+        "breakout_dist_pct": 1.29,
         "breakdown_ll": 656.97,
-        "breakdown_dist_pct": -0.76,
+        "breakdown_dist_pct": -0.84,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 677.92,
-        "breakout_dist_pct": 2.4,
+        "breakout_dist_pct": 2.32,
         "breakdown_ll": 656.97,
-        "breakdown_dist_pct": -0.76,
+        "breakdown_dist_pct": -0.84,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 49.93,
+    "price": 50.05,
     "close": 50.05,
-    "change_pct": -0.24,
-    "return_1m": -5.67,
+    "change_pct": 0.0,
+    "return_1m": -5.44,
     "ema50": 54.94,
     "ema100": 59.85,
     "ema200": 61.23,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 52.14,
-        "breakout_dist_pct": 4.43,
+        "breakout_dist_pct": 4.18,
         "breakdown_ll": 48.81,
-        "breakdown_dist_pct": -2.24,
+        "breakdown_dist_pct": -2.48,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 53.77,
-        "breakout_dist_pct": 7.69,
+        "breakout_dist_pct": 7.43,
         "breakdown_ll": 48.81,
-        "breakdown_dist_pct": -2.24,
+        "breakdown_dist_pct": -2.48,
         "bias": "BEARISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 259.3,
+    "price": 259.94,
     "close": 259.94,
-    "change_pct": -0.25,
-    "return_1m": -5.51,
+    "change_pct": 0.0,
+    "return_1m": -5.27,
     "ema50": 270.13,
     "ema100": 274.42,
     "ema200": 272.73,
@@ -198,13 +198,13 @@
   "us10y": {
     "yield_pct": 5.2,
     "change_bps": 14.4,
-    "zn_price": 104.8,
-    "zn_change_pct": -0.96,
+    "zn_price": 104.86,
+    "zn_change_pct": -0.9,
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.75,
-    "change_pct": 0.01,
+    "rate": 162.55,
+    "change_pct": 0.08,
     "regime": "CALM"
   },
   "vxn": {
@@ -982,15 +982,15 @@
     "above100_cnt": 47,
     "above200_cnt": 51,
     "sample_size": 98,
-    "adv": 16,
-    "dec": 82,
+    "adv": 17,
+    "dec": 81,
     "unch": 0,
-    "ad_ratio": 0.2,
+    "ad_ratio": 0.21,
     "high_52w": 0,
     "low_52w": 0,
     "net_hl_52w": 0,
     "high_20d_pct": 0.0,
-    "mcclellan": -2.7
+    "mcclellan": -2.6
   },
   "fear_greed": {
     "score": 41,
@@ -1055,10 +1055,9 @@
   },
   "overall_meter": {
     "score": 34,
-    "delta": 2,
-    "prev_score": 32,
+    "delta": 0,
+    "prev_score": 34,
     "history": [
-      56,
       56,
       56,
       56,
@@ -1081,6 +1080,7 @@
       39,
       35,
       32,
+      34,
       34
     ],
     "regime": "DEFENSIVE",
@@ -1095,15 +1095,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
       "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -1115,8 +1115,8 @@
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
-      "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "zh": "隱含波動率低於 30 日歷史波動，選擇權定價偏低具長 Vega 優勢。"
     }
   },
   "wording_bank": {
@@ -1400,9 +1400,19 @@
     ],
     "zh": [
       {
+        "tag": "MACRO",
+        "title": "美股低收約1%",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45VEp5ZnJMTXY2MWhySEk3YjZZZVQ4NXNMLTg3WURTTTNocU9pSXFOWjdsSFBMZnhXbUp3TXRYSnd1NTRwWUlCVEo1a0Nqb2J0bE93c2t2YXhQcDJKNHdtYUExOUZrR3BsWDljQkgzOA?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVlqSnA0VkhYeEZfU2N6OF9nSVJlX28tUFdGWjZ5UzRudnRPaEVqQk4tZnIxWmlTT1JvWXlfWmRwSjdQNGZNSzB6azdLRmRiUTgtNzdWZWkwTHhTd1lBM3pqM2h4U3BCTmNPNENlcHB2UXlSbW5Xa1JneFk2emdzaGdWQ1M1cHZ5d1lLWktlVGxqcGo2Q1NHdXV1SEY5MUU?oc=5"
+      },
+      {
         "tag": "AI/TECH",
-        "title": "2026美股覆盤：能源板塊狂飆40%成最大贏家 AI交易劇烈分化 網安股突圍",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVptTmR0WEFmcUd3RmJOd05maFZmQ2pyTk1FeVViVXZTQVpMaXV1NUVkNWJ2UTlfUU9hVEhYbUlOelg4NlVGdS1OQkNjT095bzNMVDJ6Qld3Q1FxZFR4VDdJYUg3LXJnRFdyTFdfX0NpV2FvMnc4ZzAyMWZiLV9QVjdlNXdPb1RTRkE?oc=5"
+        "title": "花旗看多美股！2027標普500看8300點 AI仍是主線｜投行觀點",
+        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQS25HNGJhcVVORmN5UHYtcURiNEVoTU9FRU5hTXFYTFVlQlhqMTdSLTRiM21QY3RBeS11MXRoNmdHU0kxQV9rdm5fX2gwNjVGOHVyWDBHOTZyNWItVlNFdHltSTVfMTNxVmRuVWx0SnFaQWkySklyaHByOVo4MjZTR3pkMkZBOU9zOUwzQVMzSjNpaVBQZXI4aF92QktUTkJSQ3RYQWJRRXVVYXJUMzBLWXdtaFpLMWNHUG01ckRveTZRTFNuRWYxUjlDeVJpdWhCckd4eUlRa2I5VFVVc1NIR0JiR2VBR1ZONmVwM0JaZHRFUkJuMDlpMnJ0endCUzliaW05VFpmd0NxVDkxdEZVclZOV25rc204S1FwLTJyb25Na3ZINnpzbkx6c2JrS2RTT2dzQTU4OVdQamtlXzR4SFdYbFpOUU90Ml9aZWZRMjdXUUQ5ZnE4Smt0QkF1ZlVXRTg0?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1410,24 +1420,14 @@
         "url": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQRm4tRWUyMHJOYjBqeW5jUEtfbjlYUXhfUS1VbkFCbXEzeU91eVV5dXRNa0l4YzU0YTUzYk1uZ2xOVWVvTkN3em1jZ3VJMnM5LXJubVUwUV9Yd3ZHNk9qSGNZTmN1S3U0bE5VbUpUbTBwUy04alVHTzlfdWZsVmJFWVI0dnRQdVhKQm9mNE5TQ0dSNjIzQXVXOFdRTXdpZ1BBektuc2FhekctUi1EcGVDb2JXX0xJVUp4QXhPeEFXcTNuVGpIS2NoVXd3eE9yeWR3em9tN2Z3bVVlaUVmeVdHUV9IMXJYOE1Ka202VEhzTEJ2M3ZmUUI5bjZpcGJqd09MQm5hblp1VC1ZbDM4ZEM0Z0JlUlE1WGluSGpBYVpVbnhsVEhtNEhWcjB5TUE4WkRBWnRpRUwwWGNndG5hd2NWdkJrNHo5dF9FWkg1VmdXM2dWN0w1VGxlbmZpTDJYWVFwV0IxQlpyWFp0Q1Z5WFNwUTlLT0RGYUJ3bmVfVGdLakhHZDdZOFBoTFFhaDh4ZHk3cS13OEcwWjNpbzVuR1ZmZFdMYWJZTEk1NG5Z?oc=5"
       },
       {
-        "tag": "MACRO",
-        "title": "美股三大指數初段跌近1% 道指跌穿5萬點",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiZ3JQclgzb0FFUXRYQ2pDVVdXdm5jb0JhN1h1T29vc3FTTnVvS0M4TzhndWtZZ0EyM21mWjRubWFvUTNGN2puX1JjME5Pa3g3NlRlYzM5QTExS1hRRlRoZHhGRHllTnFLbU5URTh3TQ?oc=5"
+        "tag": "FED/RATES",
+        "title": "美債收益率創27年年末新高 美股封關全線跌",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9STzhhckxRc1BQYXBHMXE2LWgxVVJYNS1KSjNCNm5NS283SEVYY3p6VzdDLWVMWmM4ZmNMY2x1ZEVOSE15a1R5bTVRdXVNVmlUcUlsX0RSTnVBaFhBcjNj0gFkQVVfeXFMUEJzc00wT0w0clM4OTdLXzV1NlNNeXpQSlQ1WVltRzU3RzVoTUNhR1dSNC1Jb05DMzBlZjdSNmFNSkRDUHRWTC1HUVdvOWpOVzNXQ2xEajFick5PS2twYndORE44Mg?oc=5"
       },
       {
         "tag": "MACRO",
         "title": "美股跌足一個星期 全年計保持升幅",
         "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNd2t4dWVmdWJadm40MF9kbnJOWFFZMnFGRkNOdVloZXk0bUdaRExhS2RaUWc3dEVHQjV3dmU2UzNVT3NLUzl0YjBKTm15bzJmVUhVZEpvc2IyVjlDUGEzaFcxQ0hCRkdZSUdEUXNKYUY0NTBLdnN4UHBtVW9DZ21od2RDdGhtNGsyOFdqV1pDTFp3VHpYckNweUJCdEFuRHYwVU9OUWViSjk3V2s5Z2gzaHhENVdNMlI4bTdhS29rZmJHSTRvb2xnWlpBc3lPR1hFb3YyZ0U0ZmRubG1QdzFHNXZkXzl6b2sxSnlkR240OU42Q3NWOUdhZWxXdw?oc=5"
-      },
-      {
-        "tag": "SEMI",
-        "title": "外圍表現/「美股七巨頭」分化 英偉達累挫25%",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5heUVLTDBrakpTanNjNW9vVFNsd3hCSE1BWXkxYkU0ME90YlN6NlFtdHJZNHhxNXQzLTN3X3N4SnB3RGNtbjRmVkJOc0IxUDBnQmRWWTBtdm9SRnZKZ0tEYlFVMWpCVnhubWRyYmFXbHRzZzM4?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股四連跌 受累債息飆升及油價急升(曾惠琪報道)",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94X3lWOXBqZFV6bG95QmJ2SFQ2UnVwQW5qYy1SdlpXbFZ1WGtKc3BTeENlay1HMkZuMl8tOG9nMDVieFh4bjktTlNLOElpUU1TTmJqNkNEMmxEbjFscUNVakVWTmloa0FldnR1RmJ3?oc=5"
       }
     ]
   }
