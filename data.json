@@ -1,11 +1,11 @@
 {
-  "session_type": "regular",
-  "updated_et": "Jan 01, 2027 · 09:55 AM ET",
-  "updated_hkt": "Jan 01, 2027 · 22:55 HKT",
+  "session_type": "after_hours",
+  "updated_et": "Jan 01, 2027 · 04:34 PM ET",
+  "updated_hkt": "Jan 02, 2027 · 05:34 HKT",
   "qqq": {
     "price": 661.96,
     "close": 662.52,
-    "change_pct": -1.15,
+    "change_pct": -0.08,
     "return_1m": -1.03,
     "ema50": 671.57,
     "ema100": 682.0,
@@ -64,7 +64,7 @@
   "tqqq": {
     "price": 49.93,
     "close": 50.05,
-    "change_pct": -3.65,
+    "change_pct": -0.24,
     "return_1m": -5.67,
     "ema50": 54.94,
     "ema100": 59.85,
@@ -123,7 +123,7 @@
   "qqqe": {
     "price": 112.92,
     "close": 112.92,
-    "change_pct": -1.05,
+    "change_pct": 0.0,
     "return_1m": -1.46,
     "ema50": 114.27,
     "ema100": 115.16,
@@ -158,7 +158,7 @@
   "iwm": {
     "price": 259.3,
     "close": 259.94,
-    "change_pct": -1.2,
+    "change_pct": -0.25,
     "return_1m": -5.51,
     "ema50": 270.13,
     "ema100": 274.42,
@@ -1060,7 +1060,6 @@
     "history": [
       56,
       56,
-      56,
       50,
       50,
       50,
@@ -1081,6 +1080,7 @@
       32,
       34,
       34,
+      34,
       34
     ],
     "regime": "DEFENSIVE",
@@ -1096,11 +1096,11 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
-      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
+      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "Steady USD/JPY keeps cross-market liquidity conditions benign.",
-      "zh": "日圓匯率波動溫和，跨市場資金面未對科技股形成干擾。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
       "en": "Choppy market regime favors patience or defined-risk option spreads.",
@@ -1108,14 +1108,14 @@
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
-      "zh": "月線偏空但日線反彈，屬大趨勢弱勢下的逆勢反彈格局。"
+      "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
       "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
-      "zh": "信用面出現輕微壓力，建議暫緩放大槓桿並密切追蹤利差變化。"
+      "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
+      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1406,28 +1406,28 @@
       },
       {
         "tag": "SEMI",
+        "title": "輝達估值近20年低 宜分段吸",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc3lkMDhLbHlET2FHeG1ZRkpfRlloWUlPeGQ1RS1mY3JfOFBOaGxob0VwT05PMWhYbVc5dVlMYXlpOFZieFd4QUp1bHFXTlFxS3BrQV9mUnNLendxSEt5bzRUWUdiVzNqT04zVEhnQ3hBeUlqQ3JHeklIdzV4S2Q3YkZSN0twSW1faG52TUFFM19sV09ROFN6YUhfRGZHRmw1VXpSTFo3UENVMHZzdVloYkV3RG1oQzcxT2FKdUVSSlI1QzhCcnZXbGRyZUFmN0tKWkh0VzhrSy1lTUV3SkNfR24wNFUyYWFpREQ5cXFfZFFjdw?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "10年債息破5厘壓頂 美股開年迎三大硬仗|香港經濟日報",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQbE85WTVxRkc5SVh6S3ppZG9va2I5SEZ0Nzl1T2taOGFhOWxhbGktRkJ1bjJXdWxMZUJzcWFVbGdJRTFLSjNDU2ltMktpaGoxNFE0ejZtLWI0dDhQUGdYR2Y4Mm5FNTFJbERlLU05MFliSXJHb1NSMWpZR2ZnX2E0bC1VY0VUS1gyZ05KMzdkVG5NVEZIMkgwQzZWT0hoVjJRUE00dFFYTnZZTVZwWHRtZFN2bDlLTGV2bHZ4Z0NPbkcxWTEwVmpWYnF1WWhDVjhGWnI5MkRuSnFNMWZ6cHNuRHgzckFtMDd4eThucDVpQllYQ2xwUWJGLW9CNEppekstLWlNei1LTGlsclVjVlZieXUycEQ5LW1GbTZCZklhVVAxMXhvMnBR?oc=5"
+      },
+      {
+        "tag": "SEMI",
         "title": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkYzdllnY2NtWUtidDNJdVRSSVVPWXNZZGJ2bFZtdU5uTEVWcURhYWNYNmNkMmFWSFVCbGtjNFZNV2RnTmZCQ1AtQ1otY1FBdWRBcHo3SWNlY21kamtfVVlNRHFOOVhIblBfQU5GMG1Id091LTFVbXVPMWJPbk5LbU9hdXRpODMt?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "花旗看多美股！2027標普500看8300點 AI仍是主線｜投行觀點",
-        "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxQS25HNGJhcVVORmN5UHYtcURiNEVoTU9FRU5hTXFYTFVlQlhqMTdSLTRiM21QY3RBeS11MXRoNmdHU0kxQV9rdm5fX2gwNjVGOHVyWDBHOTZyNWItVlNFdHltSTVfMTNxVmRuVWx0SnFaQWkySklyaHByOVo4MjZTR3pkMkZBOU9zOUwzQVMzSjNpaVBQZXI4aF92QktUTkJSQ3RYQWJRRXVVYXJUMzBLWXdtaFpLMWNHUG01ckRveTZRTFNuRWYxUjlDeVJpdWhCckd4eUlRa2I5VFVVc1NIR0JiR2VBR1ZONmVwM0JaZHRFUkJuMDlpMnJ0endCUzliaW05VFpmd0NxVDkxdEZVclZOV25rc204S1FwLTJyb25Na3ZINnpzbkx6c2JrS2RTT2dzQTU4OVdQamtlXzR4SFdYbFpOUU90Ml9aZWZRMjdXUUQ5ZnE4Smt0QkF1ZlVXRTg0?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "聯準會緊縮政策料將轉向 基金經理人看好金價2027年重返歷史高點",
-        "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQcFAtT3ZSRmxuZ0dkSFAydXFsWUhPS0tjS2ZxNW91QmVDOGlmZ2xzWjdVYVlkclhadkl0Nk1yMnlyMnJLM1dWTXhkem5VZXVjV25hdXRsdkNFS3VqdXBOSUZVOFM1bW9qSEQzU2Q3TG9Pd2NIanVyaHg4S1dpT1VxWk5nZGRqLWdTSFU2TWJhWWRLS2ZxNVRmUlUxYy1BOTExRkhYeXc0OVFaM0EzNnhlSHBqLVE0Z1BoVTdGaUc3bG5FMmx6QXIxRm1zZmtrRlJidFl6RmtOZWI3d0FoNmZtMnZZR1hCS3BIYWdwdHNMVW9SNV9HY1hfMXNTNmxNcHM5TzEwYkZaNThLTDloeExITEd3RVJyVmVtNVI5ZW5TNW1CT1BmVk9FOVRIQUV4bTNkOUJxV2FZZW9QNGh1WEYweHZPblVwMENIVFo2ai1qTG9aU2Y2bGd4SUVKUjVBNXBJS1gzeFVhVFVYOFRvV1lDd0YwS3ZYbkVPSHJyTmY5dWgtWGZZUTVaeVZBYnlhS0diYlJxZmQ0UmZQaUtRQ0xlenVoWktmZw?oc=5"
-      },
-      {
-        "tag": "FED/RATES",
-        "title": "27年初聯儲局最🦅之時，大概率就是美股的底部區間。",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT2YxMG04MUZ1QnB1WEdWQzFJLVhfVl9zNjlrSTh1anJhLWtienhEeW1lOEtaNHJpQXVVNXB6b1dhMFNrdldHbGIyWE8xdmV6S2VxNFZLZHRTUmFuMVN1OGotXzZrb2xDOHR0eVlDR0FERDdUR2E5Y2FqTFRQVHhzZllfZXFYQU1EVFZ5bGJka0tMV1VQVkNpQ0otMDJXT2FIZFpMR25UNA?oc=5"
+        "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "別怕「死亡交叉」！美股悄悄亮起買進訊號 專家點名2檔被忽略的AI受惠股",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40aUdXNjdBTnNrMUtzMTVpcDhMWnRIQXVjNWd2TElENmJCYUVqOHVpTTlENG9RVDBOUUZDVUVGT1RJdHdZbjZCR1pZbV9YTXM?oc=5"
+        "title": "美股去年升幅遠遜2025 納指七雄表現兩極",
+        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSmhwdWI3T1FRck02WDZIQlYzdXd4dGNQTTJzMEZUWGhQcm4zak9zMVh0SHc0amFNb3BING5LOTlBeTAzVkFxSTR0THcxS1ZlcjUyakMzLXpTdjBWWm5jd3RUdHpPbkVUb3pyc3VZRk9rSDBXdnVGV2RpNUxaaWtZUW5TOGlWRGxZTW5tRm9Fd2dOVU5pME9Jc1Y0YWNESzZXSFpBZDRnQlk4WGlvWXprUFZIczRfY0h5OUs1VWVJeTg4Wm9KREhUMkRhdkwzZE84SEpRQ09UdUZXNF9Jdk0ta3hjZkxDNVNObzE4amZzc2I3RllGRXVSN0c2anp5dThzS095N095clN1SHNXcVJ4djRkbGtWc0g5SGxzbi1YSE1JS1hy?oc=5"
       }
     ]
   }
