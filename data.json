@@ -1,7 +1,7 @@
 {
   "session_type": "closed",
-  "updated_et": "Jan 01, 2027 · 09:12 PM ET",
-  "updated_hkt": "Jan 02, 2027 · 10:12 HKT",
+  "updated_et": "Jan 02, 2027 · 04:11 AM ET",
+  "updated_hkt": "Jan 02, 2027 · 17:11 HKT",
   "qqq": {
     "price": 662.52,
     "close": 662.52,
@@ -1058,7 +1058,6 @@
     "delta": 0,
     "prev_score": 34,
     "history": [
-      56,
       50,
       50,
       50,
@@ -1081,6 +1080,7 @@
       34,
       34,
       34,
+      34,
       34
     ],
     "regime": "DEFENSIVE",
@@ -1095,15 +1095,15 @@
   },
   "active_narratives": {
     "us10y": {
-      "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
-      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
+      "en": "Rates are acting as a headwind—elevated 10Y yields cap Nasdaq-100 upside.",
+      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
     },
     "usdjpy": {
-      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
-      "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
+      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "zh": "匯市環境安定，有利全球風險偏好維持正常運作。"
     },
     "frama": {
-      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "en": "Choppy market regime favors patience or defined-risk option spreads.",
       "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
@@ -1111,11 +1111,11 @@
       "zh": "短線雖有技術性反攻，但在月線翻多前仍應嚴控槓桿與對沖。"
     },
     "credit": {
-      "en": "Credit spreads are widening above +1σ—early caution signal for risk assets.",
+      "en": "Monitor corporate credit closely; avoid expanding leverage while OAS drifts higher.",
       "zh": "信用利差擴大至 +1σ 以上，釋出風險資產早期警示。"
     },
     "vol_spread": {
-      "en": "Negative IV−HV30 spread favors asymmetric structures like Put Ratio Backspreads.",
+      "en": "Implied volatility sits below HV30—options are cheap for long-Vega hedges.",
       "zh": "IV − HV30 呈負溢價，有利布局具非對稱保護效果的對沖結構。"
     }
   },
@@ -1369,6 +1369,11 @@
     "en": [
       {
         "tag": "AI/TECH",
+        "title": "Domain experts: How industry experience can help you land your dream AI job",
+        "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html"
+      },
+      {
+        "tag": "AI/TECH",
         "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
         "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
       },
@@ -1381,11 +1386,6 @@
         "tag": "AI/TECH",
         "title": "Google says the Gemini hack was material. It hasn’t said why",
         "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
-      },
-      {
-        "tag": "SEMI",
-        "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-        "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
       },
       {
         "tag": "AI/TECH",
@@ -1401,33 +1401,33 @@
     "zh": [
       {
         "tag": "MACRO",
-        "title": "美股實施23小時交易 券商指未見資金由港股大規模分流",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxalg4UVZNeEYxeUVWT2pSV2NyVUJuVTFtWHZPVF9hZVZtU2h6XzdULWlSWGozeXlaQjlIc3V5NzJCTmM0SFNaM1F4VXdGZ1pDWURZVkRXbTZHUWxTbXhrcm5oT3ZZclFfM3N1Q09FTQ?oc=5"
+        "title": "美股一周展望／美伊戰火重燃開年先看油價、再看就業報告| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vYkc2LUxWOTY2TUFCd1lGck5mRUc3bUhaMWg2Wk1vSllyNjhIRU5uajRtOXp3VERBcWN6YlFPQm5DMWROVzZZaGZ0eXd5SDVG?oc=5"
       },
       {
-        "tag": "RISK",
-        "title": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
-        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQV0lmN2JYejc2WUJMeXZNSHB3aUpfakVJTFRyQ3lpanRzOE9ZV20zRGZwWFVieFVucnNiMGpYdEJuYlFYNFFzLVZ1TWpRdXRPTjVWbmxSdXdwZ2h0SzZmdzF6QUd4Qkp0NEJPMGFXQ19zWjNZSFQxYjBBVDc0M3JRbFNrU1poZmVTTDNmZ0tkMnJfbmF5SF9faFU1MFpSOVNnWTdYRGVPS3ZqeUMyOVoxTDRERzhLVFk4NlpacDZEb2lnMEhSN0dHcG4wS2pud21tTWFYU29pT2JOcjBzS2lKdlFaRE9tTFhKMWN5RjFOcnhRa0IweGdIb1JJcUtlRUN1VUVsZ0NKa0d2RE1SRWxDTGlWQXpfRko0ek5HNzRHUE5iVWY3RzRMakVwcFdYLTBPZm82blptRW1LWjFQVnczYW1McUY3cTZVWEZId0xqQ19LNnNWdmE1amYzWGFBRnpRM3h0aWxXUQ?oc=5"
+        "tag": "MACRO",
+        "title": "CNN：美國、以色列襲擊伊朗將持續3至7天",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlRVSG9hUHRpY0o1bDEtU3ZWNkZBaXhhSVJCbmlGZUQ4UThLX2xnUzBmV183UGNkd1BnN29ZTVJGbGo5Yy1ieXpqX3l5NWFwS2Q1b3oxdE0tVVNwVE1HbkdMeGdtZ2JTNmNoeTFaNjFrMklsUFZaeXZLWTRfWXFIbUlQcmxSMlFk?oc=5"
+      },
+      {
+        "tag": "FED/RATES",
+        "title": "美債年末大拋售，長短債息率全線升至少10基點",
+        "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYWhHS2N2UzFfSXRwUDAtXzBsTndKUVV3Mi16T0FEWV8wUVRmMjRhOVotTWRUT1A2Q1U3dkpReE1BMDQ1SGJ5ajhuUTVjVzRzODZYa3lhc3Q1ak1xTnRzVEZ5bnFYZFhaQWFRLVpremJqZUtNQWg5TUVoSURYcjRZcTl3TmRQd0czQWRUSFpuVWJLQ1BBOVRDY2hRTlVpVS1mQWZRYmZGbUI1UFBOWkFkellwY3NwbXZmYWRKS0hIYkJVSWUtMjNkdy1qbHFwTG5YMW5XMmlOanR4emZsaU9NM0VfS2hZRzBuVFdubWhXR2NWcUxNZk9oTGNZSlZwRklYWUFTN21qU05oQ2ZWclJGWU5tdUtSZ2RLTmR5YTR3Z1oxOFVwcEpDRjZZQU9lckV0RmVaZGdFeHk4MDV0VlNTX1VuSFBqWUZ0ZktuYzdKSlFRS3FfU3ZrSg?oc=5"
       },
       {
         "tag": "AI/TECH",
-        "title": "美國紐約州AI安全法正式生效 開發者需公開模型安全架構並定期評估",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmFiaDV0MlBMOFVoVFNpbHZuTVlOOVRWcTdRNTk4b0p2ejdsM0ZHYXBXc3BVeDZXcC1fWFdIY19DU2R0TG5XS3lYTi1QLW1PZEN5a3ZCeVJnNl96dTRzZmJqbThJWFJZU2pKLTlTeEVzdU55NlNYYV9QY2gyZmtNU3ViVW9ZY21CcXc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "美股實施23小時交易 未見資金由港股大規模分流",
-        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZXdmaXRUbGdiUGZLN2hzU1d3U3BoVUhpcXBJdzFXTU5qZzZLUnhfYUI3TFFaemdxajNOTy1ZM0pMa3JGeVBaQktzeDhDcHhHbVNxX2JlSDRMSXladlN2QVlmUFdUMVpjTEd0NjA5Q1U5NjlhaE5MTVJseFoydVNwYVZTbWRyR0xXYWdpcWplZjFwOGVxeDZfOERmZ0lhYi1aeE0ybE11NHNFLUF0QjkzWHdIUzVMOVRBSDJ6bjBBaDNjR01lTjhxcjNDMnhuXzdjQnpoNEhmQjE1TlFfbFJieTRleDNfLXdOd3VadUl2bUJJanpXU1RiTHN1R2dyMEh0R1JDLTN5Yk5ib0dxblVIUkZJNG1xREdESHJSNy1DYzRJTk1HRDJwSnFRVzNiODBFRlN5MEpOZzlCa1FmeDRTcDZqbXdGR19NS3JmdC1QTUF4bkU3bnc?oc=5"
-      },
-      {
-        "tag": "MACRO",
-        "title": "10年債息破5厘壓頂 美股開年迎三大硬仗|香港經濟日報",
-        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQbE85WTVxRkc5SVh6S3ppZG9va2I5SEZ0Nzl1T2taOGFhOWxhbGktRkJ1bjJXdWxMZUJzcWFVbGdJRTFLSjNDU2ltMktpaGoxNFE0ejZtLWI0dDhQUGdYR2Y4Mm5FNTFJbERlLU05MFliSXJHb1NSMWpZR2ZnX2E0bC1VY0VUS1gyZ05KMzdkVG5NVEZIMkgwQzZWT0hoVjJRUE00dFFYTnZZTVZwWHRtZFN2bDlLTGV2bHZ4Z0NPbkcxWTEwVmpWYnF1WWhDVjhGWnI5MkRuSnFNMWZ6cHNuRHgzckFtMDd4eThucDVpQllYQ2xwUWJGLW9CNEppekstLWlNei1LTGlsclVjVlZieXUycEQ5LW1GbTZCZklhVVAxMXhvMnBR?oc=5"
+        "title": "納指跌到全天最低點，兩分鐘後成交了5.3億美元的 put",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObHRoOW43bkRmSzduaXcwcmtmRmxESUdWLVhubGhoeXRUVXlZTkRPQXUzVVNZSlh1WUVmYkItYjhIcUpTQ0U4dk9VaEVxYU1pMndkQVJFUm1RR3VxN2NZM0FPbnoxeVVIdzc5RmZVT2lISVR4Y1JFbVlWaFFRTXhWeERRQWZhbVVTWTNzY0kwVkwxTkVMaGVmSlBKcllESi1fVUl2X1Nna3RlM1pHM0c0?oc=5"
       },
       {
         "tag": "SEMI",
-        "title": "美放行第二起太空資料中心計畫輝達投資的Starcloud布局跨大步| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15clVKQ1cwWEZOQjdZTUh0SHZYVzRoQmFjQUJNNElKVDhOMmViSHU4RUdCOEI0OVBIVHZJMm91WHdxVnhuU3U2ZXBkUERBVV8y?oc=5"
+        "title": "產能全吃緊！AI晶片荒延至2027 輝達晶片需求仍旺 專家預估市占率恐下滑",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZSVltOC1BOGU4SW1mUWJYQ1FCMVRhbHhZTXVoMnRjZi03U05SSmNmckxnX0dIZi0xeDBkd05kVmlUZnlOMV96aXJ4ZU5xQkt0VDlV?oc=5"
+      },
+      {
+        "tag": "SEMI",
+        "title": "輝達估值近20年低 宜分段吸",
+        "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQc0ExSDNDelM2OFdkYXBvWDg2VW5XNkhXcnZpVF9GVmNRRDgzc2wtN25HMmZDdzdUTXo0MU1OWG9ydWw2dEdYZ21rN2pyNVlaQkVyR09hU2pFZmxmODFfcy1hek1sZkoyTk94Y3c3VWVTb3FDVWRIejloUWVoZ1F1SHFGcGtyQmtuZkZPN1l1amdpMmJrNWJuZlMxbUw2bGlobW9xdERhbGxQbmtGRElHVWFYVktXb0haZ19Xb3pMNU1oWlVlekx2TzFEeV80ZWdvc211LVo5T2huSHNpT21JUUJZVGllV1F6R21HRUhmSTVnaEZ4U3o0cExXckhpQ1A3cU5nY1AwOEtqWFNlV0lYN0lUN1dzVkQ1NnhBUk8tT19RRXhGY2VCV3R4T3djaDE2d092R2k4bk5GcjBJNWRwZnphX21hSUtEOWc?oc=5"
       }
     ]
   }
