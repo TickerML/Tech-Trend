@@ -1,12 +1,12 @@
 {
-  "session_type": "after_hours",
-  "updated_et": "Jan 01, 2027 · 04:34 PM ET",
-  "updated_hkt": "Jan 02, 2027 · 05:34 HKT",
+  "session_type": "closed",
+  "updated_et": "Jan 01, 2027 · 09:12 PM ET",
+  "updated_hkt": "Jan 02, 2027 · 10:12 HKT",
   "qqq": {
-    "price": 661.96,
+    "price": 662.52,
     "close": 662.52,
-    "change_pct": -0.08,
-    "return_1m": -1.03,
+    "change_pct": 0.0,
+    "return_1m": -0.95,
     "ema50": 671.57,
     "ema100": 682.0,
     "ema200": 675.08,
@@ -43,9 +43,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 671.07,
-        "breakout_dist_pct": 1.38,
+        "breakout_dist_pct": 1.29,
         "breakdown_ll": 656.97,
-        "breakdown_dist_pct": -0.75,
+        "breakdown_dist_pct": -0.84,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -54,18 +54,18 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 677.92,
-        "breakout_dist_pct": 2.41,
+        "breakout_dist_pct": 2.32,
         "breakdown_ll": 656.97,
-        "breakdown_dist_pct": -0.75,
+        "breakdown_dist_pct": -0.84,
         "bias": "BEARISH"
       }
     }
   },
   "tqqq": {
-    "price": 49.93,
+    "price": 50.05,
     "close": 50.05,
-    "change_pct": -0.24,
-    "return_1m": -5.67,
+    "change_pct": 0.0,
+    "return_1m": -5.44,
     "ema50": 54.94,
     "ema100": 59.85,
     "ema200": 61.23,
@@ -102,9 +102,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 52.14,
-        "breakout_dist_pct": 4.43,
+        "breakout_dist_pct": 4.18,
         "breakdown_ll": 48.81,
-        "breakdown_dist_pct": -2.24,
+        "breakdown_dist_pct": -2.48,
         "bias": "BEARISH"
       },
       "tf1h": {
@@ -113,9 +113,9 @@
         "high_state": "LH",
         "low_state": "LL",
         "breakout_hh": 53.77,
-        "breakout_dist_pct": 7.69,
+        "breakout_dist_pct": 7.43,
         "breakdown_ll": 48.81,
-        "breakdown_dist_pct": -2.24,
+        "breakdown_dist_pct": -2.48,
         "bias": "BEARISH"
       }
     }
@@ -156,10 +156,10 @@
     }
   },
   "iwm": {
-    "price": 259.3,
+    "price": 259.94,
     "close": 259.94,
-    "change_pct": -0.25,
-    "return_1m": -5.51,
+    "change_pct": 0.0,
+    "return_1m": -5.27,
     "ema50": 270.13,
     "ema100": 274.42,
     "ema200": 272.73,
@@ -203,8 +203,8 @@
     "regime": "HEADWIND"
   },
   "usdjpy": {
-    "rate": 162.55,
-    "change_pct": 0.08,
+    "rate": 162.43,
+    "change_pct": -0.19,
     "regime": "CALM"
   },
   "vxn": {
@@ -1059,7 +1059,6 @@
     "prev_score": 34,
     "history": [
       56,
-      56,
       50,
       50,
       50,
@@ -1081,6 +1080,7 @@
       34,
       34,
       34,
+      34,
       34
     ],
     "regime": "DEFENSIVE",
@@ -1096,15 +1096,15 @@
   "active_narratives": {
     "us10y": {
       "en": "Bond selloff (ZN=F lower) is lifting yields and tightening financial conditions for QQQ.",
-      "zh": "利率面偏逆風：10 年債息攀升限制納指上行空間，宜控管 TQQQ 槓桿。"
+      "zh": "美債期貨（ZN=F）走弱推升殖利率，對高估值科技權值股構成壓力。"
     },
     "usdjpy": {
-      "en": "USD/JPY is stable—no signs of Yen carry-trade funding stress.",
+      "en": "Carry-trade environment remains orderly with minimal FX spillover to tech.",
       "zh": "USD/JPY 走勢平穩，目前未見日圓套利平倉或流動性壓力。"
     },
     "frama": {
-      "en": "Choppy market regime favors patience or defined-risk option spreads.",
-      "zh": "碎形維度偏高顯示盤面震盪洗盤，不宜盲目追高殺低。"
+      "en": "FRAMA is flattening in sideways noise; TQQQ faces elevated volatility decay.",
+      "zh": "高雜訊盤整體制下宜降低換手頻率，或改採風險受控價差策略。"
     },
     "macd": {
       "en": "Tactical bounce underway, but monthly momentum still urges leverage discipline.",
@@ -1405,9 +1405,19 @@
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxalg4UVZNeEYxeUVWT2pSV2NyVUJuVTFtWHZPVF9hZVZtU2h6XzdULWlSWGozeXlaQjlIc3V5NzJCTmM0SFNaM1F4VXdGZ1pDWURZVkRXbTZHUWxTbXhrcm5oT3ZZclFfM3N1Q09FTQ?oc=5"
       },
       {
-        "tag": "SEMI",
-        "title": "輝達估值近20年低 宜分段吸",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPc3lkMDhLbHlET2FHeG1ZRkpfRlloWUlPeGQ1RS1mY3JfOFBOaGxob0VwT05PMWhYbVc5dVlMYXlpOFZieFd4QUp1bHFXTlFxS3BrQV9mUnNLendxSEt5bzRUWUdiVzNqT04zVEhnQ3hBeUlqQ3JHeklIdzV4S2Q3YkZSN0twSW1faG52TUFFM19sV09ROFN6YUhfRGZHRmw1VXpSTFo3UENVMHZzdVloYkV3RG1oQzcxT2FKdUVSSlI1QzhCcnZXbGRyZUFmN0tKWkh0VzhrSy1lTUV3SkNfR24wNFUyYWFpREQ5cXFfZFFjdw?oc=5"
+        "tag": "RISK",
+        "title": "美股封關日創十年最差 油價飆破80美元與銅關稅夾擊",
+        "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQV0lmN2JYejc2WUJMeXZNSHB3aUpfakVJTFRyQ3lpanRzOE9ZV20zRGZwWFVieFVucnNiMGpYdEJuYlFYNFFzLVZ1TWpRdXRPTjVWbmxSdXdwZ2h0SzZmdzF6QUd4Qkp0NEJPMGFXQ19zWjNZSFQxYjBBVDc0M3JRbFNrU1poZmVTTDNmZ0tkMnJfbmF5SF9faFU1MFpSOVNnWTdYRGVPS3ZqeUMyOVoxTDRERzhLVFk4NlpacDZEb2lnMEhSN0dHcG4wS2pud21tTWFYU29pT2JOcjBzS2lKdlFaRE9tTFhKMWN5RjFOcnhRa0IweGdIb1JJcUtlRUN1VUVsZ0NKa0d2RE1SRWxDTGlWQXpfRko0ek5HNzRHUE5iVWY3RzRMakVwcFdYLTBPZm82blptRW1LWjFQVnczYW1McUY3cTZVWEZId0xqQ19LNnNWdmE1amYzWGFBRnpRM3h0aWxXUQ?oc=5"
+      },
+      {
+        "tag": "AI/TECH",
+        "title": "美國紐約州AI安全法正式生效 開發者需公開模型安全架構並定期評估",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmFiaDV0MlBMOFVoVFNpbHZuTVlOOVRWcTdRNTk4b0p2ejdsM0ZHYXBXc3BVeDZXcC1fWFdIY19DU2R0TG5XS3lYTi1QLW1PZEN5a3ZCeVJnNl96dTRzZmJqbThJWFJZU2pKLTlTeEVzdU55NlNYYV9QY2gyZmtNU3ViVW9ZY21CcXc?oc=5"
+      },
+      {
+        "tag": "MACRO",
+        "title": "美股實施23小時交易 未見資金由港股大規模分流",
+        "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOZXdmaXRUbGdiUGZLN2hzU1d3U3BoVUhpcXBJdzFXTU5qZzZLUnhfYUI3TFFaemdxajNOTy1ZM0pMa3JGeVBaQktzeDhDcHhHbVNxX2JlSDRMSXladlN2QVlmUFdUMVpjTEd0NjA5Q1U5NjlhaE5MTVJseFoydVNwYVZTbWRyR0xXYWdpcWplZjFwOGVxeDZfOERmZ0lhYi1aeE0ybE11NHNFLUF0QjkzWHdIUzVMOVRBSDJ6bjBBaDNjR01lTjhxcjNDMnhuXzdjQnpoNEhmQjE1TlFfbFJieTRleDNfLXdOd3VadUl2bUJJanpXU1RiTHN1R2dyMEh0R1JDLTN5Yk5ib0dxblVIUkZJNG1xREdESHJSNy1DYzRJTk1HRDJwSnFRVzNiODBFRlN5MEpOZzlCa1FmeDRTcDZqbXdGR19NS3JmdC1QTUF4bkU3bnc?oc=5"
       },
       {
         "tag": "MACRO",
@@ -1416,18 +1426,8 @@
       },
       {
         "tag": "SEMI",
-        "title": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkYzdllnY2NtWUtidDNJdVRSSVVPWXNZZGJ2bFZtdU5uTEVWcURhYWNYNmNkMmFWSFVCbGtjNFZNV2RnTmZCQ1AtQ1otY1FBdWRBcHo3SWNlY21kamtfVVlNRHFOOVhIblBfQU5GMG1Id091LTFVbXVPMWJPbk5LbU9hdXRpODMt?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "華爾街喊美股今年藏六風險點名AI融資與資安問題、中國可能封鎖台灣| 全球財經| 全球",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKb3p0ajZodV8xY0RRRlV6bTZhS2NSLUhqUWxXTEdUSkl5RnNJR2xsaXRubVk3UHFZMU5Id2lYT09XdkVIdUpvSU40ZU1lR09q?oc=5"
-      },
-      {
-        "tag": "AI/TECH",
-        "title": "美股去年升幅遠遜2025 納指七雄表現兩極",
-        "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSmhwdWI3T1FRck02WDZIQlYzdXd4dGNQTTJzMEZUWGhQcm4zak9zMVh0SHc0amFNb3BING5LOTlBeTAzVkFxSTR0THcxS1ZlcjUyakMzLXpTdjBWWm5jd3RUdHpPbkVUb3pyc3VZRk9rSDBXdnVGV2RpNUxaaWtZUW5TOGlWRGxZTW5tRm9Fd2dOVU5pME9Jc1Y0YWNESzZXSFpBZDRnQlk4WGlvWXprUFZIczRfY0h5OUs1VWVJeTg4Wm9KREhUMkRhdkwzZE84SEpRQ09UdUZXNF9Jdk0ta3hjZkxDNVNObzE4amZzc2I3RllGRXVSN0c2anp5dThzS095N095clN1SHNXcVJ4djRkbGtWc0g5SGxzbi1YSE1JS1hy?oc=5"
+        "title": "美放行第二起太空資料中心計畫輝達投資的Starcloud布局跨大步| 全球財經| 全球",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15clVKQ1cwWEZOQjdZTUh0SHZYVzRoQmFjQUJNNElKVDhOMmViSHU4RUdCOEI0OVBIVHZJMm91WHdxVnhuU3U2ZXBkUERBVV8y?oc=5"
       }
     ]
   }
